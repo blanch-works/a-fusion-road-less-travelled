@@ -1,12 +1,12 @@
 # A Fusion Road Less Travelled
 
-In the age of AI, with Millennium Prize problems dropping like it's duck hunting season, I kept hearing that we should be more audacious in our goals. As a mechanical engineer who follows fusion research, I was aware there are lots of alternative (not flaky) approaches in literature, many from well before the PC era, which could could benefit from a second look using modern tools. And so, as experienced AI wrangler, I decided to venture down those lesser trodden roads and see if I could find any gems. 
+In the age of AI, with Millennium Prize problems dropping like it's duck hunting season, I kept hearing that we should be more audacious in our goals. As a mechanical engineer who follows fusion research, I was aware there are lots of alternative (not flaky) approaches in literature, many from well before the PC era, which could benefit from a second look using modern tools. And so, as an experienced AI wrangler, I decided to venture down those lesser trodden roads and see if I might find any gems. 
 
-Test suites and simulations were built and run locally on my home PC, and using google collab units, with the immediate question on each approach - what is the quickest way to disprove the implementation? As such we were able to rapidly, in just a week or two, sweep the field and draw conclusions. Literature review was carried out in parallel, with 269 papers covered, and significant errata found. The end result - sadly, if perhaps not unexpectedly, all roads were dead ends, and alas I was not able to find a solution to the global energy crisis! But I think the end result is still a valuable contribution to the subject. Ultimately, physics remains un-cooperative, and appeals to management have been unsuccessful. 
+Test suites and simulations were built and run locally on my home PC, and using Google Colab units, with the immediate question on each approach - what is the quickest way to disprove the implementation? As such we were able to rapidly, in just a week or two, sweep the field and draw conclusions. The end result - sadly, if perhaps not unexpectedly, all roads were dead ends, and alas I was not able to find a solution to the global energy crisis! But I think the project is still a valuable contribution to the subject. Ultimately, physics remains uncooperative, and appeals to management have been unsuccessful. 
 
-Once all open alternative approaches were exhausted, I turned the project to look at existing commercial implementations that matched the test capabilities we had built up - but staying clear of tokamaks, and only briefly touching on stellarators. These implementations have been strip mined for PhD's over decades, and I felt there was little we could add. However, approaches by companies like Helion, Pacific Fusion, Realta etc were fair game. 
+Once all open alternative approaches were exhausted, I turned the project to look at existing commercial implementations that matched the test capabilities we had built up - but staying clear of tokamaks, and only briefly touching on stellarators. These implementations have been strip mined for PhDs over decades, and I felt there was little we could add. However, approaches by companies like Helion, Pacific Fusion, Realta, etc were fair game. Literature review was carried out in parallel throughout the project, with 269 papers covered, and significant errata found. 
 
-Aside, of the remaining approaches then, ignoring those like lasers etc we didnt look at, I'd tip the hat to OpenStar as most likely to light fusion first, and perhaps even produce a useful reactor - above even stellarators and tokamaks. Fable 5.2 agrees, after some discussion. OpenStars approach is the simplest, that is to say the engineering is the least insane, and though the magnetic donuts do not scale up well to higher power level, you could presumably just build more units. The chamber is simple in shape, the size and spread out plasma make it relatively neutron gentle against the walls, not compact and ultra-harsh, and the magnets become a consumable over time, trivial to swap. Of course the actual fusion plasma needs empirically proving, but that is not a unique problem. Go Kiwi's!!
+Of the remaining approaches then, ignoring those like lasers etc we didn't look at, I'd tip the hat to OpenStar as most likely to light fusion first, and perhaps even produce a useful reactor - above even stellarators and tokamaks. Fable 5.2 agrees, after some discussion. OpenStar's approach is the simplest, that is to say the engineering is the least insane, and though the magnetic doughnuts do not scale up well to higher power levels, you could presumably just build more units. The chamber is simple in shape, the size and spread out plasma make it relatively neutron gentle against the walls, not compact and ultra-harsh, and the magnets become a consumable over time, relatively easy to swap albeit with a question mark over its costing. Of course the actual fusion plasma needs empirically proving, but that is not a unique problem. Go Kiwis!! That OpenStar has only received tens of $millions in funding, whereas companies with seemingly much less promising tech have raised $billions, seems to me a gross misallocation of capital. 
 
 Full writeup is available, more easily browsable, at https://blanch.org/fusion/
 
@@ -47,9 +47,9 @@ Full writeup is available, more easily browsable, at https://blanch.org/fusion/
 - **Unusual fuels**
     - Deuterium–helium-3 and catalysed D–D
     - Proton–boron, the lithium fuels and pure helium-3 (ENN, HB11 Energy)
-    - Muon-catalysed fusion (MuFusE).
+    - Muon-catalysed fusion (MuFusE)
 
-- A check of our own code, Stellarator: our particle tracking run on the published Wendelstein 7-X coils.
+- A check of our own code, Stellarator: our particle tracking run on the published Wendelstein 7-X coils
 
 ## Published designs checked on their own numbers
 
@@ -87,7 +87,7 @@ Nearly every design we looked at fails for one of a handful of reasons, and usua
 - **Recalculating published tables** from companies' and labs' own papers.
 - **Hand arithmetic** for first screens in the idea rounds.
 
-Test primarily run on PC with 4060 Ti 16gb GPU, i3-10320 CPU. Google collab A100 40/80Gb recruited when more GPU memory was required.
+Test primarily run on PC with 4060 Ti 16gb GPU, i3-10320 CPU. Google Colab A100 40/80Gb recruited when more GPU memory was required.
 
 ## Checking methods
 
@@ -101,14 +101,14 @@ Test primarily run on PC with 4060 Ti 16gb GPU, i3-10320 CPU. Google collab A100
 - One record of all 400 numbered tests and 94 decisions, failures included.
 
 
-## How AI was used. 
+## How AI was used
 
-Claude Fable 5.2 and Opus 5.5, OpenAI Astra 6.3, and Gemini Neon were used together as a team. I can highly recommend this approach - the different models cover each others blind spots, and they work great as a council. Council was called at major project thresholds - often used with a first pass, critique the work done, try to poke holes in it. Second pass, fresh sub-agent, creative problem solving. All work was done in T3 code, a most excellent piece of software. Code was double checked, as were conclusions. 
+Claude Fable 5.2 and Opus 5.5, GPT Astra 6.3, and Gemini 4 Neon were used together as a team. I can highly recommend this approach - the different models cover each other's blind spots, and they work great as a council. Council was called at major project thresholds - often used with a first pass, critique the work done, try to poke holes in it. Second pass, fresh sub-agent, creative problem solving. All work was done in T3 Code, a most excellent piece of software. Code was double-checked, as were conclusions. 
 Different agents had different strengths and weaknesses:
-- Fable: excellent all around, a magnificent project administrator / orchestrator, highly reliable. Awful at writing.
-- Astra: incredible on the pure academic side, for understanding, critiquing and suggesting paths forward. Also, unimaginably bad project administrator, dreadful at prioritisation, with all the test discipline of a golden retriever. 
-- Neon: great for creative problem solving, excellent scientific understanding, but a higher rate of mistakes, and overly optimistic in it's predictions.
-- Opus: a diligent dogsbody, a lower price but still accurate agent for mechanical code work and summarising academic papers.
+- Fable 5.2: excellent all around, a magnificent project administrator / orchestrator, highly reliable. Awful at writing.
+- Astra 6.3: incredible on the pure academic side, for understanding, critiquing and suggesting paths forward. Also, unimaginably bad project administrator, dreadful at prioritisation, with all the test discipline of a golden retriever. 
+- Neon: great for creative problem solving, excellent scientific understanding, but a higher rate of mistakes, and overly optimistic in its predictions.
+- Opus 5.5: a diligent dogsbody, cheaper but still accurate agent for mechanical code work and summarising academic papers. 
 
 For further detail, see [method chapter](report/method.md) and [workflow figure](report/figures/workflow.svg)
 
