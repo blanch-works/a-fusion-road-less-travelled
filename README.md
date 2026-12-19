@@ -1,6 +1,106 @@
 # A Fusion Road Less Travelled
 
-Under an engineer’s direction, a team of AI models ran calculations to screen unusual ways of keeping fusion fuel hot and confined. The team built no machine and made no experimental measurements. No plant case met all the requirements we tested together, and the report explains what stopped each design and what evidence would justify another look.
+In the age of AI, with Millennium Prize problems dropping like it's duck hunting season, I kept hearing that we should be more audacious in our goals. As a mechanical engineer who follows cutting edge fusion, I was aware there were lots of alternative (but not flaky) approaches in literature which most people had never heard of, many of which seemed to have not been fully investigated. And so, as experienced AI wrangler, I decided to venture down those lesser trodden roads and see if I could find any gems. 
+
+This was not a simple literature review, relevant test suites and simulations were run locally on my home PC, and using google collab units, with the immediate question on each approach - what is the quickest way to disprove this? As such we were able to rapidly, in just a week or two, sweep the field and draw conclusions. The end result - sadly, if perhaps not unexpectedly, all roads were dead ends, and alas I was not able to find a solution to the global energy crisis! But it was fun, and I think the end result is still a valuable contribution to the subject. It turns out, fusion is hard! 
+
+Once all the alternative approaches were covered, I turned the project to quickly look at existing commercial implementations that matched the test capabilities we had built up - but staying clear of tokamaks, and only briefly touching on stellarators. These are approaches that have been strip mined for PhD's over decades, and I felt there was little we could add. However, approaches by companies like Helion, Pacific Fusion, Realta etc were fair game. Ongoing academic review also covered 269 papers during the investigation.
+
+Aside, of the remaining approaches then, ignoring those like lasers etc we didnt look at, I'd tip the hat to OpenStar as most likely to light fusion first, and perhaps even produce a useful reactor - above even stellarators and tokamaks. Fable 5.2 agrees, after some discussion. OpenStars approach is the simplest, that is to say the engineering is the least insane, and though the magnetic donuts do not scale up well to higher power level, you could presumably just build more units. The chamber is simple in shape, the size and spread out plasma make it relatively neutron gentle against the walls, not compact and ultra-harsh, and the magnets become a consumable over time, trivial to swap. Of course the actual fusion plasma needs empirically proving, but that is not a unique problem. Go Kiwi's!!
+
+
+
+
+
+## Approaches Tested, by family
+- **Magnetic mirrors**
+   - Tandem mirror: plain, pumped with sloshing ions, split-ridge plug (Realta Fusion, Novatron, GAMMA 10)
+   - Centrifugal or rotating mirror (CMFX)
+   - Multiple-mirror and dense linear traps (GDT and GDMT)
+   - Figure-eight mirror
+   - DRAKON and compensated-bend mirrors
+   - Linked mirrors (SLAM, the Qiu linked-mirror design)
+   - Diamagnetic "bubble" mirror · proton–boron mirror with alpha channelling
+
+- **Field-reversed configurations and cusps**
+    - FRC: static, hollow shell, long ellipse, chain of FRCs (TAE, Princeton Fusion Systems PFRC, LSX, TS-3)
+    - Pulsed and merging FRCs (Helion, MSNW)
+    - Tormac toroidal cusp
+
+- **Pinches and compact toroids**
+    - Reversed-field pinch
+    - Spheromak
+    - Plasma centre-post torus
+    - EXTRAP linear pinch
+    - Theta pinch (end-piston and liquid-jet versions)
+    - Sheared-flow Z-pinch
+
+- **Liners and pulsed compression**
+    - Magnetised liners and MagLIF, including liquid liners (Sandia Z Facility, Pacific Fusion, General Fusion LM26)
+    - Plasma-jet targets
+    - Electron-assisted traps: ELMO bumpy torus, electrostatic focus, degenerate gas
+
+- **Levitated dipole**
+    - OpenStar
+    - LDX
+
+- **Unusual fuels**
+    - Deuterium–helium-3 and catalysed D–D
+    - Proton–boron, the lithium fuels and pure helium-3 (ENN, HB11 Energy)
+    - Muon-catalysed fusion (MuFusE).
+
+- A check of our own code, Stellarator: our particle tracking run on the published Wendelstein 7-X coils.
+
+## Published designs checked on their own numbers
+
+- **Realta Fusion** (high-field tandem): fuel feed to replace end losses · central heating · helium ash removal · published gain and voltage reproduced.
+- **Novatron** (hot-electron plugs): confinement examples reproduced · plug heating budget · room for fuel at the throat · helium exhaust.
+- **Helion** (pulsed D–³He): fusion power against radiation loss · electron heating time · energy recovery needed to break even · plasma lifetime needed to repay one fill.
+- **Zap Energy, FuZE** (sheared-flow Z-pinch): ion temperature implied by neutron yield · published power example reproduced · time fuel must stay in the hot column.
+- **Pacific Fusion** (magnetic implosion): electricity per shot · bank recharge and recovery needed.
+- **General Fusion** (compressed magnetised plasma): measured compression heating against ideal.
+- **TAE, C-2W** (beam-driven FRC): stored energy against injected beam power.
+- **OpenStar** (levitated dipole): duty cycle and net electricity reproduced for both plants · required confinement time · heat storage in the floating magnet · cooling at the dock.
+- **Qiu linked mirror / SLAM**: published shift and coil clearance · our own coil set · stabilising magnetic well found and independently confirmed · fusion alphas tracked through it.
+- **Wendelstein 7-X** (stellarator, control case): field rebuilt from public coil shapes · particle escape by two tracking methods.
+
+
+## Simulation methods
+
+- **Wave and instability solvers.** Hot-plasma kinetic dispersion, electrostatic and full electromagnetic, including non-thermal particle populations; a separate solver for edge drift instabilities.
+- **Particle-in-cell simulation** on the graphics card (1D in space, 3D in velocity), plus a 2D turbulence box for how edge instabilities saturate.
+- **Particle tracking.** Individual ions followed through 3D magnetic fields built directly from coil shapes, both the full spiral and the guiding-centre shortcut, with collisions. Used for fusion alphas in the figure-eight, the linked mirror and W7-X.
+- **Slowing-down and diffusion solvers** for how fast particles lose energy and how waves push them around.
+- **Coil design searches.** Fitting coil sets (up to 512 loops) to a target field, and hunting for a stabilising magnetic well.
+- **Power and plant accounting.** Fuel burn, end losses, helium build-up, and electricity in against electricity out.
+- **Recalculating published tables** from companies' and labs' own papers.
+- **Hand arithmetic** for first screens in the idea rounds.
+
+Test primarily run on PC with 4060 Ti 16gb GPU, i3-10320 CPU. Google collab A100 40/80Gb recruited when more GPU memory was required.
+
+## Checking methods
+
+- Every calculation needed a known-answer benchmark, a conservation check, and a finer-grid repeat.
+- Forecasts written down before big runs, then scored.
+- Councils: several AI models answer the same frozen question blind, then a "kill round" looks for the cheapest fatal objection. 20 councils.
+- 7 independent code reviews, 332 separate verdicts.
+- 12 of 12 selected calculations reproduced from scratch; 14 release reruns agreed in all 264 comparisons.
+- 2,924 source references in the draft checked line by line; 72 needed fixing.
+- 2,921 automated tests.
+- One record of all 400 numbered tests and 94 decisions, failures included.
+
+
+## How AI was used. 
+
+Claude Fable 5.2 and Opus 5.5, OpenAI Astra 6.3, and Gemini Neon were used together as a team. I can highly recommend this approach - the different models cover each others blind spots, and they work great as a council. Council was called at major project thresholds - often used with a first pass, critique the work done, try to poke holes in it. Second pass, fresh sub-agent, creative problem solving. All work was done in T3 code, a most excellent piece of software. 
+Different agents had different strengths and weaknesses:
+- Fable: excellent all around, a magnificent project administrator / orchestrator, highly reliable. 
+- Opus: a diligent dogsbody, a lower price but still accurate agent for mechanical code work and summarising academic papers.
+- Astra: incredible on the pure academic side, for understanding, critiquing and suggesting paths forward. Also, unimaginably bad in the project administrator seat, dreadful at prioritisation, with all the test discipline of a golden retriever, and wasteful with resources including collab units.
+- Neon: great for creative problem solving, excellent scientific understanding, but bit sloppy with numbers, and overly optimistic in it's predictions. 
+
+For further detail, see [method chapter](report/method.md) and [workflow figure](report/figures/workflow.svg)
+
 
 ## How to read the report
 
@@ -8,11 +108,6 @@ Start with the [overview](report/overview.md) and the [map of the dossiers](repo
 
 Open a dossier, such as [the plain tandem mirror](report/dossiers/01_plain_dt_tandem.md), for the assumptions, calculations and evidence behind a particular decision. The [survey map](report/figures/concept_map.svg) shows the ground covered. The [magnetic trap](report/figures/end_cell.svg) and [helium purge](report/figures/pulsed_purge.svg) figures show why opening an escape route for helium can also cost fuel and heat. A catalogue of the approaches and problems will be available at https://blanch.org/fusion/ after the website refresh.
 
-## Who did the work?
-
-Rob Blanch, an engineer, set the question, directed the search and retained the final say over scope, resources, appointments and the go-ahead for release. The engineer takes responsibility for the work. Within that remit, AI models proposed ideas, chose tests, wrote and ran the calculations, challenged the results and drafted the report. The model chairing the work could stop a line of enquiry and draw conclusions independently.
-
-In the final arrangement, Anthropic’s Claude Fable 5.2 brought the physics together and wrote the more delicate solver code. Claude Opus 5.5 maintained the programs, tests and records and supervised calculations. OpenAI’s GPT-6.3 Astra analysed proposals and contributed code and documentation. GPT-6.2 Sol reviewed specific changes. Google’s Gemini 4 Neon proposed ideas, examined performance and worked on the prose. The [method chapter](report/method.md) and [workflow figure](report/figures/workflow.svg) explain how decisions and checks worked.
 
 ## Reproduce a result in under a minute
 
@@ -41,6 +136,17 @@ The [file index](TIERS.tsv) gives the tier for each source file.
 
 [SHA256SUMS](SHA256SUMS) lists the digest of every other file in the release. From a clean copy, run `sha256sum -c SHA256SUMS` to check the bytes.
 
+
+## Errata and source history
+
+The [release notes](CHANGELOG.md#known-errata) identify a wrong table number in a fuel model comment. The [recorded-hash history](report/audit/recorded_hash_history.tsv) traces differences between the source files recorded by earlier runs and the versions available here. Some earlier versions could not be recovered. The [omissions table](WITHHELD.tsv) gives the reason for each withheld file. The [external input list](EXTERNAL_INPUTS.tsv) names the data needed by individual readers.
+
+
+## Limits
+
+These are calculations. They provide no experimental confirmation or design endorsement. The chapters describe what each simplified model leaves out. Comparisons with published designs use the information available in print, and cannot establish how a particular machine performs. The work has not been peer reviewed.
+
+
 ## Known test failures
 
 Three tests in the original research environment had known failures before preparation for release. None affects a reported number.
@@ -51,13 +157,6 @@ Three tests in the original research environment had known failures before prepa
 | `tests/test_t194_bridge.py::test_archive[2]` | The second run preserves the same older launcher. Both archives agree with the current run-control module. The external bundles are absent here. |
 | `tests/test_t272_score.py::test_live_grid_indices_and_low_share` | A syntax error in the parked T-272 driver stops the import. The driver and this test are held out. |
 
-## Errata and source history
-
-The [release notes](CHANGELOG.md#known-errata) identify a wrong table number in a fuel model comment. The [recorded-hash history](report/audit/recorded_hash_history.tsv) traces differences between the source files recorded by earlier runs and the versions available here. Some earlier versions could not be recovered. The [omissions table](WITHHELD.tsv) gives the reason for each withheld file. The [external input list](EXTERNAL_INPUTS.tsv) names the data needed by individual readers.
-
-## Limits
-
-These are calculations. They provide no experimental confirmation or design endorsement. The chapters describe what each simplified model leaves out. Comparisons with published designs use the information available in print, and cannot establish how a particular machine performs. The work has not been peer reviewed.
 
 ## Licences
 
@@ -69,9 +168,11 @@ These are calculations. They provide no experimental confirmation or design endo
 
 See the [licence map](LICENSES/README.md) and [third-party notices](NOTICE.md) for details and excluded inputs.
 
+
 ## How to cite
 
 Use the creator, title, version and release date in [CITATION.cff](CITATION.cff). For a particular calculation, include its test identifier and the relevant chapter.
+
 
 ## Corrections
 
