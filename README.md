@@ -1,14 +1,14 @@
 # A Fusion Road Less Travelled
 
-In the age of AI, with Millennium Prize problems dropping like it's duck hunting season, I kept hearing that we should be more audacious in our goals. As a mechanical engineer who follows cutting edge fusion, I was aware there were lots of alternative (but not flaky) approaches in literature which most people had never heard of, many of which seemed to have not been fully investigated. And so, as experienced AI wrangler, I decided to venture down those lesser trodden roads and see if I could find any gems. 
+In the age of AI, with Millennium Prize problems dropping like it's duck hunting season, I kept hearing that we should be more audacious in our goals. As a mechanical engineer who follows fusion research, I was aware there are lots of alternative (not flaky) approaches in literature, many from well before the PC era, which could could benefit from a second look using modern tools. And so, as experienced AI wrangler, I decided to venture down those lesser trodden roads and see if I could find any gems. 
 
-This was not a simple literature review, relevant test suites and simulations were run locally on my home PC, and using google collab units, with the immediate question on each approach - what is the quickest way to disprove this? As such we were able to rapidly, in just a week or two, sweep the field and draw conclusions. The end result - sadly, if perhaps not unexpectedly, all roads were dead ends, and alas I was not able to find a solution to the global energy crisis! But it was fun, and I think the end result is still a valuable contribution to the subject. It turns out, fusion is hard! 
+Test suites and simulations were built and run locally on my home PC, and using google collab units, with the immediate question on each approach - what is the quickest way to disprove the implementation? As such we were able to rapidly, in just a week or two, sweep the field and draw conclusions. Literature review was carried out in parallel, with 269 papers covered, and significant errata found. The end result - sadly, if perhaps not unexpectedly, all roads were dead ends, and alas I was not able to find a solution to the global energy crisis! But I think the end result is still a valuable contribution to the subject. Ultimately, physics remains un-cooperative, and appeals to management have been unsuccessful. 
 
-Once all the alternative approaches were covered, I turned the project to quickly look at existing commercial implementations that matched the test capabilities we had built up - but staying clear of tokamaks, and only briefly touching on stellarators. These are approaches that have been strip mined for PhD's over decades, and I felt there was little we could add. However, approaches by companies like Helion, Pacific Fusion, Realta etc were fair game. Ongoing academic review also covered 269 papers during the investigation.
+Once all open alternative approaches were exhausted, I turned the project to look at existing commercial implementations that matched the test capabilities we had built up - but staying clear of tokamaks, and only briefly touching on stellarators. These implementations have been strip mined for PhD's over decades, and I felt there was little we could add. However, approaches by companies like Helion, Pacific Fusion, Realta etc were fair game. 
 
 Aside, of the remaining approaches then, ignoring those like lasers etc we didnt look at, I'd tip the hat to OpenStar as most likely to light fusion first, and perhaps even produce a useful reactor - above even stellarators and tokamaks. Fable 5.2 agrees, after some discussion. OpenStars approach is the simplest, that is to say the engineering is the least insane, and though the magnetic donuts do not scale up well to higher power level, you could presumably just build more units. The chamber is simple in shape, the size and spread out plasma make it relatively neutron gentle against the walls, not compact and ultra-harsh, and the magnets become a consumable over time, trivial to swap. Of course the actual fusion plasma needs empirically proving, but that is not a unique problem. Go Kiwi's!!
 
-
+Full writeup is available, more easily browsable, at https://blanch.org/fusion/
 
 
 
@@ -64,6 +64,17 @@ Aside, of the remaining approaches then, ignoring those like lasers etc we didnt
 - **Qiu linked mirror / SLAM**: published shift and coil clearance · our own coil set · stabilising magnetic well found and independently confirmed · fusion alphas tracked through it.
 - **Wendelstein 7-X** (stellarator, control case): field rebuilt from public coil shapes · particle escape by two tracking methods.
 
+## Why designs fail
+Nearly every design we looked at fails for one of a handful of reasons, and usually not the one its inventors worried about. 
+- First, helium ash: burning fuel leaves helium behind, and any trap good enough to hold the fuel holds the ash too, until it chokes the reaction.
+- Second, the running costs of the trap itself: topping up escaping particles and keeping the electric charge balanced often eats more power than the plant makes.
+- Third, the plasma will not sit still: it slips sideways, tilts or swaps places with the emptier space around it.
+- Fourth, heat leaks across the magnetic field faster than fusion replaces it.
+- Fifth, anything with bends loses its fastest particles at the corners, and those are the ones carrying the heat meant to keep the fuel burning.
+- Sixth, pulsed machines either spend too little time at full squeeze to earn back the energy of each shot, or they wreck their own walls doing it.
+- Last come the supply problems, such as making enough specially prepared fuel, or turning the exhaust back into useful electricity.
+
+
 
 ## Simulation methods
 
@@ -92,7 +103,7 @@ Test primarily run on PC with 4060 Ti 16gb GPU, i3-10320 CPU. Google collab A100
 
 ## How AI was used. 
 
-Claude Fable 5.2 and Opus 5.5, OpenAI Astra 6.3, and Gemini Neon were used together as a team. I can highly recommend this approach - the different models cover each others blind spots, and they work great as a council. Council was called at major project thresholds - often used with a first pass, critique the work done, try to poke holes in it. Second pass, fresh sub-agent, creative problem solving. All work was done in T3 code, a most excellent piece of software. 
+Claude Fable 5.2 and Opus 5.5, OpenAI Astra 6.3, and Gemini Neon were used together as a team. I can highly recommend this approach - the different models cover each others blind spots, and they work great as a council. Council was called at major project thresholds - often used with a first pass, critique the work done, try to poke holes in it. Second pass, fresh sub-agent, creative problem solving. All work was done in T3 code, a most excellent piece of software. All code was double checked, as were all conclusions. 
 Different agents had different strengths and weaknesses:
 - Fable: excellent all around, a magnificent project administrator / orchestrator, highly reliable. 
 - Opus: a diligent dogsbody, a lower price but still accurate agent for mechanical code work and summarising academic papers.
@@ -106,7 +117,9 @@ For further detail, see [method chapter](report/method.md) and [workflow figure]
 
 Start with the [overview](report/overview.md) and the [map of the dossiers](report/figures/dossier_map.svg). Then read [Project killers](report/killers.md) with the [chart of shortfalls](report/figures/gap_scoreboard.svg) to see which limits recur across designs. The [glossary](report/glossary.md) explains unfamiliar terms. See the [figure captions and data](report/figures/captions.md) for the sources behind the drawings.
 
-Open a dossier, such as [the plain tandem mirror](report/dossiers/01_plain_dt_tandem.md), for the assumptions, calculations and evidence behind a particular decision. The [survey map](report/figures/concept_map.svg) shows the ground covered. The [magnetic trap](report/figures/end_cell.svg) and [helium purge](report/figures/pulsed_purge.svg) figures show why opening an escape route for helium can also cost fuel and heat. A catalogue of the approaches and problems will be available at https://blanch.org/fusion/ after the website refresh.
+Open a dossier, such as [the plain tandem mirror](report/dossiers/01_plain_dt_tandem.md), for the assumptions, calculations and evidence behind a particular decision. The [survey map](report/figures/concept_map.svg) shows the ground covered. The [magnetic trap](report/figures/end_cell.svg) and [helium purge](report/figures/pulsed_purge.svg) figures show why opening an escape route for helium can also cost fuel and heat. 
+
+**Everything traces.** 9,839 claims point at a specific file and line, and every file has a checksum.
 
 
 ## Reproduce a result in under a minute
