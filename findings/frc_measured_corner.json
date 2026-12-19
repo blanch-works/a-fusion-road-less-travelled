@@ -1,0 +1,5206 @@
+{
+ "metadata": {
+  "test": "T-138",
+  "title": "The parameter-space corner in which FRC confinement has been measured, with the T-137 reactor shell beside it",
+  "prediction": "notes/t138_prediction.md (director, filed before the table)",
+  "script": "scripts/frc_measured_corner.py (recomputes every derived value; --check, --fill, --md)",
+  "note": "notes/frc_measured_corner.md",
+  "compiled_by": "Opus 5.5 research sub-agent, 2026-12-09, from papers on file only; no web, no simulation",
+  "units": "SI except temperatures in eV; times in s, lengths in m, densities in m^-3, fields in T",
+  "kinds": {
+   "quoted": "number stated in the source (or read from a source figure, then figure_read is true)",
+   "derived": "computed by the script from the named inputs with the named formula",
+   "assumed": "not on file; a stated assumption needed for a derived number (the derived number inherits it)",
+   "not on file": "no filed source gives it"
+  },
+  "definitions": {
+   "rho_i": "prediction file: rho_i = sqrt(T_i m_i)/(e B_e), B_e the external field (no factor 2 under the root). T-137 uses sqrt(2 T/m), larger by sqrt(2); its values are kept as rho_i_T137 where used.",
+   "drift": "prediction file: rho_i/L_n with L_n the density gradient length at the separatrix or the SOL thickness. The authors' own drift parameter V*/c_s (Steinhauer 2011) is kept separately as V_star_over_cs.",
+   "Ln_over_rho_i": "as quoted where a source gives the ratio (its own gyroradius definition stated in the note); otherwise 1/drift",
+   "s": "as the source defines it; each record states the definition used",
+   "s_bar_rigid": "derived estimate s_bar ~ x_s S/5, S = R/rho_i0, R = r_s/sqrt 2 (Steinhauer 2011 note 10, txt line 3448); used only where no s is quoted",
+   "beta_e_s": "prediction file: n_s T_e/(B_e^2/2 mu0) at the separatrix; where only the core T_e is on file it is used, which overstates beta_e at the separatrix (the LSM T_e profile drops 10 to 20 percent from R to r_s, Chrien 1990 PDF p.8)",
+   "tau_sonic": "prediction file: l_s/(2 c_s), c_s = sqrt((T_e + T_i)/m_i). Steinhauer 2011 uses tau_sonic = L_s/2c_s without stating c_s in the text; his figure values are kept as tau_sonic_fig and are NOT the prediction-file number.",
+   "tau_N": "particle inventory decay time; tau_E energy; tau_phi poloidal flux decay"
+  },
+  "constants": {
+   "e_C": 1.602176634e-19,
+   "amu_kg": 1.6605390666e-27,
+   "mu0": 1.25663706212e-06,
+   "A_deuteron": 2.013553,
+   "A_proton": 1.007276
+  },
+  "sources": {
+   "Steinhauer_2011": "papers/Steinhauer_2011_PoP_Review_FRC.pdf; text notes/Steinhauer_2011_PoP_Review_FRC.txt (line numbers refer to it; PDF pages to the PDF)",
+   "Siemon_1985": "papers/Siemon_1985_Review_LANL_FRX-C_Experiment_LA-UR-85-1706.pdf (scan; numbers read from rendered pages; PDF page = report page + 1)",
+   "Siemon_1988": "papers/Siemon_1988_IAEA_FRC_Experiments_LA-UR-88-2878.pdf (scan; numbers read from rendered pages)",
+   "Rej_Tuszewski_1982": "papers/Rej_Tuszewski_1982_Zero_Dimensional_Model_FRC_LA-UR-82-3323.pdf (scan; read from rendered pages)",
+   "Chrien_1990": "papers/Chrien_1990_Confinement_Heating_Studies_FRC_LA-UR-90-3516.pdf (scan; read from rendered pages)",
+   "Lewis_Krall_1988": "papers/Lewis_Krall_1988_IAEA_Tilt_Turbulence_Transport_FRC_LA-UR-88-2708.pdf; text notes/Lewis_Krall_1988_IAEA_Tilt_Turbulence_Transport_FRC_LA-UR-88-2708.txt",
+   "Schmitz_2016": "papers/Schmitz_2016_NatCommun_Suppressed_Ion_Scale_Turbulence_FRC.pdf; text notes/Schmitz_2016_NatCommun_Suppressed_Ion_Scale_Turbulence_FRC.txt",
+   "Lau_2019": "papers/Lau_2019_NF_Cross_Separatrix_Turbulent_Transport_FRC.pdf; text notes/Lau_2019_NF_Cross_Separatrix_Turbulent_Transport_FRC.txt",
+   "Binderbauer_2015": "papers/Binderbauer_2015_PoP22_High_Performance_FRC_TAE_Facsimile.pdf (page images, no text layer; read from rendered pages)",
+   "Gupta_Barnes_2016": "papers/Gupta_Barnes_2016_PoP23_Transport_High_Performance_FRC_TAE_Facsimile.pdf (page images, no text layer; read from rendered pages)",
+   "Guo_2015": "papers/Guo_2015_NatCommun_Long_Lived_HighBeta_FRC_Beam_Injection.pdf; text notes/Guo_2015_NatCommun_Long_Lived_HighBeta_FRC_Beam_Injection.txt",
+   "Gota_2017": "papers/Gota_2017_NF_C2U_10MW_NBI_FRC_Sustainment.pdf; text notes/Gota_2017_NF_C2U_10MW_NBI_FRC_Sustainment.txt",
+   "Gota_2019": "papers/Gota_2019_NF_C2W_Formation_Hot_Stable_FRC.pdf; text notes/Gota_2019_NF_C2W_Formation_Hot_Stable_FRC.txt",
+   "Gota_2021": "papers/Gota_2021_NF_C2W_Overview_Steady_State_FRC.pdf; text notes/Gota_2021_NF_C2W_Overview_Steady_State_FRC.txt",
+   "Gota_2024": "papers/Gota_2024_NF_C2W_Norman_FRC_Overview.pdf; text notes/Gota_2024_NF_C2W_Norman_FRC_Overview.txt",
+   "T137": "findings/screen_closed_line_heirs.json (section B1_thin_shell) and scripts/screen_closed_line_heirs.py (docstring lines 29-37)",
+   "Hoffman_Slough_1993": "papers/Hoffman_Slough_1993_NF33_FRC_Lifetime_Scaling_LSX.pdf; text notes/Hoffman_Slough_1993_NF33_FRC_Lifetime_Scaling_LSX.txt (the table was read from the rendered page; txt line numbers refer to the txt)",
+   "Slough_1995": "papers/Slough_1995_PoP2_Transport_Energy_Balance_Large_FRC_LSX.pdf; text notes/Slough_1995_PoP2_Transport_Energy_Balance_Large_FRC_LSX.txt (table read from the rendered page)",
+   "Slough_1992": "papers/Slough_1992_PRL69_Confinement_Stability_FRC_LSX.pdf; text notes/Slough_1992_PRL69_Confinement_Stability_FRC_LSX.txt (table read from the rendered page)",
+   "Carlson_1987": "papers/Carlson_1987_PhysFluids30_Search_LHD_Fluctuations_FRC_CO2_Scattering.pdf (read from rendered pages; PDF page p is journal page 1495 + p)",
+   "Tuszewski_Linford_1982": "papers/Tuszewski_Linford_1982_PhysFluids25_Particle_Transport_FRC.pdf (read from rendered pages; PDF p.4 is journal p.767)",
+   "Tuszewski_1988": "papers/Tuszewski_1988_NF28_Field_Reversed_Configurations_Review.pdf; OCR text notes/Tuszewski_1988_NF28_Field_Reversed_Configurations_Review.txt (tables read from the rendered page)"
+  }
+ },
+ "records": [
+  {
+   "id": "FRX-B_17mTorr",
+   "machine": "FRX-B",
+   "regime": "17 mTorr fill, representative parameters (Siemon 1985 Table I); Tuszewski & Linford 1982 Table I (model input and output for the 17 mTorr fill) as second source",
+   "regime_short": "17 mTorr",
+   "formation": "theta-pinch",
+   "measured": true,
+   "q": {
+    "A": {
+     "value": 2.013553,
+     "unit": "amu",
+     "kind": "assumed",
+     "source": "Siemon_1985: PDF p.31 Table I does not state the gas; the FRX-C companion data are deuterium (Siemon_1985 PDF p.7, report p.6)",
+     "note": "deuteron assumed"
+    },
+    "B_e": {
+     "value": 0.65,
+     "unit": "T",
+     "kind": "quoted",
+     "source": "Siemon_1985: PDF p.31 (report p.30), Table I",
+     "as_written": "B_w = 6.5 kG"
+    },
+    "r_s": {
+     "value": 0.05,
+     "unit": "m",
+     "kind": "quoted",
+     "source": "Siemon_1985: PDF p.31, Table I"
+    },
+    "x_s": {
+     "value": [
+      0.4,
+      0.5
+     ],
+     "unit": "",
+     "kind": "quoted",
+     "source": "Siemon_1985: PDF p.31, Table I"
+    },
+    "T_i": {
+     "value": 200,
+     "unit": "eV",
+     "kind": "quoted",
+     "source": "Siemon_1985: PDF p.31, Table I"
+    },
+    "T_e": {
+     "value": 110,
+     "unit": "eV",
+     "kind": "quoted",
+     "source": "Siemon_1985: PDF p.31, Table I"
+    },
+    "n_avg": {
+     "value": 3.5e+21,
+     "unit": "m^-3",
+     "kind": "quoted",
+     "source": "Siemon_1985: PDF p.31, Table I",
+     "as_written": "3.5e15 cm^-3",
+     "note": "the table does not say peak or average; treated as the average"
+    },
+    "stable_period": {
+     "value": 3e-05,
+     "unit": "s",
+     "kind": "quoted",
+     "source": "Siemon_1985: PDF p.31, Table I"
+    },
+    "tau_N": {
+     "value": 3.9e-05,
+     "unit": "s",
+     "kind": "quoted",
+     "source": "Siemon_1985: PDF p.31, Table I; also PDF p.10 (39 us to 154 us when R doubles)"
+    },
+    "l_s": {
+     "value": null,
+     "unit": "m",
+     "kind": "not on file",
+     "note": "coil length 1.0 m is on file (Table I), separatrix length is not"
+    },
+    "s": {
+     "value": null,
+     "unit": "",
+     "kind": "not on file"
+    },
+    "f_s": {
+     "value": [
+      0.5,
+      0.6
+     ],
+     "unit": "",
+     "kind": "assumed",
+     "source": "Siemon_1985: PDF p.8 (report p.7): n_s = 50 to 60 percent of n_M, measured in FRX-C; applied to FRX-B as an assumption"
+    },
+    "f_avg": {
+     "value": [
+      0.85,
+      0.95
+     ],
+     "unit": "",
+     "kind": "assumed",
+     "source": "Siemon_1985: PDF p.8: <n> = (0.90 +- 0.05) n_M in FRX-C; applied to FRX-B as an assumption"
+    },
+    "Te_over_Ti": {
+     "value": 0.55,
+     "unit": "",
+     "kind": "derived",
+     "formula": "ratio",
+     "inputs": {
+      "a": "T_e",
+      "b": "T_i"
+     },
+     "formula_text": "a / b"
+    },
+    "rho_i": {
+     "value": 0.003143,
+     "unit": "m",
+     "kind": "derived",
+     "formula": "rho_i",
+     "inputs": {
+      "T_i": "T_i",
+      "B": "B_e",
+      "A": "A"
+     },
+     "formula_text": "sqrt(T_i e m_i)/(e B), m_i = A amu"
+    },
+    "R_null": {
+     "value": 0.03536,
+     "unit": "m",
+     "kind": "derived",
+     "formula": "null_radius",
+     "inputs": {
+      "r_s": "r_s"
+     },
+     "formula_text": "r_s / sqrt(2)"
+    },
+    "s_bar_rigid": {
+     "value": [
+      0.8999,
+      1.125
+     ],
+     "unit": "",
+     "kind": "derived",
+     "formula": "s_bar_rigid",
+     "inputs": {
+      "r_s": "r_s",
+      "x_s": "x_s",
+      "rho": "rho_i"
+     },
+     "formula_text": "x_s (r_s / sqrt 2) / rho / 5"
+    },
+    "n_s": {
+     "value": [
+      1.842e+21,
+      2.471e+21
+     ],
+     "unit": "m^-3",
+     "kind": "derived",
+     "formula": "n_s_from_avg",
+     "inputs": {
+      "n_avg": "n_avg",
+      "f_s": "f_s",
+      "f_avg": "f_avg"
+     },
+     "formula_text": "n_avg f_s / f_avg"
+    },
+    "beta_e_s": {
+     "value": [
+      0.1931,
+      0.2591
+     ],
+     "unit": "",
+     "kind": "derived",
+     "formula": "beta_e",
+     "inputs": {
+      "n": "n_s",
+      "T_e": "T_e",
+      "B": "B_e"
+     },
+     "note": "core T_e used; inherits the f_s and f_avg assumptions",
+     "formula_text": "n e T_e / (B^2 / 2 mu0)"
+    },
+    "Ln_over_rho_i": {
+     "value": null,
+     "unit": "",
+     "kind": "not on file"
+    },
+    "drift": {
+     "value": null,
+     "unit": "",
+     "kind": "not on file"
+    },
+    "T_i_alt": {
+     "value": 430,
+     "unit": "eV",
+     "kind": "quoted",
+     "source": "Tuszewski_Linford_1982: PDF p.4 (journal p.767), Table I",
+     "note": "T_i from the broadening of the 2271 A C V line (PDF p.7, journal p.770)"
+    },
+    "T_e_alt": {
+     "value": 150,
+     "unit": "eV",
+     "kind": "quoted",
+     "source": "Tuszewski_Linford_1982: PDF p.4 (journal p.767), Table I",
+     "inferred": true,
+     "note": "'T_e was not measured for these cases, but estimated from previous experimental data' (PDF p.7, journal p.770)"
+    },
+    "x_s_alt": {
+     "value": 0.42,
+     "unit": "",
+     "kind": "quoted",
+     "source": "Tuszewski_Linford_1982: PDF p.4 (journal p.767), Table I"
+    },
+    "S_alt": {
+     "value": 12.2,
+     "unit": "",
+     "kind": "quoted",
+     "source": "Tuszewski_Linford_1982: PDF p.4 (journal p.767), Table I",
+     "note": "S = R/rho_i0 in the model"
+    },
+    "beta_s_model": {
+     "value": 0.5,
+     "unit": "",
+     "kind": "quoted",
+     "source": "Tuszewski_Linford_1982: PDF p.4 (journal p.767), Table I",
+     "note": "model output, total beta at the separatrix"
+    },
+    "w_model": {
+     "value": 1.19,
+     "unit": "",
+     "kind": "quoted",
+     "source": "Tuszewski_Linford_1982: PDF p.4 (journal p.767), Table I",
+     "note": "edge width in rho_i0 units computed self-consistently by the model, not measured"
+    },
+    "tau_model": {
+     "value": 2.8e-05,
+     "unit": "s",
+     "kind": "quoted",
+     "source": "Tuszewski_Linford_1982: PDF p.4 (journal p.767), Table I",
+     "note": "model confinement time; the empirical FRX-B law is tau[us] ~ 0.6 R^2/rho_i0 (cm), PDF p.7"
+    },
+    "Te_over_Ti_alt": {
+     "value": 0.3488,
+     "unit": "",
+     "kind": "derived",
+     "formula": "ratio",
+     "inputs": {
+      "a": "T_e_alt",
+      "b": "T_i_alt"
+     },
+     "note": "Tuszewski & Linford, estimated T_e",
+     "formula_text": "a / b"
+    }
+   }
+  },
+  {
+   "id": "FRX-C_5mTorr",
+   "machine": "FRX-C",
+   "regime": "5 mTorr deuterium fill, start of the quiescent phase (Siemon 1985 Table III); Rej & Tuszewski 1982 model of 5 mTorr data as second source",
+   "regime_short": "5 mTorr",
+   "formation": "theta-pinch",
+   "measured": true,
+   "q": {
+    "A": {
+     "value": 2.013553,
+     "unit": "amu",
+     "kind": "quoted",
+     "source": "Siemon_1985: PDF p.7 (report p.6), deuterium fill"
+    },
+    "B_e": {
+     "value": 0.8,
+     "unit": "T",
+     "kind": "quoted",
+     "source": "Siemon_1985: PDF p.33 (report p.32), Table III",
+     "as_written": "8 kG"
+    },
+    "r_s": {
+     "value": 0.09,
+     "unit": "m",
+     "kind": "quoted",
+     "source": "Siemon_1985: PDF p.33, Table III"
+    },
+    "x_s": {
+     "value": 0.36,
+     "unit": "",
+     "kind": "quoted",
+     "source": "Siemon_1985: PDF p.33, Table III"
+    },
+    "l_s": {
+     "value": 1.3,
+     "unit": "m",
+     "kind": "quoted",
+     "source": "Siemon_1985: PDF p.33, Table III"
+    },
+    "T_i": {
+     "value": 625,
+     "unit": "eV",
+     "kind": "quoted",
+     "source": "Siemon_1985: PDF p.33, Table III"
+    },
+    "T_e": {
+     "value": 175,
+     "unit": "eV",
+     "kind": "quoted",
+     "source": "Siemon_1985: PDF p.33, Table III"
+    },
+    "n_avg": {
+     "value": 1.9e+21,
+     "unit": "m^-3",
+     "kind": "quoted",
+     "source": "Siemon_1985: PDF p.33, Table III",
+     "note": "treated as the average density"
+    },
+    "stable_period": {
+     "value": [
+      3e-05,
+      7e-05
+     ],
+     "unit": "s",
+     "kind": "quoted",
+     "source": "Siemon_1985: PDF p.33, Table III"
+    },
+    "tau_N": {
+     "value": [
+      4.2e-05,
+      9.2e-05
+     ],
+     "unit": "s",
+     "kind": "quoted",
+     "source": "Siemon_1985: PDF p.33, Table III (67 +- 25 us); PDF p.10: end-on holography, not corrected for exhaust plasma; side-on method gave about 100 us"
+    },
+    "tau_E": {
+     "value": 3.5e-05,
+     "unit": "s",
+     "kind": "quoted",
+     "source": "Siemon_1985: PDF p.33, Table III"
+    },
+    "tau_phi": {
+     "value": 0.00025,
+     "unit": "s",
+     "kind": "quoted",
+     "source": "Siemon_1985: PDF p.33, Table III"
+    },
+    "T_i_alt": {
+     "value": [
+      450,
+      700
+     ],
+     "unit": "eV",
+     "kind": "quoted",
+     "source": "Rej_Tuszewski_1982: PDF p.4 (modelling of 5 mTorr FRX-C data)"
+    },
+    "T_e_alt": {
+     "value": [
+      150,
+      200
+     ],
+     "unit": "eV",
+     "kind": "quoted",
+     "source": "Rej_Tuszewski_1982: PDF p.4"
+    },
+    "tau_N_alt": {
+     "value": 7e-05,
+     "unit": "s",
+     "kind": "quoted",
+     "source": "Rej_Tuszewski_1982: PDF p.4"
+    },
+    "tau_phi_alt": {
+     "value": 0.00015,
+     "unit": "s",
+     "kind": "quoted",
+     "source": "Rej_Tuszewski_1982: PDF p.4 (with k_n = 8)"
+    },
+    "tau_E_alt": {
+     "value": 3.5e-05,
+     "unit": "s",
+     "kind": "quoted",
+     "source": "Rej_Tuszewski_1982: PDF p.4"
+    },
+    "Ln_over_rho_i": {
+     "value": [
+      4,
+      5
+     ],
+     "unit": "",
+     "kind": "quoted",
+     "source": "Siemon_1985: PDF p.8 (report p.7): w = l_n(r_s)/rho_i0 = 4 to 5 from radial line-density data during n=2 rotation, agreeing with end-on holography; rho_i0 = (k T_i/m_i)^(1/2)/Omega_i in the external field with the average T_i (same definition as the prediction file)",
+     "note": "fill pressure not stated; entered for both FRX-C regimes"
+    },
+    "f_s": {
+     "value": [
+      0.5,
+      0.6
+     ],
+     "unit": "",
+     "kind": "quoted",
+     "source": "Siemon_1985: PDF p.8: separatrix density 50 to 60 percent of the maximum density at the null (FRX-C)"
+    },
+    "f_avg": {
+     "value": [
+      0.85,
+      0.95
+     ],
+     "unit": "",
+     "kind": "quoted",
+     "source": "Siemon_1985: PDF p.8: average density (0.90 +- 0.05) n_M"
+    },
+    "s": {
+     "value": null,
+     "unit": "",
+     "kind": "not on file",
+     "note": "Chrien_1990 PDF p.4: most FRCs studied have s 1 to 2 (general statement)"
+    },
+    "Te_over_Ti": {
+     "value": 0.28,
+     "unit": "",
+     "kind": "derived",
+     "formula": "ratio",
+     "inputs": {
+      "a": "T_e",
+      "b": "T_i"
+     },
+     "formula_text": "a / b"
+    },
+    "rho_i": {
+     "value": 0.004514,
+     "unit": "m",
+     "kind": "derived",
+     "formula": "rho_i",
+     "inputs": {
+      "T_i": "T_i",
+      "B": "B_e",
+      "A": "A"
+     },
+     "formula_text": "sqrt(T_i e m_i)/(e B), m_i = A amu"
+    },
+    "L_n": {
+     "value": [
+      0.01806,
+      0.02257
+     ],
+     "unit": "m",
+     "kind": "derived",
+     "formula": "product",
+     "inputs": {
+      "a": "Ln_over_rho_i",
+      "b": "rho_i"
+     },
+     "formula_text": "a * b"
+    },
+    "drift": {
+     "value": [
+      0.2,
+      0.25
+     ],
+     "unit": "",
+     "kind": "derived",
+     "formula": "inverse",
+     "inputs": {
+      "x": "Ln_over_rho_i"
+     },
+     "formula_text": "1 / x"
+    },
+    "R_null": {
+     "value": 0.06364,
+     "unit": "m",
+     "kind": "derived",
+     "formula": "null_radius",
+     "inputs": {
+      "r_s": "r_s"
+     },
+     "formula_text": "r_s / sqrt(2)"
+    },
+    "s_bar_rigid": {
+     "value": 1.015,
+     "unit": "",
+     "kind": "derived",
+     "formula": "s_bar_rigid",
+     "inputs": {
+      "r_s": "r_s",
+      "x_s": "x_s",
+      "rho": "rho_i"
+     },
+     "formula_text": "x_s (r_s / sqrt 2) / rho / 5"
+    },
+    "n_s": {
+     "value": [
+      1e+21,
+      1.341e+21
+     ],
+     "unit": "m^-3",
+     "kind": "derived",
+     "formula": "n_s_from_avg",
+     "inputs": {
+      "n_avg": "n_avg",
+      "f_s": "f_s",
+      "f_avg": "f_avg"
+     },
+     "formula_text": "n_avg f_s / f_avg"
+    },
+    "beta_e_s": {
+     "value": [
+      0.1101,
+      0.1477
+     ],
+     "unit": "",
+     "kind": "derived",
+     "formula": "beta_e",
+     "inputs": {
+      "n": "n_s",
+      "T_e": "T_e",
+      "B": "B_e"
+     },
+     "note": "core T_e used",
+     "formula_text": "n e T_e / (B^2 / 2 mu0)"
+    },
+    "tau_sonic": {
+     "value": 3.32e-06,
+     "unit": "s",
+     "kind": "derived",
+     "formula": "tau_sonic",
+     "inputs": {
+      "l_s": "l_s",
+      "T_e": "T_e",
+      "T_i": "T_i",
+      "A": "A"
+     },
+     "formula_text": "l_s / (2 c_s), c_s = sqrt(e (T_e + T_i) / m_i)"
+    },
+    "tauN_over_tausonic": {
+     "value": [
+      12.65,
+      27.71
+     ],
+     "unit": "",
+     "kind": "derived",
+     "formula": "ratio",
+     "inputs": {
+      "a": "tau_N",
+      "b": "tau_sonic"
+     },
+     "formula_text": "a / b"
+    }
+   }
+  },
+  {
+   "id": "FRX-C_20mTorr",
+   "machine": "FRX-C",
+   "regime": "20 mTorr deuterium fill, start of the quiescent phase (Siemon 1985 Table III); Rej & Tuszewski 1982 0-D model of five 20 mTorr discharges as second source",
+   "regime_short": "20 mTorr",
+   "formation": "theta-pinch",
+   "measured": true,
+   "q": {
+    "A": {
+     "value": 2.013553,
+     "unit": "amu",
+     "kind": "quoted",
+     "source": "Rej_Tuszewski_1982: PDF p.4 (20 mTorr D2 discharges)"
+    },
+    "B_e": {
+     "value": 0.7,
+     "unit": "T",
+     "kind": "quoted",
+     "source": "Siemon_1985: PDF p.33 (report p.32), Table III",
+     "as_written": "7 kG"
+    },
+    "r_s": {
+     "value": 0.1,
+     "unit": "m",
+     "kind": "quoted",
+     "source": "Siemon_1985: PDF p.33, Table III; Rej_Tuszewski_1982 PDF p.5 Fig. 1 (about 10 cm)"
+    },
+    "x_s": {
+     "value": 0.4,
+     "unit": "",
+     "kind": "quoted",
+     "source": "Siemon_1985: PDF p.33, Table III"
+    },
+    "l_s": {
+     "value": 1.5,
+     "unit": "m",
+     "kind": "quoted",
+     "source": "Siemon_1985: PDF p.33, Table III"
+    },
+    "T_i": {
+     "value": 150,
+     "unit": "eV",
+     "kind": "quoted",
+     "source": "Siemon_1985: PDF p.33, Table III"
+    },
+    "T_e": {
+     "value": 100,
+     "unit": "eV",
+     "kind": "quoted",
+     "source": "Siemon_1985: PDF p.33, Table III",
+     "note": "Siemon_1985 PDP p.15 (report p.14): Thomson scattering T_e was available for the 5 and 20 mTorr cases"
+    },
+    "n_avg": {
+     "value": 5e+21,
+     "unit": "m^-3",
+     "kind": "quoted",
+     "source": "Siemon_1985: PDF p.33, Table III; Rej_Tuszewski_1982 PDF p.5 Fig. 1 (5 to 4e15 cm^-3 over 20-100 us, average over the separatrix volume)"
+    },
+    "stable_period": {
+     "value": [
+      5.5e-05,
+      0.00011
+     ],
+     "unit": "s",
+     "kind": "quoted",
+     "source": "Siemon_1985: PDF p.33, Table III"
+    },
+    "tau_N": {
+     "value": [
+      0.000129,
+      0.000179
+     ],
+     "unit": "s",
+     "kind": "quoted",
+     "source": "Siemon_1985: PDF p.33, Table III (154 +- 25 us); PDF p.10: holographic, corrected for exhaust plasma"
+    },
+    "tau_E": {
+     "value": 8e-05,
+     "unit": "s",
+     "kind": "quoted",
+     "source": "Siemon_1985: PDF p.33, Table III; Rej_Tuszewski_1982 PDF p.4 also 80 us"
+    },
+    "tau_phi": {
+     "value": 0.00018,
+     "unit": "s",
+     "kind": "quoted",
+     "source": "Siemon_1985: PDF p.33, Table III"
+    },
+    "tau_N_alt": {
+     "value": 0.000187,
+     "unit": "s",
+     "kind": "quoted",
+     "source": "Rej_Tuszewski_1982: PDF p.4 (187 us experimental, 181 us model)"
+    },
+    "tau_phi_alt": {
+     "value": 0.000155,
+     "unit": "s",
+     "kind": "quoted",
+     "source": "Rej_Tuszewski_1982: PDF p.4 (calculated at t = 50 us, k_n = 4)"
+    },
+    "T_t_fig": {
+     "value": [
+      160,
+      220
+     ],
+     "unit": "eV",
+     "kind": "quoted",
+     "figure_read": true,
+     "source": "Rej_Tuszewski_1982: PDF p.5 Fig. 1, T_e + T_i over t = 20 to 100 us"
+    },
+    "Te_over_Ti_alt": {
+     "value": 1.0,
+     "unit": "",
+     "kind": "quoted",
+     "source": "Rej_Tuszewski_1982: PDF p.4: 'T_e and T_i (where T_e = T_i) are determined from excluded flux and side-on interferometer measurements'; 'the electron and ion energies are almost fully equilibrated'",
+     "note": "an equal split of the pressure-balance temperature, not an independent T_e measurement"
+    },
+    "Ln_over_rho_i": {
+     "value": [
+      4,
+      5
+     ],
+     "unit": "",
+     "kind": "quoted",
+     "source": "Siemon_1985: PDF p.8 (report p.7), w = l_n(r_s)/rho_i0 = 4 to 5 (FRX-C, fill pressure not stated)",
+     "note": "same quoted ratio as the 5 mTorr record"
+    },
+    "f_s": {
+     "value": [
+      0.5,
+      0.6
+     ],
+     "unit": "",
+     "kind": "quoted",
+     "source": "Siemon_1985: PDF p.8"
+    },
+    "f_avg": {
+     "value": [
+      0.85,
+      0.95
+     ],
+     "unit": "",
+     "kind": "quoted",
+     "source": "Siemon_1985: PDF p.8"
+    },
+    "s": {
+     "value": null,
+     "unit": "",
+     "kind": "not on file"
+    },
+    "Te_over_Ti": {
+     "value": 0.6667,
+     "unit": "",
+     "kind": "derived",
+     "formula": "ratio",
+     "inputs": {
+      "a": "T_e",
+      "b": "T_i"
+     },
+     "formula_text": "a / b"
+    },
+    "T_e_alt": {
+     "value": 125.0,
+     "unit": "eV",
+     "kind": "derived",
+     "formula": "product",
+     "inputs": {
+      "a": "T_sum",
+      "b": 0.5
+     },
+     "note": "T_e = T_i reading applied to the Table III total",
+     "formula_text": "a * b"
+    },
+    "T_sum": {
+     "value": 250.0,
+     "unit": "eV",
+     "kind": "derived",
+     "formula": "sum",
+     "inputs": {
+      "a": "T_e",
+      "b": "T_i"
+     },
+     "formula_text": "a + b"
+    },
+    "rho_i": {
+     "value": 0.002528,
+     "unit": "m",
+     "kind": "derived",
+     "formula": "rho_i",
+     "inputs": {
+      "T_i": "T_i",
+      "B": "B_e",
+      "A": "A"
+     },
+     "formula_text": "sqrt(T_i e m_i)/(e B), m_i = A amu"
+    },
+    "L_n": {
+     "value": [
+      0.01011,
+      0.01264
+     ],
+     "unit": "m",
+     "kind": "derived",
+     "formula": "product",
+     "inputs": {
+      "a": "Ln_over_rho_i",
+      "b": "rho_i"
+     },
+     "formula_text": "a * b"
+    },
+    "drift": {
+     "value": [
+      0.2,
+      0.25
+     ],
+     "unit": "",
+     "kind": "derived",
+     "formula": "inverse",
+     "inputs": {
+      "x": "Ln_over_rho_i"
+     },
+     "formula_text": "1 / x"
+    },
+    "R_null": {
+     "value": 0.07071,
+     "unit": "m",
+     "kind": "derived",
+     "formula": "null_radius",
+     "inputs": {
+      "r_s": "r_s"
+     },
+     "formula_text": "r_s / sqrt(2)"
+    },
+    "s_bar_rigid": {
+     "value": 2.238,
+     "unit": "",
+     "kind": "derived",
+     "formula": "s_bar_rigid",
+     "inputs": {
+      "r_s": "r_s",
+      "x_s": "x_s",
+      "rho": "rho_i"
+     },
+     "formula_text": "x_s (r_s / sqrt 2) / rho / 5"
+    },
+    "n_s": {
+     "value": [
+      2.632e+21,
+      3.529e+21
+     ],
+     "unit": "m^-3",
+     "kind": "derived",
+     "formula": "n_s_from_avg",
+     "inputs": {
+      "n_avg": "n_avg",
+      "f_s": "f_s",
+      "f_avg": "f_avg"
+     },
+     "formula_text": "n_avg f_s / f_avg"
+    },
+    "beta_e_s": {
+     "value": [
+      0.2163,
+      0.29
+     ],
+     "unit": "",
+     "kind": "derived",
+     "formula": "beta_e",
+     "inputs": {
+      "n": "n_s",
+      "T_e": "T_e",
+      "B": "B_e"
+     },
+     "note": "core T_e (Table III) used",
+     "formula_text": "n e T_e / (B^2 / 2 mu0)"
+    },
+    "beta_e_s_alt": {
+     "value": [
+      0.2704,
+      0.3625
+     ],
+     "unit": "",
+     "kind": "derived",
+     "formula": "beta_e",
+     "inputs": {
+      "n": "n_s",
+      "T_e": "T_e_alt",
+      "B": "B_e"
+     },
+     "note": "with T_e = T_i = half the Table III total (Rej & Tuszewski reading)",
+     "formula_text": "n e T_e / (B^2 / 2 mu0)"
+    },
+    "tau_sonic": {
+     "value": 6.852e-06,
+     "unit": "s",
+     "kind": "derived",
+     "formula": "tau_sonic",
+     "inputs": {
+      "l_s": "l_s",
+      "T_e": "T_e",
+      "T_i": "T_i",
+      "A": "A"
+     },
+     "formula_text": "l_s / (2 c_s), c_s = sqrt(e (T_e + T_i) / m_i)"
+    },
+    "tauN_over_tausonic": {
+     "value": [
+      18.83,
+      26.12
+     ],
+     "unit": "",
+     "kind": "derived",
+     "formula": "ratio",
+     "inputs": {
+      "a": "tau_N",
+      "b": "tau_sonic"
+     },
+     "formula_text": "a / b"
+    }
+   }
+  },
+  {
+   "id": "FRX-C/LSM_3mTorr",
+   "machine": "FRX-C/LSM",
+   "regime": "best confinement, 2 to 4 mTorr deuterium; numbers for the 3 mTorr reduced-field series (Chrien 1990) unless stated",
+   "regime_short": "3 mTorr best",
+   "formation": "theta-pinch",
+   "measured": true,
+   "q": {
+    "A": {
+     "value": 2.013553,
+     "unit": "amu",
+     "kind": "quoted",
+     "source": "Siemon_1988: PDF p.4 (deuterium static fill 2 to 10 mTorr)"
+    },
+    "B_e": {
+     "value": [
+      0.42,
+      0.46
+     ],
+     "unit": "T",
+     "kind": "quoted",
+     "source": "Chrien_1990: PDF p.4, crowbarred field 4.2 to 4.6 kG for the 3 mTorr series of Fig. 2",
+     "note": "all 2-4 mTorr LSM: 0.35 to 0.55 T (Siemon_1988 PDF p.4); 3 mTorr low-field Thomson case 0.39 T"
+    },
+    "T_e": {
+     "value": 140,
+     "unit": "eV",
+     "kind": "quoted",
+     "source": "Chrien_1990: PDF p.5: Thomson T_e = 140 +- 30 eV constant for this condition; Siemon_1988 PDF p.4: 140 +- 20 eV at the null for 3 mTorr, B = 0.39 T"
+    },
+    "E_i": {
+     "value": 6100.0,
+     "unit": "J",
+     "kind": "quoted",
+     "source": "Siemon_1988: PDF p.11 (report p.9), Table I, ion thermal energy, 3 mTorr power-flow analysis"
+    },
+    "E_e": {
+     "value": 2700.0,
+     "unit": "J",
+     "kind": "quoted",
+     "source": "Siemon_1988: PDF p.11, Table I, electron thermal energy"
+    },
+    "T_half_sum_all": {
+     "value": [
+      170,
+      400
+     ],
+     "unit": "eV",
+     "kind": "quoted",
+     "source": "Siemon_1988: PDF p.4: (T_i + T_e)/2 = 170 to 400 eV over the 2-4 mTorr equilibria"
+    },
+    "n_avg": {
+     "value": [
+      6.6e+20,
+      7.8e+20
+     ],
+     "unit": "m^-3",
+     "kind": "quoted",
+     "source": "Chrien_1990: PDF p.13, Table 3, medium bias: 7.2 +- 0.6 e14 cm^-3",
+     "note": "Siemon_1988 PDF p.4 gives 0.5 to 1.2e21 for all 2-4 mTorr"
+    },
+    "r_s": {
+     "value": [
+      0.145,
+      0.163
+     ],
+     "unit": "m",
+     "kind": "quoted",
+     "source": "Chrien_1990: PDF p.13, Table 3, medium bias 15.4 +- 0.9 cm",
+     "note": "Siemon_1988 PDF p.4: 0.14 to 0.18 m"
+    },
+    "r_coil": {
+     "value": 0.35,
+     "unit": "m",
+     "kind": "quoted",
+     "source": "Siemon_1988: PDF p.4 (coil radius 0.35 m)"
+    },
+    "l_s": {
+     "value": 1.8,
+     "unit": "m",
+     "kind": "quoted",
+     "source": "Siemon_1988: PDF p.4 (l_s about 1.8 m)"
+    },
+    "s": {
+     "value": [
+      1.2,
+      1.4
+     ],
+     "unit": "",
+     "kind": "quoted",
+     "source": "Chrien_1990: PDF p.8 Table 1 (3 mTorr: 1.2), PDF p.10 Table 2 (3 mTorr: 1.4), PDF p.13 Table 3 (medium bias 1.3 +- 0.2)",
+     "note": "definition (Chrien_1990 PDF p.4): s = a/<rho_i>, a = r_s/4 the effective radial scale length, <rho_i> the thermal-ion gyroradius in the average internal field"
+    },
+    "s_alt": {
+     "value": [
+      1.8,
+      2.2
+     ],
+     "unit": "",
+     "kind": "quoted",
+     "source": "Siemon_1988: PDF p.4, 'typical range' over 2-4 mTorr equilibria",
+     "note": "first digit of the lower end is blurred in the scan (read 1.8); same report family, definition not restated"
+    },
+    "a_n": {
+     "value": 0.02,
+     "unit": "m",
+     "kind": "quoted",
+     "source": "Chrien_1990: PDF p.10: density scale length a_n about 2 cm outside the separatrix (3 mTorr, six-chord interferometer, model fit)"
+    },
+    "Ln_over_rho_i": {
+     "value": [
+      3,
+      4
+     ],
+     "unit": "",
+     "kind": "quoted",
+     "source": "Chrien_1990: PDF p.10: w = a_n/rho_ie = 3 to 4 from the measured profile",
+     "note": "rho_ie (external-field ion gyroradius) definition not stated in the paper; the derived check below uses the prediction-file definition"
+    },
+    "f_s": {
+     "value": 0.6,
+     "unit": "",
+     "kind": "quoted",
+     "source": "Chrien_1990: PDF p.10: separatrix density 60 percent of the density at the null"
+    },
+    "f_avg": {
+     "value": [
+      0.85,
+      0.95
+     ],
+     "unit": "",
+     "kind": "assumed",
+     "source": "Siemon_1985: PDF p.8 (FRX-C value of <n>/n_M applied to LSM)"
+    },
+    "tau_N": {
+     "value": 0.00025,
+     "unit": "s",
+     "kind": "quoted",
+     "source": "Chrien_1990: PDF p.7 (250 us); Siemon_1988 PDF p.4: tau_N up to 250 us"
+    },
+    "tau_phi": {
+     "value": 0.000225,
+     "unit": "s",
+     "kind": "quoted",
+     "source": "Chrien_1990: PDF p.7 (225 us); Siemon_1988 PDF p.4: up to 270 us"
+    },
+    "tau_E": {
+     "value": 0.0001,
+     "unit": "s",
+     "kind": "quoted",
+     "source": "Chrien_1990: PDF p.7 (100 us); Siemon_1988 PDF p.4: up to 100 us"
+    },
+    "chi_e": {
+     "value": 295,
+     "unit": "m^2/s",
+     "kind": "quoted",
+     "source": "Chrien_1990: PDF p.8, Table 1, 3 mTorr (classical 5.3, Bohm 89)"
+    },
+    "collisionality": {
+     "value": "similar collisionality to the 5 mTorr FRX-C FRCs; convection and conduction both 3.4 times better confined",
+     "unit": "",
+     "kind": "quoted",
+     "source": "Siemon_1988: PDF p.5 (report p.3)"
+    },
+    "Te_over_Ti": {
+     "value": 0.4426,
+     "unit": "",
+     "kind": "derived",
+     "formula": "ratio",
+     "inputs": {
+      "a": "E_e",
+      "b": "E_i"
+     },
+     "note": "E_e/E_i = T_e/T_i because n_e = n_i in the same volume",
+     "formula_text": "a / b"
+    },
+    "T_i": {
+     "value": 316.3,
+     "unit": "eV",
+     "kind": "derived",
+     "formula": "ratio",
+     "inputs": {
+      "a": "T_e",
+      "b": "Te_over_Ti"
+     },
+     "formula_text": "a / b"
+    },
+    "x_s": {
+     "value": [
+      0.4143,
+      0.4657
+     ],
+     "unit": "",
+     "kind": "derived",
+     "formula": "ratio",
+     "inputs": {
+      "a": "r_s",
+      "b": "r_coil"
+     },
+     "formula_text": "a / b"
+    },
+    "rho_i": {
+     "value": [
+      0.005585,
+      0.006117
+     ],
+     "unit": "m",
+     "kind": "derived",
+     "formula": "rho_i",
+     "inputs": {
+      "T_i": "T_i",
+      "B": "B_e",
+      "A": "A"
+     },
+     "formula_text": "sqrt(T_i e m_i)/(e B), m_i = A amu"
+    },
+    "Ln_over_rho_i_check": {
+     "value": [
+      3.27,
+      3.581
+     ],
+     "unit": "",
+     "kind": "derived",
+     "formula": "ratio",
+     "inputs": {
+      "a": "a_n",
+      "b": "rho_i"
+     },
+     "note": "a_n divided by the prediction-file rho_i: agrees with the quoted 3 to 4",
+     "formula_text": "a / b"
+    },
+    "drift": {
+     "value": [
+      0.25,
+      0.3333
+     ],
+     "unit": "",
+     "kind": "derived",
+     "formula": "inverse",
+     "inputs": {
+      "x": "Ln_over_rho_i"
+     },
+     "formula_text": "1 / x"
+    },
+    "R_null": {
+     "value": [
+      0.1025,
+      0.1153
+     ],
+     "unit": "m",
+     "kind": "derived",
+     "formula": "null_radius",
+     "inputs": {
+      "r_s": "r_s"
+     },
+     "formula_text": "r_s / sqrt(2)"
+    },
+    "n_s": {
+     "value": [
+      4.168e+20,
+      5.506e+20
+     ],
+     "unit": "m^-3",
+     "kind": "derived",
+     "formula": "n_s_from_avg",
+     "inputs": {
+      "n_avg": "n_avg",
+      "f_s": "f_s",
+      "f_avg": "f_avg"
+     },
+     "formula_text": "n_avg f_s / f_avg"
+    },
+    "beta_e_s": {
+     "value": [
+      0.111,
+      0.176
+     ],
+     "unit": "",
+     "kind": "derived",
+     "formula": "beta_e",
+     "inputs": {
+      "n": "n_s",
+      "T_e": "T_e",
+      "B": "B_e"
+     },
+     "note": "core T_e used; f_avg assumed",
+     "formula_text": "n e T_e / (B^2 / 2 mu0)"
+    },
+    "tau_sonic": {
+     "value": 6.087e-06,
+     "unit": "s",
+     "kind": "derived",
+     "formula": "tau_sonic",
+     "inputs": {
+      "l_s": "l_s",
+      "T_e": "T_e",
+      "T_i": "T_i",
+      "A": "A"
+     },
+     "formula_text": "l_s / (2 c_s), c_s = sqrt(e (T_e + T_i) / m_i)"
+    },
+    "tauN_over_tausonic": {
+     "value": 41.07,
+     "unit": "",
+     "kind": "derived",
+     "formula": "ratio",
+     "inputs": {
+      "a": "tau_N",
+      "b": "tau_sonic"
+     },
+     "formula_text": "a / b"
+    }
+   }
+  },
+  {
+   "id": "FRX-C/LSM_compression",
+   "machine": "FRX-C/LSM",
+   "regime": "magnetic compression heating after translation, high-temperature mode to 1.8 T (Chrien 1990)",
+   "regime_short": "compression",
+   "formation": "theta-pinch, translated and compressed",
+   "measured": true,
+   "q": {
+    "A": {
+     "value": 2.013553,
+     "unit": "amu",
+     "kind": "quoted",
+     "source": "Chrien_1990: PDF p.16 (3 mTorr-equivalent puffed deuterium fill)"
+    },
+    "B_e": {
+     "value": 1.8,
+     "unit": "T",
+     "kind": "quoted",
+     "source": "Chrien_1990: PDF p.16: B raised from the guide field to 18 kG in 55 us"
+    },
+    "T_i": {
+     "value": 1500,
+     "unit": "eV",
+     "kind": "quoted",
+     "source": "Chrien_1990: PDF p.17: pressure-balance and neutron T_i agree at the highest fields, T_i = 1.5 keV"
+    },
+    "T_e": {
+     "value": 400,
+     "unit": "eV",
+     "kind": "quoted",
+     "source": "Chrien_1990: PDF p.17: Thomson scattering shows electron heating up to T_e = 0.4 keV"
+    },
+    "n_avg": {
+     "value": 3e+21,
+     "unit": "m^-3",
+     "kind": "quoted",
+     "source": "Chrien_1990: PDF p.17: n_e = 3e15 cm^-3"
+    },
+    "tau_E": {
+     "value": 3e-05,
+     "unit": "s",
+     "kind": "quoted",
+     "source": "Chrien_1990: PDF p.17: tau_E limited to about 30 us or less",
+     "note": "upper bound"
+    },
+    "tau_N": {
+     "value": [
+      3.3e-05,
+      0.00014
+     ],
+     "unit": "s",
+     "kind": "quoted",
+     "source": "Chrien_1990: PDF p.17: second compression series (reduced main field, 0.2 T guide field): tau_N and tau_phi about equal, falling from about 140 to 33 us during compression",
+     "note": "not the same shots as the 1.5 keV mode"
+    },
+    "equipartition_time": {
+     "value": 2e-05,
+     "unit": "s",
+     "kind": "quoted",
+     "source": "Chrien_1990: PDF p.17: relatively long equipartition time (> 20 us)",
+     "note": "lower bound"
+    },
+    "Ln_over_rho_i": {
+     "value": null,
+     "unit": "",
+     "kind": "not on file"
+    },
+    "Te_over_Ti": {
+     "value": 0.2667,
+     "unit": "",
+     "kind": "derived",
+     "formula": "ratio",
+     "inputs": {
+      "a": "T_e",
+      "b": "T_i"
+     },
+     "formula_text": "a / b"
+    },
+    "rho_i": {
+     "value": 0.003108,
+     "unit": "m",
+     "kind": "derived",
+     "formula": "rho_i",
+     "inputs": {
+      "T_i": "T_i",
+      "B": "B_e",
+      "A": "A"
+     },
+     "formula_text": "sqrt(T_i e m_i)/(e B), m_i = A amu"
+    }
+   }
+  },
+  {
+   "id": "TRX_high_s",
+   "machine": "TRX (TRX-2)",
+   "regime": "high-s operation in hydrogen, cold high-flux FRCs (Siemon 1988 section 2)",
+   "regime_short": "high s, H",
+   "formation": "theta-pinch",
+   "measured": true,
+   "q": {
+    "A": {
+     "value": 1.007276,
+     "unit": "amu",
+     "kind": "quoted",
+     "source": "Siemon_1988: PDF p.7 (hydrogen rather than deuterium)"
+    },
+    "T_i": {
+     "value": 100,
+     "unit": "eV",
+     "kind": "quoted",
+     "source": "Siemon_1988: PDF p.7 (cold, T_i = 100 eV)"
+    },
+    "phi_p": {
+     "value": [
+      0.002,
+      0.004
+     ],
+     "unit": "Wb",
+     "kind": "quoted",
+     "source": "Siemon_1988: PDF p.7"
+    },
+    "s": {
+     "value": [
+      2,
+      6
+     ],
+     "unit": "",
+     "kind": "quoted",
+     "source": "Siemon_1988: PDF p.4 abstract ('FRCs have been formed in TRX with s from 2 to 6'); PDF p.8: well-formed (annular) FRCs up to s about 4; plasmas with inferred s beyond 5 had reasonable lifetimes but flat end-on profiles and 'could not be called well-formed'",
+     "note": "definition: the effective number of internal ion gyroradii, averaged over the first 20 us (PDF p.7 and Fig. 3 caption, PDF p.12)"
+    },
+    "tau_phi": {
+     "value": [
+      4e-05,
+      0.00011
+     ],
+     "unit": "s",
+     "kind": "quoted",
+     "source": "Siemon_1988: PDF p.7: flux lifetimes 40 to 110 us, no clear dependence on s; configuration lifetimes about 100 us"
+    },
+    "collisionality": {
+     "value": "relatively collisional FRCs",
+     "unit": "",
+     "kind": "quoted",
+     "source": "Siemon_1988: PDF p.4 abstract"
+    },
+    "S_star_over_E": {
+     "value": 7.5,
+     "unit": "",
+     "kind": "quoted",
+     "source": "Steinhauer_2011: txt line 1169 (TRX-2 example in hydrogen, a series of experiments)"
+    },
+    "fluct": {
+     "value": "null result for lower-hybrid-drift turbulence in TRX-2: n_e~/n_s < 1e-4 (Carlson 1987, 10-15 mTorr deuterium discharges, row TRX-2_Carlson and carlson_1987_fluctuations)",
+     "unit": "",
+     "kind": "quoted",
+     "source": "Lewis_Krall_1988: txt line 229; Steinhauer_2011 txt lines 2202-2205; Carlson_1987 PDF p.10 Table II"
+    },
+    "B_e": {
+     "value": null,
+     "unit": "T",
+     "kind": "not on file"
+    },
+    "T_e": {
+     "value": null,
+     "unit": "eV",
+     "kind": "not on file"
+    },
+    "tau_N": {
+     "value": null,
+     "unit": "s",
+     "kind": "not on file"
+    }
+   }
+  },
+  {
+   "id": "TRX-2_Carlson",
+   "machine": "TRX-2",
+   "regime": "10 to 15 mTorr deuterium, the discharges of the CO2 scattering search for LHD fluctuations (Carlson 1987 Table I)",
+   "regime_short": "Carlson 1987, 10-15 mTorr D",
+   "formation": "theta-pinch",
+   "measured": true,
+   "q": {
+    "A": {
+     "value": 2.013553,
+     "unit": "amu",
+     "kind": "quoted",
+     "source": "Carlson_1987: PDF p.5 (journal p.1500), Sec. III text ('The fill pressure of deuterium varies between 10 and 15 mTorr')"
+    },
+    "fill": {
+     "value": [
+      10,
+      15
+     ],
+     "unit": "mTorr",
+     "kind": "quoted",
+     "source": "Carlson_1987: PDF p.5 (journal p.1500), Sec. III text"
+    },
+    "r_c": {
+     "value": 0.115,
+     "unit": "m",
+     "kind": "quoted",
+     "source": "Carlson_1987: PDF p.5 (journal p.1500), Sec. III text (three-turn coil, 100 cm long, inner radius 11.5 cm)"
+    },
+    "B_e": {
+     "value": [
+      0.6,
+      1.0
+     ],
+     "unit": "T",
+     "kind": "quoted",
+     "source": "Carlson_1987: PDF p.5 (journal p.1500), Table I",
+     "as_written": "6-10 kG",
+     "note": "measured on each discharge (text)"
+    },
+    "n_avg": {
+     "value": [
+      3e+21,
+      6e+21
+     ],
+     "unit": "m^-3",
+     "kind": "quoted",
+     "source": "Carlson_1987: PDF p.5 (journal p.1500), Table I",
+     "as_written": "n_e (3-6)e15 cm^-3",
+     "note": "average density inside the separatrix, measured on each discharge (text)"
+    },
+    "T_e": {
+     "value": 100,
+     "unit": "eV",
+     "kind": "quoted",
+     "source": "Carlson_1987: PDF p.5 (journal p.1500), Table I; text: 'though not monitored in these discharges, is known from previous measurements to remain constant near 100 eV'",
+     "inferred": true,
+     "note": "not measured on these discharges"
+    },
+    "T_i": {
+     "value": [
+      150,
+      400
+     ],
+     "unit": "eV",
+     "kind": "quoted",
+     "source": "Carlson_1987: PDF p.5 (journal p.1500), Table I",
+     "note": "T_e + T_i measured on each discharge (text); T_i is the sum less the assumed 100 eV"
+    },
+    "r_s": {
+     "value": [
+      0.04,
+      0.06
+     ],
+     "unit": "m",
+     "kind": "quoted",
+     "source": "Carlson_1987: PDF p.5 (journal p.1500), Table I",
+     "as_written": "r_s^max 4-6 cm"
+    },
+    "l_s": {
+     "value": [
+      0.4,
+      0.8
+     ],
+     "unit": "m",
+     "kind": "quoted",
+     "source": "Carlson_1987: PDF p.5 (journal p.1500), Table I"
+    },
+    "drift": {
+     "value": [
+      0.5,
+      0.6
+     ],
+     "unit": "",
+     "kind": "quoted",
+     "source": "Carlson_1987: PDF p.5 (journal p.1500), Sec. III text ('The single measurement that has been made on a TRX-2 plasma [ref. 32] shows (v_d/v_i) = 0.5-0.6')",
+     "note": "Carlson's drift parameter v_d/v_i = rho_i/delta_n with rho_i = v_i/omega_ci, v_i = (T_i/m_i)^(1/2) (PDF p.3, journal p.1498): the prediction-file gyroradius, field not named; taken here as the prediction-file drift (external-field reading); drift_local_field_reading gives the value if his rho_i is in the separatrix field B_s = 0.6 B_e"
+    },
+    "drift_assumed_range": {
+     "value": [
+      0.3,
+      0.8
+     ],
+     "unit": "",
+     "kind": "assumed",
+     "source": "Carlson_1987: PDF p.5 (journal p.1500), Table I ('estimated to lie in the range shown, but was not measured on these discharges'); other machines 0.2 to 0.8 (text)"
+    },
+    "f_s": {
+     "value": 0.6,
+     "unit": "",
+     "kind": "assumed",
+     "source": "Carlson_1987: PDF p.5 (journal p.1500), Table I caption: approximation n_s = 0.6 <n_e>"
+    },
+    "f_avg": {
+     "value": 1.0,
+     "unit": "",
+     "kind": "assumed",
+     "source": "Carlson_1987: PDF p.5 (journal p.1500), Table I caption (n_s = 0.6 <n_e> is applied directly to the average)"
+    },
+    "Bs_over_Be": {
+     "value": 0.6,
+     "unit": "",
+     "kind": "assumed",
+     "source": "Carlson_1987: PDF p.5 (journal p.1500), Table I caption: approximation B_s = 0.6 B_e"
+    },
+    "tauN_over_rs": {
+     "value": [
+      0.001,
+      0.002
+     ],
+     "unit": "s/m",
+     "kind": "quoted",
+     "source": "Carlson_1987: PDF p.6 (journal p.1501) ('The plasmas in TRX-2 show similar particle lifetimes to those reported for TRX-1 plasmas, namely (tau_N/r_s) = 10-20 usec/cm')",
+     "as_written": "10-20 us/cm"
+    },
+    "fluct": {
+     "value": "LHD null result: n_e~/n_s < 1e-4 at k 30-240 cm^-1, f 10-300 MHz; see carlson_1987_fluctuations",
+     "unit": "",
+     "kind": "quoted",
+     "source": "Carlson_1987: PDF p.10 (journal p.1505) text and Table II; PDF p.11 Fig. 5"
+    },
+    "Te_over_Ti": {
+     "value": [
+      0.25,
+      0.6667
+     ],
+     "unit": "",
+     "kind": "derived",
+     "formula": "ratio",
+     "inputs": {
+      "a": "T_e",
+      "b": "T_i"
+     },
+     "note": "T_e not measured on these discharges",
+     "formula_text": "a / b"
+    },
+    "T_sum": {
+     "value": [
+      250.0,
+      500.0
+     ],
+     "unit": "eV",
+     "kind": "derived",
+     "formula": "sum",
+     "inputs": {
+      "a": "T_e",
+      "b": "T_i"
+     },
+     "formula_text": "a + b"
+    },
+    "x_s": {
+     "value": [
+      0.3478,
+      0.5217
+     ],
+     "unit": "",
+     "kind": "derived",
+     "formula": "ratio",
+     "inputs": {
+      "a": "r_s",
+      "b": "r_c"
+     },
+     "formula_text": "a / b"
+    },
+    "rho_i": {
+     "value": [
+      0.001769,
+      0.004815
+     ],
+     "unit": "m",
+     "kind": "derived",
+     "formula": "rho_i",
+     "inputs": {
+      "T_i": "T_i",
+      "B": "B_e",
+      "A": "A"
+     },
+     "formula_text": "sqrt(T_i e m_i)/(e B), m_i = A amu"
+    },
+    "drift_local_field_reading": {
+     "value": [
+      0.3,
+      0.36
+     ],
+     "unit": "",
+     "kind": "derived",
+     "formula": "product",
+     "inputs": {
+      "a": "drift",
+      "b": "Bs_over_Be"
+     },
+     "note": "rho_i(B_e) = 0.6 rho_i(B_s), so the prediction-file drift is 0.6 times Carlson's if his gyroradius uses the separatrix field",
+     "formula_text": "a * b"
+    },
+    "Ln_over_rho_i": {
+     "value": [
+      1.667,
+      2.0
+     ],
+     "unit": "",
+     "kind": "derived",
+     "formula": "inverse",
+     "inputs": {
+      "x": "drift"
+     },
+     "formula_text": "1 / x"
+    },
+    "L_n": {
+     "value": [
+      0.002948,
+      0.00963
+     ],
+     "unit": "m",
+     "kind": "derived",
+     "formula": "ratio",
+     "inputs": {
+      "a": "rho_i",
+      "b": "drift"
+     },
+     "note": "box corners combine the full T_i and B_e ranges with the drift range",
+     "formula_text": "a / b"
+    },
+    "n_s": {
+     "value": [
+      1.8e+21,
+      3.6e+21
+     ],
+     "unit": "m^-3",
+     "kind": "derived",
+     "formula": "n_s_from_avg",
+     "inputs": {
+      "n_avg": "n_avg",
+      "f_s": "f_s",
+      "f_avg": "f_avg"
+     },
+     "formula_text": "n_avg f_s / f_avg"
+    },
+    "beta_e_s": {
+     "value": [
+      0.07248,
+      0.4027
+     ],
+     "unit": "",
+     "kind": "derived",
+     "formula": "beta_e",
+     "inputs": {
+      "n": "n_s",
+      "T_e": "T_e",
+      "B": "B_e"
+     },
+     "note": "corners of the box are uncorrelated (highest density with lowest field); see beta_e_s_alt",
+     "formula_text": "n e T_e / (B^2 / 2 mu0)"
+    },
+    "Te_over_Tsum": {
+     "value": [
+      0.2,
+      0.4
+     ],
+     "unit": "",
+     "kind": "derived",
+     "formula": "ratio",
+     "inputs": {
+      "a": "T_e",
+      "b": "T_sum"
+     },
+     "formula_text": "a / b"
+    },
+    "beta_tot_s_pb": {
+     "value": 0.64,
+     "unit": "",
+     "kind": "derived",
+     "formula": "difference",
+     "inputs": {
+      "a": 1.0,
+      "b": 0.36
+     },
+     "note": "radial pressure balance at the separatrix with B_s = 0.6 B_e: n_s (T_e + T_i) = (B_e^2 - B_s^2)/2 mu0, i.e. 1 - 0.6^2",
+     "formula_text": "a - b"
+    },
+    "beta_e_s_alt": {
+     "value": [
+      0.128,
+      0.256
+     ],
+     "unit": "",
+     "kind": "derived",
+     "formula": "product",
+     "inputs": {
+      "a": "beta_tot_s_pb",
+      "b": "Te_over_Tsum"
+     },
+     "note": "pressure-balance reading: (1 - 0.36) T_e/(T_e + T_i)",
+     "formula_text": "a * b"
+    },
+    "tau_N": {
+     "value": [
+      4e-05,
+      0.00012
+     ],
+     "unit": "s",
+     "kind": "derived",
+     "formula": "product",
+     "inputs": {
+      "a": "tauN_over_rs",
+      "b": "r_s"
+     },
+     "note": "Carlson's TRX-1-like tau_N/r_s times the TRX-2 r_s range",
+     "formula_text": "a * b"
+    },
+    "tau_sonic": {
+     "value": [
+      1.292e-06,
+      3.655e-06
+     ],
+     "unit": "s",
+     "kind": "derived",
+     "formula": "tau_sonic",
+     "inputs": {
+      "l_s": "l_s",
+      "T_e": "T_e",
+      "T_i": "T_i",
+      "A": "A"
+     },
+     "formula_text": "l_s / (2 c_s), c_s = sqrt(e (T_e + T_i) / m_i)"
+    },
+    "tauN_over_tausonic": {
+     "value": [
+      10.94,
+      92.88
+     ],
+     "unit": "",
+     "kind": "derived",
+     "formula": "ratio",
+     "inputs": {
+      "a": "tau_N",
+      "b": "tau_sonic"
+     },
+     "formula_text": "a / b"
+    },
+    "s": {
+     "value": null,
+     "unit": "",
+     "kind": "not on file",
+     "note": "Carlson gives no s for these discharges"
+    },
+    "tau_E": {
+     "value": null,
+     "unit": "s",
+     "kind": "not on file"
+    },
+    "lifetime_table": {
+     "value": 0.0001,
+     "unit": "s",
+     "kind": "quoted",
+     "source": "Tuszewski_1988: PDF p.7 (journal p.2038), Table II (TRX-2, tau_f = 100 us, with multipole stabilization; coil 100 cm, d_c 24 cm, B_M 13 kG, 3-20 mTorr)",
+     "note": "configuration lifetime, not tau_N"
+    }
+   }
+  },
+  {
+   "id": "elongated_compendium",
+   "machine": "Elongated FRCs (compendium)",
+   "regime": "statements over the FRC data compendium (Steinhauer 2011)",
+   "regime_short": "all, as summarised",
+   "formation": "theta-pinch and translation",
+   "measured": true,
+   "q": {
+    "Ln_over_rho_i": {
+     "value": [
+      2,
+      4
+     ],
+     "unit": "",
+     "kind": "quoted",
+     "source": "Steinhauer_2011: txt line 811 (SOL thickness L_n, L_n/rho_i0 about 2 to 4 in elongated FRCs)",
+     "note": "rho_i0 = (m_i k T_i)^(1/2)/(e B_e), txt line 3404 (prediction-file definition)"
+    },
+    "drift": {
+     "value": [
+      0.25,
+      0.5
+     ],
+     "unit": "",
+     "kind": "derived",
+     "formula": "inverse",
+     "inputs": {
+      "x": "Ln_over_rho_i"
+     },
+     "formula_text": "1 / x"
+    },
+    "V_star_over_cs": {
+     "value": [
+      0.6,
+      0.8
+     ],
+     "unit": "",
+     "kind": "quoted",
+     "source": "Steinhauer_2011: txt lines 2183-2184 (inferred drift parameter at the separatrix; falls by five or more by r = 0.9 R_s)"
+    },
+    "chi_N_s": {
+     "value": [
+      2,
+      20
+     ],
+     "unit": "m^2/s",
+     "kind": "quoted",
+     "source": "Steinhauer_2011: txt line 2168"
+    },
+    "chi_over_DB": {
+     "value": [
+      0.1,
+      0.333
+     ],
+     "unit": "",
+     "kind": "quoted",
+     "source": "Steinhauer_2011: txt line 2173 (chi_N,s/D*_B about 1/10 to 1/3)"
+    },
+    "Te_over_Ti": {
+     "value": 0.5,
+     "unit": "",
+     "kind": "quoted",
+     "source": "Steinhauer_2011: txt line 3445 ('typical elongated FRCs with T_i ~ 2 T_e')"
+    },
+    "tau_par_over_tau_sonic": {
+     "value": "somewhat above 1, by factors of 4 to 6 in some cases",
+     "unit": "",
+     "kind": "quoted",
+     "source": "Steinhauer_2011: txt lines 2432-2436 and Fig. 16 (PDF p.25)"
+    },
+    "tau_E_over_tau_N": {
+     "value": 0.5,
+     "unit": "",
+     "kind": "quoted",
+     "source": "Steinhauer_2011: txt line 2370 (tau_Ep always about tau_N/2 in elongated FRCs)"
+    },
+    "s": {
+     "value": [
+      1,
+      2
+     ],
+     "unit": "",
+     "kind": "quoted",
+     "source": "Chrien_1990: PDF p.4 ('most FRCs studied so far have s in the range 1-2'); Siemon_1988 PDF p.7 ('for all previously reported FRC experiments, s was less than or equal to 2')"
+    }
+   }
+  },
+  {
+   "id": "FRX_group_fig",
+   "machine": "FRX (FRX-B, FRX-C)",
+   "regime": "Steinhauer 2011 compendium figures, group 'FRX'",
+   "regime_short": "compendium figs",
+   "formation": "theta-pinch",
+   "measured": true,
+   "q": {
+    "tau_sonic_fig": {
+     "value": [
+      2.2e-06,
+      5.3e-06
+     ],
+     "unit": "s",
+     "kind": "quoted",
+     "figure_read": true,
+     "source": "Steinhauer_2011: Fig. 16, PDF p.25 (author's tau_sonic = L_s/2c_s, c_s not defined in text)"
+    },
+    "tau_par": {
+     "value": [
+      3.7e-06,
+      7.9e-06
+     ],
+     "unit": "s",
+     "kind": "quoted",
+     "figure_read": true,
+     "source": "Steinhauer_2011: Fig. 16, PDF p.25 (inferred SOL end-loss time)"
+    },
+    "chi_N_s": {
+     "value": [
+      2.7,
+      8.7
+     ],
+     "unit": "m^2/s",
+     "kind": "quoted",
+     "figure_read": true,
+     "source": "Steinhauer_2011: Fig. 15, PDF p.23"
+    },
+    "tau_N": {
+     "value": [
+      5e-05,
+      0.00015
+     ],
+     "unit": "s",
+     "kind": "quoted",
+     "figure_read": true,
+     "source": "Binderbauer_2015: Fig. 28, PDF p.13 (FRX-C points; one further point near 0.24 ms is not certain; the FRX-B point is hidden behind others)"
+    }
+   }
+  },
+  {
+   "id": "LSM_group_fig",
+   "machine": "FRX-C/LSM",
+   "regime": "Steinhauer 2011 compendium figures, group 'LSM'",
+   "regime_short": "compendium figs",
+   "formation": "theta-pinch",
+   "measured": true,
+   "q": {
+    "tau_sonic_fig": {
+     "value": [
+      3.4e-06,
+      6.9e-06
+     ],
+     "unit": "s",
+     "kind": "quoted",
+     "figure_read": true,
+     "source": "Steinhauer_2011: Fig. 16, PDF p.25"
+    },
+    "tau_par": {
+     "value": [
+      5e-06,
+      1.7e-05
+     ],
+     "unit": "s",
+     "kind": "quoted",
+     "figure_read": true,
+     "source": "Steinhauer_2011: Fig. 16, PDF p.25"
+    },
+    "chi_N_s": {
+     "value": [
+      5.3,
+      11.3
+     ],
+     "unit": "m^2/s",
+     "kind": "quoted",
+     "figure_read": true,
+     "source": "Steinhauer_2011: Fig. 15, PDF p.23"
+    },
+    "tau_N": {
+     "value": [
+      4e-05,
+      0.00028
+     ],
+     "unit": "s",
+     "kind": "quoted",
+     "figure_read": true,
+     "source": "Binderbauer_2015: Fig. 28, PDF p.13 (measured tau_N, LSM points)"
+    }
+   }
+  },
+  {
+   "id": "TRX_group_fig",
+   "machine": "TRX (TRX-1, TRX-2)",
+   "regime": "Steinhauer 2011 compendium figures, group 'TRX'",
+   "regime_short": "compendium figs",
+   "formation": "theta-pinch",
+   "measured": true,
+   "q": {
+    "tau_sonic_fig": {
+     "value": [
+      5.4e-07,
+      3e-06
+     ],
+     "unit": "s",
+     "kind": "quoted",
+     "figure_read": true,
+     "source": "Steinhauer_2011: Fig. 16, PDF p.25"
+    },
+    "tau_par": {
+     "value": [
+      2.6e-06,
+      1.08e-05
+     ],
+     "unit": "s",
+     "kind": "quoted",
+     "figure_read": true,
+     "source": "Steinhauer_2011: Fig. 16, PDF p.25"
+    },
+    "chi_N_s": {
+     "value": [
+      1.7,
+      6.2
+     ],
+     "unit": "m^2/s",
+     "kind": "quoted",
+     "figure_read": true,
+     "source": "Steinhauer_2011: Fig. 15, PDF p.23"
+    }
+   }
+  },
+  {
+   "id": "Japan_group_fig",
+   "machine": "Japanese machines (group)",
+   "regime": "Steinhauer 2011 compendium figures, group 'Japan' (machines not named in the figure)",
+   "regime_short": "compendium figs",
+   "formation": "theta-pinch",
+   "measured": true,
+   "q": {
+    "tau_sonic_fig": {
+     "value": [
+      1.9e-06,
+      3.4e-06
+     ],
+     "unit": "s",
+     "kind": "quoted",
+     "figure_read": true,
+     "source": "Steinhauer_2011: Fig. 16, PDF p.25"
+    },
+    "tau_par": {
+     "value": [
+      4.2e-06,
+      1.76e-05
+     ],
+     "unit": "s",
+     "kind": "quoted",
+     "figure_read": true,
+     "source": "Steinhauer_2011: Fig. 16, PDF p.25"
+    },
+    "chi_N_s": {
+     "value": [
+      1.75,
+      6.9
+     ],
+     "unit": "m^2/s",
+     "kind": "quoted",
+     "figure_read": true,
+     "source": "Steinhauer_2011: Fig. 15, PDF p.23"
+    }
+   }
+  },
+  {
+   "id": "LSX",
+   "machine": "LSX",
+   "regime": "Steinhauer 2011 compendium figures, group 'LSX'; measured tau_N from Binderbauer 2015 Fig. 28",
+   "regime_short": "compendium figs",
+   "formation": "theta-pinch",
+   "measured": true,
+   "q": {
+    "tau_sonic_fig": {
+     "value": [
+      1.57e-06,
+      1.24e-05
+     ],
+     "unit": "s",
+     "kind": "quoted",
+     "figure_read": true,
+     "source": "Steinhauer_2011: Fig. 16, PDF p.25"
+    },
+    "tau_par": {
+     "value": [
+      9e-06,
+      4e-05
+     ],
+     "unit": "s",
+     "kind": "quoted",
+     "figure_read": true,
+     "source": "Steinhauer_2011: Fig. 16, PDF p.25"
+    },
+    "chi_N_s": {
+     "value": [
+      2.5,
+      17.9
+     ],
+     "unit": "m^2/s",
+     "kind": "quoted",
+     "figure_read": true,
+     "source": "Steinhauer_2011: Fig. 15, PDF p.23"
+    },
+    "tau_N": {
+     "value": [
+      0.00016,
+      0.00065
+     ],
+     "unit": "s",
+     "kind": "quoted",
+     "figure_read": true,
+     "source": "Binderbauer_2015: Fig. 28, PDF p.13 (measured tau_N, LSX points)"
+    },
+    "S_star_over_E": {
+     "value": 5,
+     "unit": "",
+     "kind": "quoted",
+     "source": "Steinhauer_2011: txt lines 990-991 (quality FRCs for S*/E up to about 5)",
+     "note": "upper end of good operation"
+    },
+    "s": {
+     "value": null,
+     "unit": "",
+     "kind": "not on file",
+     "note": "not in the compendium figures; the LSX papers are on file since 2026-12-09: see rows LSX_Z_0.7mTorr to LSX_high_s_asym"
+    },
+    "B_e": {
+     "value": null,
+     "unit": "T",
+     "kind": "not on file",
+     "note": "see rows LSX_Z_0.7mTorr to LSX_Theta_8mTorr (Hoffman & Slough 1993 Table I)"
+    },
+    "T_i": {
+     "value": null,
+     "unit": "eV",
+     "kind": "not on file",
+     "note": "see rows LSX_Z_0.7mTorr to LSX_Theta_8mTorr (Hoffman & Slough 1993 Table I)"
+    },
+    "T_e": {
+     "value": null,
+     "unit": "eV",
+     "kind": "not on file",
+     "note": "see rows LSX_Z_0.7mTorr to LSX_Theta_8mTorr (Hoffman & Slough 1993 Table I)"
+    }
+   }
+  },
+  {
+   "id": "LSX_Z_0.7mTorr",
+   "machine": "LSX",
+   "regime": "0.7 mTorr fill, Z-discharge preionization, hottest tabulated row, low s (Hoffman & Slough 1993 Table I, first row; tabulated about 20 us after reversal at peak external field, PDF p.4)",
+   "regime_short": "Z-PI 0.7 mTorr, hot",
+   "formation": "theta-pinch",
+   "measured": true,
+   "q": {
+    "A": {
+     "value": 2.013553,
+     "unit": "amu",
+     "kind": "quoted",
+     "source": "Hoffman_Slough_1993: PDF p.2, txt line 72 (A_i = 2 for the normal deuterium gas fill)"
+    },
+    "fill": {
+     "value": 0.7,
+     "unit": "mTorr",
+     "kind": "quoted",
+     "source": "Hoffman_Slough_1993: PDF p.4 (journal p.29), Table I"
+    },
+    "B_e": {
+     "value": 0.76,
+     "unit": "T",
+     "kind": "quoted",
+     "source": "Hoffman_Slough_1993: PDF p.4 (journal p.29), Table I",
+     "as_written": "external field 7.6 kG"
+    },
+    "r_s": {
+     "value": 0.143,
+     "unit": "m",
+     "kind": "quoted",
+     "source": "Hoffman_Slough_1993: PDF p.4 (journal p.29), Table I"
+    },
+    "l_s": {
+     "value": 1.35,
+     "unit": "m",
+     "kind": "quoted",
+     "source": "Hoffman_Slough_1993: PDF p.4 (journal p.29), Table I",
+     "note": "separatrix length column"
+    },
+    "phi_p": {
+     "value": 0.0048,
+     "unit": "Wb",
+     "kind": "quoted",
+     "source": "Hoffman_Slough_1993: PDF p.4 (journal p.29), Table I"
+    },
+    "n_avg": {
+     "value": 9e+20,
+     "unit": "m^-3",
+     "kind": "quoted",
+     "source": "Hoffman_Slough_1993: PDF p.4 (journal p.29), Table I",
+     "as_written": "electron density 0.9e15 cm^-3",
+     "note": "the table does not say peak or average; treated as the average"
+    },
+    "T_tot": {
+     "value": 1500,
+     "unit": "eV",
+     "kind": "quoted",
+     "source": "Hoffman_Slough_1993: PDF p.4 (journal p.29), Table I",
+     "as_written": "total temp."
+    },
+    "T_e": {
+     "value": 500,
+     "unit": "eV",
+     "kind": "quoted",
+     "source": "Hoffman_Slough_1993: PDF p.4 (journal p.29), Table I",
+     "note": "measured (no parentheses in Table I)"
+    },
+    "s": {
+     "value": 1.17,
+     "unit": "",
+     "kind": "quoted",
+     "source": "Hoffman_Slough_1993: PDF p.4 (journal p.29), Table I",
+     "note": "Hoffman & Slough 1993 Table I column s (with r_s/2 sqrt(rho_i) beside it); Slough 1995 Eq. 1 defines s = integral from R to r_s of r dr/(r_s rho_i)"
+    },
+    "rs_over_2sqrt_rho": {
+     "value": 9.1,
+     "unit": "",
+     "kind": "quoted",
+     "source": "Hoffman_Slough_1993: PDF p.4 (journal p.29), Table I",
+     "note": "r_s/2 sqrt(rho_i), lengths in cm, as tabulated"
+    },
+    "tau_phi": {
+     "value": [
+      9.999999999999999e-05,
+      0.00018999999999999998
+     ],
+     "unit": "s",
+     "kind": "quoted",
+     "source": "Hoffman_Slough_1993: PDF p.4 (journal p.29), Table I",
+     "as_written": "135 +55 -35 us"
+    },
+    "tau_E": {
+     "value": [
+      5.2e-05,
+      7.4e-05
+     ],
+     "unit": "s",
+     "kind": "quoted",
+     "source": "Hoffman_Slough_1993: PDF p.4 (journal p.29), Table I",
+     "as_written": "63 +11 -11 us"
+    },
+    "tau_N": {
+     "value": [
+      8.499999999999999e-05,
+      0.00014
+     ],
+     "unit": "s",
+     "kind": "quoted",
+     "source": "Hoffman_Slough_1993: PDF p.4 (journal p.29), Table I",
+     "as_written": "110 +30 -25 us"
+    },
+    "r_c": {
+     "value": 0.45,
+     "unit": "m",
+     "kind": "quoted",
+     "source": "Hoffman_Slough_1993: PDF p.3 (txt line 89, r_c = 45 cm); coil 90 cm diameter, 4.5 m long (PDF p.2)"
+    },
+    "f_s": {
+     "value": [
+      0.5,
+      0.6
+     ],
+     "unit": "",
+     "kind": "assumed",
+     "source": "Siemon_1985: PDF p.8: n_s = 50 to 60 percent of n_M, measured in FRX-C; applied to LSX as an assumption"
+    },
+    "f_avg": {
+     "value": [
+      0.85,
+      0.95
+     ],
+     "unit": "",
+     "kind": "assumed",
+     "source": "Siemon_1985: PDF p.8: <n> = (0.90 +- 0.05) n_M in FRX-C; applied to LSX as an assumption"
+    },
+    "T_i": {
+     "value": 1000.0,
+     "unit": "eV",
+     "kind": "derived",
+     "formula": "difference",
+     "inputs": {
+      "a": "T_tot",
+      "b": "T_e"
+     },
+     "note": "T_i = T_tot - T_e; checked against the tabulated r_s/2 sqrt(rho_i), which reproduces T_tot - T_e with rho_i[cm] = 0.46 T_i^(1/2)[keV]/B[T]",
+     "formula_text": "a - b"
+    },
+    "Te_over_Ti": {
+     "value": 0.5,
+     "unit": "",
+     "kind": "derived",
+     "formula": "ratio",
+     "inputs": {
+      "a": "T_e",
+      "b": "T_i"
+     },
+     "formula_text": "a / b"
+    },
+    "x_s": {
+     "value": 0.3178,
+     "unit": "",
+     "kind": "derived",
+     "formula": "ratio",
+     "inputs": {
+      "a": "r_s",
+      "b": "r_c"
+     },
+     "formula_text": "a / b"
+    },
+    "rho_i": {
+     "value": 0.006011,
+     "unit": "m",
+     "kind": "derived",
+     "formula": "rho_i",
+     "inputs": {
+      "T_i": "T_i",
+      "B": "B_e",
+      "A": "A"
+     },
+     "formula_text": "sqrt(T_i e m_i)/(e B), m_i = A amu"
+    },
+    "n_s": {
+     "value": [
+      4.737e+20,
+      6.353e+20
+     ],
+     "unit": "m^-3",
+     "kind": "derived",
+     "formula": "n_s_from_avg",
+     "inputs": {
+      "n_avg": "n_avg",
+      "f_s": "f_s",
+      "f_avg": "f_avg"
+     },
+     "formula_text": "n_avg f_s / f_avg"
+    },
+    "beta_e_s": {
+     "value": [
+      0.1651,
+      0.2214
+     ],
+     "unit": "",
+     "kind": "derived",
+     "formula": "beta_e",
+     "inputs": {
+      "n": "n_s",
+      "T_e": "T_e",
+      "B": "B_e"
+     },
+     "note": "core T_e used; inherits the FRX-C density ratios assumed for LSX",
+     "formula_text": "n e T_e / (B^2 / 2 mu0)"
+    },
+    "tau_sonic": {
+     "value": 2.518e-06,
+     "unit": "s",
+     "kind": "derived",
+     "formula": "tau_sonic",
+     "inputs": {
+      "l_s": "l_s",
+      "T_e": "T_e",
+      "T_i": "T_i",
+      "A": "A"
+     },
+     "formula_text": "l_s / (2 c_s), c_s = sqrt(e (T_e + T_i) / m_i)"
+    },
+    "tauN_over_tausonic": {
+     "value": [
+      33.76,
+      55.6
+     ],
+     "unit": "",
+     "kind": "derived",
+     "formula": "ratio",
+     "inputs": {
+      "a": "tau_N",
+      "b": "tau_sonic"
+     },
+     "formula_text": "a / b"
+    },
+    "Ln_over_rho_i": {
+     "value": null,
+     "unit": "",
+     "kind": "not on file",
+     "note": "no gradient length is given for LSX; Slough 1995 Eq. 2 uses an edge width w about 3 'inferred from previous experiments' (PDF p.3), not an LSX measurement"
+    },
+    "drift": {
+     "value": null,
+     "unit": "",
+     "kind": "not on file",
+     "note": "no gradient length is given for LSX; Slough 1995 Eq. 2 uses an edge width w about 3 'inferred from previous experiments' (PDF p.3), not an LSX measurement"
+    }
+   }
+  },
+  {
+   "id": "LSX_Z_2.5mTorr",
+   "machine": "LSX",
+   "regime": "2.5 mTorr fill, Z-discharge preionization, s about 1.6 to 2.2 (Hoffman & Slough 1993 Table I; Slough 1992 condition 2 and Slough 1995 s = 1.8 kept as second and third sources)",
+   "regime_short": "Z-PI 2.5 mTorr, s~2",
+   "formation": "theta-pinch",
+   "measured": true,
+   "q": {
+    "A": {
+     "value": 2.013553,
+     "unit": "amu",
+     "kind": "quoted",
+     "source": "Hoffman_Slough_1993: PDF p.2, txt line 72 (A_i = 2 for the normal deuterium gas fill)"
+    },
+    "fill": {
+     "value": 2.5,
+     "unit": "mTorr",
+     "kind": "quoted",
+     "source": "Hoffman_Slough_1993: PDF p.4 (journal p.29), Table I"
+    },
+    "B_e": {
+     "value": 0.75,
+     "unit": "T",
+     "kind": "quoted",
+     "source": "Hoffman_Slough_1993: PDF p.4 (journal p.29), Table I",
+     "as_written": "external field 7.5 kG"
+    },
+    "r_s": {
+     "value": 0.15,
+     "unit": "m",
+     "kind": "quoted",
+     "source": "Hoffman_Slough_1993: PDF p.4 (journal p.29), Table I"
+    },
+    "l_s": {
+     "value": 1.5,
+     "unit": "m",
+     "kind": "quoted",
+     "source": "Hoffman_Slough_1993: PDF p.4 (journal p.29), Table I",
+     "note": "separatrix length column"
+    },
+    "phi_p": {
+     "value": 0.0055,
+     "unit": "Wb",
+     "kind": "quoted",
+     "source": "Hoffman_Slough_1993: PDF p.4 (journal p.29), Table I"
+    },
+    "n_avg": {
+     "value": 1.4e+21,
+     "unit": "m^-3",
+     "kind": "quoted",
+     "source": "Hoffman_Slough_1993: PDF p.4 (journal p.29), Table I",
+     "as_written": "electron density 1.4e15 cm^-3",
+     "note": "the table does not say peak or average; treated as the average"
+    },
+    "T_tot": {
+     "value": 950,
+     "unit": "eV",
+     "kind": "quoted",
+     "source": "Hoffman_Slough_1993: PDF p.4 (journal p.29), Table I",
+     "as_written": "total temp."
+    },
+    "T_e": {
+     "value": 300,
+     "unit": "eV",
+     "kind": "quoted",
+     "source": "Hoffman_Slough_1993: PDF p.4 (journal p.29), Table I",
+     "note": "measured (no parentheses in Table I)"
+    },
+    "s": {
+     "value": 1.64,
+     "unit": "",
+     "kind": "quoted",
+     "source": "Hoffman_Slough_1993: PDF p.4 (journal p.29), Table I",
+     "note": "Hoffman & Slough 1993 Table I column s (with r_s/2 sqrt(rho_i) beside it); Slough 1995 Eq. 1 defines s = integral from R to r_s of r dr/(r_s rho_i)"
+    },
+    "rs_over_2sqrt_rho": {
+     "value": 10.8,
+     "unit": "",
+     "kind": "quoted",
+     "source": "Hoffman_Slough_1993: PDF p.4 (journal p.29), Table I",
+     "note": "r_s/2 sqrt(rho_i), lengths in cm, as tabulated"
+    },
+    "tau_phi": {
+     "value": [
+      0.00014,
+      0.00017999999999999998
+     ],
+     "unit": "s",
+     "kind": "quoted",
+     "source": "Hoffman_Slough_1993: PDF p.4 (journal p.29), Table I",
+     "as_written": "160 +20 -20 us"
+    },
+    "tau_E": {
+     "value": [
+      8.499999999999999e-05,
+      0.00010999999999999999
+     ],
+     "unit": "s",
+     "kind": "quoted",
+     "source": "Hoffman_Slough_1993: PDF p.4 (journal p.29), Table I",
+     "as_written": "100 +10 -15 us"
+    },
+    "tau_N": {
+     "value": [
+      0.00018999999999999998,
+      0.00029
+     ],
+     "unit": "s",
+     "kind": "quoted",
+     "source": "Hoffman_Slough_1993: PDF p.4 (journal p.29), Table I",
+     "as_written": "220 +70 -30 us"
+    },
+    "r_c": {
+     "value": 0.45,
+     "unit": "m",
+     "kind": "quoted",
+     "source": "Hoffman_Slough_1993: PDF p.3 (txt line 89, r_c = 45 cm); coil 90 cm diameter, 4.5 m long (PDF p.2)"
+    },
+    "f_s": {
+     "value": [
+      0.5,
+      0.6
+     ],
+     "unit": "",
+     "kind": "assumed",
+     "source": "Siemon_1985: PDF p.8: n_s = 50 to 60 percent of n_M, measured in FRX-C; applied to LSX as an assumption"
+    },
+    "f_avg": {
+     "value": [
+      0.85,
+      0.95
+     ],
+     "unit": "",
+     "kind": "assumed",
+     "source": "Siemon_1985: PDF p.8: <n> = (0.90 +- 0.05) n_M in FRX-C; applied to LSX as an assumption"
+    },
+    "T_i": {
+     "value": 650.0,
+     "unit": "eV",
+     "kind": "derived",
+     "formula": "difference",
+     "inputs": {
+      "a": "T_tot",
+      "b": "T_e"
+     },
+     "note": "T_i = T_tot - T_e; checked against the tabulated r_s/2 sqrt(rho_i), which reproduces T_tot - T_e with rho_i[cm] = 0.46 T_i^(1/2)[keV]/B[T]",
+     "formula_text": "a - b"
+    },
+    "Te_over_Ti": {
+     "value": 0.4615,
+     "unit": "",
+     "kind": "derived",
+     "formula": "ratio",
+     "inputs": {
+      "a": "T_e",
+      "b": "T_i"
+     },
+     "formula_text": "a / b"
+    },
+    "x_s": {
+     "value": 0.3333,
+     "unit": "",
+     "kind": "derived",
+     "formula": "ratio",
+     "inputs": {
+      "a": "r_s",
+      "b": "r_c"
+     },
+     "formula_text": "a / b"
+    },
+    "rho_i": {
+     "value": 0.004911,
+     "unit": "m",
+     "kind": "derived",
+     "formula": "rho_i",
+     "inputs": {
+      "T_i": "T_i",
+      "B": "B_e",
+      "A": "A"
+     },
+     "formula_text": "sqrt(T_i e m_i)/(e B), m_i = A amu"
+    },
+    "n_s": {
+     "value": [
+      7.368e+20,
+      9.882e+20
+     ],
+     "unit": "m^-3",
+     "kind": "derived",
+     "formula": "n_s_from_avg",
+     "inputs": {
+      "n_avg": "n_avg",
+      "f_s": "f_s",
+      "f_avg": "f_avg"
+     },
+     "formula_text": "n_avg f_s / f_avg"
+    },
+    "beta_e_s": {
+     "value": [
+      0.1582,
+      0.2122
+     ],
+     "unit": "",
+     "kind": "derived",
+     "formula": "beta_e",
+     "inputs": {
+      "n": "n_s",
+      "T_e": "T_e",
+      "B": "B_e"
+     },
+     "note": "core T_e used; inherits the FRX-C density ratios assumed for LSX",
+     "formula_text": "n e T_e / (B^2 / 2 mu0)"
+    },
+    "tau_sonic": {
+     "value": 3.515e-06,
+     "unit": "s",
+     "kind": "derived",
+     "formula": "tau_sonic",
+     "inputs": {
+      "l_s": "l_s",
+      "T_e": "T_e",
+      "T_i": "T_i",
+      "A": "A"
+     },
+     "formula_text": "l_s / (2 c_s), c_s = sqrt(e (T_e + T_i) / m_i)"
+    },
+    "tauN_over_tausonic": {
+     "value": [
+      54.05,
+      82.5
+     ],
+     "unit": "",
+     "kind": "derived",
+     "formula": "ratio",
+     "inputs": {
+      "a": "tau_N",
+      "b": "tau_sonic"
+     },
+     "formula_text": "a / b"
+    },
+    "Ln_over_rho_i": {
+     "value": null,
+     "unit": "",
+     "kind": "not on file",
+     "note": "no gradient length is given for LSX; Slough 1995 Eq. 2 uses an edge width w about 3 'inferred from previous experiments' (PDF p.3), not an LSX measurement"
+    },
+    "drift": {
+     "value": null,
+     "unit": "",
+     "kind": "not on file",
+     "note": "no gradient length is given for LSX; Slough 1995 Eq. 2 uses an edge width w about 3 'inferred from previous experiments' (PDF p.3), not an LSX measurement"
+    },
+    "T_e_alt": {
+     "value": 265,
+     "unit": "eV",
+     "kind": "quoted",
+     "source": "Slough_1992: PDF p.3, Table I (condition 2, 2-3 mTorr)"
+    },
+    "T_i_alt": {
+     "value": 370,
+     "unit": "eV",
+     "kind": "quoted",
+     "source": "Slough_1992: PDF p.3, Table I (condition 2)"
+    },
+    "n_alt": {
+     "value": 1.3e+21,
+     "unit": "m^-3",
+     "kind": "quoted",
+     "source": "Slough_1992: PDF p.3, Table I (condition 2, n_e)"
+    },
+    "s_alt": {
+     "value": 2.2,
+     "unit": "",
+     "kind": "quoted",
+     "source": "Slough_1992: PDF p.3, Table I (condition 2)",
+     "note": "Slough 1992 s ~ 0.3 R^2/(rho_i R_c) (PDF p.2)"
+    },
+    "tau_N_alt": {
+     "value": 0.00019999999999999998,
+     "unit": "s",
+     "kind": "quoted",
+     "source": "Slough_1992: PDF p.3, Table I (condition 2, 0.20 ms)"
+    },
+    "tau_E_alt": {
+     "value": 9.999999999999999e-05,
+     "unit": "s",
+     "kind": "quoted",
+     "source": "Slough_1992: PDF p.3, Table I (condition 2, 0.10 ms)"
+    },
+    "tau_phi_alt": {
+     "value": 0.00015,
+     "unit": "s",
+     "kind": "quoted",
+     "source": "Slough_1992: PDF p.3, Table I (condition 2, 0.15 ms)"
+    },
+    "Te_over_Ti_alt": {
+     "value": 0.7162,
+     "unit": "",
+     "kind": "derived",
+     "formula": "ratio",
+     "inputs": {
+      "a": "T_e_alt",
+      "b": "T_i_alt"
+     },
+     "note": "Slough 1992 condition 2",
+     "formula_text": "a / b"
+    },
+    "T_tot_alt2": {
+     "value": 800,
+     "unit": "eV",
+     "kind": "quoted",
+     "source": "Slough_1995: PDF p.4, Table I (s = 1.8 column, t = 0.05 ms)"
+    },
+    "T_e_alt2": {
+     "value": 253,
+     "unit": "eV",
+     "kind": "quoted",
+     "source": "Slough_1995: PDF p.4, Table I (s = 1.8 column)"
+    },
+    "r_s_alt2": {
+     "value": 0.18,
+     "unit": "m",
+     "kind": "quoted",
+     "source": "Slough_1995: PDF p.4, Table I (s = 1.8 column)"
+    },
+    "n_alt2": {
+     "value": 1e+21,
+     "unit": "m^-3",
+     "kind": "quoted",
+     "source": "Slough_1995: PDF p.4, Table I (s = 1.8 column, <n>)"
+    },
+    "s_alt2": {
+     "value": 1.8,
+     "unit": "",
+     "kind": "quoted",
+     "source": "Slough_1995: PDF p.4, Table I (s = 1.8 column)"
+    },
+    "tau_N_alt2": {
+     "value": 0.00020999999999999998,
+     "unit": "s",
+     "kind": "quoted",
+     "source": "Slough_1995: PDF p.4, Table I (0.21 ms)"
+    },
+    "tau_E_alt2": {
+     "value": 9.999999999999999e-05,
+     "unit": "s",
+     "kind": "quoted",
+     "source": "Slough_1995: PDF p.4, Table I (0.10 ms)"
+    },
+    "tau_phi_alt2": {
+     "value": 0.00015,
+     "unit": "s",
+     "kind": "quoted",
+     "source": "Slough_1995: PDF p.4, Table I (0.15 ms)"
+    },
+    "T_i_alt2": {
+     "value": 547.0,
+     "unit": "eV",
+     "kind": "derived",
+     "formula": "difference",
+     "inputs": {
+      "a": "T_tot_alt2",
+      "b": "T_e_alt2"
+     },
+     "formula_text": "a - b"
+    },
+    "Te_over_Ti_alt2": {
+     "value": 0.4625,
+     "unit": "",
+     "kind": "derived",
+     "formula": "ratio",
+     "inputs": {
+      "a": "T_e_alt2",
+      "b": "T_i_alt2"
+     },
+     "note": "Slough 1995 s = 1.8 column",
+     "formula_text": "a / b"
+    }
+   }
+  },
+  {
+   "id": "LSX_Z_5mTorr",
+   "machine": "LSX",
+   "regime": "5.0 mTorr fill, Z-discharge preionization (Hoffman & Slough 1993 Table I)",
+   "regime_short": "Z-PI 5 mTorr",
+   "formation": "theta-pinch",
+   "measured": true,
+   "q": {
+    "A": {
+     "value": 2.013553,
+     "unit": "amu",
+     "kind": "quoted",
+     "source": "Hoffman_Slough_1993: PDF p.2, txt line 72 (A_i = 2 for the normal deuterium gas fill)"
+    },
+    "fill": {
+     "value": 5.0,
+     "unit": "mTorr",
+     "kind": "quoted",
+     "source": "Hoffman_Slough_1993: PDF p.4 (journal p.29), Table I"
+    },
+    "B_e": {
+     "value": 0.57,
+     "unit": "T",
+     "kind": "quoted",
+     "source": "Hoffman_Slough_1993: PDF p.4 (journal p.29), Table I",
+     "as_written": "external field 5.7 kG"
+    },
+    "r_s": {
+     "value": 0.14,
+     "unit": "m",
+     "kind": "quoted",
+     "source": "Hoffman_Slough_1993: PDF p.4 (journal p.29), Table I"
+    },
+    "l_s": {
+     "value": 2.6,
+     "unit": "m",
+     "kind": "quoted",
+     "source": "Hoffman_Slough_1993: PDF p.4 (journal p.29), Table I",
+     "note": "separatrix length column"
+    },
+    "phi_p": {
+     "value": 0.0034,
+     "unit": "Wb",
+     "kind": "quoted",
+     "source": "Hoffman_Slough_1993: PDF p.4 (journal p.29), Table I"
+    },
+    "n_avg": {
+     "value": 1.8e+21,
+     "unit": "m^-3",
+     "kind": "quoted",
+     "source": "Hoffman_Slough_1993: PDF p.4 (journal p.29), Table I",
+     "as_written": "electron density 1.8e15 cm^-3",
+     "note": "the table does not say peak or average; treated as the average"
+    },
+    "T_tot": {
+     "value": 430,
+     "unit": "eV",
+     "kind": "quoted",
+     "source": "Hoffman_Slough_1993: PDF p.4 (journal p.29), Table I",
+     "as_written": "total temp."
+    },
+    "T_e": {
+     "value": 175,
+     "unit": "eV",
+     "kind": "quoted",
+     "source": "Hoffman_Slough_1993: PDF p.4 (journal p.29), Table I",
+     "note": "measured (no parentheses in Table I)"
+    },
+    "s": {
+     "value": 1.72,
+     "unit": "",
+     "kind": "quoted",
+     "source": "Hoffman_Slough_1993: PDF p.4 (journal p.29), Table I",
+     "note": "Hoffman & Slough 1993 Table I column s (with r_s/2 sqrt(rho_i) beside it); Slough 1995 Eq. 1 defines s = integral from R to r_s of r dr/(r_s rho_i)"
+    },
+    "rs_over_2sqrt_rho": {
+     "value": 11.1,
+     "unit": "",
+     "kind": "quoted",
+     "source": "Hoffman_Slough_1993: PDF p.4 (journal p.29), Table I",
+     "note": "r_s/2 sqrt(rho_i), lengths in cm, as tabulated"
+    },
+    "tau_phi": {
+     "value": 0.0003,
+     "unit": "s",
+     "kind": "quoted",
+     "source": "Hoffman_Slough_1993: PDF p.4 (journal p.29), Table I"
+    },
+    "tau_E": {
+     "value": 0.000155,
+     "unit": "s",
+     "kind": "quoted",
+     "source": "Hoffman_Slough_1993: PDF p.4 (journal p.29), Table I"
+    },
+    "tau_N": {
+     "value": 0.00028,
+     "unit": "s",
+     "kind": "quoted",
+     "source": "Hoffman_Slough_1993: PDF p.4 (journal p.29), Table I"
+    },
+    "r_c": {
+     "value": 0.45,
+     "unit": "m",
+     "kind": "quoted",
+     "source": "Hoffman_Slough_1993: PDF p.3 (txt line 89, r_c = 45 cm); coil 90 cm diameter, 4.5 m long (PDF p.2)"
+    },
+    "f_s": {
+     "value": [
+      0.5,
+      0.6
+     ],
+     "unit": "",
+     "kind": "assumed",
+     "source": "Siemon_1985: PDF p.8: n_s = 50 to 60 percent of n_M, measured in FRX-C; applied to LSX as an assumption"
+    },
+    "f_avg": {
+     "value": [
+      0.85,
+      0.95
+     ],
+     "unit": "",
+     "kind": "assumed",
+     "source": "Siemon_1985: PDF p.8: <n> = (0.90 +- 0.05) n_M in FRX-C; applied to LSX as an assumption"
+    },
+    "T_i": {
+     "value": 255.0,
+     "unit": "eV",
+     "kind": "derived",
+     "formula": "difference",
+     "inputs": {
+      "a": "T_tot",
+      "b": "T_e"
+     },
+     "note": "T_i = T_tot - T_e; checked against the tabulated r_s/2 sqrt(rho_i), which reproduces T_tot - T_e with rho_i[cm] = 0.46 T_i^(1/2)[keV]/B[T]",
+     "formula_text": "a - b"
+    },
+    "Te_over_Ti": {
+     "value": 0.6863,
+     "unit": "",
+     "kind": "derived",
+     "formula": "ratio",
+     "inputs": {
+      "a": "T_e",
+      "b": "T_i"
+     },
+     "formula_text": "a / b"
+    },
+    "x_s": {
+     "value": 0.3111,
+     "unit": "",
+     "kind": "derived",
+     "formula": "ratio",
+     "inputs": {
+      "a": "r_s",
+      "b": "r_c"
+     },
+     "formula_text": "a / b"
+    },
+    "rho_i": {
+     "value": 0.004047,
+     "unit": "m",
+     "kind": "derived",
+     "formula": "rho_i",
+     "inputs": {
+      "T_i": "T_i",
+      "B": "B_e",
+      "A": "A"
+     },
+     "formula_text": "sqrt(T_i e m_i)/(e B), m_i = A amu"
+    },
+    "n_s": {
+     "value": [
+      9.474e+20,
+      1.271e+21
+     ],
+     "unit": "m^-3",
+     "kind": "derived",
+     "formula": "n_s_from_avg",
+     "inputs": {
+      "n_avg": "n_avg",
+      "f_s": "f_s",
+      "f_avg": "f_avg"
+     },
+     "formula_text": "n_avg f_s / f_avg"
+    },
+    "beta_e_s": {
+     "value": [
+      0.2055,
+      0.2757
+     ],
+     "unit": "",
+     "kind": "derived",
+     "formula": "beta_e",
+     "inputs": {
+      "n": "n_s",
+      "T_e": "T_e",
+      "B": "B_e"
+     },
+     "note": "core T_e used; inherits the FRX-C density ratios assumed for LSX",
+     "formula_text": "n e T_e / (B^2 / 2 mu0)"
+    },
+    "tau_sonic": {
+     "value": 9.056e-06,
+     "unit": "s",
+     "kind": "derived",
+     "formula": "tau_sonic",
+     "inputs": {
+      "l_s": "l_s",
+      "T_e": "T_e",
+      "T_i": "T_i",
+      "A": "A"
+     },
+     "formula_text": "l_s / (2 c_s), c_s = sqrt(e (T_e + T_i) / m_i)"
+    },
+    "tauN_over_tausonic": {
+     "value": 30.92,
+     "unit": "",
+     "kind": "derived",
+     "formula": "ratio",
+     "inputs": {
+      "a": "tau_N",
+      "b": "tau_sonic"
+     },
+     "formula_text": "a / b"
+    },
+    "Ln_over_rho_i": {
+     "value": null,
+     "unit": "",
+     "kind": "not on file",
+     "note": "no gradient length is given for LSX; Slough 1995 Eq. 2 uses an edge width w about 3 'inferred from previous experiments' (PDF p.3), not an LSX measurement"
+    },
+    "drift": {
+     "value": null,
+     "unit": "",
+     "kind": "not on file",
+     "note": "no gradient length is given for LSX; Slough 1995 Eq. 2 uses an edge width w about 3 'inferred from previous experiments' (PDF p.3), not an LSX measurement"
+    }
+   }
+  },
+  {
+   "id": "LSX_Theta_8mTorr",
+   "machine": "LSX",
+   "regime": "8 mTorr fill, ringing theta preionization, highest symmetric s in Table I (Hoffman & Slough 1993; Slough 1995 s = 4.7 and Slough 1992 condition 1 kept as second and third sources)",
+   "regime_short": "Theta-PI 8 mTorr, s 4.7",
+   "formation": "theta-pinch",
+   "measured": true,
+   "q": {
+    "A": {
+     "value": 2.013553,
+     "unit": "amu",
+     "kind": "quoted",
+     "source": "Hoffman_Slough_1993: PDF p.2, txt line 72 (A_i = 2 for the normal deuterium gas fill)"
+    },
+    "fill": {
+     "value": 8,
+     "unit": "mTorr",
+     "kind": "quoted",
+     "source": "Hoffman_Slough_1993: PDF p.4 (journal p.29), Table I",
+     "note": "tabulated 60 us after field reversal (PDF p.4 text)"
+    },
+    "B_e": {
+     "value": 0.41,
+     "unit": "T",
+     "kind": "quoted",
+     "source": "Hoffman_Slough_1993: PDF p.4 (journal p.29), Table I",
+     "as_written": "external field 4.1 kG"
+    },
+    "r_s": {
+     "value": 0.24,
+     "unit": "m",
+     "kind": "quoted",
+     "source": "Hoffman_Slough_1993: PDF p.4 (journal p.29), Table I"
+    },
+    "l_s": {
+     "value": 3.8,
+     "unit": "m",
+     "kind": "quoted",
+     "source": "Hoffman_Slough_1993: PDF p.4 (journal p.29), Table I",
+     "note": "separatrix length column"
+    },
+    "phi_p": {
+     "value": 0.0122,
+     "unit": "Wb",
+     "kind": "quoted",
+     "source": "Hoffman_Slough_1993: PDF p.4 (journal p.29), Table I"
+    },
+    "n_avg": {
+     "value": 1.3e+21,
+     "unit": "m^-3",
+     "kind": "quoted",
+     "source": "Hoffman_Slough_1993: PDF p.4 (journal p.29), Table I",
+     "as_written": "electron density 1.3e15 cm^-3",
+     "note": "the table does not say peak or average; treated as the average"
+    },
+    "T_tot": {
+     "value": 280,
+     "unit": "eV",
+     "kind": "quoted",
+     "source": "Hoffman_Slough_1993: PDF p.4 (journal p.29), Table I",
+     "as_written": "total temp."
+    },
+    "T_e": {
+     "value": 130,
+     "unit": "eV",
+     "kind": "quoted",
+     "source": "Hoffman_Slough_1993: PDF p.4 (journal p.29), Table I (value in parentheses: 'T_e inferred from Fig. 5', table footnote)",
+     "inferred": true,
+     "note": "not measured in this regime: the table footnote says inferred from Fig. 5 (the text points to Fig. 4)"
+    },
+    "s": {
+     "value": 4.69,
+     "unit": "",
+     "kind": "quoted",
+     "source": "Hoffman_Slough_1993: PDF p.4 (journal p.29), Table I",
+     "note": "Hoffman & Slough 1993 Table I column s (with r_s/2 sqrt(rho_i) beside it); Slough 1995 Eq. 1 defines s = integral from R to r_s of r dr/(r_s rho_i)"
+    },
+    "rs_over_2sqrt_rho": {
+     "value": 18.3,
+     "unit": "",
+     "kind": "quoted",
+     "source": "Hoffman_Slough_1993: PDF p.4 (journal p.29), Table I",
+     "note": "r_s/2 sqrt(rho_i), lengths in cm, as tabulated"
+    },
+    "tau_phi": {
+     "value": 0.000535,
+     "unit": "s",
+     "kind": "quoted",
+     "source": "Hoffman_Slough_1993: PDF p.4 (journal p.29), Table I"
+    },
+    "tau_E": {
+     "value": 0.000345,
+     "unit": "s",
+     "kind": "quoted",
+     "source": "Hoffman_Slough_1993: PDF p.4 (journal p.29), Table I"
+    },
+    "tau_N": {
+     "value": 0.000685,
+     "unit": "s",
+     "kind": "quoted",
+     "source": "Hoffman_Slough_1993: PDF p.4 (journal p.29), Table I"
+    },
+    "r_c": {
+     "value": 0.45,
+     "unit": "m",
+     "kind": "quoted",
+     "source": "Hoffman_Slough_1993: PDF p.3 (txt line 89, r_c = 45 cm); coil 90 cm diameter, 4.5 m long (PDF p.2)"
+    },
+    "f_s": {
+     "value": [
+      0.5,
+      0.6
+     ],
+     "unit": "",
+     "kind": "assumed",
+     "source": "Siemon_1985: PDF p.8: n_s = 50 to 60 percent of n_M, measured in FRX-C; applied to LSX as an assumption"
+    },
+    "f_avg": {
+     "value": [
+      0.85,
+      0.95
+     ],
+     "unit": "",
+     "kind": "assumed",
+     "source": "Siemon_1985: PDF p.8: <n> = (0.90 +- 0.05) n_M in FRX-C; applied to LSX as an assumption"
+    },
+    "T_i": {
+     "value": 150.0,
+     "unit": "eV",
+     "kind": "derived",
+     "formula": "difference",
+     "inputs": {
+      "a": "T_tot",
+      "b": "T_e"
+     },
+     "note": "T_i = T_tot - T_e; checked against the tabulated r_s/2 sqrt(rho_i), which reproduces T_tot - T_e with rho_i[cm] = 0.46 T_i^(1/2)[keV]/B[T]; inherits the inferred T_e",
+     "formula_text": "a - b"
+    },
+    "Te_over_Ti": {
+     "value": 0.8667,
+     "unit": "",
+     "kind": "derived",
+     "formula": "ratio",
+     "inputs": {
+      "a": "T_e",
+      "b": "T_i"
+     },
+     "formula_text": "a / b"
+    },
+    "x_s": {
+     "value": 0.5333,
+     "unit": "",
+     "kind": "derived",
+     "formula": "ratio",
+     "inputs": {
+      "a": "r_s",
+      "b": "r_c"
+     },
+     "formula_text": "a / b"
+    },
+    "rho_i": {
+     "value": 0.004315,
+     "unit": "m",
+     "kind": "derived",
+     "formula": "rho_i",
+     "inputs": {
+      "T_i": "T_i",
+      "B": "B_e",
+      "A": "A"
+     },
+     "formula_text": "sqrt(T_i e m_i)/(e B), m_i = A amu"
+    },
+    "n_s": {
+     "value": [
+      6.842e+20,
+      9.176e+20
+     ],
+     "unit": "m^-3",
+     "kind": "derived",
+     "formula": "n_s_from_avg",
+     "inputs": {
+      "n_avg": "n_avg",
+      "f_s": "f_s",
+      "f_avg": "f_avg"
+     },
+     "formula_text": "n_avg f_s / f_avg"
+    },
+    "beta_e_s": {
+     "value": [
+      0.2131,
+      0.2857
+     ],
+     "unit": "",
+     "kind": "derived",
+     "formula": "beta_e",
+     "inputs": {
+      "n": "n_s",
+      "T_e": "T_e",
+      "B": "B_e"
+     },
+     "note": "core T_e used; inherits the FRX-C density ratios assumed for LSX",
+     "formula_text": "n e T_e / (B^2 / 2 mu0)"
+    },
+    "tau_sonic": {
+     "value": 1.64e-05,
+     "unit": "s",
+     "kind": "derived",
+     "formula": "tau_sonic",
+     "inputs": {
+      "l_s": "l_s",
+      "T_e": "T_e",
+      "T_i": "T_i",
+      "A": "A"
+     },
+     "formula_text": "l_s / (2 c_s), c_s = sqrt(e (T_e + T_i) / m_i)"
+    },
+    "tauN_over_tausonic": {
+     "value": 41.77,
+     "unit": "",
+     "kind": "derived",
+     "formula": "ratio",
+     "inputs": {
+      "a": "tau_N",
+      "b": "tau_sonic"
+     },
+     "formula_text": "a / b"
+    },
+    "Ln_over_rho_i": {
+     "value": null,
+     "unit": "",
+     "kind": "not on file",
+     "note": "no gradient length is given for LSX; Slough 1995 Eq. 2 uses an edge width w about 3 'inferred from previous experiments' (PDF p.3), not an LSX measurement"
+    },
+    "drift": {
+     "value": null,
+     "unit": "",
+     "kind": "not on file",
+     "note": "no gradient length is given for LSX; Slough 1995 Eq. 2 uses an edge width w about 3 'inferred from previous experiments' (PDF p.3), not an LSX measurement"
+    },
+    "T_tot_alt": {
+     "value": 280,
+     "unit": "eV",
+     "kind": "quoted",
+     "source": "Slough_1995: PDF p.4, Table I (s = 4.7 column, t = 0.1 ms)"
+    },
+    "T_e_alt": {
+     "value": 135,
+     "unit": "eV",
+     "kind": "quoted",
+     "source": "Slough_1995: PDF p.4, Table I (s = 4.7 column, 'T_e 135 (2-D calculation)')",
+     "note": "from a 2-D calculation, not a direct measurement"
+    },
+    "r_s_alt": {
+     "value": 0.245,
+     "unit": "m",
+     "kind": "quoted",
+     "source": "Slough_1995: PDF p.4, Table I (s = 4.7 column)"
+    },
+    "n_alt": {
+     "value": 1.25e+21,
+     "unit": "m^-3",
+     "kind": "quoted",
+     "source": "Slough_1995: PDF p.4, Table I (s = 4.7 column, <n>)"
+    },
+    "s_alt": {
+     "value": 4.7,
+     "unit": "",
+     "kind": "quoted",
+     "source": "Slough_1995: PDF p.4, Table I (s = 4.7 column)"
+    },
+    "tau_N_alt": {
+     "value": 0.0007,
+     "unit": "s",
+     "kind": "quoted",
+     "source": "Slough_1995: PDF p.4, Table I (0.70 ms)"
+    },
+    "tau_E_alt": {
+     "value": 0.0003,
+     "unit": "s",
+     "kind": "quoted",
+     "source": "Slough_1995: PDF p.4, Table I (0.30 ms)"
+    },
+    "tau_phi_alt": {
+     "value": 0.00053,
+     "unit": "s",
+     "kind": "quoted",
+     "source": "Slough_1995: PDF p.4, Table I (0.53 ms)"
+    },
+    "T_i_alt": {
+     "value": 145.0,
+     "unit": "eV",
+     "kind": "derived",
+     "formula": "difference",
+     "inputs": {
+      "a": "T_tot_alt",
+      "b": "T_e_alt"
+     },
+     "formula_text": "a - b"
+    },
+    "Te_over_Ti_alt": {
+     "value": 0.931,
+     "unit": "",
+     "kind": "derived",
+     "formula": "ratio",
+     "inputs": {
+      "a": "T_e_alt",
+      "b": "T_i_alt"
+     },
+     "note": "Slough 1995, 2-D calculated T_e",
+     "formula_text": "a / b"
+    },
+    "Te_over_Ti_alt2": {
+     "value": 1.0,
+     "unit": "",
+     "kind": "quoted",
+     "source": "Slough_1992: PDF p.3, Table I (condition 1: 'T_e ~ T_i = 150 eV')",
+     "note": "Slough 1992 condition 1, s = 4.1, n_e 1.8e21 m^-3, tau_phi 0.45 ms, tau_N 0.8 ms; written as approximately equal, no separate values"
+    },
+    "s_alt2": {
+     "value": 4.1,
+     "unit": "",
+     "kind": "quoted",
+     "source": "Slough_1992: PDF p.3, Table I (condition 1)"
+    },
+    "tau_N_alt2": {
+     "value": 0.0007999999999999999,
+     "unit": "s",
+     "kind": "quoted",
+     "source": "Slough_1992: PDF p.3, Table I (condition 1, 0.8 ms)"
+    },
+    "tau_phi_alt2": {
+     "value": 0.00045,
+     "unit": "s",
+     "kind": "quoted",
+     "source": "Slough_1992: PDF p.3, Table I (condition 1, 0.45 ms)"
+    },
+    "n_alt2": {
+     "value": 1.8e+21,
+     "unit": "m^-3",
+     "kind": "quoted",
+     "source": "Slough_1992: PDF p.3, Table I (condition 1)"
+    },
+    "Te_near_Ti_statement": {
+     "value": "ion and electron temperatures are nearly equal for the high s cases (and will be so in reactors)",
+     "unit": "",
+     "kind": "quoted",
+     "source": "Hoffman_Slough_1993: PDF p.11, txt lines 930-932"
+    }
+   }
+  },
+  {
+   "id": "LSX_high_s_asym",
+   "machine": "LSX",
+   "regime": "s above 5 up to 8, asymmetric FRCs from less optimal or marginal formation, fills up to 20 mTorr (Hoffman & Slough 1993 PDF p.3; Slough 1992 PDF p.4)",
+   "regime_short": "asymmetric, s up to 8",
+   "formation": "theta-pinch",
+   "measured": true,
+   "q": {
+    "A": {
+     "value": 2.013553,
+     "unit": "amu",
+     "kind": "quoted",
+     "source": "Slough_1992: PDF p.2 (deuterium gas, 0.5 to 20 mTorr; txt line 91)"
+    },
+    "s": {
+     "value": [
+      5,
+      8
+     ],
+     "unit": "",
+     "kind": "quoted",
+     "source": "Hoffman_Slough_1993: PDF p.3, txt lines 93-100 ('Grossly stable FRCs could be formed on LSX with s up to 8, but these FRCs tended to be asymmetric'); symmetric good-flux-surface FRCs up to s = 4, occasionally about 5 (txt lines 103-105, 128-130)",
+     "note": "range entered as 5 to 8: above the symmetric limit of about 5 and up to the stated 8; Slough_1992 PDF p.4 (txt lines 357-363): tilt stability observed at s values as large as 8 with a marginal formation technique, fills up to 20 mTorr, poorer confinement, much flatter density profiles; Slough_1995 abstract: tilt stable 1 < s < 8"
+    },
+    "lifetime": {
+     "value": 0.0001,
+     "unit": "s",
+     "kind": "quoted",
+     "source": "Hoffman_Slough_1993: PDF p.3, txt lines 98-100 ('lifetimes in the 100 us range, rather than the empirically extrapolated (at s = 8) ms range')",
+     "note": "configuration lifetime order of magnitude; which of tau_N, tau_phi is not said"
+    },
+    "Te_over_Ti_alt": {
+     "value": 1.0,
+     "unit": "",
+     "kind": "quoted",
+     "source": "Slough_1992: PDF p.2, txt lines 191-194 (range endpoint 'n = 5e21 m^-3, T_i = T_e = 0.1 keV at 20 mTorr')",
+     "note": "the 20 mTorr end of the LSX operating range; Slough 1992 says the s up to 8 FRCs were made with fills up to 20 mTorr, so the pairing of this endpoint with the high-s regime is my reading, not stated"
+    },
+    "B_e": {
+     "value": null,
+     "unit": "T",
+     "kind": "not on file",
+     "note": "Slough_1992 gives 0.4 to 0.8 T for all LSX operation"
+    },
+    "T_i": {
+     "value": null,
+     "unit": "eV",
+     "kind": "not on file"
+    },
+    "T_e": {
+     "value": null,
+     "unit": "eV",
+     "kind": "not on file"
+    },
+    "tau_N": {
+     "value": null,
+     "unit": "s",
+     "kind": "not on file"
+    },
+    "drift": {
+     "value": null,
+     "unit": "",
+     "kind": "not on file",
+     "note": "no gradient length is given for LSX; Slough 1995 Eq. 2 uses an edge width w about 3 'inferred from previous experiments' (PDF p.3), not an LSX measurement"
+    }
+   }
+  },
+  {
+   "id": "transl_group_fig",
+   "machine": "Translation-trapping FRCs (group)",
+   "regime": "Steinhauer 2011 compendium figures, group 'transl'",
+   "regime_short": "compendium figs",
+   "formation": "translation-trapping",
+   "measured": true,
+   "q": {
+    "tau_sonic_fig": {
+     "value": [
+      8.4e-07,
+      3e-05
+     ],
+     "unit": "s",
+     "kind": "quoted",
+     "figure_read": true,
+     "source": "Steinhauer_2011: Fig. 16, PDF p.25"
+    },
+    "tau_par": {
+     "value": [
+      3.6e-06,
+      8.3e-05
+     ],
+     "unit": "s",
+     "kind": "quoted",
+     "figure_read": true,
+     "source": "Steinhauer_2011: Fig. 16, PDF p.25"
+    },
+    "chi_N_s": {
+     "value": [
+      2.95,
+      26.6
+     ],
+     "unit": "m^2/s",
+     "kind": "quoted",
+     "figure_read": true,
+     "source": "Steinhauer_2011: Fig. 15, PDF p.23"
+    }
+   }
+  },
+  {
+   "id": "FRX-L",
+   "machine": "FRX-L",
+   "regime": "high-density theta pinch (Steinhauer 2011 Table II and compendium figures)",
+   "regime_short": "high density",
+   "formation": "theta-pinch",
+   "measured": true,
+   "q": {
+    "A": {
+     "value": 2.013553,
+     "unit": "amu",
+     "kind": "assumed",
+     "source": "species not stated in the filed texts; deuteron assumed"
+    },
+    "n_avg": {
+     "value": [
+      1.5e+22,
+      2.5e+22
+     ],
+     "unit": "m^-3",
+     "kind": "quoted",
+     "source": "Steinhauer_2011: txt line 389, Table II"
+    },
+    "T_t": {
+     "value": [
+      200,
+      700
+     ],
+     "unit": "eV",
+     "kind": "quoted",
+     "source": "Steinhauer_2011: txt line 389, Table II (total temperature)"
+    },
+    "r_s": {
+     "value": [
+      0.015,
+      0.025
+     ],
+     "unit": "m",
+     "kind": "quoted",
+     "source": "Steinhauer_2011: txt line 389, Table II"
+    },
+    "E_el": {
+     "value": [
+      7,
+      10
+     ],
+     "unit": "",
+     "kind": "quoted",
+     "source": "Steinhauer_2011: txt line 389, Table II (elongation E = L_s/2R_s)"
+    },
+    "tau_sonic_fig": {
+     "value": [
+      3.1e-07,
+      6e-07
+     ],
+     "unit": "s",
+     "kind": "quoted",
+     "figure_read": true,
+     "source": "Steinhauer_2011: Fig. 16, PDF p.25"
+    },
+    "tau_par": {
+     "value": [
+      6.4e-07,
+      1.6e-06
+     ],
+     "unit": "s",
+     "kind": "quoted",
+     "figure_read": true,
+     "source": "Steinhauer_2011: Fig. 16, PDF p.25"
+    },
+    "chi_N_s": {
+     "value": [
+      1.8,
+      4.7
+     ],
+     "unit": "m^2/s",
+     "kind": "quoted",
+     "figure_read": true,
+     "source": "Steinhauer_2011: Fig. 15, PDF p.23"
+    },
+    "l_s": {
+     "value": [
+      0.21,
+      0.5
+     ],
+     "unit": "m",
+     "kind": "derived",
+     "formula": "length_from_elongation",
+     "inputs": {
+      "E_el": "E_el",
+      "R_s": "r_s"
+     },
+     "formula_text": "2 E R_s"
+    },
+    "tau_sonic": {
+     "value": [
+      5.733e-07,
+      2.554e-06
+     ],
+     "unit": "s",
+     "kind": "derived",
+     "formula": "tau_sonic_tt",
+     "inputs": {
+      "l_s": "l_s",
+      "T_t": "T_t",
+      "A": "A"
+     },
+     "note": "computed from Table II; larger than Steinhauer's own Fig. 16 values for FRX-L by a factor 2 to 4",
+     "formula_text": "l_s / (2 sqrt(e T_t / m_i)), T_t = T_e + T_i"
+    },
+    "tau_N": {
+     "value": null,
+     "unit": "s",
+     "kind": "not on file"
+    }
+   }
+  },
+  {
+   "id": "FIX",
+   "machine": "FIX",
+   "regime": "translation-trapping into a mirror (Steinhauer 2011 Table II; tau_N from Binderbauer 2015 Fig. 28)",
+   "regime_short": "translated",
+   "formation": "translation-trapping",
+   "measured": true,
+   "q": {
+    "A": {
+     "value": 2.013553,
+     "unit": "amu",
+     "kind": "assumed",
+     "source": "species not stated in the filed texts; deuteron assumed (protium would raise tau_N/tau_sonic by 1.41)"
+    },
+    "n_avg": {
+     "value": [
+      3e+19,
+      5e+19
+     ],
+     "unit": "m^-3",
+     "kind": "quoted",
+     "source": "Steinhauer_2011: txt line 385, Table II"
+    },
+    "T_t": {
+     "value": [
+      200,
+      300
+     ],
+     "unit": "eV",
+     "kind": "quoted",
+     "source": "Steinhauer_2011: txt line 385, Table II"
+    },
+    "r_s": {
+     "value": [
+      0.15,
+      0.2
+     ],
+     "unit": "m",
+     "kind": "quoted",
+     "source": "Steinhauer_2011: txt line 385, Table II"
+    },
+    "E_el": {
+     "value": [
+      7,
+      15
+     ],
+     "unit": "",
+     "kind": "quoted",
+     "source": "Steinhauer_2011: txt line 385, Table II"
+    },
+    "tau_N": {
+     "value": [
+      0.000265,
+      0.00029
+     ],
+     "unit": "s",
+     "kind": "quoted",
+     "figure_read": true,
+     "source": "Binderbauer_2015: Fig. 28, PDF p.13 (FIX points)"
+    },
+    "end_flow": {
+     "value": "electrostatic probes suggest end flow at the sonic rate; strong end mirrors (mirror ratio up to 14) likely affect it; weak oblique beam injection improved confinement",
+     "unit": "",
+     "kind": "quoted",
+     "source": "Steinhauer_2011: txt lines 2430-2438, 3248, 2559"
+    },
+    "l_s": {
+     "value": [
+      2.1,
+      6.0
+     ],
+     "unit": "m",
+     "kind": "derived",
+     "formula": "length_from_elongation",
+     "inputs": {
+      "E_el": "E_el",
+      "R_s": "r_s"
+     },
+     "formula_text": "2 E R_s"
+    },
+    "tau_sonic": {
+     "value": [
+      8.757e-06,
+      3.064e-05
+     ],
+     "unit": "s",
+     "kind": "derived",
+     "formula": "tau_sonic_tt",
+     "inputs": {
+      "l_s": "l_s",
+      "T_t": "T_t",
+      "A": "A"
+     },
+     "formula_text": "l_s / (2 sqrt(e T_t / m_i)), T_t = T_e + T_i"
+    },
+    "tauN_over_tausonic": {
+     "value": [
+      8.649,
+      33.12
+     ],
+     "unit": "",
+     "kind": "derived",
+     "formula": "ratio",
+     "inputs": {
+      "a": "tau_N",
+      "b": "tau_sonic"
+     },
+     "note": "tau_N and Table II are not from the same shots",
+     "formula_text": "a / b"
+    }
+   }
+  },
+  {
+   "id": "NUCTE-III",
+   "machine": "NUCTE-III",
+   "regime": "theta pinch (Steinhauer 2011 Table II; tau_N from Binderbauer 2015 Fig. 28)",
+   "regime_short": "theta pinch",
+   "formation": "theta-pinch",
+   "measured": true,
+   "q": {
+    "A": {
+     "value": 2.013553,
+     "unit": "amu",
+     "kind": "assumed",
+     "source": "species not stated in the filed texts; deuteron assumed"
+    },
+    "n_avg": {
+     "value": [
+      5e+19,
+      4e+21
+     ],
+     "unit": "m^-3",
+     "kind": "quoted",
+     "source": "Steinhauer_2011: txt line 384, Table II"
+    },
+    "T_t": {
+     "value": [
+      200,
+      300
+     ],
+     "unit": "eV",
+     "kind": "quoted",
+     "source": "Steinhauer_2011: txt line 384, Table II"
+    },
+    "r_s": {
+     "value": [
+      0.05,
+      0.07
+     ],
+     "unit": "m",
+     "kind": "quoted",
+     "source": "Steinhauer_2011: txt line 384, Table II"
+    },
+    "E_el": {
+     "value": [
+      5,
+      10
+     ],
+     "unit": "",
+     "kind": "quoted",
+     "source": "Steinhauer_2011: txt line 384, Table II"
+    },
+    "tau_N": {
+     "value": [
+      3.5e-05,
+      5e-05
+     ],
+     "unit": "s",
+     "kind": "quoted",
+     "figure_read": true,
+     "source": "Binderbauer_2015: Fig. 28, PDF p.13 (NUCTE point, about 0.04 ms)"
+    },
+    "l_s": {
+     "value": [
+      0.5,
+      1.4
+     ],
+     "unit": "m",
+     "kind": "derived",
+     "formula": "length_from_elongation",
+     "inputs": {
+      "E_el": "E_el",
+      "R_s": "r_s"
+     },
+     "formula_text": "2 E R_s"
+    },
+    "tau_sonic": {
+     "value": [
+      2.085e-06,
+      7.15e-06
+     ],
+     "unit": "s",
+     "kind": "derived",
+     "formula": "tau_sonic_tt",
+     "inputs": {
+      "l_s": "l_s",
+      "T_t": "T_t",
+      "A": "A"
+     },
+     "formula_text": "l_s / (2 sqrt(e T_t / m_i)), T_t = T_e + T_i"
+    },
+    "tauN_over_tausonic": {
+     "value": [
+      4.895,
+      23.98
+     ],
+     "unit": "",
+     "kind": "derived",
+     "formula": "ratio",
+     "inputs": {
+      "a": "tau_N",
+      "b": "tau_sonic"
+     },
+     "note": "tau_N and Table II are not from the same shots",
+     "formula_text": "a / b"
+    }
+   }
+  },
+  {
+   "id": "TCS-U",
+   "machine": "TCS, TCS-U",
+   "regime": "rotating-magnetic-field formed and sustained (Steinhauer 2011)",
+   "regime_short": "RMF",
+   "formation": "rotating magnetic field",
+   "measured": true,
+   "q": {
+    "n_avg": {
+     "value": [
+      4e+18,
+      1.5e+19
+     ],
+     "unit": "m^-3",
+     "kind": "quoted",
+     "source": "Steinhauer_2011: txt line 391, Table II (TCS-U; TCS 0.1 to 2.5e19, line 387)"
+    },
+    "T_t": {
+     "value": [
+      50,
+      200
+     ],
+     "unit": "eV",
+     "kind": "quoted",
+     "source": "Steinhauer_2011: txt line 391, Table II (TCS-U; TCS 25 to 50 eV)"
+    },
+    "r_s": {
+     "value": [
+      0.35,
+      0.37
+     ],
+     "unit": "m",
+     "kind": "quoted",
+     "source": "Steinhauer_2011: txt line 391, Table II"
+    },
+    "chi_N_s": {
+     "value": [
+      100,
+      200
+     ],
+     "unit": "m^2/s",
+     "kind": "quoted",
+     "source": "Steinhauer_2011: txt line 2326 (RMF-formed FRCs: transport rates 100 to 200 m^2/s, large recycling)"
+    }
+   }
+  },
+  {
+   "id": "C-2_FRC_only",
+   "machine": "C-2",
+   "regime": "FRC only, no beams or guns (2008)",
+   "regime_short": "FRC only 2008",
+   "formation": "collision-merging of two theta-pinch-formed CTs",
+   "measured": true,
+   "q": {
+    "A": {
+     "value": 2.013553,
+     "unit": "amu",
+     "kind": "quoted",
+     "source": "Schmitz_2016: txt line 1003 (deuterium plasma)"
+    },
+    "tau_N": {
+     "value": [
+      0.00035,
+      0.0004
+     ],
+     "unit": "s",
+     "kind": "quoted",
+     "figure_read": true,
+     "source": "Binderbauer_2015: Fig. 2 (PDF p.2, about 0.35 ms) and Fig. 28 (PDF p.13, about 0.40 ms)"
+    },
+    "tau_E": {
+     "value": 0.00019,
+     "unit": "s",
+     "kind": "quoted",
+     "figure_read": true,
+     "source": "Binderbauer_2015: Fig. 2, PDF p.2"
+    },
+    "l_s": {
+     "value": 3.0,
+     "unit": "m",
+     "kind": "quoted",
+     "source": "Binderbauer_2015: PDF p.5, typical C-2 equilibrium: separatrix half-length Z_s about 1.5 m"
+    },
+    "T_t": {
+     "value": [
+      700,
+      1000
+     ],
+     "unit": "eV",
+     "kind": "quoted",
+     "source": "Binderbauer_2015: PDF p.5, total temperature 0.7 to 1 keV (typical, t about 500 us)"
+    },
+    "tau_sonic": {
+     "value": [
+      6.852e-06,
+      8.19e-06
+     ],
+     "unit": "s",
+     "kind": "derived",
+     "formula": "tau_sonic_tt",
+     "inputs": {
+      "l_s": "l_s",
+      "T_t": "T_t",
+      "A": "A"
+     },
+     "formula_text": "l_s / (2 sqrt(e T_t / m_i)), T_t = T_e + T_i"
+    },
+    "tauN_over_tausonic": {
+     "value": [
+      42.74,
+      58.38
+     ],
+     "unit": "",
+     "kind": "derived",
+     "formula": "ratio",
+     "inputs": {
+      "a": "tau_N",
+      "b": "tau_sonic"
+     },
+     "formula_text": "a / b"
+    }
+   }
+  },
+  {
+   "id": "C-2_HPF",
+   "machine": "C-2",
+   "regime": "high-performance FRC (HPF) with beams and gun biasing, 2011-2014; tau_N and tau_E are HPF14 unless named",
+   "regime_short": "HPF (HPF14)",
+   "formation": "collision-merging of two theta-pinch-formed CTs",
+   "measured": true,
+   "q": {
+    "A": {
+     "value": 2.013553,
+     "unit": "amu",
+     "kind": "quoted",
+     "source": "Schmitz_2016: txt line 1003; Binderbauer_2015 PDF p.10 (HPF deuterium discharges)"
+    },
+    "B_e": {
+     "value": [
+      0.05,
+      0.14
+     ],
+     "unit": "T",
+     "kind": "quoted",
+     "source": "Schmitz_2016: txt line 165",
+     "note": "Binderbauer_2015 PDF p.5: external field up to about 0.1 T"
+    },
+    "n_avg": {
+     "value": [
+      2e+19,
+      4e+19
+     ],
+     "unit": "m^-3",
+     "kind": "quoted",
+     "source": "Schmitz_2016: txt line 168 (line-averaged)",
+     "note": "Binderbauer_2015 PDF p.5: up to about 3e19"
+    },
+    "T_i": {
+     "value": [
+      300,
+      600
+     ],
+     "unit": "eV",
+     "kind": "quoted",
+     "source": "Schmitz_2016: txt line 170 (400 to 600 eV); Binderbauer_2015 Fig. 8 PDF p.6 and Gupta_Barnes_2016 Fig. 7 PDF p.6 (ion Doppler, 600 falling to 300 eV over the discharge)"
+    },
+    "T_e": {
+     "value": [
+      80,
+      130
+     ],
+     "unit": "eV",
+     "kind": "quoted",
+     "source": "Schmitz_2016: txt line 170",
+     "note": "Binderbauer_2015 PDF p.5: about 120 eV"
+    },
+    "Ti_over_Te": {
+     "value": [
+      4.5,
+      6.8
+     ],
+     "unit": "",
+     "kind": "quoted",
+     "source": "Binderbauer_2015: PDF p.5 (T_i/T_e about 4.5 to 5); Schmitz_2016 txt line 229 (local T_i/T_e about 6.8)"
+    },
+    "R_null": {
+     "value": [
+      0.25,
+      0.35
+     ],
+     "unit": "m",
+     "kind": "quoted",
+     "source": "Schmitz_2016: txt line 171"
+    },
+    "r_s": {
+     "value": [
+      0.35,
+      0.45
+     ],
+     "unit": "m",
+     "kind": "quoted",
+     "source": "Schmitz_2016: txt line 173 (excluded-flux radius, initially); Binderbauer_2015 PDF p.5: R_s about 0.35 m"
+    },
+    "R_wall": {
+     "value": 0.7,
+     "unit": "m",
+     "kind": "quoted",
+     "source": "Schmitz_2016: txt line 164"
+    },
+    "l_s": {
+     "value": 3.0,
+     "unit": "m",
+     "kind": "quoted",
+     "source": "Binderbauer_2015: PDF p.5 (separatrix half-length Z_s about 1.5 m); Guo_2015 txt line 451 (separatrix length about 3 m)"
+    },
+    "l_s_alt": {
+     "value": [
+      1.5,
+      2.0
+     ],
+     "unit": "m",
+     "kind": "quoted",
+     "figure_read": true,
+     "source": "Binderbauer_2015: Fig. 20, PDF p.10, bottom panel 2 Z_s for HPF deuterium shots 23878 and others",
+     "note": "disagrees with the 3 m quoted in the text"
+    },
+    "s": {
+     "value": 1,
+     "unit": "",
+     "kind": "quoted",
+     "source": "Gupta_Barnes_2016: PDF p.5: 's = a/rho_i is close to unity for C-2, i.e., ion orbits span the whole plasma radius'",
+     "note": "definition: a/rho_i, a the plasma minor-radius scale"
+    },
+    "rho_star": {
+     "value": 0.1,
+     "unit": "",
+     "kind": "quoted",
+     "source": "Schmitz_2016: txt line 75 (rho* = rho_i/R about 0.1)",
+     "note": "gyroradius definition not stated by the authors"
+    },
+    "R_over_Ln": {
+     "value": [
+      2,
+      6
+     ],
+     "unit": "",
+     "kind": "quoted",
+     "figure_read": true,
+     "source": "Schmitz_2016: Fig. 9c PDF p.7 (inside the separatrix r/R_s = 0.9 about 2 to 3.5; SOL r/R_s = 1.1 about 2 to 6); txt lines 826-831: critical R/L_n about 3.5 just inside the separatrix and 3.8 to 4 in the SOL; core R/L_n at most 3.1"
+    },
+    "tau_N": {
+     "value": [
+      0.00185,
+      0.00215
+     ],
+     "unit": "s",
+     "kind": "quoted",
+     "figure_read": true,
+     "source": "Binderbauer_2015: Fig. 28 PDF p.13 and Fig. 2 PDF p.2, HPF14 (about 2.0 ms)"
+    },
+    "tau_N_HPF12": {
+     "value": [
+      0.0015,
+      0.0017
+     ],
+     "unit": "s",
+     "kind": "quoted",
+     "figure_read": true,
+     "source": "Binderbauer_2015: Fig. 28 PDF p.13, HPF12 (about 1.6 ms)"
+    },
+    "tau_E": {
+     "value": [
+      0.00076,
+      0.00084
+     ],
+     "unit": "s",
+     "kind": "quoted",
+     "figure_read": true,
+     "source": "Binderbauer_2015: Fig. 2, PDF p.2, HPF14 (about 0.8 ms; HPF12 about 0.45 ms)"
+    },
+    "tau_E_Gupta": {
+     "value": 0.0006,
+     "unit": "s",
+     "kind": "quoted",
+     "source": "Gupta_Barnes_2016: PDF p.7, Table II (experimental power balance, 0.6 ms)"
+    },
+    "tau_Ee": {
+     "value": [
+      8e-05,
+      0.0003
+     ],
+     "unit": "s",
+     "kind": "quoted",
+     "figure_read": true,
+     "source": "Binderbauer_2015: Fig. 27, PDF p.13 (axis labelled ms with values 80 to 300; read as microseconds, consistent with Gota_2017 Fig. 8: 0.05 to 0.25 ms); tau_Ee proportional to T_e^1.6"
+    },
+    "tau_par_SOL": {
+     "value": [
+      0.0005,
+      0.0007
+     ],
+     "unit": "s",
+     "kind": "quoted",
+     "source": "Schmitz_2016: txt lines 668-671 (collisional parallel mirror confinement estimate about 0.5 ms; observed SOL depletion about 0.7 ms)"
+    },
+    "fluct": {
+     "value": "n~/n up to about 0.04 at k_theta rho_s 5 to 20 near the separatrix and in the SOL, rising past a critical gradient; core low (inverted spectrum, peak at k rho_e 0.05 to 0.2)",
+     "unit": "",
+     "kind": "quoted",
+     "source": "Schmitz_2016: Fig. 10a PDF p.8, txt lines 226-235; Binderbauer_2015 Figs. 22-26 PDF pp.11-12"
+    },
+    "collisionality": {
+     "value": "ion mean free path far greater than the FRC dimensions; electron mean free path also longer",
+     "unit": "",
+     "kind": "quoted",
+     "source": "Binderbauer_2015: PDF p.13"
+    },
+    "n_s": {
+     "value": [
+      1.3e+19,
+      1.8e+19
+     ],
+     "unit": "m^-3",
+     "kind": "quoted",
+     "figure_read": true,
+     "source": "Gupta_Barnes_2016: Fig. 5, PDF p.5, measured density at r = 33 to 38 cm (separatrix region)"
+    },
+    "T_e_s": {
+     "value": [
+      50,
+      100
+     ],
+     "unit": "eV",
+     "kind": "quoted",
+     "figure_read": true,
+     "source": "Gupta_Barnes_2016: Fig. 5, PDF p.5, measured T_e at r = 33 to 38 cm"
+    },
+    "B_e_for_beta": {
+     "value": 0.1,
+     "unit": "T",
+     "kind": "quoted",
+     "source": "Binderbauer_2015: PDF p.5 (external field up to about 0.1 T)"
+    },
+    "Te_over_Ti": {
+     "value": [
+      0.1471,
+      0.2222
+     ],
+     "unit": "",
+     "kind": "derived",
+     "formula": "inverse",
+     "inputs": {
+      "x": "Ti_over_Te"
+     },
+     "formula_text": "1 / x"
+    },
+    "x_s": {
+     "value": [
+      0.5,
+      0.6429
+     ],
+     "unit": "",
+     "kind": "derived",
+     "formula": "ratio",
+     "inputs": {
+      "a": "r_s",
+      "b": "R_wall"
+     },
+     "formula_text": "a / b"
+    },
+    "rho_i": {
+     "value": [
+      0.01787,
+      0.07077
+     ],
+     "unit": "m",
+     "kind": "derived",
+     "formula": "rho_i",
+     "inputs": {
+      "T_i": "T_i",
+      "B": "B_e",
+      "A": "A"
+     },
+     "note": "wide because B_e spans 0.05 to 0.14 T",
+     "formula_text": "sqrt(T_i e m_i)/(e B), m_i = A amu"
+    },
+    "drift": {
+     "value": [
+      0.2,
+      0.6
+     ],
+     "unit": "",
+     "kind": "derived",
+     "formula": "product",
+     "inputs": {
+      "a": "rho_star",
+      "b": "R_over_Ln"
+     },
+     "note": "rho_i/L_n = (rho_i/R)(R/L_n) with the authors' rho* = 0.1",
+     "formula_text": "a * b"
+    },
+    "Ln_over_rho_i": {
+     "value": [
+      1.667,
+      5.0
+     ],
+     "unit": "",
+     "kind": "derived",
+     "formula": "inverse",
+     "inputs": {
+      "x": "drift"
+     },
+     "formula_text": "1 / x"
+    },
+    "beta_e_s": {
+     "value": [
+      0.02617,
+      0.07248
+     ],
+     "unit": "",
+     "kind": "derived",
+     "formula": "beta_e",
+     "inputs": {
+      "n": "n_s",
+      "T_e": "T_e_s",
+      "B": "B_e_for_beta"
+     },
+     "formula_text": "n e T_e / (B^2 / 2 mu0)"
+    },
+    "tau_sonic": {
+     "value": [
+      8.02e-06,
+      1.112e-05
+     ],
+     "unit": "s",
+     "kind": "derived",
+     "formula": "tau_sonic",
+     "inputs": {
+      "l_s": "l_s",
+      "T_e": "T_e",
+      "T_i": "T_i",
+      "A": "A"
+     },
+     "formula_text": "l_s / (2 c_s), c_s = sqrt(e (T_e + T_i) / m_i)"
+    },
+    "tauN_over_tausonic": {
+     "value": [
+      166.4,
+      268.1
+     ],
+     "unit": "",
+     "kind": "derived",
+     "formula": "ratio",
+     "inputs": {
+      "a": "tau_N",
+      "b": "tau_sonic"
+     },
+     "note": "HPF14",
+     "formula_text": "a / b"
+    },
+    "tauN_over_tausonic_HPF12": {
+     "value": [
+      134.9,
+      212.0
+     ],
+     "unit": "",
+     "kind": "derived",
+     "formula": "ratio",
+     "inputs": {
+      "a": "tau_N_HPF12",
+      "b": "tau_sonic"
+     },
+     "formula_text": "a / b"
+    },
+    "tau_sonic_alt": {
+     "value": [
+      4.01e-06,
+      7.411e-06
+     ],
+     "unit": "s",
+     "kind": "derived",
+     "formula": "tau_sonic",
+     "inputs": {
+      "l_s": "l_s_alt",
+      "T_e": "T_e",
+      "T_i": "T_i",
+      "A": "A"
+     },
+     "formula_text": "l_s / (2 c_s), c_s = sqrt(e (T_e + T_i) / m_i)"
+    },
+    "tauN_over_tausonic_alt": {
+     "value": [
+      249.6,
+      536.2
+     ],
+     "unit": "",
+     "kind": "derived",
+     "formula": "ratio",
+     "inputs": {
+      "a": "tau_N",
+      "b": "tau_sonic_alt"
+     },
+     "note": "HPF14 with the Fig. 20 length",
+     "formula_text": "a / b"
+    }
+   }
+  },
+  {
+   "id": "C-2U",
+   "machine": "C-2U",
+   "regime": "10 MW NBI sustainment (Gota 2017)",
+   "regime_short": "10 MW NBI",
+   "formation": "collision-merging of two theta-pinch-formed CTs",
+   "measured": true,
+   "q": {
+    "B_e": {
+     "value": 0.1,
+     "unit": "T",
+     "kind": "quoted",
+     "source": "Gota_2017: txt line 186 (B_z about 0.1 T in the confinement region)"
+    },
+    "r_s": {
+     "value": 0.35,
+     "unit": "m",
+     "kind": "quoted",
+     "source": "Gota_2017: txt line 278 (excluded-flux radius after merging)"
+    },
+    "l_s": {
+     "value": 3.0,
+     "unit": "m",
+     "kind": "quoted",
+     "source": "Gota_2017: txt line 278 (length about 3 m)"
+    },
+    "phi_p": {
+     "value": [
+      0.005,
+      0.007
+     ],
+     "unit": "Wb",
+     "kind": "quoted",
+     "source": "Gota_2017: txt line 278"
+    },
+    "T_t": {
+     "value": 1000,
+     "unit": "eV",
+     "kind": "quoted",
+     "source": "Gota_2017: txt line 279 (T_i + T_e up to about 1 keV, from pressure balance)",
+     "note": "upper value"
+    },
+    "n_avg": {
+     "value": [
+      2e+19,
+      3e+19
+     ],
+     "unit": "m^-3",
+     "kind": "quoted",
+     "source": "Gota_2017: txt line 280"
+    },
+    "T_e": {
+     "value": [
+      95,
+      130
+     ],
+     "unit": "eV",
+     "kind": "quoted",
+     "figure_read": true,
+     "source": "Gota_2017: Fig. 6, PDF p.7 (C-2U, 10 MW NBI, averaged inside the separatrix)"
+    },
+    "tau_Ee": {
+     "value": [
+      5e-05,
+      0.00025
+     ],
+     "unit": "s",
+     "kind": "quoted",
+     "figure_read": true,
+     "source": "Gota_2017: Fig. 8, PDF p.7; txt line 516 (tau_E,e proportional to T_e^1.8 over C-2 and C-2U)"
+    },
+    "tau_N": {
+     "value": "more than 10 times the conventional FRC scaling (no number given)",
+     "unit": "",
+     "kind": "quoted",
+     "source": "Gota_2017: txt lines 146-147"
+    },
+    "diamagnetic_lifetime": {
+     "value": 0.011,
+     "unit": "s",
+     "kind": "quoted",
+     "source": "Gota_2017: txt line 39 (over 11 ms in the best discharges)"
+    },
+    "T_i": {
+     "value": null,
+     "unit": "eV",
+     "kind": "not on file",
+     "note": "thermal T_i not given; T_t from pressure balance includes fast-ion pressure"
+    },
+    "Te_over_Ti": {
+     "value": null,
+     "unit": "",
+     "kind": "not on file"
+    }
+   }
+  },
+  {
+   "id": "C-2W_2019-2021",
+   "machine": "C-2W",
+   "regime": "early C-2W operation, 2019-2021 (steady state to 30 ms)",
+   "regime_short": "2019-2021",
+   "formation": "collision-merging of two theta-pinch-formed CTs",
+   "measured": true,
+   "q": {
+    "B_e": {
+     "value": [
+      0.1,
+      0.3
+     ],
+     "unit": "T",
+     "kind": "quoted",
+     "source": "Gota_2019: txt line 312; Gota_2021: txt line 252 (about 0.1 T, rampable to about 0.3 T)"
+    },
+    "r_s": {
+     "value": [
+      0.4,
+      0.45
+     ],
+     "unit": "m",
+     "kind": "quoted",
+     "source": "Gota_2021: txt line 321 (typical radius about 40-45 cm)"
+    },
+    "phi_p": {
+     "value": [
+      0.01,
+      0.012
+     ],
+     "unit": "Wb",
+     "kind": "quoted",
+     "source": "Gota_2019: txt line 735"
+    },
+    "T_e": {
+     "value": [
+      200,
+      300
+     ],
+     "unit": "eV",
+     "kind": "quoted",
+     "source": "Gota_2019: txt line 736",
+     "note": "Gota_2021 txt line 53: T_e > 500 eV in the best 2021 plasmas"
+    },
+    "T_t": {
+     "value": [
+      1500,
+      2000
+     ],
+     "unit": "eV",
+     "kind": "quoted",
+     "source": "Gota_2019: txt line 738 (pressure balance)",
+     "note": "Gota_2021 txt line 53: T_tot > 3 keV; pressure balance includes the fast-ion pressure"
+    },
+    "n_avg": {
+     "value": [
+      1.5e+19,
+      3e+19
+     ],
+     "unit": "m^-3",
+     "kind": "quoted",
+     "source": "Gota_2019: txt line 739"
+    },
+    "rho_i_quoted": {
+     "value": [
+      0.03,
+      0.06
+     ],
+     "unit": "m",
+     "kind": "quoted",
+     "source": "Gota_2021: txt lines 835-837 (about 3 cm at r - r_dphi = +5 cm, set by the external field; about 6 cm at -8 cm from equilibrium reconstruction)",
+     "note": "authors' thermal gyroradius, definition not stated"
+    },
+    "fluct": {
+     "value": "dB/B below 0.005 (n=1 wobble); ion-scale density fluctuations much lower inside the excluded-flux radius than in the SOL",
+     "unit": "",
+     "kind": "quoted",
+     "source": "Gota_2021: txt lines 788, 829-845"
+    },
+    "eta_e": {
+     "value": [
+      6,
+      8
+     ],
+     "unit": "",
+     "kind": "quoted",
+     "source": "Gota_2021: txt line 67 (energy lost per electron-ion pair, in units of T_e)"
+    },
+    "T_i": {
+     "value": null,
+     "unit": "eV",
+     "kind": "not on file",
+     "note": "thermal T_i not given"
+    },
+    "Te_over_Ti": {
+     "value": null,
+     "unit": "",
+     "kind": "not on file"
+    },
+    "tau_N": {
+     "value": null,
+     "unit": "s",
+     "kind": "not on file"
+    },
+    "Ln_over_rho_i": {
+     "value": null,
+     "unit": "",
+     "kind": "not on file",
+     "note": "Abel-inverted density profiles are shown (Gota_2021 Fig. 10) but no gradient length is quoted"
+    }
+   }
+  },
+  {
+   "id": "C-2W_2024_best",
+   "machine": "C-2W",
+   "regime": "best 2024 regime (Gota 2024): sustained to about 40 ms, T_e up to about 1 keV",
+   "regime_short": "best 2024",
+   "formation": "collision-merging of two theta-pinch-formed CTs",
+   "measured": true,
+   "q": {
+    "B_e": {
+     "value": [
+      0.1,
+      0.13
+     ],
+     "unit": "T",
+     "kind": "quoted",
+     "source": "Gota_2024: txt line 221 (raisable to about 0.3 T)"
+    },
+    "r_s": {
+     "value": [
+      0.45,
+      0.5
+     ],
+     "unit": "m",
+     "kind": "quoted",
+     "source": "Gota_2024: txt line 363 (excluded-flux radius, shot 143348)"
+    },
+    "phi_p": {
+     "value": 0.016,
+     "unit": "Wb",
+     "kind": "quoted",
+     "source": "Gota_2024: txt line 369"
+    },
+    "T_e": {
+     "value": [
+      750,
+      1000
+     ],
+     "unit": "eV",
+     "kind": "quoted",
+     "source": "Gota_2024: txt lines 385-386 (peak up to about 1 keV, above 0.75 keV averaged inside the separatrix, some operating conditions)"
+    },
+    "fast_ion_pressure": {
+     "value": "fast-ion pressure about 1.5 times the thermal plasma pressure",
+     "unit": "",
+     "kind": "quoted",
+     "source": "Gota_2024: txt line 463"
+    },
+    "T_i": {
+     "value": null,
+     "unit": "eV",
+     "kind": "not on file",
+     "note": "thermal T_i not given for this regime"
+    },
+    "Te_over_Ti": {
+     "value": null,
+     "unit": "",
+     "kind": "not on file"
+    },
+    "tau_N": {
+     "value": null,
+     "unit": "s",
+     "kind": "not on file"
+    },
+    "Ln_over_rho_i": {
+     "value": null,
+     "unit": "",
+     "kind": "not on file"
+    }
+   }
+  },
+  {
+   "id": "C-2_SOL_gyrokinetic_input",
+   "machine": "C-2 (simulation input)",
+   "regime": "SOL point at R = 53 cm used to initialise the gyrokinetic run (Lau 2019 Table 1); not a measurement, excluded from scoring",
+   "regime_short": "simulation input",
+   "formation": "collision-merging",
+   "measured": false,
+   "q": {
+    "L_n": {
+     "value": 0.107,
+     "unit": "m",
+     "kind": "quoted",
+     "source": "Lau_2019: txt line 235, Table 1"
+    },
+    "rho_i_quoted": {
+     "value": 0.011,
+     "unit": "m",
+     "kind": "quoted",
+     "source": "Lau_2019: txt line 235, Table 1",
+     "note": "gyroradius definition not stated"
+    },
+    "L_Ti": {
+     "value": 0.0536,
+     "unit": "m",
+     "kind": "quoted",
+     "source": "Lau_2019: txt line 235, Table 1"
+    },
+    "Ln_over_rho_i": {
+     "value": 9.727,
+     "unit": "",
+     "kind": "derived",
+     "formula": "ratio",
+     "inputs": {
+      "a": "L_n",
+      "b": "rho_i_quoted"
+     },
+     "formula_text": "a / b"
+    },
+    "drift": {
+     "value": 0.1028,
+     "unit": "",
+     "kind": "derived",
+     "formula": "ratio",
+     "inputs": {
+      "a": "rho_i_quoted",
+      "b": "L_n"
+     },
+     "formula_text": "a / b"
+    }
+   }
+  }
+ ],
+ "shell_rows": [
+  {
+   "id": "shell_a1_5T_k3.5",
+   "machine": "Reactor shell (T-137)",
+   "regime": "thin-shell bubble, a = 1 m, B = 5 T, k = 3.5 sizing",
+   "regime_short": "a 1 m, 5 T, k 3.5",
+   "formation": "model",
+   "measured": false,
+   "q": {
+    "a": {
+     "value": 1.0,
+     "unit": "m",
+     "kind": "quoted",
+     "model_status": "assumption (layout choice)",
+     "source": "T137: B1_thin_shell['a1|5T|k'].geometry.a"
+    },
+    "B": {
+     "value": 5.0,
+     "unit": "T",
+     "kind": "quoted",
+     "model_status": "assumption (layout choice); external field, B_e",
+     "source": "T137: B1_thin_shell key 'a1|5T|k'"
+    },
+    "A": {
+     "value": 2.013553,
+     "unit": "amu",
+     "kind": "quoted",
+     "model_status": "model convention: deuteron gyroradius",
+     "source": "T137: scripts/screen_closed_line_heirs.py docstring line 29"
+    },
+    "T_i": {
+     "value": 61065,
+     "unit": "eV",
+     "kind": "quoted",
+     "model_status": "model output (T_i optimised for the least required tau_E at gain 3.33)",
+     "source": "T137: B1_thin_shell['a1|5T|k'].required.T_i = 61.065 keV"
+    },
+    "T_e": {
+     "value": 60291,
+     "unit": "eV",
+     "kind": "quoted",
+     "model_status": "model output (self-consistent 0-D electron power balance, no anomalous electron loss)",
+     "source": "T137: B1_thin_shell['a1|5T|k'].required.T_e = 60.291 keV"
+    },
+    "n_e": {
+     "value": 4.4627e+20,
+     "unit": "m^-3",
+     "kind": "quoted",
+     "model_status": "model output",
+     "source": "T137: B1_thin_shell['a1|5T|k'].required.n_e"
+    },
+    "Delta": {
+     "value": 0.070816,
+     "unit": "m",
+     "kind": "quoted",
+     "model_status": "assumption: set by the sizing rule Delta = 2 k rho_i_T137 with k = 3.5",
+     "source": "T137: B1_thin_shell['a1|5T|k'].geometry.Delta"
+    },
+    "rho_i_T137": {
+     "value": 0.010117,
+     "unit": "m",
+     "kind": "quoted",
+     "model_status": "T-137 definition sqrt(2 T_i/m_D) in B",
+     "source": "T137: B1_thin_shell['a1|5T|k'].geometry.rho_i",
+     "note": "evaluated at the T_i of the last sizing iteration (within 0.5 percent of the solved T_i)"
+    },
+    "beta_mean": {
+     "value": 0.86774,
+     "unit": "",
+     "kind": "quoted",
+     "model_status": "model geometry: (a^2 - r_1^2)/(a^2 + r_1^2), total pressure over B^2/2mu0",
+     "source": "T137: B1_thin_shell['a1|5T|k'].geometry.beta_mean"
+    },
+    "beta_e_s": {
+     "value": "not defined: the model has no density or temperature profile across the shell (field rises linearly over Delta), so there is no separatrix-local beta_e",
+     "unit": "",
+     "kind": "quoted",
+     "model_status": "model limitation",
+     "source": "T137: scripts/screen_closed_line_heirs.py docstring lines 31-34"
+    },
+    "Te_over_Ti": {
+     "value": 0.9873,
+     "unit": "",
+     "kind": "derived",
+     "formula": "ratio",
+     "inputs": {
+      "a": "T_e",
+      "b": "T_i"
+     },
+     "formula_text": "a / b"
+    },
+    "rho_i": {
+     "value": 0.00714,
+     "unit": "m",
+     "kind": "derived",
+     "formula": "rho_i",
+     "inputs": {
+      "T_i": "T_i",
+      "B": "B",
+      "A": "A"
+     },
+     "note": "prediction-file definition at the solved T_i (rho_i_T137/sqrt 2 within 0.5 percent)",
+     "formula_text": "sqrt(T_i e m_i)/(e B), m_i = A amu"
+    },
+    "drift": {
+     "value": 0.1008,
+     "unit": "",
+     "kind": "derived",
+     "formula": "ratio",
+     "inputs": {
+      "a": "rho_i",
+      "b": "Delta"
+     },
+     "formula_text": "a / b"
+    },
+    "Delta_over_rho_i": {
+     "value": 9.918,
+     "unit": "",
+     "kind": "derived",
+     "formula": "ratio",
+     "inputs": {
+      "a": "Delta",
+      "b": "rho_i"
+     },
+     "formula_text": "a / b"
+    },
+    "beta_e_mean": {
+     "value": 0.4334,
+     "unit": "",
+     "kind": "derived",
+     "formula": "beta_e",
+     "inputs": {
+      "n": "n_e",
+      "T_e": "T_e",
+      "B": "B"
+     },
+     "note": "mean electron beta referred to the external field",
+     "formula_text": "n e T_e / (B^2 / 2 mu0)"
+    }
+   }
+  },
+  {
+   "id": "shell_a1_5T_proton",
+   "machine": "Reactor shell (T-137)",
+   "regime": "thin-shell bubble, a = 1 m, B = 5 T, proton sizing",
+   "regime_short": "a 1 m, 5 T, proton",
+   "formation": "model",
+   "measured": false,
+   "q": {
+    "a": {
+     "value": 1.0,
+     "unit": "m",
+     "kind": "quoted",
+     "model_status": "assumption (layout choice)",
+     "source": "T137: B1_thin_shell['a1|5T|proton'].geometry.a"
+    },
+    "B": {
+     "value": 5.0,
+     "unit": "T",
+     "kind": "quoted",
+     "model_status": "assumption (layout choice); external field",
+     "source": "T137: B1_thin_shell key 'a1|5T|proton'"
+    },
+    "A": {
+     "value": 2.013553,
+     "unit": "amu",
+     "kind": "quoted",
+     "model_status": "model convention",
+     "source": "T137: scripts/screen_closed_line_heirs.py docstring line 29"
+    },
+    "T_i": {
+     "value": 59865,
+     "unit": "eV",
+     "kind": "quoted",
+     "model_status": "model output (optimised)",
+     "source": "T137: B1_thin_shell['a1|5T|proton'].required.T_i = 59.865 keV"
+    },
+    "T_e": {
+     "value": 58585,
+     "unit": "eV",
+     "kind": "quoted",
+     "model_status": "model output (self-consistent)",
+     "source": "T137: B1_thin_shell['a1|5T|proton'].required.T_e = 58.585 keV"
+    },
+    "n_e": {
+     "value": 3.3912e+20,
+     "unit": "m^-3",
+     "kind": "quoted",
+     "model_status": "model output",
+     "source": "T137: B1_thin_shell['a1|5T|proton'].required.n_e"
+    },
+    "Delta": {
+     "value": 0.22247,
+     "unit": "m",
+     "kind": "quoted",
+     "model_status": "assumption: proton sizing r_1^2 = 2 a rho_p (14.7 MeV proton), Delta = r_1^2/a = 2 rho_p",
+     "source": "T137: B1_thin_shell['a1|5T|proton'].geometry.Delta"
+    },
+    "rho_i_T137": {
+     "value": 0.010117,
+     "unit": "m",
+     "kind": "quoted",
+     "model_status": "T-137 definition sqrt(2 T_i/m_D) in B",
+     "source": "T137: B1_thin_shell['a1|5T|proton'].geometry.rho_i",
+     "note": "T-137 evaluates this geometry gyroradius at its starting guess T_i = 61.3 keV (scripts/screen_closed_line_heirs.py line 245); proton sizing does not iterate on T_i, so it differs from the solved-T_i value by up to 1.2 percent. It does not enter Delta for proton sizing."
+    },
+    "beta_mean": {
+     "value": 0.63603,
+     "unit": "",
+     "kind": "quoted",
+     "model_status": "model geometry",
+     "source": "T137: B1_thin_shell['a1|5T|proton'].geometry.beta_mean"
+    },
+    "beta_e_s": {
+     "value": "not defined by the model (no profile across the shell)",
+     "unit": "",
+     "kind": "quoted",
+     "model_status": "model limitation",
+     "source": "T137: scripts/screen_closed_line_heirs.py docstring lines 31-34"
+    },
+    "Te_over_Ti": {
+     "value": 0.9786,
+     "unit": "",
+     "kind": "derived",
+     "formula": "ratio",
+     "inputs": {
+      "a": "T_e",
+      "b": "T_i"
+     },
+     "formula_text": "a / b"
+    },
+    "rho_i": {
+     "value": 0.007069,
+     "unit": "m",
+     "kind": "derived",
+     "formula": "rho_i",
+     "inputs": {
+      "T_i": "T_i",
+      "B": "B",
+      "A": "A"
+     },
+     "formula_text": "sqrt(T_i e m_i)/(e B), m_i = A amu",
+     "note": "prediction-file definition at the solved T_i"
+    },
+    "drift": {
+     "value": 0.03178,
+     "unit": "",
+     "kind": "derived",
+     "formula": "ratio",
+     "inputs": {
+      "a": "rho_i",
+      "b": "Delta"
+     },
+     "formula_text": "a / b"
+    },
+    "Delta_over_rho_i": {
+     "value": 31.47,
+     "unit": "",
+     "kind": "derived",
+     "formula": "ratio",
+     "inputs": {
+      "a": "Delta",
+      "b": "rho_i"
+     },
+     "formula_text": "a / b"
+    },
+    "beta_e_mean": {
+     "value": 0.32,
+     "unit": "",
+     "kind": "derived",
+     "formula": "beta_e",
+     "inputs": {
+      "n": "n_e",
+      "T_e": "T_e",
+      "B": "B"
+     },
+     "formula_text": "n e T_e / (B^2 / 2 mu0)"
+    }
+   }
+  },
+  {
+   "id": "shell_a3_5.38T_proton",
+   "machine": "Reactor shell (T-137)",
+   "regime": "thin-shell bubble, a = 3 m, B = B_wall(3 m) = 5.38 T, proton sizing",
+   "regime_short": "a 3 m, 5.38 T, proton",
+   "formation": "model",
+   "measured": false,
+   "q": {
+    "a": {
+     "value": 3.0,
+     "unit": "m",
+     "kind": "quoted",
+     "model_status": "assumption (layout choice)",
+     "source": "T137: B1_thin_shell['a3|Bwall|proton'].geometry.a"
+    },
+    "B": {
+     "value": 5.3798,
+     "unit": "T",
+     "kind": "quoted",
+     "model_status": "B_wall(a = 3 m), the field at a 5 MW/m^2 wall load with fast pressure on (A5)",
+     "source": "T137: A5_B_wall['a3|fp1'].B_wall"
+    },
+    "A": {
+     "value": 2.013553,
+     "unit": "amu",
+     "kind": "quoted",
+     "model_status": "model convention",
+     "source": "T137: scripts/screen_closed_line_heirs.py docstring line 29"
+    },
+    "T_i": {
+     "value": 61155,
+     "unit": "eV",
+     "kind": "quoted",
+     "model_status": "model output (optimised)",
+     "source": "T137: B1_thin_shell['a3|Bwall|proton'].required.T_i = 61.155 keV"
+    },
+    "T_e": {
+     "value": 60438,
+     "unit": "eV",
+     "kind": "quoted",
+     "model_status": "model output (self-consistent)",
+     "source": "T137: B1_thin_shell['a3|Bwall|proton'].required.T_e = 60.438 keV"
+    },
+    "n_e": {
+     "value": 5.1678e+20,
+     "unit": "m^-3",
+     "kind": "quoted",
+     "model_status": "model output",
+     "source": "T137: B1_thin_shell['a3|Bwall|proton'].required.n_e"
+    },
+    "Delta": {
+     "value": 0.20676,
+     "unit": "m",
+     "kind": "quoted",
+     "model_status": "assumption: proton sizing, Delta = 2 rho_p",
+     "source": "T137: B1_thin_shell['a3|Bwall|proton'].geometry.Delta"
+    },
+    "rho_i_T137": {
+     "value": 0.0094023,
+     "unit": "m",
+     "kind": "quoted",
+     "model_status": "T-137 definition sqrt(2 T_i/m_D) in B",
+     "source": "T137: B1_thin_shell['a3|Bwall|proton'].geometry.rho_i",
+     "note": "T-137 evaluates this geometry gyroradius at its starting guess T_i = 61.3 keV (scripts/screen_closed_line_heirs.py line 245); proton sizing does not iterate on T_i, so it differs from the solved-T_i value by up to 1.2 percent. It does not enter Delta for proton sizing."
+    },
+    "beta_mean": {
+     "value": 0.87104,
+     "unit": "",
+     "kind": "quoted",
+     "model_status": "model geometry",
+     "source": "T137: B1_thin_shell['a3|Bwall|proton'].geometry.beta_mean"
+    },
+    "beta_e_s": {
+     "value": "not defined by the model (no profile across the shell)",
+     "unit": "",
+     "kind": "quoted",
+     "model_status": "model limitation",
+     "source": "T137: scripts/screen_closed_line_heirs.py docstring lines 31-34"
+    },
+    "Te_over_Ti": {
+     "value": 0.9883,
+     "unit": "",
+     "kind": "derived",
+     "formula": "ratio",
+     "inputs": {
+      "a": "T_e",
+      "b": "T_i"
+     },
+     "formula_text": "a / b"
+    },
+    "rho_i": {
+     "value": 0.00664,
+     "unit": "m",
+     "kind": "derived",
+     "formula": "rho_i",
+     "inputs": {
+      "T_i": "T_i",
+      "B": "B",
+      "A": "A"
+     },
+     "formula_text": "sqrt(T_i e m_i)/(e B), m_i = A amu",
+     "note": "prediction-file definition at the solved T_i"
+    },
+    "drift": {
+     "value": 0.03211,
+     "unit": "",
+     "kind": "derived",
+     "formula": "ratio",
+     "inputs": {
+      "a": "rho_i",
+      "b": "Delta"
+     },
+     "formula_text": "a / b"
+    },
+    "Delta_over_rho_i": {
+     "value": 31.14,
+     "unit": "",
+     "kind": "derived",
+     "formula": "ratio",
+     "inputs": {
+      "a": "Delta",
+      "b": "rho_i"
+     },
+     "formula_text": "a / b"
+    },
+    "beta_e_mean": {
+     "value": 0.4345,
+     "unit": "",
+     "kind": "derived",
+     "formula": "beta_e",
+     "inputs": {
+      "n": "n_e",
+      "T_e": "T_e",
+      "B": "B"
+     },
+     "formula_text": "n e T_e / (B^2 / 2 mu0)"
+    }
+   }
+  }
+ ],
+ "carlson_1987_fluctuations": {
+  "machine": "TRX-2 (Spectra Technology), 10 to 15 mTorr deuterium; far-forward CO2 laser scattering with heterodyne detection",
+  "measured_bound": {
+   "value": "n_e~/n_s < 1e-4",
+   "range": "all k 30-240 cm^-1, f 10-300 MHz, for a narrow (sharply peaked) spectrum, xi_eff = 1; 4 times smaller if xi_eff = 4",
+   "source": "Carlson_1987: PDF p.2 (journal p.1497) summary; PDF p.10 (journal p.1505) text and Table II; PDF p.11 Fig. 5"
+  },
+  "broad_spectrum_bound": {
+   "value": [
+    0.0003,
+    0.001
+   ],
+   "source": "Carlson_1987: PDF p.10 text"
+  },
+  "per_discharge_set_bounds": {
+   "value": [
+    3e-05,
+    0.003
+   ],
+   "conditions": "T_e + T_i 200-500 eV, B_e 6-10 kG, <n> 2.5-9.5e15 cm^-3, radii -2 to +2 cm about the separatrix",
+   "source": "Carlson_1987: PDF p.10, Table II"
+  },
+  "predicted_linear": {
+   "k_m_per_cm": [
+    90,
+    240
+   ],
+   "f_m_MHz": [
+    50,
+    220
+   ],
+   "saturated_peak_k_per_cm": [
+    50,
+    150
+   ],
+   "saturated_f_MHz": [
+    25,
+    110
+   ],
+   "source": "Carlson_1987: PDF p.6 (journal p.1501), Eqs. (3) and (6)"
+  },
+  "predicted_level_mode_coupling": {
+   "value": [
+    0.009,
+    0.02
+   ],
+   "source": "Carlson_1987: PDF p.6, Eq. (15), beta = 1.5, v_d/v_i = 0.3-0.8"
+  },
+  "predicted_level_ion_trapping": {
+   "value": [
+    0.0004,
+    0.02
+   ],
+   "source": "Carlson_1987: PDF p.6, Eq. (16)"
+  },
+  "level_needed_for_loss": {
+   "value": [
+    0.006,
+    0.02
+   ],
+   "source": "Carlson_1987: PDF p.6, Eq. (17), with tau_N/r_s = 10-20 us/cm and v_d = 3-11 cm/us; Eq. (14) PDF p.5"
+  },
+  "collisionality": {
+   "value": [
+    0.13,
+    2.7
+   ],
+   "as_written": "nu_e/nu_ec = (0.08-0.24)(T_e(r_s)/100 eV)^(-3/2)(v_d/v_i)^(-2)",
+   "source": "Carlson_1987: PDF p.6, from Eq. (8)"
+  },
+  "conclusions": {
+   "value": "bound at least two orders of magnitude below the mode-coupling saturation level and below the level needed for the observed transport; 'LHD is actually stabilized rather than simply saturated'; a strong anomalous loss mechanism other than LHD must be active",
+   "source": "Carlson_1987: PDF p.2 summary and PDF p.11 (journal p.1506) conclusions"
+  },
+  "stabilization_candidates": {
+   "value": "electron collisional damping (judged most likely; collisionality 0.13 to 2.7, higher if T_e drops at the separatrix); temperature gradients (eta_i above 1.6); finite length (TRX-2 l_s 40-80 cm against l_cr 3-30 cm, probably not); coupling to another mode",
+   "source": "Carlson_1987: PDF pp.11-12 (journal pp.1506-1507), Sec. VII A; PDF p.6 for the collisionality"
+  },
+  "alternative_loss_mechanisms": {
+   "value": "with Theta = T_e/T_i = 0.3-0.7: universal drift mode (stabilized at beta above 0.15), ion-cyclotron electrostatic drift, drift dissipative electromagnetic mode (beta above 0.05), Hsiao-Miley orbit loss",
+   "source": "Carlson_1987: PDF pp.12-13 (journal pp.1507-1508), Sec. VII B"
+  },
+  "reactor_remark": {
+   "value": "for a reactor-like FRC with rho_i = 0.5 cm and r_s = 80 cm: delta_n about 0.02 r_s and v_d/v_i about 0.3",
+   "source": "Carlson_1987: PDF p.12"
+  },
+  "drift_parameter_definition": "v_d/v_i = rho_i/delta_n, v_i = (T_i/m_i)^(1/2), rho_i = v_i/omega_ci; 'definitions adopted by some authors differ by a factor of 2^(1/2)' (PDF p.3, journal p.1498)"
+ },
+ "lsx_empirical_laws": {
+  "printed": [
+   {
+    "law": "rho_i[cm] = 0.46 T_i^(1/2)[keV]/B[T] = 0.5/n^(1/2)[1e15 cm^-3]",
+    "source": "Hoffman_Slough_1993: PDF p.11 (journal p.36), txt lines 930-935",
+    "note": "same gyroradius as the prediction file (deuterons, no factor 2); the second form uses high-beta pressure balance with T_e = T_i"
+   },
+   {
+    "law": "tau_phi[s] = 0.02 x_s^(1/2) n^0.53[1e15 cm^-3] r_s^2.14[m] (approximately)",
+    "source": "Hoffman_Slough_1993: PDF p.11 (journal p.36)"
+   },
+   {
+    "law": "(eta/mu0)[m^2/s] = 3/(x_s^(1/2) n^0.53[1e15 cm^-3] r_s^0.14[m]) (approximately)",
+    "source": "Hoffman_Slough_1993: PDF p.12 (journal p.37)",
+    "note": "flux diffusivity; resistivity completely anomalous, little or no T_e dependence; effective 5 m^2/s (high density) to 8 m^2/s (low density) against classical about 0.5 at 150 eV and 0.1 at 500 eV; tau_N about tau_phi implies uniform resistivity"
+   },
+   {
+    "law": "tau_phi[ms] = 9 x_s^0.5 (r_s[m]/sqrt(rho_i[cm]))^2.14",
+    "source": "Hoffman_Slough_1993: PDF p.9 (journal p.34) text with Fig. 6"
+   },
+   {
+    "law": "Fig. 5: LSX tau_phi proportional to (r_s/sqrt rho_i)^2.77; TRX (r_s/sqrt rho_i)^2.80",
+    "source": "Hoffman_Slough_1993: PDF p.9, Fig. 5"
+   },
+   {
+    "law": "Fig. 7: LSX tau_N proportional to (r_s/sqrt rho_i)^3.17; TRX ^3.32",
+    "source": "Hoffman_Slough_1993: PDF p.10, Fig. 7"
+   },
+   {
+    "law": "Fig. 8: tau_N/(2 r_s/r_c) proportional to (r_s/4 sqrt rho_i)^2.11 (all devices); coefficient not printed, the drawn line implies about 0.010 ms (my reading)",
+    "source": "Hoffman_Slough_1993: PDF p.10, Fig. 8"
+   },
+   {
+    "law": "Fig. 9: LSX tau_E proportional to (r_s/sqrt rho_i)^2.70; TRX ^2.98",
+    "source": "Hoffman_Slough_1993: PDF p.10, Fig. 9"
+   },
+   {
+    "law": "Fig. 10: tau_E/(2 r_s/r_c)^(3/4) proportional to (r_s/sqrt rho_i)^1.97 (all devices); coefficient not printed, the drawn line implies about 0.005 ms (my reading, +- 15 percent)",
+    "source": "Hoffman_Slough_1993: PDF p.10, Fig. 10"
+   },
+   {
+    "law": "Table III regression: tau_phi ~ x_s^0.52 r_s^2.19/rho_i^1.23; tau_E ~ x_s^0.43 r_s^2.16/rho_i^1.48; tau_N ~ x_s^0.64 r_s^2.32/rho_i^1.62",
+    "source": "Hoffman_Slough_1993: PDF p.10, Table III"
+   },
+   {
+    "law": "Slough 1995 Eq. 2: tau_N = (1/8 D_s)(r_s^3/(<beta> r_c))(1 + w/2s), D_s = eta/mu0, w about 3 (from previous experiments), <beta> = 1 - 0.5 x_s^2; D_s about s^(-1/2), about 2 m^2/s at large s, extrapolated about 0.8 m^2/s for 25 < s < 40",
+    "source": "Slough_1995: PDF p.3, Eq. 2"
+   },
+   {
+    "law": "Slough 1992: tau_N proportional to s^1.4 on LSX; earlier devices (R^2/rho_i)^0.7; s about 0.3 R^2/(rho_i R_c)",
+    "source": "Slough_1992: PDF p.2-3"
+   }
+  ],
+  "validity": "symmetric FRCs, s up to about 4 (occasionally 5); T_i 0.1-1.5 keV; 'not known whether the moderate s empirical scaling will extend to higher s' (Hoffman_Slough_1993 PDF p.12)",
+  "t137_forms": {
+   "tau_E[s] = 1.3e-5 r_s^2/rho_i0^1.35": "NOT printed in any filed LSX paper. No tau_E coefficient is printed. The exponent 1.35 is half the LSX-only Fig. 9 exponent 2.70, but that fit is in (r_s/sqrt rho_i)^2.70, i.e. r_s^2.70. The general fits are r_s^1.97 rho_i^-0.985 (Fig. 10, with (2 r_s/r_c)^(3/4)) and r_s^2.16/rho_i^1.48 (Table III). At the LSX 5-6 mTorr row the Fig. 10 form gives about 0.23 ms against 245 us measured; the T-137 form gives 0.48 ms with T-137's sqrt 2 gyroradius and 0.77 ms with the prediction-file one. At r_s = 1 m, rho_i = 7 mm the Fig. 10 form gives about 4 ms, the T-137 form about 6.4 ms.",
+   "D_perp = 12.5 rho_ie[cm] m^2/s": "NOT printed. The printed coefficient is the flux diffusivity eta/mu0 = 3/(x_s^(1/2) n^0.53 r_s^0.14); with rho_i = 0.5/n^(1/2) this is about 6.25 rho_i^1.06/(x_s^(1/2) r_s^0.14), which equals 12.5 rho_i[cm] only for x_s = 0.25 with r_s^0.14 dropped. The paper's rho_i is the ion gyroradius at T_i (T_e = T_i assumed), without the sqrt 2; T-137 used sqrt(2T/m) at T_e."
+  }
+ }
+}

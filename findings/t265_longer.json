@@ -1,0 +1,408 @@
+{
+ "test": "T-265",
+ "sources": {
+  "t243_budget.json": "fed73ab810cbd16d60686209cc3553634f83d308c0910406212f1574ab7c036d",
+  "t251_short_mirror.json": "b3beb3590ce90c49d10c5b40f23a0ad0fd348f28043a6c1b95611c799766e4c8",
+  "t265_longer.py": "8b0004ceb18d89edc69915c435e1259853fad05d89563161efb2b8408d1dd099",
+  "check_stage3a_door.py": "42769a7d71efd94a9062c50b16b7ebc5306d44e2b9b7757dd8ee387675d08928",
+  "t251_short_mirror.py": "66c9693fde09f846139ebce11c152f9655822d95a311bd44797f5ff1f7703efd",
+  "t243_budget.py": "709240f8c7f8ce61445de35bc160f8d368ab1ebdf3086cf6226b54bc58fe7d79",
+  "t252_barrier.py": "b23611367cdcb13b8ee12dd5380c203966c8b91b458e1684303a396a98604cdc",
+  "t253_requirements.py": "0759d64fa4338407b4270c24762c091d7b472b73e2dbe636c4b86ae76a78edb7",
+  "t259_drift.py": "6ce4f5f039cecbb6f62194d23d4ab145172d1347afdac3ef120bc5da807a7f95",
+  "t244_charge.py": "13888f4431f878e58c3365bb16de0bea06fb6ebe2f6e98dbc8d9a91f6af832be",
+  "t246_field.py": "e5221bc3d12772e00c1159f6f5512ac7cb3c23f768806c89714b44a3a161a19f",
+  "t252_barrier.json": "45239876f4e33d4514cd9d8ca21054da0e023ce129685c5d017b04f4919dfaf0"
+ },
+ "settings": {
+  "L_bs": [
+   3.0
+  ],
+  "taus": [
+   0.01
+  ],
+  "nA": 20000,
+  "nB": 1000,
+  "workers": 1
+ },
+ "case": {
+  "name": "DT30",
+  "species": {
+   "D": {
+    "Z": 1,
+    "A_u": 2.013553
+   },
+   "T": {
+    "Z": 1,
+    "A_u": 3.015501
+   }
+  },
+  "central_mix_by_number": {
+   "D": 0.5,
+   "T": 0.5
+  },
+  "T_fuel_keV": 30.0,
+  "n_central_m3": 2e+20,
+  "phi_p_V": 113000.0,
+  "phi_b_V": -30000.0,
+  "e_phi_p_over_T": 3.7666666666666666,
+  "e_phi_b_over_T": -1.0,
+  "lnLambda": 20.0,
+  "sum_nZ2_over_n": 1.0
+ },
+ "raw": {
+  "L_b": 3.0,
+  "L_rf_equiv": -5.0,
+  "B_b": 3.0,
+  "tau_pump_s": 0.01,
+  "converged": true,
+  "iterations": 3,
+  "last_rel_change": 0.016949133196472174,
+  "last_change_over_stat_err": 0.38225599408740085,
+  "f_pass_by_species": {
+   "D": 0.020496315108856245,
+   "T": 0.020496315108856245
+  },
+  "f_trapped_by_species": {
+   "D": 0.01483425225648496,
+   "T": 0.012837280197411038
+  },
+  "t_pass_mean_s": {
+   "D": 2.142525428319105e-06,
+   "T": 2.6219487029744272e-06
+  },
+  "f_pass": 0.020496315108856245,
+  "f_trapped": 0.013835766226947998,
+  "f_b": 0.034332081335804246,
+  "trapped_over_passing": 0.675036764094718,
+  "trapped_over_passing_charge": 0.675036764094718,
+  "trapped_over_passing_Z2": 0.675036764094718,
+  "trapped_over_passing_by_species": {
+   "D": 0.7237521563120013,
+   "T": 0.6263213718774349
+  },
+  "f_scat_equiv_used": 0.03375988062243755,
+  "f_scat_equiv_implied": 0.034332081335804246,
+  "f_scat_equiv_implied_err": 0.0014969044886601916,
+  "f_scat_equiv_pass_only": 0.020496315108856245,
+  "pops": {
+   "D": {
+    "f_scat": 0.03375988062243755,
+    "s": 1.0,
+    "t_max_s": 0.05,
+    "seed": 20261212,
+    "n_ions": 21000,
+    "strip_prob_sA": 0.08241299329969899,
+    "P_trapped": 0.00469579475141067,
+    "P_trapped_err": 0.00022487204234615592,
+    "n_trapped": 688,
+    "n_trapped_outside_strip": 0,
+    "P_pumped": 0.00015506573986992465,
+    "P_pumped_err": 2.281305243014668e-05,
+    "P_pumped_upper95": 0.000200691844730218,
+    "P_lost_plug": 0.09837440486811212,
+    "P_returned": 0.9014701603105273,
+    "P_still_trapped_at_horizon": 3.6908149076319127e-07,
+    "still_trapped_over_pumped": 0.0023801614145896547,
+    "mean_bounces_trapped": 128.69987500977516,
+    "closure_dev": 1.7763568394002505e-15,
+    "iterations": 1765,
+    "max_active": 21000,
+    "max_rel_dW_rf_off": 0.0,
+    "run_s": 1.3394527435302734
+   },
+   "T": {
+    "f_scat": 0.03375988062243755,
+    "s": 1.0,
+    "t_max_s": 0.05,
+    "seed": 20261312,
+    "n_ions": 21000,
+    "strip_prob_sA": 0.08241299329969899,
+    "P_trapped": 0.004963552532629893,
+    "P_trapped_err": 0.00025512078542653074,
+    "n_trapped": 669,
+    "n_trapped_outside_strip": 0,
+    "P_pumped": 0.0001642182508639204,
+    "P_pumped_err": 2.621654825477871e-05,
+    "P_pumped_upper95": 0.00021665134737347783,
+    "P_lost_plug": 0.09148339296474087,
+    "P_returned": 0.908351983017508,
+    "P_still_trapped_at_horizon": 4.057668872280905e-07,
+    "still_trapped_over_pumped": 0.0024709000680096732,
+    "mean_bounces_trapped": 101.4891327203802,
+    "closure_dev": 2.220446049250313e-15,
+    "iterations": 1949,
+    "max_active": 21000,
+    "max_rel_dW_rf_off": 0.0,
+    "run_s": 1.2865376472473145
+   }
+  },
+  "history": [
+   {
+    "iteration": 1,
+    "f_scat_used": 0.020496315108856245,
+    "f_scat_implied": 0.030876562890066496,
+    "f_scat_implied_err": 0.0011484751015438325,
+    "rel_change": 0.5064445841157591
+   },
+   {
+    "iteration": 2,
+    "f_scat_used": 0.030876562890066496,
+    "f_scat_implied": 0.03375988062243755,
+    "f_scat_implied_err": 0.001433763144875483,
+    "rel_change": 0.0933820821519829
+   },
+   {
+    "iteration": 3,
+    "f_scat_used": 0.03375988062243755,
+    "f_scat_implied": 0.034332081335804246,
+    "f_scat_implied_err": 0.0014969044886601916,
+    "rel_change": 0.016949133196472174
+   }
+  ],
+  "L_C": 50.0,
+  "drain": {
+   "D": {
+    "share_pumped_per_entry": 0.00015506573986992465,
+    "err": 2.281305243014668e-05,
+    "nu_entry_per_s": 3826.571173988148,
+    "tau_drain_s": 1.6852888549924026,
+    "tau_drain_lower95_s": 1.3021483934498248
+   },
+   "T": {
+    "share_pumped_per_entry": 0.0001642182508639204,
+    "err": 2.621654825477871e-05,
+    "nu_entry_per_s": 3126.88270149672,
+    "tau_drain_s": 1.9474530130643937,
+    "tau_drain_lower95_s": 1.4761381884867828
+   }
+  },
+  "min_drain_s": 1.6852888549924026,
+  "min_drain_species": "D",
+  "min_drain_lower95_s": 1.3021483934498248
+ },
+ "score": {
+  "eligible": true,
+  "scenarios": {
+   "nominal": {
+    "rate_s_inv": 0.55343064907792,
+    "residual_W": {
+     "paired": 153051015.82882023,
+     "end": -305424354.5265056
+    },
+    "balances": {
+     "paired": {
+      "route": "paired",
+      "electron_x": 7.7421164119058545,
+      "ion_W_m3": 1338810.9511616942,
+      "electron_W_m3": 1789832.6710530848,
+      "alpha_required": 0.36901130532865817,
+      "full": {
+       "share": 0.5696175046039126,
+       "remaining_W_m3": 2363890.5729734516
+      },
+      "partial70": {
+       "share": 0.7161603197755165,
+       "remaining_W_m3": 1239992.1927316086
+      }
+     },
+     "end": {
+      "route": "end",
+      "electron_x": 6.233288616591026,
+      "ion_W_m3": 1338810.9511616942,
+      "electron_W_m3": 4668855.902725175,
+      "alpha_required": 1.1375033546861568,
+      "full": {
+       "share": 1.093787792736898,
+       "remaining_W_m3": -515132.65869863797
+      },
+      "partial70": {
+       "share": 1.3751814315427424,
+       "remaining_W_m3": -1639031.038940481
+      }
+     }
+    },
+    "requirements": {
+     "total_pumped_A": 2824.06336401028,
+     "local_fraction_at_70": 0.6950036664564614,
+     "local_A_both_ends": 1962.7343922925131,
+     "end_required_deposition": 1.2119493942539523,
+     "prompt_intact_at_edge": 0.8225101110371824,
+     "prompt_intact_at_wall": 0.9016175939467274,
+     "core_return_fraction_optimistic": 4.922913343887737
+    },
+    "cold_limit_eV": 358.5676153872723,
+    "limits": {
+     "thermal": {
+      "required": 1.2119493942539523,
+      "cases": {
+       "70pct": {
+        "deposition": 0.7,
+        "after_classical_W": -305424354.5265056,
+        "total_radial_W": -301010524.1025368,
+        "chi_signed_m2_s": -0.09967130926131672
+       },
+       "intact": {
+        "deposition": 0.8225101110371824,
+        "after_classical_W": -232335936.0100047,
+        "total_radial_W": -227922105.58603594,
+        "chi_signed_m2_s": -0.07547010105738965
+       },
+       "reflected": {
+        "deposition": 0.9016175939467274,
+        "after_classical_W": -185141130.86510575,
+        "total_radial_W": -180727300.441137,
+        "chi_signed_m2_s": -0.05984284671752996
+       },
+       "full": {
+        "deposition": 1.0,
+        "after_classical_W": -126447081.79923287,
+        "total_radial_W": -122033251.37526411,
+        "chi_signed_m2_s": -0.040407935816372496
+       }
+      }
+     },
+     "cold": {
+      "required": 1.00063166917089,
+      "cases": {
+       "70pct": {
+        "deposition": 0.7,
+        "after_classical_W": -179354120.81217873,
+        "total_radial_W": -174940290.38820997,
+        "chi_signed_m2_s": -0.057926638404204825
+       },
+       "intact": {
+        "deposition": 0.8225101110371824,
+        "after_classical_W": -106265702.29567784,
+        "total_radial_W": -101851871.87170908,
+        "chi_signed_m2_s": -0.033725430200277726
+       },
+       "reflected": {
+        "deposition": 0.9016175939467274,
+        "after_classical_W": -59070897.150778875,
+        "total_radial_W": -54657066.72681011,
+        "chi_signed_m2_s": -0.018098175860418043
+       },
+       "full": {
+        "deposition": 1.0,
+        "after_classical_W": -376848.0849060118,
+        "total_radial_W": 4036982.3390627503,
+        "chi_signed_m2_s": 0.001336735040739415
+       }
+      }
+     }
+    }
+   },
+   "upper": {
+    "rate_s_inv": 0.7227024891286211,
+    "residual_W": {
+     "paired": 75312104.44795816,
+     "end": -507078488.4623661
+    },
+    "balances": {
+     "paired": {
+      "route": "paired",
+      "electron_x": 7.7421164119058545,
+      "ion_W_m3": 1582893.9993927712,
+      "electron_W_m3": 2033915.7192841617,
+      "alpha_required": 0.4993165282146746,
+      "full": {
+       "share": 0.6584956215375886,
+       "remaining_W_m3": 1875724.4765112977
+      },
+      "partial70": {
+       "share": 0.8279036916519256,
+       "remaining_W_m3": 751826.0962694548
+      }
+     },
+     "end": {
+      "route": "end",
+      "electron_x": 6.041750236191771,
+      "ion_W_m3": 1582893.9993927712,
+      "electron_W_m3": 5691071.927253685,
+      "alpha_required": 1.4755140934738848,
+      "full": {
+       "share": 1.324336939589536,
+       "remaining_W_m3": -1781431.7314582253
+      },
+      "partial70": {
+       "share": 1.6650428725965392,
+       "remaining_W_m3": -2905330.111700068
+      }
+     }
+    },
+    "requirements": {
+     "total_pumped_A": 3687.8290460198587,
+     "local_fraction_at_70": 0.8887330048700977,
+     "local_A_both_ends": 3277.4953895164545,
+     "end_required_deposition": 1.5499601330416806,
+     "prompt_intact_at_edge": 0.8225101110371824,
+     "prompt_intact_at_wall": 0.9016175939467274,
+     "core_return_fraction_optimistic": 9.195716956843352
+    },
+    "cold_limit_eV": 410.11297925027,
+    "limits": {
+     "thermal": {
+      "required": 1.5499601330416803,
+      "cases": {
+       "70pct": {
+        "deposition": 0.7,
+        "after_classical_W": -507078488.4623661,
+        "total_radial_W": -502664658.0383973,
+        "chi_signed_m2_s": -0.1664434980652455
+       },
+       "intact": {
+        "deposition": 0.8225101110371824,
+        "after_classical_W": -433990069.9458652,
+        "total_radial_W": -429576239.5218965,
+        "chi_signed_m2_s": -0.14224228986131843
+       },
+       "reflected": {
+        "deposition": 0.9016175939467274,
+        "after_classical_W": -386795264.80096626,
+        "total_radial_W": -382381434.3769975,
+        "chi_signed_m2_s": -0.12661503552145872
+       },
+       "full": {
+        "deposition": 1.0,
+        "after_classical_W": -328101215.73509336,
+        "total_radial_W": -323687385.31112456,
+        "chi_signed_m2_s": -0.10718012462030124
+       }
+      }
+     },
+     "cold": {
+      "required": 1.2743275714184406,
+      "cases": {
+       "70pct": {
+        "deposition": 0.7,
+        "after_classical_W": -342638607.94850135,
+        "total_radial_W": -338224777.52453256,
+        "chi_signed_m2_s": -0.1119937799550299
+       },
+       "intact": {
+        "deposition": 0.8225101110371824,
+        "after_classical_W": -269550189.43200046,
+        "total_radial_W": -265136359.0080317,
+        "chi_signed_m2_s": -0.08779257175110282
+       },
+       "reflected": {
+        "deposition": 0.9016175939467274,
+        "after_classical_W": -222355384.2871015,
+        "total_radial_W": -217941553.86313275,
+        "chi_signed_m2_s": -0.07216531741124313
+       },
+       "full": {
+        "deposition": 1.0,
+        "after_classical_W": -163661335.22122863,
+        "total_radial_W": -159247504.79725987,
+        "chi_signed_m2_s": -0.052730406510085676
+       }
+      }
+     }
+    }
+   }
+  },
+  "verdict": "MISS"
+ }
+}

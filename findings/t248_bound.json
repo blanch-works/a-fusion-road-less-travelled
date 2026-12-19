@@ -1,0 +1,102 @@
+{
+ "test": "T-248",
+ "budget_sha256": "fed73ab810cbd16d60686209cc3553634f83d308c0910406212f1574ab7c036d",
+ "rows": [
+  {
+   "fusion_GW": 1,
+   "length_m": 300,
+   "deposition": "full",
+   "radius_m": 0.23732267193428197,
+   "chi_max_a": 0.16090131303039623,
+   "chi_max_tenth": 0.016090131303039622
+  },
+  {
+   "fusion_GW": 1,
+   "length_m": 300,
+   "deposition": "partial70",
+   "radius_m": 0.23732267193428197,
+   "chi_max_a": 0.12797721667209386,
+   "chi_max_tenth": 0.012797721667209386
+  },
+  {
+   "fusion_GW": 1,
+   "length_m": 600,
+   "deposition": "full",
+   "radius_m": 0.16781247065404112,
+   "chi_max_a": 0.08045065651519812,
+   "chi_max_tenth": 0.008045065651519811
+  },
+  {
+   "fusion_GW": 1,
+   "length_m": 600,
+   "deposition": "partial70",
+   "radius_m": 0.16781247065404112,
+   "chi_max_a": 0.06398860833604693,
+   "chi_max_tenth": 0.006398860833604693
+  },
+  {
+   "fusion_GW": 1,
+   "length_m": 1000,
+   "deposition": "full",
+   "radius_m": 0.12998698082580443,
+   "chi_max_a": 0.04827039390911887,
+   "chi_max_tenth": 0.004827039390911887
+  },
+  {
+   "fusion_GW": 1,
+   "length_m": 1000,
+   "deposition": "partial70",
+   "radius_m": 0.12998698082580443,
+   "chi_max_a": 0.038393165001628156,
+   "chi_max_tenth": 0.0038393165001628154
+  },
+  {
+   "fusion_GW": 3,
+   "length_m": 300,
+   "deposition": "full",
+   "radius_m": 0.4110549255781768,
+   "chi_max_a": 0.48270393909118864,
+   "chi_max_tenth": 0.048270393909118865
+  },
+  {
+   "fusion_GW": 3,
+   "length_m": 300,
+   "deposition": "partial70",
+   "radius_m": 0.4110549255781768,
+   "chi_max_a": 0.38393165001628154,
+   "chi_max_tenth": 0.038393165001628156
+  },
+  {
+   "fusion_GW": 3,
+   "length_m": 600,
+   "deposition": "full",
+   "radius_m": 0.29065972531646045,
+   "chi_max_a": 0.24135196954559432,
+   "chi_max_tenth": 0.024135196954559433
+  },
+  {
+   "fusion_GW": 3,
+   "length_m": 600,
+   "deposition": "partial70",
+   "radius_m": 0.29065972531646045,
+   "chi_max_a": 0.19196582500814077,
+   "chi_max_tenth": 0.019196582500814078
+  },
+  {
+   "fusion_GW": 3,
+   "length_m": 1000,
+   "deposition": "full",
+   "radius_m": 0.22514405511277474,
+   "chi_max_a": 0.1448111817273566,
+   "chi_max_tenth": 0.01448111817273566
+  },
+  {
+   "fusion_GW": 3,
+   "length_m": 1000,
+   "deposition": "partial70",
+   "radius_m": 0.22514405511277474,
+   "chi_max_a": 0.11517949500488447,
+   "chi_max_tenth": 0.011517949500488447
+  }
+ ]
+}

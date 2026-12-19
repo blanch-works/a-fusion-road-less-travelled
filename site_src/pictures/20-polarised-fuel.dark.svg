@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" font-family="DejaVu Sans, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+  <title>Polarised deuterium and tritium</title>
+  <desc>Parallel arrows indicate fuel spins. Arrows across the field show the preferred direction of fast helium after fusion.</desc>
+  <rect id="paper" width="960" height="540" fill="#141c23" />
+  <g id="machine">
+    <path d="M112 64 L873 64" stroke="#e5ebef" stroke-width="2.5" fill="none" />
+    <polygon points="873.00,64.00 860.00,70.00 860.00,58.00" fill="#e5ebef" />
+    <text x="480" y="41" text-anchor="middle" fill="#e5ebef" font-size="21" font-weight="normal">
+      <tspan x="480" y="41">Magnetic field</tspan>
+    </text>
+    <circle cx="172" cy="223" r="46" fill="#e5ebef" fill-opacity=".12" stroke="#e5ebef" stroke-width="2.5" />
+    <path d="M142 223 L202 223" stroke="#e5ebef" stroke-width="2.5" fill="none" />
+    <polygon points="202.00,223.00 189.00,229.00 189.00,217.00" fill="#e5ebef" />
+    <text x="172" y="310" text-anchor="middle" fill="#e5ebef" font-size="21" font-weight="normal">
+      <tspan x="172" y="310">Deuterium</tspan>
+    </text>
+    <circle cx="385" cy="223" r="46" fill="#e5ebef" fill-opacity=".12" stroke="#e5ebef" stroke-width="2.5" />
+    <path d="M355 223 L415 223" stroke="#e5ebef" stroke-width="2.5" fill="none" />
+    <polygon points="415.00,223.00 402.00,229.00 402.00,217.00" fill="#e5ebef" />
+    <text x="385" y="310" text-anchor="middle" fill="#e5ebef" font-size="21" font-weight="normal">
+      <tspan x="385" y="310">Tritium</tspan>
+    </text>
+    <text x="274" y="133" text-anchor="middle" fill="#e5ebef" font-size="21" font-weight="bold">
+      <tspan x="274" y="133">Parallel spins</tspan>
+    </text>
+    <path d="M470 223 L607 223" stroke="#e5ebef" stroke-width="2.5" fill="none" />
+    <polygon points="607.00,223.00 594.00,229.00 594.00,217.00" fill="#e5ebef" />
+    <text x="539" y="193" text-anchor="middle" fill="#e5ebef" font-size="21" font-weight="normal">
+      <tspan x="539" y="193">Fusion</tspan>
+    </text>
+    <circle cx="689" cy="223" r="32" fill="#e5ebef" fill-opacity=".12" stroke="#e5ebef" stroke-width="2.5" />
+    <path d="M689 185 L689 104" stroke="#e5ebef" stroke-width="2.5" fill="none" />
+    <polygon points="689.00,104.00 695.00,117.00 683.00,117.00" fill="#e5ebef" />
+    <path d="M689 261 L689 342" stroke="#e5ebef" stroke-width="2.5" fill="none" />
+    <polygon points="689.00,342.00 683.00,329.00 695.00,329.00" fill="#e5ebef" />
+    <text x="827" y="214" text-anchor="middle" fill="#e5ebef" font-size="18" font-weight="bold">
+      <tspan x="827" y="214">More fast helium</tspan>
+      <tspan x="827" y="238">across the field</tspan>
+    </text>
+    <path d="M83 370 L172 370" stroke="#e5ebef" stroke-width="2.5" fill="none" />
+    <polygon points="172.00,370.00 159.00,376.00 159.00,364.00" fill="#e5ebef" />
+    <polyline points="172.00,370.00 385.00,370.00" stroke="#e5ebef" fill="none" stroke-width="2.5" opacity="1" />
+    <path d="M172 370 L172 323" stroke="#e5ebef" stroke-width="2.5" fill="none" />
+    <polygon points="172.00,323.00 178.00,336.00 166.00,336.00" fill="#e5ebef" />
+    <path d="M385 370 L385 323" stroke="#e5ebef" stroke-width="2.5" fill="none" />
+    <polygon points="385.00,323.00 391.00,336.00 379.00,336.00" fill="#e5ebef" />
+    <text x="110" y="353" text-anchor="middle" fill="#e5ebef" font-size="21" font-weight="normal">
+      <tspan x="110" y="353">Supply</tspan>
+    </text>
+  </g>
+  <g id="stop">
+    <circle cx="260" cy="370" r="10" fill="none" stroke="#ffb284" stroke-width="2.6" />
+    <polyline points="260.00,370.00 260.00,424.00 480.00,424.00 480.00,448.00" stroke="#ffb284" fill="none" stroke-width="2.6" opacity="1" />
+    <text x="480" y="492" text-anchor="middle" fill="#ffb284" font-size="22" font-weight="bold">
+      <tspan x="480" y="492">We parked steady operation because the supply fell short.</tspan>
+    </text>
+  </g>
+</svg>

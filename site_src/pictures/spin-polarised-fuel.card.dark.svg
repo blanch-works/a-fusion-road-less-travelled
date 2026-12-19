@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540">
+  <title>Spin alignment</title>
+  <desc>Two fuel nuclei have matching spin directions. Fusion favours helium emission across the field.</desc>
+  <rect id="paper" width="960" height="540" fill="#141c23" />
+  <g fill="none">
+    <path d="M66 159H894" stroke="#b4c4cf" stroke-width="1.6" opacity="1" />
+    <path d="M66 212H894" stroke="#b4c4cf" stroke-width="1.6" opacity="1" />
+    <path d="M66 270H894" stroke="#b4c4cf" stroke-width="1.6" opacity="1" />
+    <path d="M66 328H894" stroke="#b4c4cf" stroke-width="1.6" opacity="1" />
+    <path d="M66 381H894" stroke="#b4c4cf" stroke-width="1.6" opacity="1" />
+    <path d="M129 140 a11 130 0 0 1 0 260" stroke="#b4c4cf" stroke-width="1.4" opacity="0.36" />
+    <g transform="translate(129.0 119.0) rotate(0.00)">
+      <rect x="-24.5" y="-21.0" width="49" height="42" fill="#202b34" stroke="#e5ebef" stroke-width="2.4" />
+      <path d="M-23.5,-16.0 -19.5,-20.0 M-23.5,-8.0 -11.5,-20.0 M-23.5,0.0 -3.5,-20.0 M-23.5,8.0 4.5,-20.0 M-23.5,16.0 12.5,-20.0 M-19.5,20.0 20.5,-20.0 M-11.5,20.0 23.5,-15.0 M-3.5,20.0 23.5,-7.0 M4.5,20.0 23.5,1.0 M12.5,20.0 23.5,9.0 M20.5,20.0 23.5,17.0" stroke="#b4c4cf" stroke-width="1.3" opacity="0.55" />
+    </g>
+    <g transform="translate(129.0 421.0) rotate(0.00)">
+      <rect x="-24.5" y="-21.0" width="49" height="42" fill="#202b34" stroke="#e5ebef" stroke-width="2.4" />
+      <path d="M-23.5,-16.0 -19.5,-20.0 M-23.5,-8.0 -11.5,-20.0 M-23.5,0.0 -3.5,-20.0 M-23.5,8.0 4.5,-20.0 M-23.5,16.0 12.5,-20.0 M-19.5,20.0 20.5,-20.0 M-11.5,20.0 23.5,-15.0 M-3.5,20.0 23.5,-7.0 M4.5,20.0 23.5,1.0 M12.5,20.0 23.5,9.0 M20.5,20.0 23.5,17.0" stroke="#b4c4cf" stroke-width="1.3" opacity="0.55" />
+    </g>
+    <path d="M831 140 a11 130 0 0 1 0 260" stroke="#b4c4cf" stroke-width="1.4" opacity="0.36" />
+    <g transform="translate(831.0 119.0) rotate(0.00)">
+      <rect x="-24.5" y="-21.0" width="49" height="42" fill="#202b34" stroke="#e5ebef" stroke-width="2.4" />
+      <path d="M-23.5,-16.0 -19.5,-20.0 M-23.5,-8.0 -11.5,-20.0 M-23.5,0.0 -3.5,-20.0 M-23.5,8.0 4.5,-20.0 M-23.5,16.0 12.5,-20.0 M-19.5,20.0 20.5,-20.0 M-11.5,20.0 23.5,-15.0 M-3.5,20.0 23.5,-7.0 M4.5,20.0 23.5,1.0 M12.5,20.0 23.5,9.0 M20.5,20.0 23.5,17.0" stroke="#b4c4cf" stroke-width="1.3" opacity="0.55" />
+    </g>
+    <g transform="translate(831.0 421.0) rotate(0.00)">
+      <rect x="-24.5" y="-21.0" width="49" height="42" fill="#202b34" stroke="#e5ebef" stroke-width="2.4" />
+      <path d="M-23.5,-16.0 -19.5,-20.0 M-23.5,-8.0 -11.5,-20.0 M-23.5,0.0 -3.5,-20.0 M-23.5,8.0 4.5,-20.0 M-23.5,16.0 12.5,-20.0 M-19.5,20.0 20.5,-20.0 M-11.5,20.0 23.5,-15.0 M-3.5,20.0 23.5,-7.0 M4.5,20.0 23.5,1.0 M12.5,20.0 23.5,9.0 M20.5,20.0 23.5,17.0" stroke="#b4c4cf" stroke-width="1.3" opacity="0.55" />
+    </g>
+    <ellipse cx="324" cy="270" rx="48" ry="48" stroke="#89ceff" stroke-width="2.4" fill="#202b34" />
+    <ellipse cx="324" cy="270" rx="39.839999999999996" ry="39.839999999999996" stroke="#89ceff" stroke-width="1.4" fill="#89ceff" fill-opacity="0.26" />
+    <path d="M292 270H356" stroke="#ffb284" stroke-width="3.5" opacity="1" />
+    <polygon points="356.0,270.0 337.0,278.0 341.0,270.0 337.0,262.0" fill="#ffb284" />
+    <ellipse cx="636" cy="270" rx="48" ry="48" stroke="#89ceff" stroke-width="2.4" fill="#202b34" />
+    <ellipse cx="636" cy="270" rx="39.839999999999996" ry="39.839999999999996" stroke="#89ceff" stroke-width="1.4" fill="#89ceff" fill-opacity="0.26" />
+    <path d="M604 270H668" stroke="#ffb284" stroke-width="3.5" opacity="1" />
+    <polygon points="668.0,270.0 649.0,278.0 653.0,270.0 649.0,262.0" fill="#ffb284" />
+    <ellipse cx="480" cy="270" rx="19" ry="19" stroke="#7dddc4" stroke-width="2.4" fill="#202b34" />
+    <ellipse cx="480" cy="270" rx="15.77" ry="15.77" stroke="#7dddc4" stroke-width="1.4" fill="#7dddc4" fill-opacity="0.26" />
+    <path d="M377 270H458M502 270H583" stroke="#7dddc4" stroke-width="2.6" opacity="1" stroke-dasharray="8 5" />
+    <path d="M480 247V156" stroke="#ffb284" stroke-width="3.5" opacity="1" />
+    <polygon points="480.0,156.0 488.0,175.0 480.0,171.0 472.0,175.0" fill="#ffb284" />
+    <ellipse cx="480" cy="125" rx="26" ry="26" stroke="#ffb284" stroke-width="2.4" fill="#202b34" />
+    <ellipse cx="480" cy="125" rx="21.58" ry="21.58" stroke="#ffb284" stroke-width="1.4" fill="#ffb284" fill-opacity="0.26" />
+  </g>
+</svg>

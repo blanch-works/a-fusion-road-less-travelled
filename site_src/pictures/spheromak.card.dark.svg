@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540">
+  <title>Spheromak</title>
+  <desc>A plasma gun forms a compact magnetic ring inside a shell of liquid metal.</desc>
+  <rect id="paper" width="960" height="540" fill="#141c23" />
+  <g fill="none">
+    <ellipse cx="548" cy="270" rx="287" ry="163" stroke="#e5ebef" stroke-width="2.4" fill="#b4c4cf" fill-opacity="0.36" />
+    <ellipse cx="548" cy="270" rx="260" ry="139" stroke="#e5ebef" stroke-width="2.4" fill="#141c23" fill-opacity="1" />
+    <ellipse cx="548" cy="270" rx="146" ry="31" stroke="#89ceff" stroke-width="1.8" />
+    <ellipse cx="548" cy="270" rx="224" ry="109" stroke="#89ceff" stroke-width="1.8" />
+    <ellipse cx="548" cy="270" rx="148" ry="33" stroke="#89ceff" stroke-width="3.2" opacity="0.099" />
+    <ellipse cx="548" cy="270" rx="151" ry="36" stroke="#89ceff" stroke-width="3.2" opacity="0.129" />
+    <ellipse cx="548" cy="270" rx="154" ry="39" stroke="#89ceff" stroke-width="3.2" opacity="0.158" />
+    <ellipse cx="548" cy="270" rx="157" ry="42" stroke="#89ceff" stroke-width="3.2" opacity="0.187" />
+    <ellipse cx="548" cy="270" rx="160" ry="45" stroke="#89ceff" stroke-width="3.2" opacity="0.216" />
+    <ellipse cx="548" cy="270" rx="163" ry="48" stroke="#89ceff" stroke-width="3.2" opacity="0.246" />
+    <ellipse cx="548" cy="270" rx="166" ry="51" stroke="#89ceff" stroke-width="3.2" opacity="0.275" />
+    <ellipse cx="548" cy="270" rx="169" ry="54" stroke="#89ceff" stroke-width="3.2" opacity="0.304" />
+    <ellipse cx="548" cy="270" rx="172" ry="57" stroke="#89ceff" stroke-width="3.2" opacity="0.333" />
+    <ellipse cx="548" cy="270" rx="175" ry="60" stroke="#89ceff" stroke-width="3.2" opacity="0.363" />
+    <ellipse cx="548" cy="270" rx="178" ry="63" stroke="#89ceff" stroke-width="3.2" opacity="0.392" />
+    <ellipse cx="548" cy="270" rx="181" ry="66" stroke="#89ceff" stroke-width="3.2" opacity="0.421" />
+    <ellipse cx="548" cy="270" rx="184" ry="69" stroke="#89ceff" stroke-width="3.2" opacity="0.45" />
+    <ellipse cx="548" cy="270" rx="187" ry="72" stroke="#89ceff" stroke-width="3.2" opacity="0.441" />
+    <ellipse cx="548" cy="270" rx="190" ry="75" stroke="#89ceff" stroke-width="3.2" opacity="0.411" />
+    <ellipse cx="548" cy="270" rx="193" ry="78" stroke="#89ceff" stroke-width="3.2" opacity="0.382" />
+    <ellipse cx="548" cy="270" rx="196" ry="81" stroke="#89ceff" stroke-width="3.2" opacity="0.353" />
+    <ellipse cx="548" cy="270" rx="199" ry="84" stroke="#89ceff" stroke-width="3.2" opacity="0.324" />
+    <ellipse cx="548" cy="270" rx="202" ry="87" stroke="#89ceff" stroke-width="3.2" opacity="0.294" />
+    <ellipse cx="548" cy="270" rx="205" ry="90" stroke="#89ceff" stroke-width="3.2" opacity="0.265" />
+    <ellipse cx="548" cy="270" rx="208" ry="93" stroke="#89ceff" stroke-width="3.2" opacity="0.236" />
+    <ellipse cx="548" cy="270" rx="211" ry="96" stroke="#89ceff" stroke-width="3.2" opacity="0.207" />
+    <ellipse cx="548" cy="270" rx="214" ry="99" stroke="#89ceff" stroke-width="3.2" opacity="0.177" />
+    <ellipse cx="548" cy="270" rx="217" ry="102" stroke="#89ceff" stroke-width="3.2" opacity="0.148" />
+    <ellipse cx="548" cy="270" rx="220" ry="105" stroke="#89ceff" stroke-width="3.2" opacity="0.119" />
+    <ellipse cx="548" cy="270" rx="223" ry="108" stroke="#89ceff" stroke-width="3.2" opacity="0.09" />
+    <ellipse cx="548" cy="270" rx="185" ry="70" stroke="#b4c4cf" stroke-width="1.8" />
+    <path d="M363 270A185 70 0 1 1 548 340" stroke="#ffb284" stroke-width="3.5" opacity="1" />
+    <polygon points="548.0,340.0 567.0,332.0 563.0,340.0 567.0,348.0" fill="#ffb284" />
+    <path d="M90 242H192L235 252H298V288H235L192 298H90Z" stroke="#e5ebef" stroke-width="2.4" opacity="1" fill="#202b34" />
+    <path d="M90 262H298M90 278H298" stroke="#89ceff" stroke-width="2" opacity="1" />
+  </g>
+</svg>

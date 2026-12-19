@@ -1,0 +1,185 @@
+{
+ "test": "T-184",
+ "sources": {
+  "t184_paired_ions.py": "f0086e5e46a4f04f4e64b519db9791aab3c6c673352631cb068048a8768ec64d",
+  "lhd_box2d.py": "fc507e8f2b53569b9e532c859ec1044e6ac42f10b95cf9132a8366b1c85faa2d",
+  "t183_ion_projection.py": "1806a067b5d6fbedb5e17937976db4e1e7f934711b49ef6ede8e116a3428a1f5",
+  "t171_work_cadence.py": "08c58e87646b8a4c0b6cc2f6e58f744bee3fd5fa1e5c4f8067cef007d57cf02a",
+  "t172_dense_run.py": "0913b67bd21af0b6acc07abb4601111a00091983bc5cd12e964aaafd283a81b9"
+ },
+ "electron_seed": "0.001 sin(2\u03c0(x/Lx + 2y/Ly))",
+ "results": {
+  "double": {
+   "config": {
+    "d": 0.2,
+    "lx": 0.26592173174031714,
+    "ly": 0.26592173174031714,
+    "nx": 8,
+    "ny": 8,
+    "n_ion": 8192,
+    "n_ele": 8192,
+    "t_end": 0.2872022363446449,
+    "tau": 1.0,
+    "beta": 0.3,
+    "sigma": 0.645,
+    "mass_ratio": 3670.48,
+    "dt_lh": 0.2,
+    "linear": false,
+    "k_cut_frac": 0.6666666666666666,
+    "modes": null,
+    "shape_correction": true,
+    "ring_tol": 0.01,
+    "ring_nmax": 64,
+    "seed_mode": [
+     1,
+     2
+    ],
+    "seed_amp": 0.002,
+    "seed_noise": 0.001,
+    "rng_seed": 1,
+    "diag_every": 1,
+    "track_modes": [
+     [
+      1,
+      2
+     ]
+    ],
+    "w2_flag": 0.1,
+    "zero_ky0": false,
+    "em": true,
+    "ion_grad_b": true,
+    "eta_e": 0.0,
+    "eta_i": 0.0,
+    "k_cut_abs": null,
+    "ion_orbit": "true",
+    "grid_fp32": false,
+    "n_stripes": null,
+    "ripple_diag": false,
+    "ripple_window_kre": [
+     0.11,
+     0.78
+    ]
+   },
+   "archives": {
+    "base": "4f541a00909ee2955cafd197d51f95d4a8fcfd39df289affba7ddf8fdae0edc5",
+    "twins": "4e5ce276777b9956a15fd20a5801bb21d7df3c988127c07a223047000e44684d",
+    "plus": "177d566fba0c9c3ce16d1b50700ce44b8abab38a1d56741c420761b42b131042",
+    "minus": "8d5d7215fe67554ef317e3107d8d196ba02887057feb9fb23ab766d219ec1fb7"
+   },
+   "tolerance": 1e-10,
+   "entropy": {
+    "base": 1.4980309926923263e-06,
+    "twins": 1.8725319245325767e-06,
+    "plus": 1.8725177364144984e-06,
+    "minus": 1.8725461126506552e-06
+   },
+   "mean_square_ratio": 1.25,
+   "twin_relative": {
+    "E": 2.85029927341947e-16,
+    "db": 2.0110172032497437e-16,
+    "gi": 3.780691509003281e-16,
+    "qi": 3.2046768641370805e-16,
+    "ge": 1.5563681042582897e-16,
+    "qe": 1.4659587977001989e-16
+   },
+   "initial_relative": {
+    "plus": 2.0379464388728887e-16,
+    "minus": 2.4550170096746304e-16
+   },
+   "separate_E_difference": 0.12475759409747635,
+   "even_qe_relative": 0.0005145182496909369,
+   "even_qe_mean_change": 8.906163798466857e-10,
+   "verdicts": {
+    "pooled": "HIT",
+    "cancellation": "HIT",
+    "separation": "HIT"
+   }
+  },
+  "single": {
+   "config": {
+    "d": 0.2,
+    "lx": 0.26592173174031714,
+    "ly": 0.26592173174031714,
+    "nx": 8,
+    "ny": 8,
+    "n_ion": 8192,
+    "n_ele": 8192,
+    "t_end": 0.2872022363446449,
+    "tau": 1.0,
+    "beta": 0.3,
+    "sigma": 0.645,
+    "mass_ratio": 3670.48,
+    "dt_lh": 0.2,
+    "linear": false,
+    "k_cut_frac": 0.6666666666666666,
+    "modes": null,
+    "shape_correction": true,
+    "ring_tol": 0.01,
+    "ring_nmax": 64,
+    "seed_mode": [
+     1,
+     2
+    ],
+    "seed_amp": 0.002,
+    "seed_noise": 0.001,
+    "rng_seed": 1,
+    "diag_every": 1,
+    "track_modes": [
+     [
+      1,
+      2
+     ]
+    ],
+    "w2_flag": 0.1,
+    "zero_ky0": false,
+    "em": true,
+    "ion_grad_b": true,
+    "eta_e": 0.0,
+    "eta_i": 0.0,
+    "k_cut_abs": null,
+    "ion_orbit": "true",
+    "grid_fp32": true,
+    "n_stripes": null,
+    "ripple_diag": false,
+    "ripple_window_kre": [
+     0.11,
+     0.78
+    ]
+   },
+   "archives": {
+    "base": "0a0157c86b9938128f33dbd85457f667f323f8779f7f381688263f6129cced7d",
+    "twins": "faab7d3b3cccc79fbab533c329161449dd269ad2377c57e382346028d75726ec",
+    "plus": "8ce115e02129c505733635c37b9ca702999f13848c8ad329a314e1ccf03db13f",
+    "minus": "8c285fb1beff17358a3dd29f624cdb98d16c26e04b3066151c748bf3b267de20"
+   },
+   "tolerance": 1e-05,
+   "entropy": {
+    "base": 1.4980309926923263e-06,
+    "twins": 1.8725319245325767e-06,
+    "plus": 1.8725177364144984e-06,
+    "minus": 1.8725461126506552e-06
+   },
+   "mean_square_ratio": 1.25,
+   "twin_relative": {
+    "E": 1.0036774984528429e-07,
+    "db": 5.97083565612259e-08,
+    "gi": 2.557097886676011e-08,
+    "qi": 2.7130576503324848e-08,
+    "ge": 3.064910961996855e-08,
+    "qe": 3.0709202996819764e-08
+   },
+   "initial_relative": {
+    "plus": 8.040195307450843e-08,
+    "minus": 7.868121830756736e-08
+   },
+   "separate_E_difference": 0.12475759930254852,
+   "even_qe_relative": 0.0005145192030078737,
+   "even_qe_mean_change": 8.906146782801645e-10,
+   "verdicts": {
+    "pooled": "HIT",
+    "cancellation": "HIT",
+    "separation": "HIT"
+   }
+  }
+ }
+}

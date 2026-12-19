@@ -1,0 +1,40 @@
+{
+ "test": "T-144 gate 2",
+ "span": [
+  -0.25,
+  1.25
+ ],
+ "rows": [
+  {
+   "beta": 0.3,
+   "drift": 0.13,
+   "eta_e": 1.0,
+   "gamma_default_span": 0.041766143337889805,
+   "gamma_span_m025_125": 0.04176614333789005,
+   "rel": 5.814788420180319e-15,
+   "pass": true,
+   "seconds": 8.14
+  },
+  {
+   "beta": 0.3,
+   "drift": 0.22,
+   "eta_e": 0.0,
+   "gamma_default_span": 0.2316044857413698,
+   "gamma_span_m025_125": 0.23160448574136988,
+   "rel": 3.595212181678976e-16,
+   "pass": true,
+   "seconds": 7.85
+  },
+  {
+   "beta": 1.0,
+   "drift": 0.3,
+   "eta_e": 1.0,
+   "gamma_default_span": 0.0018646591707913657,
+   "gamma_span_m025_125": 0.0018646591707915444,
+   "rel": 9.582261510546209e-14,
+   "pass": true,
+   "seconds": 6.84
+  }
+ ],
+ "pass": true
+}

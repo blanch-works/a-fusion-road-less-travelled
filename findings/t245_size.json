@@ -1,0 +1,130 @@
+{
+ "test": "T-245",
+ "sources": {
+  "t243_budget.json": "fed73ab810cbd16d60686209cc3553634f83d308c0910406212f1574ab7c036d",
+  "t244_charge.json": "95f7459ea997f7edb8833dc6c4ca6ba56fc8619fd5dbc6d1ae2aed4c56c95f98",
+  "t245_size.py": "85fbe1a9599c7e09b68d19b82068381dd598d5cf25c3f09feacf9ab915b2393e"
+ },
+ "rows": [
+  {
+   "keV": 20,
+   "length_m": 100,
+   "fusion_GW": 1,
+   "both_routes_positive": false,
+   "radius_m": 0.5105748988512284,
+   "area_m2": 320.8036702676742,
+   "neutron_W_m2": 2497279.2953643776,
+   "residual_W_m2": -1158111.7944017611,
+   "residual_W": -371526514.224367,
+   "max_fusion_W": {
+    "2": 641395278.0437518,
+    "3": 1443139375.5984416
+   }
+  },
+  {
+   "keV": 20,
+   "length_m": 100,
+   "fusion_GW": 3,
+   "both_routes_positive": false,
+   "radius_m": 0.884341665879668,
+   "area_m2": 555.6482561581848,
+   "neutron_W_m2": 4325414.620260907,
+   "residual_W_m2": -2005908.4687486119,
+   "residual_W": -1114579542.673101,
+   "max_fusion_W": {
+    "2": 641395278.0437518,
+    "3": 1443139375.5984416
+   }
+  },
+  {
+   "keV": 20,
+   "length_m": 300,
+   "fusion_GW": 1,
+   "both_routes_positive": false,
+   "radius_m": 0.29478055529322267,
+   "area_m2": 555.6482561581848,
+   "neutron_W_m2": 1441804.8734203025,
+   "residual_W_m2": -146170.3461205739,
+   "residual_W": -81219297.9239352,
+   "max_fusion_W": {
+    "2": 1924185834.1312554,
+    "3": 4329418126.795324
+   }
+  },
+  {
+   "keV": 20,
+   "length_m": 300,
+   "fusion_GW": 3,
+   "both_routes_positive": false,
+   "radius_m": 0.5105748988512284,
+   "area_m2": 962.4110108030226,
+   "neutron_W_m2": 2497279.2953643776,
+   "residual_W_m2": -253174.46604076237,
+   "residual_W": -243657893.7718056,
+   "max_fusion_W": {
+    "2": 1924185834.1312554,
+    "3": 4329418126.795324
+   }
+  },
+  {
+   "keV": 30,
+   "length_m": 100,
+   "fusion_GW": 1,
+   "both_routes_positive": false,
+   "radius_m": 0.4110549255781768,
+   "area_m2": 258.27342688365985,
+   "neutron_W_m2": 3101892.336749139,
+   "residual_W_m2": -791674.2392665336,
+   "residual_W": -204468418.75088212,
+   "max_fusion_W": {
+    "2": 415725392.11272764,
+    "3": 935382132.2536372
+   }
+  },
+  {
+   "keV": 30,
+   "length_m": 100,
+   "fusion_GW": 3,
+   "both_routes_positive": false,
+   "radius_m": 0.7119680158028459,
+   "area_m2": 447.34269760742444,
+   "neutron_W_m2": 5372635.126858057,
+   "residual_W_m2": -1371220.005453076,
+   "residual_W": -613405256.2526464,
+   "max_fusion_W": {
+    "2": 415725392.11272764,
+    "3": 935382132.2536372
+   }
+  },
+  {
+   "keV": 30,
+   "length_m": 300,
+   "fusion_GW": 1,
+   "both_routes_positive": true,
+   "radius_m": 0.23732267193428197,
+   "area_m2": 447.34269760742444,
+   "neutron_W_m2": 1790878.3756193526,
+   "residual_W_m2": 53809.087032261385,
+   "residual_W": 24071102.148804486,
+   "max_fusion_W": {
+    "2": 1247176176.338183,
+    "3": 2806146396.7609115
+   }
+  },
+  {
+   "keV": 30,
+   "length_m": 300,
+   "fusion_GW": 3,
+   "both_routes_positive": true,
+   "radius_m": 0.4110549255781768,
+   "area_m2": 774.8202806509796,
+   "neutron_W_m2": 3101892.336749139,
+   "residual_W_m2": 93200.07264877233,
+   "residual_W": 72213306.44641347,
+   "max_fusion_W": {
+    "2": 1247176176.338183,
+    "3": 2806146396.7609115
+   }
+  }
+ ]
+}

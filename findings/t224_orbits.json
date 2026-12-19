@@ -1,0 +1,236 @@
+{
+  "test": "T-224",
+  "status": "PRELIMINARY",
+  "GPU": "NVIDIA GeForce RTX 4060 Ti",
+  "rows": [
+    {
+      "B_T": 2.5,
+      "name": "flat",
+      "regions": {
+        "core_to_b": {
+          "fraction": 0.30101879991575803,
+          "angular": 0.3010162553011033,
+          "max_bin_error": 0.00022105175306541547,
+          "weight": 6008682.737803174,
+          "grid_shift": 1.7466619260719796e-05
+        },
+        "core_to_a": {
+          "fraction": 0.037852254181573786,
+          "angular": 0.03785215433122984,
+          "max_bin_error": 3.9548851072518376e-05,
+          "weight": 6008682.737803174,
+          "grid_shift": 2.4379671672430936e-06
+        },
+        "layer_to_a": {
+          "fraction": 0.41993952373851334,
+          "angular": 0.41993877450754896,
+          "max_bin_error": 0.00021657379035500135,
+          "weight": 266336.9063192044,
+          "grid_shift": 2.8485488899332445e-06
+        }
+      },
+      "all_to_a": 0.05406956457885142
+    },
+    {
+      "B_T": 2.5,
+      "name": "electron",
+      "regions": {
+        "core_to_b": {
+          "fraction": 0.30101879991575803,
+          "angular": 0.3010162553011033,
+          "max_bin_error": 0.00022105175306541547,
+          "weight": 6008682.737803174,
+          "grid_shift": 1.7466619260719796e-05
+        },
+        "core_to_a": {
+          "fraction": 0.03755881749125177,
+          "angular": 0.03755922837800088,
+          "max_bin_error": 4.695108635566214e-05,
+          "weight": 6008682.737803174,
+          "grid_shift": 3.829821233279629e-06
+        },
+        "layer_to_a": {
+          "fraction": 0.43485110053123943,
+          "angular": 0.4348530711460857,
+          "max_bin_error": 0.00021863611925643234,
+          "weight": 315859.2554721229,
+          "grid_shift": 5.492729554190667e-06
+        }
+      },
+      "all_to_a": 0.05740032456943366
+    },
+    {
+      "B_T": 2.5,
+      "name": "ion",
+      "regions": {
+        "core_to_b": {
+          "fraction": 0.30101879991575803,
+          "angular": 0.3010162553011033,
+          "max_bin_error": 0.00022105175306541547,
+          "weight": 6008682.737803174,
+          "grid_shift": 1.7466619260719796e-05
+        },
+        "core_to_a": {
+          "fraction": 0.03755881749125177,
+          "angular": 0.03755922837800088,
+          "max_bin_error": 4.695108635566214e-05,
+          "weight": 6008682.737803174,
+          "grid_shift": 3.829821233279629e-06
+        },
+        "layer_to_a": {
+          "fraction": 0.38608094550600236,
+          "angular": 0.38608362581741307,
+          "max_bin_error": 0.00021863611925643234,
+          "weight": 177588.5577681776,
+          "grid_shift": 1.305264459966482e-05
+        }
+      },
+      "all_to_a": 0.04756380096307983
+    },
+    {
+      "B_T": 2.5,
+      "name": "both",
+      "regions": {
+        "core_to_b": {
+          "fraction": 0.30101879991575803,
+          "angular": 0.3010162553011033,
+          "max_bin_error": 0.00022105175306541547,
+          "weight": 6008682.737803174,
+          "grid_shift": 1.7466619260719796e-05
+        },
+        "core_to_a": {
+          "fraction": 0.037852254181573786,
+          "angular": 0.037852154331227204,
+          "max_bin_error": 3.9548851062110035e-05,
+          "weight": 6008682.737803174,
+          "grid_shift": 2.4379671672430936e-06
+        },
+        "layer_to_a": {
+          "fraction": 0.40377016774852037,
+          "angular": 0.40376960453001803,
+          "max_bin_error": 0.0002165737903562226,
+          "weight": 224589.31418071876,
+          "grid_shift": 3.462430481104839e-06
+        }
+      },
+      "all_to_a": 0.051036542075487204
+    },
+    {
+      "B_T": 3.0,
+      "name": "flat",
+      "regions": {
+        "core_to_b": {
+          "fraction": 0.1584836961014816,
+          "angular": 0.1584820905777659,
+          "max_bin_error": 0.00027179133634480657,
+          "weight": 22318787.58359364,
+          "grid_shift": 1.6770845116365063e-05
+        },
+        "core_to_a": {
+          "fraction": 0.02141765458302777,
+          "angular": 0.021417417080615828,
+          "max_bin_error": 5.232663070003918e-05,
+          "weight": 22318787.58359364,
+          "grid_shift": 3.7539198399563767e-06
+        },
+        "layer_to_a": {
+          "fraction": 0.41041077328662634,
+          "angular": 0.4104123249001887,
+          "max_bin_error": 0.00020253138940873328,
+          "weight": 608756.245290365,
+          "grid_shift": 1.1274270314165502e-05
+        }
+      },
+      "all_to_a": 0.031745930134614325
+    },
+    {
+      "B_T": 3.0,
+      "name": "electron",
+      "regions": {
+        "core_to_b": {
+          "fraction": 0.1584836961014816,
+          "angular": 0.1584820905777659,
+          "max_bin_error": 0.00027179133634480657,
+          "weight": 22318787.58359364,
+          "grid_shift": 1.6770845116365063e-05
+        },
+        "core_to_a": {
+          "fraction": 0.02125850916389639,
+          "angular": 0.02125893508763182,
+          "max_bin_error": 5.3739318806700354e-05,
+          "weight": 22318787.58359364,
+          "grid_shift": 5.1452728626819044e-06
+        },
+        "layer_to_a": {
+          "fraction": 0.4251189412044368,
+          "angular": 0.42511524812314344,
+          "max_bin_error": 0.00020229021965045835,
+          "weight": 720322.4078861587,
+          "grid_shift": 4.85786422432799e-06
+        }
+      },
+      "all_to_a": 0.033885286802658
+    },
+    {
+      "B_T": 3.0,
+      "name": "ion",
+      "regions": {
+        "core_to_b": {
+          "fraction": 0.1584836961014816,
+          "angular": 0.1584820905777659,
+          "max_bin_error": 0.00027179133634480657,
+          "weight": 22318787.58359364,
+          "grid_shift": 1.6770845116365063e-05
+        },
+        "core_to_a": {
+          "fraction": 0.02125850916389639,
+          "angular": 0.02125893508763182,
+          "max_bin_error": 5.3739318806700354e-05,
+          "weight": 22318787.58359364,
+          "grid_shift": 5.1452728626819044e-06
+        },
+        "layer_to_a": {
+          "fraction": 0.3771025439799158,
+          "angular": 0.37709852045796693,
+          "max_bin_error": 0.00020229021965045835,
+          "weight": 407933.28199344553,
+          "grid_shift": 1.0519112969176181e-05
+        }
+      },
+      "all_to_a": 0.027645731757899895
+    },
+    {
+      "B_T": 3.0,
+      "name": "both",
+      "regions": {
+        "core_to_b": {
+          "fraction": 0.1584836961014816,
+          "angular": 0.1584820905777659,
+          "max_bin_error": 0.00027179133634480657,
+          "weight": 22318787.58359364,
+          "grid_shift": 1.6770845116365063e-05
+        },
+        "core_to_a": {
+          "fraction": 0.02141765458302777,
+          "angular": 0.021417417080614388,
+          "max_bin_error": 5.2326630690213705e-05,
+          "weight": 22318787.58359364,
+          "grid_shift": 3.7539198399563767e-06
+        },
+        "layer_to_a": {
+          "fraction": 0.394507282398659,
+          "angular": 0.39450924358888717,
+          "max_bin_error": 0.00020253138940951043,
+          "weight": 514552.01047594054,
+          "grid_shift": 1.163641947971028e-05
+        }
+      },
+      "all_to_a": 0.029825273507511074
+    }
+  ],
+  "model": "Straight Bz, p+Bz\u00b2/(2\u03bc0) constant. No ends, reversal, electric field, scattering or slowing. a absorbs, b only counts crossings. No closed-field deposition forecast.",
+  "forecasts": {
+    "core_to_b_gt_10pct": true,
+    "core_to_a_lt_526permille": true
+  }
+}

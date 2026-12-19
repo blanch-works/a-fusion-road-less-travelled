@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" font-family="DejaVu Sans, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+  <title>Repeated crossings in a magnetic mirror</title>
+  <desc>An alpha supplies energy to a wave. A fuel ion bounces back and forth across the wave in the mirror.</desc>
+  <rect id="paper" width="960" height="540" fill="#141c23" />
+  <g id="machine">
+    <text x="480" y="42" text-anchor="middle" fill="#e5ebef" font-size="21" font-weight="bold">
+      <tspan x="480" y="42">Magnetic mirror</tspan>
+    </text>
+    <path d="M45 109 Q100 206 185 158 C315 68 645 68 775 158 Q860 206 915 109" fill="none" stroke="#e5ebef" stroke-width="2.6" />
+    <path d="M45 357 Q100 260 185 308 C315 398 645 398 775 308 Q860 260 915 357" fill="none" stroke="#e5ebef" stroke-width="2.6" />
+    <path d="M310 188 H756 A23 23 0 0 1 756 234 H204 A23 23 0 0 0 204 280 H636" fill="none" stroke="#e5ebef" stroke-width="2.5" />
+    <path d="M606 188 L667 188" stroke="#e5ebef" stroke-width="2.5" fill="none" />
+    <polygon points="667.00,188.00 654.00,194.00 654.00,182.00" fill="#e5ebef" />
+    <path d="M385 234 L324 234" stroke="#e5ebef" stroke-width="2.5" fill="none" />
+    <polygon points="324.00,234.00 337.00,228.00 337.00,240.00" fill="#e5ebef" />
+    <path d="M600 280 L649 280" stroke="#e5ebef" stroke-width="2.5" fill="none" />
+    <polygon points="649.00,280.00 636.00,286.00 636.00,274.00" fill="#e5ebef" />
+    <circle cx="310" cy="188" r="11" fill="#e5ebef" fill-opacity=".12" stroke="#e5ebef" stroke-width="2.5" />
+    <text x="310" y="158" text-anchor="middle" fill="#e5ebef" font-size="21" font-weight="normal">
+      <tspan x="310" y="158">Fuel ion</tspan>
+    </text>
+    <polyline points="480.00,162.00 483.03,163.43 485.95,164.86 488.65,166.28 491.04,167.71 493.03,169.14 494.55,170.57 495.55,172.00 495.98,173.42 495.84,174.85 495.12,176.28 493.86,177.71 492.09,179.14 489.89,180.56 487.33,181.99 484.51,183.42 481.52,184.85 478.48,186.28 475.49,187.70 472.67,189.13 470.11,190.56 467.91,191.99 466.14,193.42 464.88,194.84 464.16,196.27 464.02,197.70 464.45,199.13 465.45,200.56 466.97,201.98 468.96,203.41 471.35,204.84 474.05,206.27 476.97,207.70 480.00,209.12 483.03,210.55 485.95,211.98 488.65,213.41 491.04,214.84 493.03,216.26 494.55,217.69 495.55,219.12 495.98,220.55 495.84,221.98 495.12,223.40 493.86,224.83 492.09,226.26 489.89,227.69 487.33,229.12 484.51,230.54 481.52,231.97 478.48,233.40 475.49,234.83 472.67,236.26 470.11,237.68 467.91,239.11 466.14,240.54 464.88,241.97 464.16,243.40 464.02,244.82 464.45,246.25 465.45,247.68 466.97,249.11 468.96,250.54 471.35,251.96 474.05,253.39 476.97,254.82 480.00,256.25 483.03,257.68 485.95,259.10 488.65,260.53 491.04,261.96 493.03,263.39 494.55,264.82 495.55,266.24 495.98,267.67 495.84,269.10 495.12,270.53 493.86,271.96 492.09,273.38 489.89,274.81 487.33,276.24 484.51,277.67 481.52,279.10 478.48,280.52 475.49,281.95 472.67,283.38 470.11,284.81 467.91,286.24 466.14,287.66 464.88,289.09 464.16,290.52 464.02,291.95 464.45,293.38 465.45,294.80 466.97,296.23 468.96,297.66 471.35,299.09 474.05,300.52 476.97,301.94 480.00,303.37" stroke="#e5ebef" fill="none" stroke-width="2.6" opacity="1" />
+    <text x="481" y="340" text-anchor="middle" fill="#e5ebef" font-size="21" font-weight="bold">
+      <tspan x="481" y="340">Wave</tspan>
+    </text>
+    <circle cx="565" cy="133" r="12" fill="#e5ebef" fill-opacity=".12" stroke="#e5ebef" stroke-width="2.5" />
+    <path d="M548 135 L493 157" stroke="#e5ebef" stroke-width="2.5" fill="none" />
+    <polygon points="493.00,157.00 502.84,146.60 507.30,157.74" fill="#e5ebef" />
+    <text x="633" y="160" text-anchor="middle" fill="#e5ebef" font-size="21" font-weight="normal">
+      <tspan x="633" y="160">Fast alpha</tspan>
+    </text>
+    <polyline points="766.00,363.00 649.00,280.00" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="649" cy="280" r="3" fill="#e5ebef" />
+    <text x="766" y="393" text-anchor="middle" fill="#e5ebef" font-size="21" font-weight="normal">
+      <tspan x="766" y="393">Beat-wave fuel receiver</tspan>
+    </text>
+  </g>
+  <g id="stop">
+    <circle cx="649" cy="280" r="10" fill="none" stroke="#ffb284" stroke-width="2.6" />
+    <polyline points="649.00,280.00 567.00,332.00 567.00,424.00 480.00,424.00 480.00,448.00" stroke="#ffb284" fill="none" stroke-width="2.6" opacity="1" />
+    <text x="480" y="479" text-anchor="middle" fill="#ffb284" font-size="22" font-weight="bold">
+      <tspan x="480" y="479">We closed this plant route because too little power</tspan>
+      <tspan x="480" y="507">reached the fuel and helium removal remained unresolved.</tspan>
+    </text>
+  </g>
+</svg>

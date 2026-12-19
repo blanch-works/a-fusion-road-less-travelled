@@ -1,0 +1,234 @@
+{
+ "test": "T-169",
+ "what": "T-169: offline score of the two matched-start marker-count pairs (128 vs 256 per cell, T-167 starts, seeds 1, 2).",
+ "absolute_window": [
+  123.45692084191316,
+  227.1
+ ],
+ "interim_seed1_only": false,
+ "pairs": {
+  "seed1": {
+   "keys": {
+    "128": "S2|d0.2|m128|fixed1",
+    "256": "S2|d0.2|m256|fixed1"
+   },
+   "matched_start": {
+    "128": {
+     "recipe": "T-167",
+     "seed": 1,
+     "ppc": 128,
+     "passed": true,
+     "device": "cuda:0",
+     "cpu_relative": {
+      "phi": 1.1245812943956252e-08,
+      "db": 1.0918712460142252e-08,
+      "e": 2.905423847038702e-08
+     },
+     "paired_relative": null,
+     "arrays_sha256": "fded80be506a64f0d9e8b2674a3c14453a22694b09a9b872232504c60c07de57",
+     "weights_sha256": "26ef88a93883cd534a9481ea84e87bac2ba5ad11d7183df51a87599e67ab48d6"
+    },
+    "256": {
+     "recipe": "T-167",
+     "seed": 1,
+     "ppc": 256,
+     "passed": true,
+     "device": "cuda:0",
+     "cpu_relative": {
+      "phi": 1.1729609610322626e-08,
+      "db": 1.1474671602468343e-08,
+      "e": 2.9150710819256617e-08
+     },
+     "paired_relative": {
+      "phi": 0.0002787005041954432,
+      "db": 0.00019251513694610735,
+      "e": 0.0006994246691532532
+     },
+     "arrays_sha256": "827286c901cbf98a364f50f4e0a2529d3a7b15b6a563730c8bd7ac18e8bc33ba",
+     "weights_sha256": "9db1ae43c98c46188f3c4c3a9b98ea5cc3cb3ffbd05156fb2b78a735b8e68c00"
+    }
+   },
+   "m128": {
+    "peak": 96.4999514118007,
+    "flags": [
+     "noise growth in k_y = 0 above 0.1 gamma"
+    ],
+    "post": {
+     "D": 0.0007786079643448516,
+     "D_err": 3.8310664326126876e-05,
+     "qe": 0.00016972084456263193,
+     "qe_err": 1.0971068529953217e-05,
+     "qi": 8.874652569682901e-05,
+     "qi_err": 4.6256715833491245e-06,
+     "window": [
+      126.4999514118007,
+      226.49995141180068
+     ],
+     "qe_minus_ge": 1.3972256992657228e-05,
+     "qe_minus_ge_err": 3.497192037797589e-06
+    },
+    "absolute": null
+   },
+   "m256": {
+    "peak": 106.26482744751861,
+    "flags": [
+     "noise growth in k_y = 0 above 0.1 gamma"
+    ],
+    "post": {
+     "D": 0.0009894318234506174,
+     "D_err": 3.5637996718189616e-05,
+     "qe": 0.0002352632248149411,
+     "qe_err": 1.0691501757730843e-05,
+     "qi": 0.00011337333252808595,
+     "qi_err": 5.100907784119739e-06,
+     "window": [
+      136.2648274475186,
+      236.2648274475186
+     ],
+     "qe_minus_ge": 3.7348281629539156e-05,
+     "qe_minus_ge_err": 3.709523510636994e-06
+    },
+    "absolute": null
+   },
+   "comparison": {
+    "post": {
+     "ratio_256_over_128": {
+      "D": 1.2707702319525596,
+      "qe": 1.3861775518570563,
+      "qi": 1.2774960105524094
+     },
+     "qe_minus_ge_256_minus_128": 2.337602463688193e-05
+    },
+    "absolute": null
+   },
+   "prediction": {
+    "text": "D and qe 256/128 ratios both > 1.20",
+    "values": {
+     "D": 1.2707702319525596,
+     "qe": 1.3861775518570563
+    },
+    "verdict": "HIT"
+   },
+   "within_10pct_of_1": false
+  },
+  "seed2": {
+   "keys": {
+    "128": "S2|d0.2|m128|fixed2",
+    "256": "S2|d0.2|m256|fixed2"
+   },
+   "matched_start": {
+    "128": {
+     "recipe": "T-167",
+     "seed": 2,
+     "ppc": 128,
+     "passed": true,
+     "device": "cuda:0",
+     "cpu_relative": {
+      "phi": 1.169149922461605e-08,
+      "db": 1.1461036049366641e-08,
+      "e": 2.8681118819786688e-08
+     },
+     "paired_relative": null,
+     "arrays_sha256": "7439a36469775e58ba25969cca806299ece4a8227de22162241079b60bc250a4",
+     "weights_sha256": "c9e2524014c3c40cbaa1ba7f9fa27199c356ca76582dbf8460a2d3c44baae25e"
+    },
+    "256": {
+     "recipe": "T-167",
+     "seed": 2,
+     "ppc": 256,
+     "passed": true,
+     "device": "cuda:0",
+     "cpu_relative": {
+      "phi": 1.2231321748909074e-08,
+      "db": 1.1965527955139128e-08,
+      "e": 2.985421948609669e-08
+     },
+     "paired_relative": {
+      "phi": 0.00010733530018582492,
+      "db": 6.822026596045508e-05,
+      "e": 0.00029206743772045306
+     },
+     "arrays_sha256": "d20b1339c25faec65b008781497e1e295db55425d75c506f074c1d3cdaa33b2f",
+     "weights_sha256": "9aaf98045446360e50caef876f1b2a56aceff8a09d7dc2ac457ebd8f26ce6c51"
+    }
+   },
+   "m128": {
+    "peak": 94.77673799373282,
+    "flags": [
+     "noise growth in k_y = 0 above 0.1 gamma"
+    ],
+    "post": {
+     "D": 0.0007416476141409127,
+     "D_err": 3.5398368056570073e-05,
+     "qe": 0.0001636032941917979,
+     "qe_err": 1.0384691788376911e-05,
+     "qi": 7.974137479579394e-05,
+     "qi_err": 4.138650603360775e-06,
+     "window": [
+      124.77673799373282,
+      224.7767379937328
+     ],
+     "qe_minus_ge": 1.5242808174217053e-05,
+     "qe_minus_ge_err": 3.537055082758593e-06
+    },
+    "absolute": {
+     "D": 0.0007392076088062332,
+     "D_err": 3.583292926761763e-05,
+     "qe": 0.0001630492771213421,
+     "qe_err": 1.060561243986856e-05,
+     "qi": 7.979015226429794e-05,
+     "qi_err": 4.279953702115269e-06,
+     "window": [
+      123.45692084191316,
+      227.1
+     ],
+     "qe_minus_ge": 1.5177815769510161e-05,
+     "qe_minus_ge_err": 3.5991507409018824e-06
+    }
+   },
+   "m256": {
+    "peak": 110.57286099268829,
+    "flags": [
+     "noise growth in k_y = 0 above 0.1 gamma"
+    ],
+    "post": {
+     "D": 0.000982230671923455,
+     "D_err": 4.412571805587203e-05,
+     "qe": 0.00023110215134133515,
+     "qe_err": 1.2511716091799782e-05,
+     "qi": 0.00011529540221722737,
+     "qi_err": 5.593700799003482e-06,
+     "window": [
+      140.57286099268828,
+      240.57286099268828
+     ],
+     "qe_minus_ge": 3.462589755776606e-05,
+     "qe_minus_ge_err": 3.817910159810434e-06
+    },
+    "absolute": null
+   },
+   "comparison": {
+    "post": {
+     "ratio_256_over_128": {
+      "D": 1.3243899841317788,
+      "qe": 1.4125763939105405,
+      "qi": 1.445866747500681
+     },
+     "qe_minus_ge_256_minus_128": 1.9383089383549008e-05
+    },
+    "absolute": null
+   },
+   "prediction": {
+    "text": "D and qe 256/128 ratios both > 1.20",
+    "values": {
+     "D": 1.3243899841317788,
+     "qe": 1.4125763939105405
+    },
+    "verdict": "HIT"
+   },
+   "within_10pct_of_1": false
+  }
+ },
+ "caveat": "two paired draws, not pooled; descriptive comparison only, no causal attribution",
+ "summary": "persistent sensitivity"
+}

@@ -1,0 +1,11 @@
+In a proton–boron mirror, waves could heat fuel directly and leave less energy in radiating electrons. We tested whether a coil could steer cooled helium into a pump and leave the fuel behind. In our calculations, competing waves diverted much of the available power to electrons. Collisions alone scattered fuel into the pump. We closed the plant route. The outlet study lacked both a selective helium outlet and a demonstrated receiver for wave power.
+[report/dossiers/28_open_pb11_mirror_ibw.md:3]
+[report/dossiers/28_open_pb11_mirror_ibw.md:4]
+[report/dossiers/28_open_pb11_mirror_ibw.md:11]
+[report/dossiers/30_cold_helium_door.md:3]
+[report/dossiers/30_cold_helium_door.md:4]
+[report/dossiers/30_cold_helium_door.md:11]
+[report/dossiers/29_many_pass_alpha_channel.md:11]
+[report/dossiers/28_open_pb11_mirror_ibw.md:6]
+[report/dossiers/29_many_pass_alpha_channel.md:6]
+[report/dossiers/30_cold_helium_door.md:6]

@@ -1,0 +1,350 @@
+{
+  "test": "T-213",
+  "device": "cpu",
+  "gates": {
+    "independent_moments": true,
+    "active_gradient": true,
+    "dense_half_step": true,
+    "unchanged_histories": true,
+    "flat_regression": true
+  },
+  "passed": true,
+  "cases": {
+    "eta0.0_r1": {
+      "samples": 17,
+      "dt": 0.0033011751303982173,
+      "history_identical": true,
+      "flat_recorder_identical": true,
+      "max_error_over_limit": {
+        "particle": 6.658344189057558e-08,
+        "anchor": 2.3699136204927574e-07,
+        "storage": 7.116955355242793e-08,
+        "work": 3.054055947388864e-07,
+        "source": 1.0590632359013004e-07
+      },
+      "old_source_max_error_over_limit": 0.0,
+      "balance": {
+        "delta": 4.118396237675056e-05,
+        "residual": -6.626543055846901e-08,
+        "scale": 6.687468012162193e-05,
+        "error": 0.0009908896825817348,
+        "means": {
+          "particle": 0.00010484657649508373,
+          "anchor": 1.853952893438416e-06,
+          "storage": 2.8439996333217633e-05,
+          "work": -2.099179800944439e-06,
+          "source": 0.0006800827650094679
+        }
+      },
+      "config": {
+        "d": 0.2,
+        "lx": 0.5,
+        "ly": 0.5,
+        "nx": 16,
+        "ny": 16,
+        "n_ion": 4096,
+        "n_ele": 2048,
+        "t_end": 0.05281880208637148,
+        "tau": 1.0,
+        "beta": 0.3,
+        "sigma": 0.645,
+        "mass_ratio": 3670.48,
+        "dt_lh": 0.2,
+        "linear": false,
+        "k_cut_frac": 0.6666666666666666,
+        "modes": [
+          [
+            1,
+            2
+          ]
+        ],
+        "shape_correction": true,
+        "ring_tol": 0.01,
+        "ring_nmax": 64,
+        "seed_mode": [
+          1,
+          2
+        ],
+        "seed_amp": 0.002,
+        "seed_noise": 0.0,
+        "rng_seed": 213,
+        "diag_every": 1,
+        "track_modes": [
+          [
+            1,
+            2
+          ]
+        ],
+        "w2_flag": 0.1,
+        "zero_ky0": false,
+        "em": true,
+        "ion_grad_b": true,
+        "eta_e": 0.0,
+        "eta_i": 0.0,
+        "k_cut_abs": null,
+        "ion_orbit": "true",
+        "grid_fp32": true,
+        "n_stripes": null,
+        "ripple_diag": false,
+        "ripple_window_kre": [
+          0.11,
+          0.78
+        ]
+      }
+    },
+    "eta0.0_r2": {
+      "samples": 33,
+      "dt": 0.0016505875651991087,
+      "history_identical": true,
+      "flat_recorder_identical": true,
+      "max_error_over_limit": {
+        "particle": 8.399909751682278e-08,
+        "anchor": 1.6347844388877181e-07,
+        "storage": 5.828389133552119e-08,
+        "work": 2.5438718389624513e-07,
+        "source": 1.0590632359013004e-07
+      },
+      "old_source_max_error_over_limit": 0.0,
+      "balance": {
+        "delta": 4.120720722980741e-05,
+        "residual": 6.4266390836396556e-09,
+        "scale": 6.71502264785265e-05,
+        "error": 9.570539699809925e-05,
+        "means": {
+          "particle": 0.00010493068773281925,
+          "anchor": 1.8608839014979988e-06,
+          "storage": 2.854711796532977e-05,
+          "work": -2.107017779310551e-06,
+          "source": 0.0006790772558132054
+        }
+      },
+      "config": {
+        "d": 0.2,
+        "lx": 0.5,
+        "ly": 0.5,
+        "nx": 16,
+        "ny": 16,
+        "n_ion": 4096,
+        "n_ele": 2048,
+        "t_end": 0.05281880208637148,
+        "tau": 1.0,
+        "beta": 0.3,
+        "sigma": 0.645,
+        "mass_ratio": 3670.48,
+        "dt_lh": 0.1,
+        "linear": false,
+        "k_cut_frac": 0.6666666666666666,
+        "modes": [
+          [
+            1,
+            2
+          ]
+        ],
+        "shape_correction": true,
+        "ring_tol": 0.01,
+        "ring_nmax": 64,
+        "seed_mode": [
+          1,
+          2
+        ],
+        "seed_amp": 0.002,
+        "seed_noise": 0.0,
+        "rng_seed": 213,
+        "diag_every": 1,
+        "track_modes": [
+          [
+            1,
+            2
+          ]
+        ],
+        "w2_flag": 0.1,
+        "zero_ky0": false,
+        "em": true,
+        "ion_grad_b": true,
+        "eta_e": 0.0,
+        "eta_i": 0.0,
+        "k_cut_abs": null,
+        "ion_orbit": "true",
+        "grid_fp32": true,
+        "n_stripes": null,
+        "ripple_diag": false,
+        "ripple_window_kre": [
+          0.11,
+          0.78
+        ]
+      }
+    },
+    "eta0.5_r1": {
+      "samples": 17,
+      "dt": 0.0033011751303982173,
+      "history_identical": true,
+      "flat_recorder_identical": null,
+      "max_error_over_limit": {
+        "particle": 7.30138700766988e-08,
+        "anchor": 2.089861326883809e-07,
+        "storage": 4.266735229825202e-08,
+        "work": 4.4243702816885364e-07,
+        "source": 1.497321003751162e-07
+      },
+      "old_source_max_error_over_limit": 13469541.63728685,
+      "balance": {
+        "delta": 7.132941035120764e-05,
+        "residual": -2.184072959774796e-08,
+        "scale": 9.230278014274031e-05,
+        "error": 0.00023662049576375358,
+        "means": {
+          "particle": 0.00010983288858696916,
+          "anchor": 2.7801843856231186e-06,
+          "storage": 5.239459486953982e-05,
+          "work": -2.7116430183406906e-06,
+          "source": 0.0012465273467019155
+        }
+      },
+      "config": {
+        "d": 0.2,
+        "lx": 0.5,
+        "ly": 0.5,
+        "nx": 16,
+        "ny": 16,
+        "n_ion": 4096,
+        "n_ele": 2048,
+        "t_end": 0.05281880208637148,
+        "tau": 1.0,
+        "beta": 0.3,
+        "sigma": 0.645,
+        "mass_ratio": 3670.48,
+        "dt_lh": 0.2,
+        "linear": false,
+        "k_cut_frac": 0.6666666666666666,
+        "modes": [
+          [
+            1,
+            2
+          ]
+        ],
+        "shape_correction": true,
+        "ring_tol": 0.01,
+        "ring_nmax": 64,
+        "seed_mode": [
+          1,
+          2
+        ],
+        "seed_amp": 0.002,
+        "seed_noise": 0.0,
+        "rng_seed": 213,
+        "diag_every": 1,
+        "track_modes": [
+          [
+            1,
+            2
+          ]
+        ],
+        "w2_flag": 0.1,
+        "zero_ky0": false,
+        "em": true,
+        "ion_grad_b": true,
+        "eta_e": 0.0,
+        "eta_i": 0.5,
+        "k_cut_abs": null,
+        "ion_orbit": "true",
+        "grid_fp32": true,
+        "n_stripes": null,
+        "ripple_diag": false,
+        "ripple_window_kre": [
+          0.11,
+          0.78
+        ]
+      }
+    },
+    "eta0.5_r2": {
+      "samples": 33,
+      "dt": 0.0016505875651991087,
+      "history_identical": true,
+      "flat_recorder_identical": null,
+      "max_error_over_limit": {
+        "particle": 1.4672644316471144e-07,
+        "anchor": 2.6157435719176117e-07,
+        "storage": 6.323052872603383e-08,
+        "work": 2.9492407123177044e-07,
+        "source": 1.497321003751162e-07
+      },
+      "old_source_max_error_over_limit": 13469608.305107407,
+      "balance": {
+        "delta": 7.136615873283744e-05,
+        "residual": 3.156648024923796e-08,
+        "scale": 9.27095705405592e-05,
+        "error": 0.00034048782736436094,
+        "means": {
+          "particle": 0.00010991519538505133,
+          "anchor": 2.7906655472270826e-06,
+          "storage": 5.2525817403960744e-05,
+          "work": -2.7228237377210394e-06,
+          "source": 0.0012461513059871259
+        }
+      },
+      "config": {
+        "d": 0.2,
+        "lx": 0.5,
+        "ly": 0.5,
+        "nx": 16,
+        "ny": 16,
+        "n_ion": 4096,
+        "n_ele": 2048,
+        "t_end": 0.05281880208637148,
+        "tau": 1.0,
+        "beta": 0.3,
+        "sigma": 0.645,
+        "mass_ratio": 3670.48,
+        "dt_lh": 0.1,
+        "linear": false,
+        "k_cut_frac": 0.6666666666666666,
+        "modes": [
+          [
+            1,
+            2
+          ]
+        ],
+        "shape_correction": true,
+        "ring_tol": 0.01,
+        "ring_nmax": 64,
+        "seed_mode": [
+          1,
+          2
+        ],
+        "seed_amp": 0.002,
+        "seed_noise": 0.0,
+        "rng_seed": 213,
+        "diag_every": 1,
+        "track_modes": [
+          [
+            1,
+            2
+          ]
+        ],
+        "w2_flag": 0.1,
+        "zero_ky0": false,
+        "em": true,
+        "ion_grad_b": true,
+        "eta_e": 0.0,
+        "eta_i": 0.5,
+        "k_cut_abs": null,
+        "ion_orbit": "true",
+        "grid_fp32": true,
+        "n_stripes": null,
+        "ripple_diag": false,
+        "ripple_window_kre": [
+          0.11,
+          0.78
+        ]
+      }
+    }
+  },
+  "sources": {
+    "t213_check.py": "1ff081c6e087bc3fa1f5705bfc9f165780e384e6304738e68287787df66ece59",
+    "lhd_box2d.py": "fc507e8f2b53569b9e532c859ec1044e6ac42f10b95cf9132a8366b1c85faa2d",
+    "t171_work_cadence.py": "08c58e87646b8a4c0b6cc2f6e58f744bee3fd5fa1e5c4f8067cef007d57cf02a",
+    "t187_ion_flux.py": "17d94cbb262be75715858b6a1649deb372b7cb9c7d7312da8375eae13e9594a2",
+    "t191_diag.py": "de990cca46c32bb93fb25eed5c6dcac03cc624247eaf1eaf0e836a381aa48833",
+    "t213_diag.py": "83cb1fae6eecbf84d71d8c718c1a3eaf9b4a7d2ebe543916a9af5e36df874f3d"
+  }
+}

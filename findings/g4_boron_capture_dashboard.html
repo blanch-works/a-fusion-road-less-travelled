@@ -1,0 +1,456 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stage-1 Gate G4 — Boron Capture &amp; p-B11 Burn Window</title>
+<style>
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0;
+    padding: 0;
+    font-family: var(--font-sans, system-ui, -apple-system, sans-serif);
+    color: var(--foreground);
+  }
+  .wrap {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    width: 100%;
+  }
+  .kpi-row {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 10px;
+  }
+  @media (max-width: 560px) {
+    .kpi-row { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+  .kpi {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius, 8px);
+    padding: 12px 14px;
+  }
+  .kpi-label {
+    font-size: 11px;
+    letter-spacing: 0.03em;
+    color: var(--muted-foreground);
+    margin-bottom: 4px;
+    font-weight: 600;
+  }
+  .kpi-val {
+    font-size: 19px;
+    font-weight: 700;
+    font-family: var(--font-mono, ui-monospace, monospace);
+    color: var(--foreground);
+  }
+  .kpi-sub {
+    font-size: 11px;
+    color: var(--muted-foreground);
+    margin-top: 2px;
+  }
+  .panel {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius, 8px);
+    padding: 16px;
+  }
+  .panel-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 12px;
+  }
+  .panel-title {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--foreground);
+  }
+  .panel-sub {
+    font-size: 12px;
+    color: var(--muted-foreground);
+    margin-top: 2px;
+  }
+  .tabs {
+    display: inline-flex;
+    flex-wrap: wrap;
+    gap: 4px;
+    background: var(--secondary);
+    padding: 3px;
+    border-radius: var(--radius, 8px);
+  }
+  .tab {
+    border: 0;
+    background: transparent;
+    color: var(--muted-foreground);
+    font-size: 11.5px;
+    font-weight: 600;
+    padding: 5px 9px;
+    border-radius: calc(var(--radius, 8px) - 2px);
+    cursor: pointer;
+    font-family: inherit;
+  }
+  .tab.active {
+    background: var(--card);
+    color: var(--foreground);
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.15);
+  }
+  .legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    font-size: 11.5px;
+    color: var(--muted-foreground);
+    margin-bottom: 10px;
+  }
+  .leg-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .swatch {
+    width: 10px;
+    height: 10px;
+    border-radius: 2px;
+    display: inline-block;
+  }
+  .rows {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+  }
+  .hrow {
+    display: grid;
+    grid-template-columns: 44px 1fr 74px 72px 76px;
+    align-items: center;
+    gap: 8px;
+    font-size: 12px;
+  }
+  @media (max-width: 560px) {
+    .hrow {
+      grid-template-columns: 38px 1fr 62px 60px;
+    }
+    .col-n7 { display: none; }
+  }
+  .hrow-head {
+    font-size: 10.5px;
+    letter-spacing: 0.03em;
+    font-weight: 600;
+    color: var(--muted-foreground);
+    padding-bottom: 4px;
+    border-bottom: 1px solid var(--border);
+  }
+  .h-label {
+    font-family: var(--font-mono, ui-monospace, monospace);
+    font-weight: 700;
+    color: var(--foreground);
+  }
+  .bar-track {
+    height: 18px;
+    background: var(--secondary);
+    border-radius: 4px;
+    overflow: hidden;
+    display: flex;
+    position: relative;
+  }
+  .seg-p { background: var(--chart-1); height: 100%; }
+  .seg-b { background: var(--chart-2); height: 100%; }
+  .seg-e { background: var(--destructive); height: 100%; }
+  .bar-dead {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 10.5px;
+    color: var(--muted-foreground);
+    font-family: var(--font-mono, ui-monospace, monospace);
+  }
+  .mono {
+    font-family: var(--font-mono, ui-monospace, monospace);
+    font-size: 11.5px;
+    text-align: right;
+  }
+  .badge {
+    display: inline-block;
+    font-size: 10px;
+    font-weight: 700;
+    padding: 2px 6px;
+    border-radius: 4px;
+    text-align: center;
+    font-family: var(--font-mono, ui-monospace, monospace);
+  }
+  .b-ok {
+    background: color-mix(in srgb, var(--success) 18%, transparent);
+    color: var(--success);
+  }
+  .b-warn {
+    background: color-mix(in srgb, var(--warning) 18%, transparent);
+    color: var(--warning);
+  }
+  .b-dead {
+    background: var(--secondary);
+    color: var(--muted-foreground);
+  }
+  .chart-box {
+    width: 100%;
+    height: 220px;
+  }
+  svg text {
+    font-family: var(--font-sans, system-ui, sans-serif);
+    fill: var(--muted-foreground);
+  }
+  svg .mono-svg {
+    font-family: var(--font-mono, ui-monospace, monospace);
+  }
+  .note {
+    font-size: 11.5px;
+    color: var(--muted-foreground);
+    margin-top: 10px;
+    line-height: 1.45;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="kpi-row">
+    <div class="kpi">
+      <div class="kpi-label">Stage-1 Gate G4</div>
+      <div class="kpi-val" style="color: var(--success);">GO-B / GO-P*</div>
+      <div class="kpi-sub">23/23 tests · Sol audited</div>
+    </div>
+    <div class="kpi">
+      <div class="kpi-label">e⁻ vs ¹¹B Damage</div>
+      <div class="kpi-val">12.5×</div>
+      <div class="kpi-sub">Per % at n_B/n_p = 0.176</div>
+    </div>
+    <div class="kpi">
+      <div class="kpi-label">Boron-Only Gain</div>
+      <div class="kpi-val">1.95×</div>
+      <div class="kpi-sub">τ_E*: 458 s → 235 s</div>
+    </div>
+    <div class="kpi">
+      <div class="kpi-label">13 Ω_α Axial Abs</div>
+      <div class="kpi-val" style="color: var(--chart-1);">91.2% p</div>
+      <div class="kpi-sub">max f_e = 1.9% (R=5, L=10m)</div>
+    </div>
+  </div>
+
+  <div class="panel">
+    <div class="panel-head">
+      <div>
+        <div class="panel-title">Coherent Mode Power Split, Axial Survival (N-2b) &amp; Layer Damping (N-7)</div>
+        <div class="panel-sub">p-B¹¹ reactor core: 10 T, 300 keV p, n_B/n_p = 0.176, β = 0.220, real nuclear masses, N-3 finite-β ON</div>
+      </div>
+      <div class="tabs" id="distTabs">
+        <button class="tab active" data-key="mirror_r5">Mirror f_α (R=5)</button>
+        <button class="tab" data-key="mirror_r2">Mirror f_α (R=2)</button>
+        <button class="tab" data-key="ring_2p9">Ring (2.9 MeV)</button>
+        <button class="tab" data-key="ring_3p8">Ring (3.8 MeV)</button>
+      </div>
+    </div>
+
+    <div class="legend">
+      <span class="leg-item"><span class="swatch" style="background:var(--chart-1)"></span>Protons (f_p)</span>
+      <span class="leg-item"><span class="swatch" style="background:var(--chart-2)"></span>Boron-11 (f_B)</span>
+      <span class="leg-item"><span class="swatch" style="background:var(--destructive)"></span>Electrons (f_e)</span>
+      <span class="leg-item"><span class="badge b-ok">SURVIVES</span> Beats N-2b convective loss</span>
+      <span class="leg-item"><span class="badge b-dead">KILLED</span> Detuned / stable</span>
+    </div>
+
+    <div class="rows" id="harmonicRows"></div>
+    <div class="note" id="distNote"></div>
+  </div>
+
+  <div class="panel">
+    <div class="panel-head">
+      <div>
+        <div class="panel-title">Verified Ochs (2022) 0-D Burn Window &amp; Boron-Capture Confinement Gain (N-11 / N-12)</div>
+        <div class="panel-sub">Ignition confinement requirement τ_E* [s] at T_p = 300 keV, n_i = 10¹⁴ cm⁻³ (lower is better; n_B/n_p ≤ 0.075 never ignites)</div>
+      </div>
+    </div>
+    <div class="chart-box">
+      <svg id="ochsSvg" viewBox="0 0 680 220" width="100%" height="220" preserveAspectRatio="xMidYMid meet"></svg>
+    </div>
+    <div class="legend" style="margin-top:8px; margin-bottom:0;">
+      <span class="leg-item"><span class="swatch" style="background:var(--muted-foreground)"></span>Unchanneled (η_α = 0, min 458 s)</span>
+      <span class="leg-item"><span class="swatch" style="background:var(--chart-2)"></span>100% Boron-Captured (η_α = 1 → B, 229–235 s, 1.95× gain)</span>
+      <span class="leg-item"><span class="swatch" style="background:var(--chart-1)"></span>100% Thermal Protons (η_α = 1 → p, 162–170 s, 2.8× gain)</span>
+    </div>
+  </div>
+</div>
+
+<script>
+const DATASETS = {
+  mirror_r5: {
+    note: "Realistic collisional slowing-down f_α (full Rosenbluth-Landau Eq. 7 + exact Dirichlet Legendre modes, R = 5, flat-secondary 3-alpha birth spectrum, <E> = 2.28 MeV, T_⊥/T_∥ = 1.93, L = 10 m). Invariant across all three N-14 birth spectra. Note: n = 3 & 5 keep f_e ≤ 2.0% across the entire dominant growth band (k_∥ ≤ 0.6 ω/c); n = 13 stays f_e ≤ 1.9% everywhere and deposits 91.2% into protons at the axial N-7 layer!",
+    rows: [
+      { n: 2, fp: 95.6, fb: 4.2, fe: 0.05, gam: "1.6e-4", surv: false, n7: "98% p" },
+      { n: 3, fp: 5.1,  fb: 94.2, fe: 0.44, gam: "4.4e-3", surv: true,  n7: "98% B" },
+      { n: 4, fp: 94.1, fb: 5.8, fe: 0.05, gam: "5.4e-4", surv: false, n7: "98% p" },
+      { n: 5, fp: 15.5, fb: 83.5, fe: 0.65, gam: "1.0e-2", surv: true,  n7: "97% B" },
+      { n: 6, fp: 90.1, fb: 9.8, fe: 0.04, gam: "1.1e-3", surv: false, n7: "98% p" },
+      { n: 7, dead: true, reason: "STABLE (low T_⊥/T_∥)", n7: "99% B" },
+      { n: 8, fp: 77.1, fb: 22.8, fe: 0.03, gam: "1.8e-3", surv: false, n7: "~p" },
+      { n: 9, dead: true, reason: "STABLE (low T_⊥/T_∥)", n7: "73% p" },
+      { n: 10, dead: true, reason: "KILLED (10Ω_α≈11Ω_B)", n7: "59% p" },
+      { n: 11, fp: 27.4, fb: 71.8, fe: 0.48, gam: "2.1e-3", surv: false, n7: "54% p" },
+      { n: 13, fp: 35.2, fb: 63.3, fe: 0.60, gam: "1.1e-2", surv: true,  n7: "91% p" }
+    ]
+  },
+  mirror_r2: {
+    note: "Compact mirror (R = 2.0, full Eq. 7 + flat-secondary birth spectrum, <E> = 2.51 MeV, T_⊥/T_∥ = 3.82, L = 10 m). The steeper loss cone unlocks the fast-growing proton-coherent n = 7 mode (82.4% proton coherent, γ_line = 4.5e-3, N-2b SURVIVES!), alongside surviving n = 5, 11, and 13 (91% proton axial N-7 damping).",
+    rows: [
+      { n: 3, fp: 5.1,  fb: 94.2, fe: 0.44, gam: "3.0e-3", surv: false, n7: "98% B" },
+      { n: 5, fp: 15.3, fb: 83.6, fe: 0.64, gam: "8.3e-3", surv: true,  n7: "97% B" },
+      { n: 7, fp: 82.4, fb: 14.7, fe: 2.50, gam: "1.2e-2", surv: true,  n7: "99% B" },
+      { n: 9, fp: 82.4, fb: 14.9, fe: 2.10, gam: "2.3e-3", surv: false, n7: "73% p" },
+      { n: 10, dead: true, reason: "KILLED (10Ω_α≈11Ω_B)", n7: "59% p" },
+      { n: 11, fp: 33.6, fb: 65.3, fe: 0.60, gam: "1.1e-2", surv: true,  n7: "54% p" },
+      { n: 13, fp: 37.4, fb: 61.0, fe: 0.63, gam: "1.3e-2", surv: true,  n7: "91% p" }
+    ]
+  },
+  ring_2p9: {
+    note: "Rescaled Gaussian ring (25% perp / 50% par) matched to true <E> = 2.90 MeV (Sol High's energy-budget correction). Low-k_⊥ finite-β proton modes appear at n = 7 (85.9% p) and n = 9 (87.2% p), while n = 11 & 13 shift onto the higher-k_⊥ boron-coherent branch matching mirror f_α.",
+    rows: [
+      { n: 3, fp: 5.0,  fb: 94.2, fe: 0.44, gam: "2.4e-3", surv: false, n7: "98% B" },
+      { n: 5, fp: 15.3, fb: 83.7, fe: 0.64, gam: "5.9e-3", surv: true,  n7: "97% B" },
+      { n: 7, fp: 85.9, fb: 10.9, fe: 2.56, gam: "2.3e-2", surv: true,  n7: "99% B" },
+      { n: 9, fp: 87.2, fb: 10.0, fe: 2.14, gam: "1.9e-2", surv: true,  n7: "73% p" },
+      { n: 10, dead: true, reason: "KILLED (10Ω_α≈11Ω_B)", n7: "59% p" },
+      { n: 11, fp: 35.1, fb: 63.9, fe: 0.61, gam: "1.3e-2", surv: true,  n7: "54% p" },
+      { n: 13, fp: 38.5, fb: 59.9, fe: 0.64, gam: "1.2e-2", surv: true,  n7: "91% p" }
+    ]
+  },
+  ring_3p8: {
+    note: "Unscaled 25%/50% Gaussian ring (v_h0 = √(2·2.9 MeV/m), actual cylindrical <E> = 3.81 MeV — Fable R3 convention). Demonstrates how higher effective alpha speed unlocks fast low-k_⊥ proton modes across n = 7, 9, 11, 13 (n = 11 & 13 hit 48–50% N-5 single-mode extraction and pass full composite GO-P at L = 5 m).",
+    rows: [
+      { n: 2, fp: 95.9, fb: 3.9,  fe: 0.05, gam: "4.3e-5", surv: false, n7: "98% p" },
+      { n: 3, fp: 5.0,  fb: 94.2, fe: 0.44, gam: "1.9e-3", surv: false, n7: "98% B" },
+      { n: 5, fp: 14.9, fb: 84.1, fe: 0.63, gam: "4.6e-3", surv: false, n7: "97% B" },
+      { n: 7, fp: 87.5, fb: 9.2,  fe: 2.69, gam: "2.1e-2", surv: true,  n7: "99% B" },
+      { n: 9, fp: 88.9, fb: 8.2,  fe: 2.28, gam: "2.1e-2", surv: true,  n7: "73% p" },
+      { n: 10, dead: true, reason: "KILLED (10Ω_α≈11Ω_B)", n7: "59% p" },
+      { n: 11, fp: 92.7, fb: 4.4,  fe: 2.08, gam: "2.0e-2", surv: true,  n7: "54% p" },
+      { n: 13, fp: 94.9, fb: 2.2,  fe: 1.97, gam: "1.7e-2", surv: true,  n7: "91% p" }
+    ]
+  }
+};
+
+function renderHarmonics(key) {
+  const ds = DATASETS[key];
+  const container = document.getElementById("harmonicRows");
+  let html = `
+    <div class="hrow hrow-head">
+      <div>Mode</div>
+      <div>Coherent Energy Partition (p / ¹¹B / e⁻)</div>
+      <div style="text-align:right">γ_loc / Ω_p</div>
+      <div style="text-align:center">N-2b</div>
+      <div class="col-n7" style="text-align:right">N-7 Abs</div>
+    </div>`;
+  for (const r of ds.rows) {
+    if (r.dead) {
+      html += `
+        <div class="hrow">
+          <div class="h-label">${r.n}Ω_α</div>
+          <div class="bar-track"><div class="bar-dead">${r.reason}</div></div>
+          <div class="mono" style="color:var(--muted-foreground)">0</div>
+          <div style="text-align:center"><span class="badge b-dead">NONE</span></div>
+          <div class="mono col-n7" style="color:var(--muted-foreground)">${r.n7}</div>
+        </div>`;
+    } else {
+      const tip = `n=${r.n}: Protons ${r.fp.toFixed(1)}%, Boron ${r.fb.toFixed(1)}%, Electrons ${r.fe.toFixed(2)}%`;
+      const badge = r.surv
+        ? `<span class="badge b-ok">SURVIVES</span>`
+        : `<span class="badge b-dead">KILLED</span>`;
+      html += `
+        <div class="hrow" title="${tip}">
+          <div class="h-label">${r.n}Ω_α</div>
+          <div class="bar-track">
+            <div class="seg-p" style="width:${r.fp}%"></div>
+            <div class="seg-b" style="width:${r.fb}%"></div>
+            <div class="seg-e" style="width:${Math.max(r.fe, 0.5)}%"></div>
+          </div>
+          <div class="mono">${r.gam}</div>
+          <div style="text-align:center">${badge}</div>
+          <div class="mono col-n7">${r.n7}</div>
+        </div>`;
+    }
+  }
+  container.innerHTML = html;
+  document.getElementById("distNote").textContent = ds.note;
+}
+
+document.getElementById("distTabs").addEventListener("click", (e) => {
+  const btn = e.target.closest(".tab");
+  if (!btn) return;
+  document.querySelectorAll("#distTabs .tab").forEach(b => b.classList.remove("active"));
+  btn.classList.add("active");
+  renderHarmonics(btn.dataset.key);
+});
+renderHarmonics("mirror_r5");
+
+// Render Ochs 2022 0-D Burn Window SVG (verified pb0d_check.py data)
+(function renderOchs() {
+  const svg = document.getElementById("ochsSvg");
+  const W = 680, H = 220;
+  const pad = { l: 54, r: 18, t: 18, b: 34 };
+  const xMin = 0.04, xMax = 0.27;
+  const yMin = 100, yMax = 1600; // log scale
+  const sx = x => pad.l + ((x - xMin) / (xMax - xMin)) * (W - pad.l - pad.r);
+  const sy = y => H - pad.b - ((Math.log10(y) - Math.log10(yMin)) / (Math.log10(yMax) - Math.log10(yMin))) * (H - pad.t - pad.b);
+
+  const eta0 = [[0.10,1530],[0.125,544],[0.1494,458],[0.1765,561],[0.20,1138]];
+  const etaB = [[0.10,453],[0.125,268],[0.1494,229],[0.1765,235],[0.20,279],[0.225,421],[0.25,1375]];
+  const etaP = [[0.10,336],[0.125,206],[0.1494,170],[0.1765,162],[0.20,170],[0.225,199],[0.25,268]];
+
+  const pathOf = pts => pts.map((p, i) => `${i===0?'M':'L'}${sx(p[0]).toFixed(1)},${sy(p[1]).toFixed(1)}`).join(" ");
+
+  let g = "";
+  // No-ignition cliff shaded zone (x <= 0.075)
+  g += `<rect x="${sx(xMin)}" y="${pad.t}" width="${sx(0.075)-sx(xMin)}" height="${H-pad.t-pad.b}" fill="var(--destructive)" opacity="0.12" />`;
+  g += `<text x="${(sx(xMin)+sx(0.075))/2}" y="${pad.t+22}" text-anchor="middle" font-size="10.5" fill="var(--destructive)" font-weight="600">NO IGNITION</text>`;
+  g += `<text x="${(sx(xMin)+sx(0.075))/2}" y="${pad.t+36}" text-anchor="middle" font-size="9.5" fill="var(--destructive)">≤ 0.075</text>`;
+
+  // Core burn window shaded zone [0.125, 0.225]
+  g += `<rect x="${sx(0.125)}" y="${pad.t}" width="${sx(0.225)-sx(0.125)}" height="${H-pad.t-pad.b}" fill="var(--success)" opacity="0.09" />`;
+  g += `<text x="${(sx(0.125)+sx(0.225))/2}" y="${pad.t+14}" text-anchor="middle" font-size="10.5" fill="var(--success)" font-weight="600">Core Burn Window (0.125 – 0.225)</text>`;
+
+  // Horizontal grid lines
+  for (const yv of [150, 250, 500, 1000, 1500]) {
+    const yy = sy(yv);
+    g += `<line x1="${pad.l}" y1="${yy}" x2="${W-pad.r}" y2="${yy}" stroke="var(--border)" stroke-dasharray="3,3" />`;
+    g += `<text x="${pad.l-8}" y="${yy+4}" text-anchor="end" font-size="10.5" class="mono-svg">${yv}s</text>`;
+  }
+  // X-axis ticks
+  for (const xv of [0.05, 0.075, 0.10, 0.125, 0.15, 0.176, 0.20, 0.225, 0.25]) {
+    const xx = sx(xv);
+    g += `<line x1="${xx}" y1="${H-pad.b}" x2="${xx}" y2="${H-pad.b+4}" stroke="var(--border)" />`;
+    g += `<text x="${xx}" y="${H-pad.b+16}" text-anchor="middle" font-size="10" class="mono-svg">${xv}</text>`;
+  }
+  g += `<text x="${(pad.l+W-pad.r)/2}" y="${H-4}" text-anchor="middle" font-size="11">Boron-to-Proton Density Ratio  n_B / n_p</text>`;
+
+  // Curves
+  g += `<path d="${pathOf(eta0)}" fill="none" stroke="var(--muted-foreground)" stroke-width="2.2" stroke-dasharray="5,3" />`;
+  g += `<path d="${pathOf(etaB)}" fill="none" stroke="var(--chart-2)" stroke-width="2.6" />`;
+  g += `<path d="${pathOf(etaP)}" fill="none" stroke="var(--chart-1)" stroke-width="2.6" />`;
+
+  // Key markers at 0.1765
+  const marks = [
+    { x: 0.1494, y: 458, col: "var(--muted-foreground)", lbl: "458s", dx: 6, dy: -8 },
+    { x: 0.1765, y: 235, col: "var(--chart-2)", lbl: "235s (1.95×)", dx: -26, dy: -14 },
+    { x: 0.1765, y: 162, col: "var(--chart-1)", lbl: "162s (2.8×)", dx: -16, dy: 16 }
+  ];
+  for (const m of marks) {
+    g += `<circle cx="${sx(m.x)}" cy="${sy(m.y)}" r="4" fill="${m.col}" />`;
+    g += `<text x="${sx(m.x)+m.dx}" y="${sy(m.y)+m.dy}" font-size="10.5" font-weight="600" class="mono-svg" fill="${m.col}">${m.lbl}</text>`;
+  }
+
+  svg.innerHTML = g;
+})();
+</script>
+</body>
+</html>

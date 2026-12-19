@@ -1,0 +1,4 @@
+The force-free centre post at 13.1 MA and 20 V cost 17 times its power allowance. Rod loading and length constrained the separate pinch. Schematic, not to scale.
+On the left a current flows through the centre of a ring. On the right an end view shows a narrow pinch held by external rods.
+[report/dossiers/21_centre_post_and_extrap.md:11]
+[report/dossiers/21_centre_post_and_extrap.md:4]

@@ -1,0 +1,1409 @@
+{
+ "metadata": {
+  "description": "Checks on the Council 7 Round 1 objections to the three-wave model of S6a",
+  "limits": [
+   "diffusion model with first-order kicks; one birth spectrum (flat_secondary)",
+   "drag: alphas born at the midplane; drag acts on the perpendicular energy at fixed parallel energy"
+  ]
+ },
+ "modes": {
+  "E5_V_per_m": 120000.0,
+  "E13_V_per_m": 2080000.0,
+  "rows": [
+   {
+    "damping": "damping as first modelled",
+    "c_e3": 3.416e-06,
+    "spread_of_n13": "single mode",
+    "supply_over_sink_of_n3_at_3e3_V_per_m": 296.02709093937773,
+    "E3_V_per_m": 811393.993361227,
+    "n3_share_of_channelled": 0.221708709230509
+   },
+   {
+    "damping": "damping as first modelled",
+    "c_e3": 3.416e-06,
+    "spread_of_n13": "three axial modes 0.5/0.25/0.25",
+    "supply_over_sink_of_n3_at_3e3_V_per_m": 295.97866035926387,
+    "E3_V_per_m": 776845.8447768288,
+    "n3_share_of_channelled": 0.2029341998745791
+   },
+   {
+    "damping": "damping as first modelled",
+    "c_e3": 3.416e-06,
+    "spread_of_n13": "three axial modes 0.8/0.1/0.1",
+    "supply_over_sink_of_n3_at_3e3_V_per_m": 295.49904486061763,
+    "E3_V_per_m": 786333.7114032307,
+    "n3_share_of_channelled": 0.20807385572304188
+   },
+   {
+    "damping": "damping as first modelled",
+    "c_e3": 3.416e-06,
+    "spread_of_n13": "k_perp band 0.5/0.25/0.25 (+-3%)",
+    "supply_over_sink_of_n3_at_3e3_V_per_m": 292.40348203492283,
+    "E3_V_per_m": 606489.8302298447,
+    "n3_share_of_channelled": 0.12303140625247355
+   },
+   {
+    "damping": "damping as first modelled",
+    "c_e3": 3.416e-06,
+    "spread_of_n13": "axial modes and k_perp band",
+    "supply_over_sink_of_n3_at_3e3_V_per_m": 292.5223023257752,
+    "E3_V_per_m": 606844.29982137,
+    "n3_share_of_channelled": 0.12320231182647642
+   },
+   {
+    "damping": "with the magnetic energy",
+    "c_e3": 7.24e-06,
+    "spread_of_n13": "single mode",
+    "supply_over_sink_of_n3_at_3e3_V_per_m": 139.67245064211522,
+    "E3_V_per_m": 431409.7653829555,
+    "n3_share_of_channelled": 0.13336387220908166
+   },
+   {
+    "damping": "with the magnetic energy",
+    "c_e3": 7.24e-06,
+    "spread_of_n13": "three axial modes 0.5/0.25/0.25",
+    "supply_over_sink_of_n3_at_3e3_V_per_m": 139.649599970614,
+    "E3_V_per_m": 410929.79732227337,
+    "n3_share_of_channelled": 0.12074829235607303
+   },
+   {
+    "damping": "with the magnetic energy",
+    "c_e3": 7.24e-06,
+    "spread_of_n13": "three axial modes 0.8/0.1/0.1",
+    "supply_over_sink_of_n3_at_3e3_V_per_m": 139.42330624915328,
+    "E3_V_per_m": 415363.4502799022,
+    "n3_share_of_channelled": 0.12350293158702977
+   },
+   {
+    "damping": "with the magnetic energy",
+    "c_e3": 7.24e-06,
+    "spread_of_n13": "k_perp band 0.5/0.25/0.25 (+-3%)",
+    "supply_over_sink_of_n3_at_3e3_V_per_m": 137.96274787725085,
+    "E3_V_per_m": 312526.17680493183,
+    "n3_share_of_channelled": 0.06931173400764923
+   },
+   {
+    "damping": "with the magnetic energy",
+    "c_e3": 7.24e-06,
+    "spread_of_n13": "axial modes and k_perp band",
+    "supply_over_sink_of_n3_at_3e3_V_per_m": 138.01881004763092,
+    "E3_V_per_m": 307072.45285363065,
+    "n3_share_of_channelled": 0.066879930014711
+   },
+   {
+    "damping": "magnetic energy weighted with the electron rate",
+    "c_e3": 1.12e-05,
+    "spread_of_n13": "single mode",
+    "supply_over_sink_of_n3_at_3e3_V_per_m": 90.2882627365102,
+    "E3_V_per_m": 298568.7650941743,
+    "n3_share_of_channelled": 0.09904657664460245
+   },
+   {
+    "damping": "magnetic energy weighted with the electron rate",
+    "c_e3": 1.12e-05,
+    "spread_of_n13": "three axial modes 0.5/0.25/0.25",
+    "supply_over_sink_of_n3_at_3e3_V_per_m": 90.27349140957548,
+    "E3_V_per_m": 284592.2670519238,
+    "n3_share_of_channelled": 0.08975925577194345
+   },
+   {
+    "damping": "magnetic energy weighted with the electron rate",
+    "c_e3": 1.12e-05,
+    "spread_of_n13": "three axial modes 0.8/0.1/0.1",
+    "supply_over_sink_of_n3_at_3e3_V_per_m": 90.12720868248839,
+    "E3_V_per_m": 287172.4007465316,
+    "n3_share_of_channelled": 0.09151264700380113
+   },
+   {
+    "damping": "magnetic energy weighted with the electron rate",
+    "c_e3": 1.12e-05,
+    "spread_of_n13": "k_perp band 0.5/0.25/0.25 (+-3%)",
+    "supply_over_sink_of_n3_at_3e3_V_per_m": 89.18306202065146,
+    "E3_V_per_m": 222541.2979821312,
+    "n3_share_of_channelled": 0.054321702449647125
+   },
+   {
+    "damping": "magnetic energy weighted with the electron rate",
+    "c_e3": 1.12e-05,
+    "spread_of_n13": "axial modes and k_perp band",
+    "supply_over_sink_of_n3_at_3e3_V_per_m": 89.21930220936143,
+    "E3_V_per_m": 217763.983077713,
+    "n3_share_of_channelled": 0.052007107342714375
+   }
+  ]
+ },
+ "drag": {
+  "tau_se_s": 11.4,
+  "K_c_MeV": 7.3,
+  "states": {
+   "as first modelled (n3 8.2e5, n5 9.6e4, n13 2.06e6 V/m)": {
+    "E_V_per_m": [
+     824000.0,
+     96200.0,
+     2060000.0
+    ],
+    "to_waves_of_birth_power": 0.5759828188726758,
+    "shares_of_what_the_waves_get": [
+     0.22065675026036172,
+     0.02123291096048974,
+     0.7581103387791486
+    ],
+    "electrons_by_drag_over_waves": 0.020578449035964983,
+    "of_which_above_the_birth_energy": 0.020146436313381748,
+    "ions_by_drag_over_waves": 0.016138861793400766,
+    "mean_time_in_the_trap_ms": 20.661204393053517,
+    "energy_residual_of_birth_power": 0.00048016205947601213
+   },
+   "end state with the beat (n3 1.06e6, n5 1.61e5)": {
+    "E_V_per_m": [
+     1060000.0,
+     161000.0,
+     0.0
+    ],
+    "to_waves_of_birth_power": 0.5211579008141101,
+    "shares_of_what_the_waves_get": [
+     0.8329794104085362,
+     0.1670205895914639,
+     0.0
+    ],
+    "electrons_by_drag_over_waves": 0.07926640497680533,
+    "of_which_above_the_birth_energy": 0.07633863072283965,
+    "ions_by_drag_over_waves": 0.06647451271246185,
+    "mean_time_in_the_trap_ms": 99.56272638398035,
+    "energy_residual_of_birth_power": 0.0004607345336485222
+   },
+   "all three, n3 with an ion sink 10 x its electron damping": {
+    "E_V_per_m": [
+     173000.0,
+     196000.0,
+     387000.0
+    ],
+    "to_waves_of_birth_power": 0.5256242944044436,
+    "shares_of_what_the_waves_get": [
+     0.1295510169977728,
+     0.33657931152379594,
+     0.5338696714784312
+    ],
+    "electrons_by_drag_over_waves": 0.07008994077530481,
+    "of_which_above_the_birth_energy": 0.06732340019921157,
+    "ions_by_drag_over_waves": 0.06628086039151342,
+    "mean_time_in_the_trap_ms": 92.04672116298846,
+    "energy_residual_of_birth_power": 0.0006529035389995071
+   },
+   "n3 absent (n5 1.5e5, n13 2.1e6)": {
+    "E_V_per_m": [
+     0.0,
+     150000.0,
+     2100000.0
+    ],
+    "to_waves_of_birth_power": 0.4841927096002261,
+    "shares_of_what_the_waves_get": [
+     0.0,
+     0.09769024151590305,
+     0.9023097584840969
+    ],
+    "electrons_by_drag_over_waves": 0.09216058551334616,
+    "of_which_above_the_birth_energy": 0.08746958805594768,
+    "ions_by_drag_over_waves": 0.1436074882041458,
+    "mean_time_in_the_trap_ms": 127.73317839645208,
+    "energy_residual_of_birth_power": 0.0016986950446024247
+   }
+  }
+ },
+ "column": {
+  "midplane": 0.5962847939999438,
+  "uniform_over_abs_z_below_L": 0.4220449481717328,
+  "flatter_minimum_uniform_births": {
+   "power_2": 0.4220449481717328,
+   "power_4": 0.48818073727080447,
+   "power_6": 0.5180587397565162,
+   "power_8": 0.535021622851715
+  },
+  "parabola_births_weighted_to_the_midplane": 0.5069701062655486
+ },
+ "tail": {
+  "critical_energy_boron_MeV": 20.056327449000758,
+  "electron_share_of_drag_power": {
+   "1.8 MeV": 0.02618238862750375,
+   "5.0 MeV": 0.1106951402476398,
+   "6.0 MeV": 0.14061663506477445,
+   "7.0 MeV": 0.17094398285573537
+  }
+ },
+ "remedies": {
+  "all three, n3 with an ion sink 10 x its electron damping": {
+   "scraper at 5.5 MeV": {
+    "E_V_per_m": [
+     173000.0,
+     196000.0,
+     387000.0
+    ],
+    "to_waves_of_birth_power": 0.13900942462057236,
+    "shares_of_what_the_waves_get": [
+     0.10641648656263968,
+     0.2872617160775913,
+     0.606321797359769
+    ],
+    "electrons_by_drag_over_waves": 0.012259692440359533,
+    "of_which_above_the_birth_energy": 0.0071932490988537556,
+    "ions_by_drag_over_waves": 0.06314329141494229,
+    "carried_out_through_the_top_of_birth_power": 0.4475720922430406,
+    "alphas_leaving_through_the_top": 0.2792236547643954,
+    "mean_time_in_the_trap_ms": 14.659342895389598,
+    "energy_residual_of_birth_power": 0.000412045257890854
+   },
+   "scraper at 6 MeV": {
+    "E_V_per_m": [
+     173000.0,
+     196000.0,
+     387000.0
+    ],
+    "to_waves_of_birth_power": 0.16609838066902904,
+    "shares_of_what_the_waves_get": [
+     0.1075697620294745,
+     0.2893266087881193,
+     0.6031036291824061
+    ],
+    "electrons_by_drag_over_waves": 0.013598338884544255,
+    "of_which_above_the_birth_energy": 0.008654305749661414,
+    "ions_by_drag_over_waves": 0.06251710184848738,
+    "carried_out_through_the_top_of_birth_power": 0.41836840833080347,
+    "alphas_leaving_through_the_top": 0.23400843092962859,
+    "mean_time_in_the_trap_ms": 18.087766329506596,
+    "energy_residual_of_birth_power": 0.0004582434433767776
+   },
+   "scraper at 7.3 MeV": {
+    "E_V_per_m": [
+     173000.0,
+     196000.0,
+     387000.0
+    ],
+    "to_waves_of_birth_power": 0.2515726056668721,
+    "shares_of_what_the_waves_get": [
+     0.11567783866889614,
+     0.3193113157840868,
+     0.5650108455470171
+    ],
+    "electrons_by_drag_over_waves": 0.015670334990986263,
+    "of_which_above_the_birth_energy": 0.0115056437890011,
+    "ions_by_drag_over_waves": 0.05669979340457376,
+    "carried_out_through_the_top_of_birth_power": 0.32742195279815195,
+    "alphas_leaving_through_the_top": 0.1468495496379666,
+    "mean_time_in_the_trap_ms": 26.720527223936617,
+    "energy_residual_of_birth_power": 0.0005497032318192927
+   },
+   "electrons at 250 keV": {
+    "E_V_per_m": [
+     173000.0,
+     196000.0,
+     387000.0
+    ],
+    "to_waves_of_birth_power": 0.5369274991796473,
+    "shares_of_what_the_waves_get": [
+     0.12979234541118387,
+     0.3368957960829384,
+     0.5333118585058776
+    ],
+    "electrons_by_drag_over_waves": 0.04210254536165605,
+    "of_which_above_the_birth_energy": 0.0408419049410274,
+    "ions_by_drag_over_waves": 0.07034566172427476,
+    "carried_out_through_the_top_of_birth_power": 0.0,
+    "alphas_leaving_through_the_top": 0.0,
+    "mean_time_in_the_trap_ms": 104.55176216575909,
+    "energy_residual_of_birth_power": 0.0006528367914093134
+   }
+  },
+  "n3 absent (n5 1.5e5, n13 2.1e6)": {
+   "scraper at 5.5 MeV": {
+    "E_V_per_m": [
+     0.0,
+     150000.0,
+     2100000.0
+    ],
+    "to_waves_of_birth_power": -0.14697457049022863,
+    "shares_of_what_the_waves_get": [
+     -0.0,
+     0.14363865272417503,
+     0.8563613472758249
+    ],
+    "electrons_by_drag_over_waves": -0.008385533350887129,
+    "of_which_above_the_birth_energy": -0.004989600072357816,
+    "ions_by_drag_over_waves": -0.07907745675574845,
+    "carried_out_through_the_top_of_birth_power": 0.7313231410766512,
+    "alphas_leaving_through_the_top": 0.4332081255594804,
+    "mean_time_in_the_trap_ms": 13.367696681274591,
+    "energy_residual_of_birth_power": 0.0005522089850147909
+   },
+   "scraper at 6 MeV": {
+    "E_V_per_m": [
+     0.0,
+     150000.0,
+     2100000.0
+    ],
+    "to_waves_of_birth_power": -0.1379612592004288,
+    "shares_of_what_the_waves_get": [
+     -0.0,
+     0.12587108359534938,
+     0.8741289164046505
+    ],
+    "electrons_by_drag_over_waves": -0.013261024997255046,
+    "of_which_above_the_birth_energy": -0.00860353353689996,
+    "ions_by_drag_over_waves": -0.11143143150027085,
+    "carried_out_through_the_top_of_birth_power": 0.718148003149851,
+    "alphas_leaving_through_the_top": 0.3841037471510201,
+    "mean_time_in_the_trap_ms": 17.815886909099028,
+    "energy_residual_of_birth_power": 0.0007382752544937565
+   },
+   "scraper at 7.3 MeV": {
+    "E_V_per_m": [
+     0.0,
+     150000.0,
+     2100000.0
+    ],
+    "to_waves_of_birth_power": -0.10685358988994889,
+    "shares_of_what_the_waves_get": [
+     -0.0,
+     0.158848436389034,
+     0.841151563610966
+    ],
+    "electrons_by_drag_over_waves": -0.0326427945949172,
+    "of_which_above_the_birth_energy": -0.02391418033227844,
+    "ions_by_drag_over_waves": -0.21499149111368857,
+    "carried_out_through_the_top_of_birth_power": 0.6780034450511231,
+    "alphas_leaving_through_the_top": 0.2903748262723844,
+    "mean_time_in_the_trap_ms": 28.75081952955243,
+    "energy_residual_of_birth_power": 0.0009592705628500254
+   },
+   "electrons at 250 keV": {
+    "E_V_per_m": [
+     0.0,
+     150000.0,
+     2100000.0
+    ],
+    "to_waves_of_birth_power": 0.5024480959197347,
+    "shares_of_what_the_waves_get": [
+     0.0,
+     0.0997852595731015,
+     0.9002147404268985
+    ],
+    "electrons_by_drag_over_waves": 0.048429053857503276,
+    "of_which_above_the_birth_energy": 0.04632548523739319,
+    "ions_by_drag_over_waves": 0.14243911372147453,
+    "carried_out_through_the_top_of_birth_power": 0.0,
+    "alphas_leaving_through_the_top": 0.0,
+    "mean_time_in_the_trap_ms": 135.92605076597252,
+    "energy_residual_of_birth_power": 0.0016982462853590485
+   }
+  }
+ },
+ "spectrum": {
+  "n5 1.5e5, n13 2.1e6 (as in drag)": {
+   "E_V_per_m": [
+    0.0,
+    150000.0,
+    2100000.0
+   ],
+   "to_waves_of_birth_power": 0.4841927096002261,
+   "shares_of_what_the_waves_get": [
+    0.0,
+    0.09769024151590305,
+    0.9023097584840969
+   ],
+   "share_of_the_further_waves": 0.0,
+   "electrons_by_drag_over_waves": 0.09216058551334616,
+   "of_which_above_the_birth_energy": 0.08746958805594768,
+   "ions_by_drag_over_waves": 0.1436074882041458,
+   "carried_out_through_the_top_of_birth_power": 0.0,
+   "alphas_leaving_through_the_top": 0.0,
+   "mean_time_in_the_trap_ms": 127.73317839645208,
+   "energy_residual_of_birth_power": 0.0016986950446024247
+  },
+  "the same with every wave 0.71 times as wide": {
+   "E_V_per_m": [
+    0.0,
+    150000.0,
+    2100000.0
+   ],
+   "to_waves_of_birth_power": 0.4232881120417941,
+   "shares_of_what_the_waves_get": [
+    0.0,
+    0.09844680082125304,
+    0.901553199178747
+   ],
+   "share_of_the_further_waves": 0.0,
+   "electrons_by_drag_over_waves": 0.18042557895740982,
+   "of_which_above_the_birth_energy": 0.17181150694819738,
+   "ions_by_drag_over_waves": 0.23344365554042787,
+   "carried_out_through_the_top_of_birth_power": 0.0,
+   "alphas_leaving_through_the_top": 0.0,
+   "mean_time_in_the_trap_ms": 201.06289607450287,
+   "energy_residual_of_birth_power": 0.001822841938444467
+  },
+  "n5 1.5e5, n13 1.5e6, second n13 1.5e6": {
+   "E_V_per_m": [
+    0.0,
+    150000.0,
+    1500000.0,
+    1500000.0
+   ],
+   "to_waves_of_birth_power": 0.5123295189887932,
+   "shares_of_what_the_waves_get": [
+    0.0,
+    0.0346751693496135,
+    0.6668187646277667
+   ],
+   "share_of_the_further_waves": 0.29850606602262,
+   "electrons_by_drag_over_waves": 0.06086320221330459,
+   "of_which_above_the_birth_energy": 0.05772624876000447,
+   "ions_by_drag_over_waves": 0.10697599778075986,
+   "carried_out_through_the_top_of_birth_power": 0.0,
+   "alphas_leaving_through_the_top": 0.0,
+   "mean_time_in_the_trap_ms": 90.89288558992685,
+   "energy_residual_of_birth_power": 0.0016672985830946145
+  },
+  "n5 1.5e5, n13 2.1e6, second n13 5e5": {
+   "E_V_per_m": [
+    0.0,
+    150000.0,
+    2100000.0,
+    500000.0
+   ],
+   "to_waves_of_birth_power": 0.49947305445574175,
+   "shares_of_what_the_waves_get": [
+    0.0,
+    0.051597769629099274,
+    0.8636668950706201
+   ],
+   "share_of_the_further_waves": 0.08473533530028061,
+   "electrons_by_drag_over_waves": 0.07537391041916017,
+   "of_which_above_the_birth_energy": 0.07164747887595765,
+   "ions_by_drag_over_waves": 0.12256964537638039,
+   "carried_out_through_the_top_of_birth_power": 0.0,
+   "alphas_leaving_through_the_top": 0.0,
+   "mean_time_in_the_trap_ms": 106.71773883482365,
+   "energy_residual_of_birth_power": 0.0016893298726491264
+  },
+  "n5 1.5e5, n13 2.1e6, n11 5e5": {
+   "E_V_per_m": [
+    0.0,
+    150000.0,
+    2100000.0,
+    500000.0
+   ],
+   "to_waves_of_birth_power": 0.4993314823647387,
+   "shares_of_what_the_waves_get": [
+    0.0,
+    0.06241816169702715,
+    0.7008930515695995
+   ],
+   "share_of_the_further_waves": 0.23668878673337346,
+   "electrons_by_drag_over_waves": 0.07540070155837121,
+   "of_which_above_the_birth_energy": 0.07192563724733886,
+   "ions_by_drag_over_waves": 0.12290124363071529,
+   "carried_out_through_the_top_of_birth_power": 0.0,
+   "alphas_leaving_through_the_top": 0.0,
+   "mean_time_in_the_trap_ms": 102.38025056326425,
+   "energy_residual_of_birth_power": 0.0016986896056945828
+  },
+  "n5 1.5e5, n13 1.5e6, second n13 1.5e6, n11 5e5": {
+   "E_V_per_m": [
+    0.0,
+    150000.0,
+    1500000.0,
+    1500000.0,
+    500000.0
+   ],
+   "to_waves_of_birth_power": 0.5122889985466667,
+   "shares_of_what_the_waves_get": [
+    0.0,
+    0.023076118186977485,
+    0.5122745890329755
+   ],
+   "share_of_the_further_waves": 0.46464929278004696,
+   "electrons_by_drag_over_waves": 0.06327430157707041,
+   "of_which_above_the_birth_energy": 0.06038989689207699,
+   "ions_by_drag_over_waves": 0.10465726124236759,
+   "carried_out_through_the_top_of_birth_power": 0.0,
+   "alphas_leaving_through_the_top": 0.0,
+   "mean_time_in_the_trap_ms": 87.50491004248316,
+   "energy_residual_of_birth_power": 0.0016672936816913733
+  },
+  "n5 5e5, n13 2.1e6": {
+   "E_V_per_m": [
+    0.0,
+    500000.0,
+    2100000.0
+   ],
+   "to_waves_of_birth_power": 0.5432967374103884,
+   "shares_of_what_the_waves_get": [
+    0.0,
+    0.24150007364990778,
+    0.7584999263500922
+   ],
+   "share_of_the_further_waves": 0.0,
+   "electrons_by_drag_over_waves": 0.03893265250311502,
+   "of_which_above_the_birth_energy": 0.03725671325907146,
+   "ions_by_drag_over_waves": 0.06169051050092282,
+   "carried_out_through_the_top_of_birth_power": 0.0,
+   "alphas_leaving_through_the_top": 0.0,
+   "mean_time_in_the_trap_ms": 54.986700689967925,
+   "energy_residual_of_birth_power": 0.0013137765722741287
+  },
+  "n5 1.5e5, n13 2.1e6, perfect wall at 5.5 MeV": {
+   "E_V_per_m": [
+    0.0,
+    150000.0,
+    2100000.0
+   ],
+   "to_waves_of_birth_power": 0.5417013489732211,
+   "shares_of_what_the_waves_get": [
+    0.0,
+    0.10657724514558911,
+    0.8934227548544108
+   ],
+   "share_of_the_further_waves": 0.0,
+   "electrons_by_drag_over_waves": 0.0131349514398556,
+   "of_which_above_the_birth_energy": 0.008941964337404759,
+   "ions_by_drag_over_waves": 0.09144027840771667,
+   "carried_out_through_the_top_of_birth_power": 0.0,
+   "alphas_leaving_through_the_top": 0.0,
+   "mean_time_in_the_trap_ms": 62.61312723562752,
+   "energy_residual_of_birth_power": 0.0016986950447138943
+  },
+  "n5 1.5e5, n13 2.1e6, perfect wall at 6 MeV": {
+   "E_V_per_m": [
+    0.0,
+    150000.0,
+    2100000.0
+   ],
+   "to_waves_of_birth_power": 0.5387348501623535,
+   "shares_of_what_the_waves_get": [
+    0.0,
+    0.10650748773689142,
+    0.8934925122631087
+   ],
+   "share_of_the_further_waves": 0.0,
+   "electrons_by_drag_over_waves": 0.015471631807441152,
+   "of_which_above_the_birth_energy": 0.01125555636895484,
+   "ions_by_drag_over_waves": 0.09518585001436433,
+   "carried_out_through_the_top_of_birth_power": 0.0,
+   "alphas_leaving_through_the_top": 0.0,
+   "mean_time_in_the_trap_ms": 67.06639784121798,
+   "energy_residual_of_birth_power": 0.0016986950448451845
+  },
+  "n5 1.5e5, n13 2.1e6, perfect wall at 7.3 MeV": {
+   "E_V_per_m": [
+    0.0,
+    150000.0,
+    2100000.0
+   ],
+   "to_waves_of_birth_power": 0.5314974851763433,
+   "shares_of_what_the_waves_get": [
+    0.0,
+    0.10583246202222636,
+    0.8941675379777736
+   ],
+   "share_of_the_further_waves": 0.0,
+   "electrons_by_drag_over_waves": 0.022001533060831267,
+   "of_which_above_the_birth_energy": 0.017728047610806912,
+   "ions_by_drag_over_waves": 0.10377969589882353,
+   "carried_out_through_the_top_of_birth_power": 0.0,
+   "alphas_leaving_through_the_top": 0.0,
+   "mean_time_in_the_trap_ms": 77.513875922894,
+   "energy_residual_of_birth_power": 0.0016986950446678721
+  },
+  "n3 1.73e5 with an ion sink, n5 1.96e5, n13 3.87e5, perfect wall at 6 MeV": {
+   "E_V_per_m": [
+    173000.0,
+    196000.0,
+    387000.0
+   ],
+   "to_waves_of_birth_power": 0.5724962985405196,
+   "shares_of_what_the_waves_get": [
+    0.1342306931246147,
+    0.3403985334842512,
+    0.5253707733911341
+   ],
+   "share_of_the_further_waves": 0.0,
+   "electrons_by_drag_over_waves": 0.009858778851519697,
+   "of_which_above_the_birth_energy": 0.007318743322980199,
+   "ions_by_drag_over_waves": 0.033473906561193804,
+   "carried_out_through_the_top_of_birth_power": 0.0,
+   "alphas_leaving_through_the_top": 0.0,
+   "mean_time_in_the_trap_ms": 37.328193599744814,
+   "energy_residual_of_birth_power": 0.0006529035389970443
+  },
+  "n5 1.5e5, n13 2.1e6, field shelf at 0.10%, transit integral in that field": {
+   "E_V_per_m": [
+    0.0,
+    150000.0,
+    2100000.0
+   ],
+   "to_waves_of_birth_power": 0.47711279936402373,
+   "shares_of_what_the_waves_get": [
+    0.0,
+    0.09543915656649418,
+    0.9045608434335058
+   ],
+   "share_of_the_further_waves": 0.0,
+   "electrons_by_drag_over_waves": 0.10132934783342462,
+   "of_which_above_the_birth_energy": 0.09621675984614823,
+   "ions_by_drag_over_waves": 0.15277261083563043,
+   "carried_out_through_the_top_of_birth_power": 0.0,
+   "alphas_leaving_through_the_top": 0.0,
+   "mean_time_in_the_trap_ms": 135.58376462622817,
+   "energy_residual_of_birth_power": 0.0016968991823761129
+  },
+  "n5 1.5e5, n13 2.1e6, field shelf at 0.25%, transit integral in that field": {
+   "E_V_per_m": [
+    0.0,
+    150000.0,
+    2100000.0
+   ],
+   "to_waves_of_birth_power": 0.48566764877862534,
+   "shares_of_what_the_waves_get": [
+    0.0,
+    0.09878048840709021,
+    0.9012195115929098
+   ],
+   "share_of_the_further_waves": 0.0,
+   "electrons_by_drag_over_waves": 0.09032258572792597,
+   "of_which_above_the_birth_energy": 0.08567554543489565,
+   "ions_by_drag_over_waves": 0.1416843591537041,
+   "carried_out_through_the_top_of_birth_power": 0.0,
+   "alphas_leaving_through_the_top": 0.0,
+   "mean_time_in_the_trap_ms": 126.14370328115149,
+   "energy_residual_of_birth_power": 0.0016947191934768647
+  },
+  "n5 1.5e5, n13 2.1e6, field shelf at 0.55%, transit integral in that field": {
+   "E_V_per_m": [
+    0.0,
+    150000.0,
+    2100000.0
+   ],
+   "to_waves_of_birth_power": 0.4843560905127546,
+   "shares_of_what_the_waves_get": [
+    0.0,
+    0.09788401508970807,
+    0.902115984910292
+   ],
+   "share_of_the_further_waves": 0.0,
+   "electrons_by_drag_over_waves": 0.09195275221485132,
+   "of_which_above_the_birth_energy": 0.08726855083827556,
+   "ions_by_drag_over_waves": 0.14339701026875176,
+   "carried_out_through_the_top_of_birth_power": 0.0,
+   "alphas_leaving_through_the_top": 0.0,
+   "mean_time_in_the_trap_ms": 127.55521137810265,
+   "energy_residual_of_birth_power": 0.0016979843662960534
+  },
+  "n5 1.5e5, n13 2.1e6, field shelf at 0.23%, rule: no kick above the resonance (withdrawn)": {
+   "E_V_per_m": [
+    0.0,
+    150000.0,
+    2100000.0
+   ],
+   "to_waves_of_birth_power": 0.5416403608007598,
+   "shares_of_what_the_waves_get": [
+    0.0,
+    0.10774897797233936,
+    0.8922510220276607
+   ],
+   "share_of_the_further_waves": 0.0,
+   "electrons_by_drag_over_waves": 0.013169045374927971,
+   "of_which_above_the_birth_energy": 0.008908496028296136,
+   "ions_by_drag_over_waves": 0.0915305585627034,
+   "carried_out_through_the_top_of_birth_power": 0.0,
+   "alphas_leaving_through_the_top": 0.0,
+   "mean_time_in_the_trap_ms": 62.62986858465823,
+   "energy_residual_of_birth_power": 0.00169869504711331
+  },
+  "n5 1.5e5, n13 2.1e6, field shelf at 0.25%, rule: no kick above the resonance (withdrawn)": {
+   "E_V_per_m": [
+    0.0,
+    150000.0,
+    2100000.0
+   ],
+   "to_waves_of_birth_power": 0.5377714902492619,
+   "shares_of_what_the_waves_get": [
+    0.0,
+    0.10820622672457392,
+    0.8917937732754262
+   ],
+   "share_of_the_further_waves": 0.0,
+   "electrons_by_drag_over_waves": 0.016298915250589466,
+   "of_which_above_the_birth_energy": 0.012075234850801949,
+   "ions_by_drag_over_waves": 0.09634819025286051,
+   "carried_out_through_the_top_of_birth_power": 0.0,
+   "alphas_leaving_through_the_top": 0.0,
+   "mean_time_in_the_trap_ms": 68.4966077469574,
+   "energy_residual_of_birth_power": 0.0016986950419960506
+  },
+  "n5 1.5e5, n13 2.1e6, field shelf at 0.27%, rule: no kick above the resonance (withdrawn)": {
+   "E_V_per_m": [
+    0.0,
+    150000.0,
+    2100000.0
+   ],
+   "to_waves_of_birth_power": 0.5337406099077038,
+   "shares_of_what_the_waves_get": [
+    0.0,
+    0.10773810191831491,
+    0.8922618980816851
+   ],
+   "share_of_the_further_waves": 0.0,
+   "electrons_by_drag_over_waves": 0.019879701274448776,
+   "of_which_above_the_birth_energy": 0.015624175786079147,
+   "ions_by_drag_over_waves": 0.1011702637140311,
+   "carried_out_through_the_top_of_birth_power": 0.0,
+   "alphas_leaving_through_the_top": 0.0,
+   "mean_time_in_the_trap_ms": 74.34530951240367,
+   "energy_residual_of_birth_power": 0.0016986950438398379
+  },
+  "n5 1.5e5, n13 2.1e6, field shelf at 0.30%, rule: no kick above the resonance (withdrawn)": {
+   "E_V_per_m": [
+    0.0,
+    150000.0,
+    2100000.0
+   ],
+   "to_waves_of_birth_power": 0.5276977650151636,
+   "shares_of_what_the_waves_get": [
+    0.0,
+    0.1068983708316578,
+    0.8931016291683422
+   ],
+   "share_of_the_further_waves": 0.0,
+   "electrons_by_drag_over_waves": 0.02590188896396132,
+   "of_which_above_the_birth_energy": 0.021597632019478768,
+   "ions_by_drag_over_waves": 0.10798559686940758,
+   "carried_out_through_the_top_of_birth_power": 0.0,
+   "alphas_leaving_through_the_top": 0.0,
+   "mean_time_in_the_trap_ms": 82.75816696915027,
+   "energy_residual_of_birth_power": 0.0016986950468099525
+  }
+ },
+ "flattening": {
+  "species": "O16",
+  "E_V_per_m": [
+   10000.0,
+   150000.0,
+   2100000.0
+  ],
+  "rows": [
+   {
+    "K_perp_keV": 50.0,
+    "rate_per_s": {
+     "n3": 10.64594006648233,
+     "n5": 26.69157822904824,
+     "n13": 4.519249896471928e-12
+    }
+   },
+   {
+    "K_perp_keV": 100.0,
+    "rate_per_s": {
+     "n3": 179.63145010476305,
+     "n5": 283.09258687578483,
+     "n13": 3.2110863726070386e-06
+    }
+   },
+   {
+    "K_perp_keV": 200.0,
+    "rate_per_s": {
+     "n3": 329.11383608129375,
+     "n5": 1687.60697647595,
+     "n13": 0.009706429223461528
+    }
+   },
+   {
+    "K_perp_keV": 300.0,
+    "rate_per_s": {
+     "n3": 286.2315760025666,
+     "n5": 3871.796818773771,
+     "n13": 0.6373502992181352
+    }
+   },
+   {
+    "K_perp_keV": 600.0,
+    "rate_per_s": {
+     "n3": 63.91723808521706,
+     "n5": 9685.831569011554,
+     "n13": 382.03249884880506
+    }
+   },
+   {
+    "K_perp_keV": 1200.0,
+    "rate_per_s": {
+     "n3": 1.8726381291574499,
+     "n5": 6776.142324656363,
+     "n13": 51296.69213800939
+    }
+   },
+   {
+    "K_perp_keV": 2400.0,
+    "rate_per_s": {
+     "n3": 0.00029999057494318164,
+     "n5": 24.897072501731337,
+     "n13": 132989.3784574716
+    }
+   }
+  ],
+  "collisions_per_s_estimate": 30.0,
+  "note": "collisions: slowing of a 300 keV oxygen-16 ion on boron (27 1/s) and protons (2.5 1/s), Spitzer estimate"
+ },
+ "shelf": {
+  "alphas_kick_variance_shelf_over_parabola": {
+   "n3": {
+    "K_total_MeV": [
+     2.0,
+     3.0,
+     4.0,
+     5.0,
+     6.0,
+     7.0,
+     8.0,
+     10.0
+    ],
+    "rows": {
+     "K_par_0.003_MeV": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "K_par_0.01_MeV": [
+      0.46641313611315915,
+      1.4218007377363717,
+      11.559448562497913,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "K_par_0.03_MeV": [
+      0.9165935000953108,
+      0.8556757207724156,
+      0.7114870868446059,
+      0.6876566792246334,
+      0.728971306023826,
+      0.6657302453513629,
+      0.28761793432537175,
+      22.564786934383836
+     ],
+     "K_par_0.1_MeV": [
+      0.9819458979854349,
+      0.9654979225898244,
+      0.9475049016059831,
+      0.9282671778271008,
+      0.9074297742847279,
+      0.889037551520845,
+      0.8609536257680653,
+      0.8161927423766333
+     ],
+     "K_par_0.3_MeV": [
+      0.9952357876223761,
+      0.9898654621141657,
+      0.9842932318085085,
+      0.9785583196162769,
+      0.9727053986014743,
+      0.9667852592557008,
+      0.960856040936999,
+      0.9492446335099217
+     ],
+     "K_par_1.0_MeV": [
+      0.998996951207005,
+      0.9973691461208196,
+      0.9957200197342632,
+      0.9940541917610094,
+      0.9923764940727656,
+      0.9906919745460336,
+      0.9890059011181954,
+      0.985651290559328
+     ]
+    },
+    "resolution_of_one_pass_at_5e6_m_per_s": 0.0131643525644848,
+    "offset_delta": 0.0020286828282147784
+   },
+   "n5": {
+    "K_total_MeV": [
+     2.0,
+     3.0,
+     4.0,
+     5.0,
+     6.0,
+     7.0,
+     8.0,
+     10.0
+    ],
+    "rows": {
+     "K_par_0.003_MeV": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "K_par_0.01_MeV": [
+      1.0554413895699237,
+      1.0874637010276351,
+      2.0038117391083516,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "K_par_0.03_MeV": [
+      1.0177313479291588,
+      0.9768923792257238,
+      0.9198998579330337,
+      0.7593624104668013,
+      0.6897906915502934,
+      0.7018781831122763,
+      11.021356172491803,
+      0.695873708844895
+     ],
+     "K_par_0.1_MeV": [
+      1.0094288647734342,
+      0.9973794573363044,
+      0.9830681162202771,
+      0.9667570519671647,
+      0.9488821041983152,
+      0.9300463806792526,
+      0.9122075409839533,
+      0.8784631309100718
+     ],
+     "K_par_0.3_MeV": [
+      1.00439766635319,
+      1.0000610124254605,
+      0.9954170403975764,
+      0.9905281298072405,
+      0.9854679666628414,
+      0.9803225989809689,
+      0.9751916828847389,
+      0.965449199944255
+     ],
+     "K_par_1.0_MeV": [
+      1.0016693744538223,
+      1.0002902678982457,
+      0.9988783394227041,
+      0.9974410870201019,
+      0.9959864233004276,
+      0.9945226727853352,
+      0.9930585685584632,
+      0.9901662489383408
+     ]
+    },
+    "resolution_of_one_pass_at_5e6_m_per_s": 0.009246949720849969,
+    "offset_delta": 0.0011189574991856688
+   },
+   "n13": {
+    "K_total_MeV": [
+     2.0,
+     3.0,
+     4.0,
+     5.0,
+     6.0,
+     7.0,
+     8.0,
+     10.0
+    ],
+    "rows": {
+     "K_par_0.003_MeV": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "K_par_0.01_MeV": [
+      0.9563366874394071,
+      1.098739086331291,
+      12.4853909841803,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "K_par_0.03_MeV": [
+      1.0100900575415483,
+      0.9520254348229005,
+      0.4175266652963395,
+      1.0907298896618998,
+      0.8826365051236039,
+      0.5348133003320025,
+      0.5147111055672444,
+      0.0376178916076787
+     ],
+     "K_par_0.1_MeV": [
+      1.0041826518510584,
+      0.9958230769026915,
+      0.9840705082648655,
+      0.9702038761948635,
+      0.9576075765058061,
+      0.9551653842509291,
+      0.9947859101738976,
+      0.42296328693486357
+     ],
+     "K_par_0.3_MeV": [
+      1.0019303888250868,
+      0.9991731759323014,
+      0.9960399582962689,
+      0.9927365849350174,
+      0.9895358180105501,
+      0.9867858399404038,
+      0.9849209938224105,
+      0.986104259708123
+     ],
+     "K_par_1.0_MeV": [
+      1.0007182986533936,
+      0.9998533697445489,
+      0.9989500888664363,
+      0.9980296293600882,
+      0.9971151028690788,
+      0.996231394357557,
+      0.9954049658175824,
+      0.9940362461251708
+     ]
+    },
+    "resolution_of_one_pass_at_5e6_m_per_s": 0.004743434304859471,
+    "offset_delta": 0.0008216236916125386
+   }
+  },
+  "protons_second_order": {
+   "n13": {
+    "offset_delta2": 0.00772461538461533,
+    "rows": [
+     {
+      "K_MeV": 0.3,
+      "pitch": 1.0,
+      "shelf_0.55_per_cent_over_parabola": 1.000372276943914,
+      "shelf_0.25_per_cent_over_parabola": 1.0483863093358927,
+      "over_exact_resonance_in_a_uniform_field": 0.0011083322968255577
+     },
+     {
+      "K_MeV": 0.3,
+      "pitch": 1.5,
+      "shelf_0.55_per_cent_over_parabola": 1.0000015003514708,
+      "shelf_0.25_per_cent_over_parabola": 0.994443037919414,
+      "over_exact_resonance_in_a_uniform_field": 0.01705742669030289
+     },
+     {
+      "K_MeV": 0.3,
+      "pitch": 1.9,
+      "shelf_0.55_per_cent_over_parabola": 0.9999947858664019,
+      "shelf_0.25_per_cent_over_parabola": 0.9965440087636149,
+      "over_exact_resonance_in_a_uniform_field": 0.030855956962294002
+     },
+     {
+      "K_MeV": 0.6,
+      "pitch": 1.0,
+      "shelf_0.55_per_cent_over_parabola": 0.9999955211750956,
+      "shelf_0.25_per_cent_over_parabola": 0.9985750248885583,
+      "over_exact_resonance_in_a_uniform_field": 0.05865350501299382
+     },
+     {
+      "K_MeV": 0.6,
+      "pitch": 1.5,
+      "shelf_0.55_per_cent_over_parabola": 0.9999986886023063,
+      "shelf_0.25_per_cent_over_parabola": 1.0000307415862273,
+      "over_exact_resonance_in_a_uniform_field": 0.14054807353122423
+     },
+     {
+      "K_MeV": 0.6,
+      "pitch": 1.9,
+      "shelf_0.55_per_cent_over_parabola": 0.9999995021439712,
+      "shelf_0.25_per_cent_over_parabola": 1.0001851845659975,
+      "over_exact_resonance_in_a_uniform_field": 0.1800431485626324
+     },
+     {
+      "K_MeV": 1.0,
+      "pitch": 1.0,
+      "shelf_0.55_per_cent_over_parabola": 0.9999991641528565,
+      "shelf_0.25_per_cent_over_parabola": 1.0001166861820545,
+      "over_exact_resonance_in_a_uniform_field": 0.16781410295097376
+     },
+     {
+      "K_MeV": 1.0,
+      "pitch": 1.5,
+      "shelf_0.55_per_cent_over_parabola": 1.000000270488843,
+      "shelf_0.25_per_cent_over_parabola": 1.0002204700437578,
+      "over_exact_resonance_in_a_uniform_field": 0.28376856662260913
+     },
+     {
+      "K_MeV": 1.0,
+      "pitch": 1.9,
+      "shelf_0.55_per_cent_over_parabola": 1.0000003840304552,
+      "shelf_0.25_per_cent_over_parabola": 1.0001945239738863,
+      "over_exact_resonance_in_a_uniform_field": 0.33080324390069527
+     },
+     {
+      "K_MeV": 1.5,
+      "pitch": 1.0,
+      "shelf_0.55_per_cent_over_parabola": 1.0000001075432634,
+      "shelf_0.25_per_cent_over_parabola": 1.00020409975059,
+      "over_exact_resonance_in_a_uniform_field": 0.2692864338124881
+     },
+     {
+      "K_MeV": 1.5,
+      "pitch": 1.5,
+      "shelf_0.55_per_cent_over_parabola": 1.0000003618917015,
+      "shelf_0.25_per_cent_over_parabola": 1.0001399581477803,
+      "over_exact_resonance_in_a_uniform_field": 0.393357354978835
+     },
+     {
+      "K_MeV": 1.5,
+      "pitch": 1.9,
+      "shelf_0.55_per_cent_over_parabola": 1.00000033952817,
+      "shelf_0.25_per_cent_over_parabola": 1.0001068084381441,
+      "over_exact_resonance_in_a_uniform_field": 0.4399113407710027
+     }
+    ]
+   },
+   "n5": {
+    "offset_delta2": 0.008024000000000031,
+    "rows": [
+     {
+      "K_MeV": 0.3,
+      "pitch": 1.0,
+      "shelf_0.55_per_cent_over_parabola": 1.000168846859639,
+      "shelf_0.25_per_cent_over_parabola": 1.0047955931010555,
+      "over_exact_resonance_in_a_uniform_field": 0.25409038294457736
+     },
+     {
+      "K_MeV": 0.3,
+      "pitch": 1.5,
+      "shelf_0.55_per_cent_over_parabola": 1.0000668010192357,
+      "shelf_0.25_per_cent_over_parabola": 1.0014586513318147,
+      "over_exact_resonance_in_a_uniform_field": 0.3838741450131496
+     },
+     {
+      "K_MeV": 0.3,
+      "pitch": 1.9,
+      "shelf_0.55_per_cent_over_parabola": 1.0000409356056248,
+      "shelf_0.25_per_cent_over_parabola": 1.0007142760921164,
+      "over_exact_resonance_in_a_uniform_field": 0.43227914591461936
+     },
+     {
+      "K_MeV": 0.6,
+      "pitch": 1.0,
+      "shelf_0.55_per_cent_over_parabola": 1.000018993984982,
+      "shelf_0.25_per_cent_over_parabola": 1.000087030035896,
+      "over_exact_resonance_in_a_uniform_field": 0.49511223183677994
+     },
+     {
+      "K_MeV": 0.6,
+      "pitch": 1.5,
+      "shelf_0.55_per_cent_over_parabola": 0.9999909773935151,
+      "shelf_0.25_per_cent_over_parabola": 0.9994110279953862,
+      "over_exact_resonance_in_a_uniform_field": 0.6064204218610779
+     },
+     {
+      "K_MeV": 0.6,
+      "pitch": 1.9,
+      "shelf_0.55_per_cent_over_parabola": 0.9999856003970364,
+      "shelf_0.25_per_cent_over_parabola": 0.9993019846618241,
+      "over_exact_resonance_in_a_uniform_field": 0.6438508924776424
+     },
+     {
+      "K_MeV": 1.0,
+      "pitch": 1.0,
+      "shelf_0.55_per_cent_over_parabola": 0.9999899916114363,
+      "shelf_0.25_per_cent_over_parabola": 0.9993957606972067,
+      "over_exact_resonance_in_a_uniform_field": 0.6325254335344065
+     },
+     {
+      "K_MeV": 1.0,
+      "pitch": 1.5,
+      "shelf_0.55_per_cent_over_parabola": 0.999981823253835,
+      "shelf_0.25_per_cent_over_parabola": 0.9992731792184977,
+      "over_exact_resonance_in_a_uniform_field": 0.7204937807122638
+     },
+     {
+      "K_MeV": 1.0,
+      "pitch": 1.9,
+      "shelf_0.55_per_cent_over_parabola": 0.9999809152043423,
+      "shelf_0.25_per_cent_over_parabola": 0.9992793066355515,
+      "over_exact_resonance_in_a_uniform_field": 0.7489727835624664
+     },
+     {
+      "K_MeV": 1.5,
+      "pitch": 1.0,
+      "shelf_0.55_per_cent_over_parabola": 0.9999846752684814,
+      "shelf_0.25_per_cent_over_parabola": 0.9993351981005508,
+      "over_exact_resonance_in_a_uniform_field": 0.7109302013821442
+     },
+     {
+      "K_MeV": 1.5,
+      "pitch": 1.5,
+      "shelf_0.55_per_cent_over_parabola": 0.9999824739552703,
+      "shelf_0.25_per_cent_over_parabola": 0.9993575628288636,
+      "over_exact_resonance_in_a_uniform_field": 0.7828184531935678
+     },
+     {
+      "K_MeV": 1.5,
+      "pitch": 1.9,
+      "shelf_0.55_per_cent_over_parabola": 0.9999827460512299,
+      "shelf_0.25_per_cent_over_parabola": 0.9993886771363347,
+      "over_exact_resonance_in_a_uniform_field": 0.8056751194033226
+     }
+    ]
+   },
+   "n3": {
+    "offset_delta2": 0.008939999999999948,
+    "rows": [
+     {
+      "K_MeV": 0.3,
+      "pitch": 1.0,
+      "shelf_0.55_per_cent_over_parabola": 1.0000603572702296,
+      "shelf_0.25_per_cent_over_parabola": 0.9995357344502499,
+      "over_exact_resonance_in_a_uniform_field": 0.4583136027009932
+     },
+     {
+      "K_MeV": 0.3,
+      "pitch": 1.5,
+      "shelf_0.55_per_cent_over_parabola": 0.9998788798263162,
+      "shelf_0.25_per_cent_over_parabola": 0.9976670601521522,
+      "over_exact_resonance_in_a_uniform_field": 0.5759644443656272
+     },
+     {
+      "K_MeV": 0.3,
+      "pitch": 1.9,
+      "shelf_0.55_per_cent_over_parabola": 0.9998495630676733,
+      "shelf_0.25_per_cent_over_parabola": 0.9974191343507882,
+      "over_exact_resonance_in_a_uniform_field": 0.6158143630939349
+     },
+     {
+      "K_MeV": 0.6,
+      "pitch": 1.0,
+      "shelf_0.55_per_cent_over_parabola": 0.9998437081551187,
+      "shelf_0.25_per_cent_over_parabola": 0.9974588371286432,
+      "over_exact_resonance_in_a_uniform_field": 0.6668687056622264
+     },
+     {
+      "K_MeV": 0.6,
+      "pitch": 1.5,
+      "shelf_0.55_per_cent_over_parabola": 0.9998398415570687,
+      "shelf_0.25_per_cent_over_parabola": 0.9976190832896364,
+      "over_exact_resonance_in_a_uniform_field": 0.748504351315111
+     },
+     {
+      "K_MeV": 0.6,
+      "pitch": 1.9,
+      "shelf_0.55_per_cent_over_parabola": 0.9998459807171133,
+      "shelf_0.25_per_cent_over_parabola": 0.997752429109881,
+      "over_exact_resonance_in_a_uniform_field": 0.7746440882783026
+     },
+     {
+      "K_MeV": 1.0,
+      "pitch": 1.0,
+      "shelf_0.55_per_cent_over_parabola": 0.9998538490899405,
+      "shelf_0.25_per_cent_over_parabola": 0.9978354889699809,
+      "over_exact_resonance_in_a_uniform_field": 0.7684678248520008
+     },
+     {
+      "K_MeV": 1.0,
+      "pitch": 1.5,
+      "shelf_0.55_per_cent_over_parabola": 0.9998738130762804,
+      "shelf_0.25_per_cent_over_parabola": 0.9982075618396516,
+      "over_exact_resonance_in_a_uniform_field": 0.8277539968205462
+     },
+     {
+      "K_MeV": 1.0,
+      "pitch": 1.9,
+      "shelf_0.55_per_cent_over_parabola": 0.9998830709542621,
+      "shelf_0.25_per_cent_over_parabola": 0.998355957478504,
+      "over_exact_resonance_in_a_uniform_field": 0.8463383872134994
+     },
+     {
+      "K_MeV": 1.5,
+      "pitch": 1.0,
+      "shelf_0.55_per_cent_over_parabola": 0.9998791638397649,
+      "shelf_0.25_per_cent_over_parabola": 0.9982702344598867,
+      "over_exact_resonance_in_a_uniform_field": 0.8229581588020871
+     },
+     {
+      "K_MeV": 1.5,
+      "pitch": 1.5,
+      "shelf_0.55_per_cent_over_parabola": 0.9999012386640435,
+      "shelf_0.25_per_cent_over_parabola": 0.9986280523492282,
+      "over_exact_resonance_in_a_uniform_field": 0.8692365554878204
+     },
+     {
+      "K_MeV": 1.5,
+      "pitch": 1.9,
+      "shelf_0.55_per_cent_over_parabola": 0.9999097448633191,
+      "shelf_0.25_per_cent_over_parabola": 0.9987558789089391,
+      "over_exact_resonance_in_a_uniform_field": 0.883595691676698
+     }
+    ]
+   }
+  },
+  "protons_against_length": {
+   "n13": {
+    "L_10_m": [
+     0.019753760973338412,
+     0.03241553534434612
+    ],
+    "L_20_m": [
+     0.00027918270750051325,
+     0.0007911107550477
+    ],
+    "L_30_m": [
+     3.921119454577114e-06,
+     1.9214434904735264e-05
+    ],
+    "L_50_m": [
+     7.704372257197863e-10,
+     1.1300582533074224e-08
+    ]
+   },
+   "n5": {
+    "L_10_m": [
+     0.3677457280501677,
+     0.4145439717442566
+    ],
+    "L_20_m": [
+     0.11860481743586211,
+     0.1532772367207875
+    ],
+    "L_30_m": [
+     0.03814448269846103,
+     0.056537714043533395
+    ],
+    "L_50_m": [
+     0.003938561994792078,
+     0.007681014949711971
+    ]
+   },
+   "n3": {
+    "L_10_m": [
+     0.5602587639376551,
+     0.6000734635045226
+    ],
+    "L_20_m": [
+     0.2860677825465905,
+     0.3320031850130721
+    ],
+    "L_30_m": [
+     0.1457333426309179,
+     0.1833227014296207
+    ],
+    "L_50_m": [
+     0.03776879498766483,
+     0.055826079910737444
+    ]
+   }
+  }
+ }
+}

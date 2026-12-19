@@ -1,0 +1,4 @@
+Electric hills at both ends hold the fuel. They also trap cooled helium. Schematic, not to scale.
+A long tube of fuel and helium ends in two dense plasma plugs.
+[report/dossiers/01_plain_dt_tandem.md:4]
+[report/dossiers/01_plain_dt_tandem.md:11]

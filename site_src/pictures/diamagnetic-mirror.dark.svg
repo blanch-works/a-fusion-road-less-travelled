@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540">
+  <title>Diamagnetic mirror</title>
+  <desc>The hot core pushes field lines into a narrow shell. Both ends remain open.</desc>
+  <rect id="paper" width="960" height="540" fill="#141c23" />
+  <g fill="none">
+    <ellipse cx="480" cy="270" rx="308.0" ry="104.0" fill="#89ceff" opacity="0.019" />
+    <ellipse cx="480" cy="270" rx="297.05" ry="100.3" fill="#89ceff" opacity="0.019" />
+    <ellipse cx="480" cy="270" rx="286.1" ry="96.6" fill="#89ceff" opacity="0.019" />
+    <ellipse cx="480" cy="270" rx="275.15" ry="92.91" fill="#89ceff" opacity="0.019" />
+    <ellipse cx="480" cy="270" rx="264.2" ry="89.21" fill="#89ceff" opacity="0.019" />
+    <ellipse cx="480" cy="270" rx="253.24" ry="85.51" fill="#89ceff" opacity="0.019" />
+    <ellipse cx="480" cy="270" rx="242.29" ry="81.81" fill="#89ceff" opacity="0.019" />
+    <ellipse cx="480" cy="270" rx="231.34" ry="78.12" fill="#89ceff" opacity="0.019" />
+    <ellipse cx="480" cy="270" rx="220.39" ry="74.42" fill="#89ceff" opacity="0.019" />
+    <ellipse cx="480" cy="270" rx="209.44" ry="70.72" fill="#89ceff" opacity="0.019" />
+    <ellipse cx="480" cy="270" rx="198.49" ry="67.02" fill="#89ceff" opacity="0.019" />
+    <ellipse cx="480" cy="270" rx="187.54" ry="63.32" fill="#89ceff" opacity="0.019" />
+    <ellipse cx="480" cy="270" rx="176.59" ry="59.63" fill="#89ceff" opacity="0.019" />
+    <ellipse cx="480" cy="270" rx="165.64" ry="55.93" fill="#89ceff" opacity="0.019" />
+    <ellipse cx="480" cy="270" rx="154.68" ry="52.23" fill="#89ceff" opacity="0.019" />
+    <ellipse cx="480" cy="270" rx="143.73" ry="48.53" fill="#89ceff" opacity="0.019" />
+    <ellipse cx="480" cy="270" rx="132.78" ry="44.84" fill="#89ceff" opacity="0.019" />
+    <ellipse cx="480" cy="270" rx="121.83" ry="41.14" fill="#89ceff" opacity="0.019" />
+    <ellipse cx="480" cy="270" rx="110.88" ry="37.44" fill="#89ceff" opacity="0.019" />
+    <ellipse cx="480" cy="270" rx="99.93" ry="33.74" fill="#89ceff" opacity="0.019" />
+    <ellipse cx="480" cy="270" rx="88.98" ry="30.04" fill="#89ceff" opacity="0.019" />
+    <ellipse cx="480" cy="270" rx="78.03" ry="26.35" fill="#89ceff" opacity="0.019" />
+    <ellipse cx="480" cy="270" rx="67.08" ry="22.65" fill="#89ceff" opacity="0.019" />
+    <ellipse cx="480" cy="270" rx="56.12" ry="18.95" fill="#89ceff" opacity="0.019" />
+    <ellipse cx="480" cy="270" rx="45.17" ry="15.25" fill="#89ceff" opacity="0.019" />
+    <ellipse cx="480" cy="270" rx="34.22" ry="11.56" fill="#89ceff" opacity="0.019" />
+    <ellipse cx="480" cy="270" rx="23.27" ry="7.86" fill="#89ceff" opacity="0.019" />
+    <ellipse cx="480" cy="270" rx="12.32" ry="4.16" fill="#89ceff" opacity="0.019" />
+    <path d="M47 251 H157 C236 251 261 166 340 166 H620 C699 166 724 251 803 251 H913 L913 289 H803 C724 289 699 374 620 374 H340 C261 374 236 289 157 289 H47Z" fill="#89ceff" opacity="0.13" />
+    <path d="M47 289 H157 C236 289 261 374 340 374 H620 C699 374 724 289 803 289 H913" stroke="#89ceff" stroke-width="1.8" opacity="1" />
+    <path d="M47 297 H157 C236 297 261 382 340 382 H620 C699 382 724 297 803 297 H913" stroke="#b4c4cf" stroke-width="1.8" opacity="1" />
+    <path d="M47 305 H157 C236 305 261 390 340 390 H620 C699 390 724 305 803 305 H913" stroke="#b4c4cf" stroke-width="1.8" opacity="1" />
+    <path d="M47 313 H157 C236 313 261 398 340 398 H620 C699 398 724 313 803 313 H913" stroke="#b4c4cf" stroke-width="1.8" opacity="1" />
+    <path d="M47 321 H157 C236 321 261 406 340 406 H620 C699 406 724 321 803 321 H913" stroke="#b4c4cf" stroke-width="1.8" opacity="1" />
+    <path d="M47 251 H157 C236 251 261 166 340 166 H620 C699 166 724 251 803 251 H913" stroke="#89ceff" stroke-width="1.8" opacity="1" />
+    <path d="M47 243 H157 C236 243 261 158 340 158 H620 C699 158 724 243 803 243 H913" stroke="#b4c4cf" stroke-width="1.8" opacity="1" />
+    <path d="M47 235 H157 C236 235 261 150 340 150 H620 C699 150 724 235 803 235 H913" stroke="#b4c4cf" stroke-width="1.8" opacity="1" />
+    <path d="M47 227 H157 C236 227 261 142 340 142 H620 C699 142 724 227 803 227 H913" stroke="#b4c4cf" stroke-width="1.8" opacity="1" />
+    <path d="M47 219 H157 C236 219 261 134 340 134 H620 C699 134 724 219 803 219 H913" stroke="#b4c4cf" stroke-width="1.8" opacity="1" />
+    <path d="M144 205 a11 65 0 0 1 0 130" stroke="#b4c4cf" stroke-width="1.4" opacity="0.36" />
+    <g transform="translate(144.0 168.5) rotate(0.00)">
+      <rect x="-23.0" y="-36.5" width="46" height="73" fill="#202b34" stroke="#e5ebef" stroke-width="2.4" />
+      <path d="M-22.0,31.5 -18.0,35.5 M-22.0,23.5 -10.0,35.5 M-22.0,15.5 -2.0,35.5 M-22.0,7.5 6.0,35.5 M-22.0,-0.5 14.0,35.5 M-22.0,-8.5 22.0,35.5 M-22.0,-16.5 22.0,27.5 M-22.0,-24.5 22.0,19.5 M-22.0,-32.5 22.0,11.5 M-17.0,-35.5 22.0,3.5 M-9.0,-35.5 22.0,-4.5 M-1.0,-35.5 22.0,-12.5 M7.0,-35.5 22.0,-20.5 M15.0,-35.5 22.0,-28.5" stroke="#b4c4cf" stroke-width="1.3" opacity="0.55" />
+    </g>
+    <g transform="translate(144.0 371.5) rotate(0.00)">
+      <rect x="-23.0" y="-36.5" width="46" height="73" fill="#202b34" stroke="#e5ebef" stroke-width="2.4" />
+      <path d="M-22.0,31.5 -18.0,35.5 M-22.0,23.5 -10.0,35.5 M-22.0,15.5 -2.0,35.5 M-22.0,7.5 6.0,35.5 M-22.0,-0.5 14.0,35.5 M-22.0,-8.5 22.0,35.5 M-22.0,-16.5 22.0,27.5 M-22.0,-24.5 22.0,19.5 M-22.0,-32.5 22.0,11.5 M-17.0,-35.5 22.0,3.5 M-9.0,-35.5 22.0,-4.5 M-1.0,-35.5 22.0,-12.5 M7.0,-35.5 22.0,-20.5 M15.0,-35.5 22.0,-28.5" stroke="#b4c4cf" stroke-width="1.3" opacity="0.55" />
+    </g>
+    <path d="M816 205 a11 65 0 0 1 0 130" stroke="#b4c4cf" stroke-width="1.4" opacity="0.36" />
+    <g transform="translate(816.0 168.5) rotate(0.00)">
+      <rect x="-23.0" y="-36.5" width="46" height="73" fill="#202b34" stroke="#e5ebef" stroke-width="2.4" />
+      <path d="M-22.0,31.5 -18.0,35.5 M-22.0,23.5 -10.0,35.5 M-22.0,15.5 -2.0,35.5 M-22.0,7.5 6.0,35.5 M-22.0,-0.5 14.0,35.5 M-22.0,-8.5 22.0,35.5 M-22.0,-16.5 22.0,27.5 M-22.0,-24.5 22.0,19.5 M-22.0,-32.5 22.0,11.5 M-17.0,-35.5 22.0,3.5 M-9.0,-35.5 22.0,-4.5 M-1.0,-35.5 22.0,-12.5 M7.0,-35.5 22.0,-20.5 M15.0,-35.5 22.0,-28.5" stroke="#b4c4cf" stroke-width="1.3" opacity="0.55" />
+    </g>
+    <g transform="translate(816.0 371.5) rotate(0.00)">
+      <rect x="-23.0" y="-36.5" width="46" height="73" fill="#202b34" stroke="#e5ebef" stroke-width="2.4" />
+      <path d="M-22.0,31.5 -18.0,35.5 M-22.0,23.5 -10.0,35.5 M-22.0,15.5 -2.0,35.5 M-22.0,7.5 6.0,35.5 M-22.0,-0.5 14.0,35.5 M-22.0,-8.5 22.0,35.5 M-22.0,-16.5 22.0,27.5 M-22.0,-24.5 22.0,19.5 M-22.0,-32.5 22.0,11.5 M-17.0,-35.5 22.0,3.5 M-9.0,-35.5 22.0,-4.5 M-1.0,-35.5 22.0,-12.5 M7.0,-35.5 22.0,-20.5 M15.0,-35.5 22.0,-28.5" stroke="#b4c4cf" stroke-width="1.3" opacity="0.55" />
+    </g>
+    <g transform="translate(362.0 111.0) rotate(0.00)">
+      <rect x="-17.0" y="-13.0" width="34" height="26" fill="#202b34" stroke="#e5ebef" stroke-width="2.4" />
+      <path d="M-16.0,-8.0 -12.0,-12.0 M-16.0,0.0 -4.0,-12.0 M-16.0,8.0 4.0,-12.0 M-12.0,12.0 12.0,-12.0 M-4.0,12.0 16.0,-8.0 M4.0,12.0 16.0,0.0 M12.0,12.0 16.0,8.0" stroke="#b4c4cf" stroke-width="1.3" opacity="0.55" />
+    </g>
+    <g transform="translate(362.0 429.0) rotate(0.00)">
+      <rect x="-17.0" y="-13.0" width="34" height="26" fill="#202b34" stroke="#e5ebef" stroke-width="2.4" />
+      <path d="M-16.0,-8.0 -12.0,-12.0 M-16.0,0.0 -4.0,-12.0 M-16.0,8.0 4.0,-12.0 M-12.0,12.0 12.0,-12.0 M-4.0,12.0 16.0,-8.0 M4.0,12.0 16.0,0.0 M12.0,12.0 16.0,8.0" stroke="#b4c4cf" stroke-width="1.3" opacity="0.55" />
+    </g>
+    <g transform="translate(598.0 111.0) rotate(0.00)">
+      <rect x="-17.0" y="-13.0" width="34" height="26" fill="#202b34" stroke="#e5ebef" stroke-width="2.4" />
+      <path d="M-16.0,-8.0 -12.0,-12.0 M-16.0,0.0 -4.0,-12.0 M-16.0,8.0 4.0,-12.0 M-12.0,12.0 12.0,-12.0 M-4.0,12.0 16.0,-8.0 M4.0,12.0 16.0,0.0 M12.0,12.0 16.0,8.0" stroke="#b4c4cf" stroke-width="1.3" opacity="0.55" />
+    </g>
+    <g transform="translate(598.0 429.0) rotate(0.00)">
+      <rect x="-17.0" y="-13.0" width="34" height="26" fill="#202b34" stroke="#e5ebef" stroke-width="2.4" />
+      <path d="M-16.0,-8.0 -12.0,-12.0 M-16.0,0.0 -4.0,-12.0 M-16.0,8.0 4.0,-12.0 M-12.0,12.0 12.0,-12.0 M-4.0,12.0 16.0,-8.0 M4.0,12.0 16.0,0.0 M12.0,12.0 16.0,8.0" stroke="#b4c4cf" stroke-width="1.3" opacity="0.55" />
+    </g>
+    <path d="M480 260V164" stroke="#ffb284" stroke-width="3.5" opacity="1" />
+    <polygon points="480.0,164.0 488.0,183.0 480.0,179.0 472.0,183.0" fill="#ffb284" />
+  </g>
+  <g id="labels" font-family="DejaVu Sans, sans-serif" font-weight="400" text-anchor="middle">
+    <polyline points="144.0,75.0 144.0,132.0" stroke="#b4c4cf" stroke-width="1.6" fill="none" />
+    <circle cx="144" cy="132" r="3" fill="#e5ebef" />
+    <text x="164" y="58" font-size="37" fill="#e5ebef">End magnets</text>
+    <polyline points="539.0,75.0 539.0,144.0" stroke="#b4c4cf" stroke-width="1.6" fill="none" />
+    <circle cx="539" cy="144" r="3" fill="#e5ebef" />
+    <text x="595" y="58" font-size="37" fill="#e5ebef">Magnetic shell</text>
+    <polyline points="436.0,472.0 436.0,307.0" stroke="#b4c4cf" stroke-width="1.6" fill="none" />
+    <circle cx="436" cy="307" r="3" fill="#e5ebef" />
+    <text x="365" y="512" font-size="37" fill="#e5ebef">Field-free core</text>
+    <polyline points="875.0,472.0 875.0,284.0" stroke="#b4c4cf" stroke-width="1.6" fill="none" />
+    <circle cx="875" cy="284" r="3" fill="#e5ebef" />
+    <text x="830" y="512" font-size="37" fill="#e5ebef">Exit</text>
+  </g>
+</svg>

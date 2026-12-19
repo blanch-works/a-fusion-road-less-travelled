@@ -1,0 +1,395 @@
+{
+ "metadata": {
+  "description": "Alpha drive over electron damping (resonant rates) of the fastest-growing axial mode of each harmonic",
+  "source": "findings/stage3a_axial_modes.json (single-branch axial eigenmodes, 2% alpha inventory)",
+  "status": "inventory, not a competition model"
+ },
+ "cases": {
+  "R2-L5": {
+   "resonant_branch_n": 7,
+   "branches": {
+    "3": {
+     "drive_over_electron_damping_min": 72.04394941920718,
+     "drive_over_electron_damping_max": 72.04394941920718,
+     "gamma_over_Omp_max": 0.0013580380850346646,
+     "ion_irreversible_share_max": 1.1148070157047431e-10,
+     "entries": [
+      {
+       "electron_model": "cutoff_c",
+       "k_perp_rho_p": 4.905728505002979,
+       "gamma_over_Omp": 0.0013580380850346646,
+       "drive_over_electron_damping": 72.04394941920718,
+       "electron_irreversible_share": 0.016263906461936428,
+       "ion_irreversible_share": 1.1148070157047431e-10
+      }
+     ]
+    },
+    "7": {
+     "drive_over_electron_damping_min": 3125.41603684416,
+     "drive_over_electron_damping_max": 4949.201522318416,
+     "gamma_over_Omp_max": 0.010115493306214996,
+     "ion_irreversible_share_max": 1.8915416099721531e-06,
+     "entries": [
+      {
+       "electron_model": "cutoff_c",
+       "k_perp_rho_p": 3.4963803744117334,
+       "gamma_over_Omp": 0.010110246953099315,
+       "drive_over_electron_damping": 3125.41603684416,
+       "electron_irreversible_share": 0.0007736215255273581,
+       "ion_irreversible_share": 1.8915416099721531e-06
+      },
+      {
+       "electron_model": "juttner_1d",
+       "k_perp_rho_p": 3.4963803744117334,
+       "gamma_over_Omp": 0.010115493306214996,
+       "drive_over_electron_damping": 4949.201522318416,
+       "electron_irreversible_share": 0.0004885035960945339,
+       "ion_irreversible_share": 1.8889973215960947e-06
+      },
+      {
+       "electron_model": "cutoff_c",
+       "k_perp_rho_p": 3.4963803744117334,
+       "gamma_over_Omp": 0.01011380295729918,
+       "drive_over_electron_damping": 3139.9575283600607,
+       "electron_irreversible_share": 0.0007698993838323206,
+       "ion_irreversible_share": 1.8614701168235427e-06
+      }
+     ]
+    },
+    "11": {
+     "drive_over_electron_damping_min": 24902.659070606685,
+     "drive_over_electron_damping_max": 24902.659070606685,
+     "gamma_over_Omp_max": 0.005150048136162464,
+     "ion_irreversible_share_max": 0.008123597014030677,
+     "entries": [
+      {
+       "electron_model": "cutoff_c",
+       "k_perp_rho_p": 5.204362023632987,
+       "gamma_over_Omp": 0.005150048136162464,
+       "drive_over_electron_damping": 24902.659070606685,
+       "electron_irreversible_share": 3.427657413177284e-05,
+       "ion_irreversible_share": 0.008123597014030677
+      }
+     ]
+    },
+    "13": {
+     "drive_over_electron_damping_min": 136613.72319517852,
+     "drive_over_electron_damping_max": 136613.72319517852,
+     "gamma_over_Omp_max": 0.008608161534537681,
+     "ion_irreversible_share_max": 1.8303418150153877e-05,
+     "entries": [
+      {
+       "electron_model": "cutoff_c",
+       "k_perp_rho_p": 7.666344253975582,
+       "gamma_over_Omp": 0.008608161534537681,
+       "drive_over_electron_damping": 136613.72319517852,
+       "electron_irreversible_share": 1.2654901559142135e-05,
+       "ion_irreversible_share": 1.8303418150153877e-05
+      }
+     ]
+    }
+   },
+   "resonant_over_strongest_competitor": 0.03622770397120022
+  },
+  "R2-L10": {
+   "resonant_branch_n": 7,
+   "branches": {
+    "3": {
+     "drive_over_electron_damping_min": 351.6933555333602,
+     "drive_over_electron_damping_max": 351.6933555333602,
+     "gamma_over_Omp_max": 0.001822106723692671,
+     "ion_irreversible_share_max": 7.570864103632706e-12,
+     "entries": [
+      {
+       "electron_model": "cutoff_c",
+       "k_perp_rho_p": 4.905728505002979,
+       "gamma_over_Omp": 0.001822106723692671,
+       "drive_over_electron_damping": 351.6933555333602,
+       "electron_irreversible_share": 0.004675222511144821,
+       "ion_irreversible_share": 7.570864103632706e-12
+      }
+     ]
+    },
+    "5": {
+     "drive_over_electron_damping_min": 57919.65406865181,
+     "drive_over_electron_damping_max": 57919.65406865181,
+     "gamma_over_Omp_max": 0.009950121154217378,
+     "ion_irreversible_share_max": 2.6676824861163025e-11,
+     "entries": [
+      {
+       "electron_model": "cutoff_c",
+       "k_perp_rho_p": 2.453529411764706,
+       "gamma_over_Omp": 0.009950121154217378,
+       "drive_over_electron_damping": 57919.65406865181,
+       "electron_irreversible_share": 1.0394507682392717e-05,
+       "ion_irreversible_share": 2.6676824861163025e-11
+      }
+     ]
+    },
+    "7": {
+     "drive_over_electron_damping_min": 8382.54192925297,
+     "drive_over_electron_damping_max": 96506.41966583539,
+     "gamma_over_Omp_max": 0.010779083081597123,
+     "ion_irreversible_share_max": 2.2404609623295388e-09,
+     "entries": [
+      {
+       "electron_model": "cutoff_c",
+       "k_perp_rho_p": 3.4963803744117334,
+       "gamma_over_Omp": 0.010777938904339932,
+       "drive_over_electron_damping": 8382.54192925297,
+       "electron_irreversible_share": 0.00014588646444825998,
+       "ion_irreversible_share": 2.155124521378596e-09
+      },
+      {
+       "electron_model": "juttner_1d",
+       "k_perp_rho_p": 3.4963803744117334,
+       "gamma_over_Omp": 0.010774954062637978,
+       "drive_over_electron_damping": 96506.41966583539,
+       "electron_irreversible_share": 1.2671108005276975e-05,
+       "ion_irreversible_share": 2.2404609623295388e-09
+      },
+      {
+       "electron_model": "cutoff_c",
+       "k_perp_rho_p": 3.4963803744117334,
+       "gamma_over_Omp": 0.010779083081597123,
+       "drive_over_electron_damping": 8404.957863413996,
+       "electron_irreversible_share": 0.00014548064500853635,
+       "ion_irreversible_share": 2.110569263621101e-09
+      }
+     ]
+    },
+    "9": {
+     "drive_over_electron_damping_min": 312094.6700915658,
+     "drive_over_electron_damping_max": 312094.6700915658,
+     "gamma_over_Omp_max": 0.003009281259374226,
+     "ion_irreversible_share_max": 0.0022127410179163818,
+     "entries": [
+      {
+       "electron_model": "cutoff_c",
+       "k_perp_rho_p": 3.2941176470588234,
+       "gamma_over_Omp": 0.003009281259374226,
+       "drive_over_electron_damping": 312094.6700915658,
+       "electron_irreversible_share": 6.289566612084173e-05,
+       "ion_irreversible_share": 0.0022127410179163818
+      }
+     ]
+    },
+    "11": {
+     "drive_over_electron_damping_min": 16044020.635641202,
+     "drive_over_electron_damping_max": 16044020.635641202,
+     "gamma_over_Omp_max": 0.006478693412034536,
+     "ion_irreversible_share_max": 0.0006963022585701266,
+     "entries": [
+      {
+       "electron_model": "cutoff_c",
+       "k_perp_rho_p": 5.204362023632987,
+       "gamma_over_Omp": 0.006478693412034536,
+       "drive_over_electron_damping": 16044020.635641202,
+       "electron_irreversible_share": 7.843318374178464e-08,
+       "ion_irreversible_share": 0.0006963022585701266
+      }
+     ]
+    },
+    "13": {
+     "drive_over_electron_damping_min": 224324674.53066865,
+     "drive_over_electron_damping_max": 224324674.53066865,
+     "gamma_over_Omp_max": 0.009825483691864138,
+     "ion_irreversible_share_max": 3.4417169145605117e-08,
+     "entries": [
+      {
+       "electron_model": "cutoff_c",
+       "k_perp_rho_p": 7.666344253975582,
+       "gamma_over_Omp": 0.009825483691864138,
+       "drive_over_electron_damping": 224324674.53066865,
+       "electron_irreversible_share": 1.0869753963364751e-08,
+       "ion_irreversible_share": 3.4417169145605117e-08
+      }
+     ]
+    }
+   },
+   "resonant_over_strongest_competitor": 0.0004302086690541101
+  },
+  "R5-L5": {
+   "resonant_branch_n": 5,
+   "branches": {
+    "3": {
+     "drive_over_electron_damping_min": 82.05203216386577,
+     "drive_over_electron_damping_max": 110.8396242989798,
+     "gamma_over_Omp_max": 0.001949845210978135,
+     "ion_irreversible_share_max": 9.68356358885642e-11,
+     "entries": [
+      {
+       "electron_model": "cutoff_c",
+       "k_perp_rho_p": 4.905728505002979,
+       "gamma_over_Omp": 0.001934945518301937,
+       "drive_over_electron_damping": 82.05203216386577,
+       "electron_irreversible_share": 0.01140752393486399,
+       "ion_irreversible_share": 9.68356358885642e-11
+      },
+      {
+       "electron_model": "juttner_1d",
+       "k_perp_rho_p": 4.905728505002979,
+       "gamma_over_Omp": 0.001949845210978135,
+       "drive_over_electron_damping": 110.8396242989798,
+       "electron_irreversible_share": 0.00844516491013202,
+       "ion_irreversible_share": 8.690196890629552e-11
+      },
+      {
+       "electron_model": "cutoff_c",
+       "k_perp_rho_p": 4.905728505002979,
+       "gamma_over_Omp": 0.0019329571383885492,
+       "drive_over_electron_damping": 88.2463796630933,
+       "electron_irreversible_share": 0.010606357913124106,
+       "ion_irreversible_share": 3.837626505741082e-11
+      }
+     ]
+    },
+    "5": {
+     "drive_over_electron_damping_min": 1180.9748106838865,
+     "drive_over_electron_damping_max": 1896.471488824191,
+     "gamma_over_Omp_max": 0.007121605503641079,
+     "ion_irreversible_share_max": 9.992027287991129e-09,
+     "entries": [
+      {
+       "electron_model": "cutoff_c",
+       "k_perp_rho_p": 4.5107560949500565,
+       "gamma_over_Omp": 0.007109843000862523,
+       "drive_over_electron_damping": 1180.9748106838865,
+       "electron_irreversible_share": 0.0017597127632788465,
+       "ion_irreversible_share": 9.992027287991129e-09
+      },
+      {
+       "electron_model": "juttner_1d",
+       "k_perp_rho_p": 4.5107560949500565,
+       "gamma_over_Omp": 0.007118654523149659,
+       "drive_over_electron_damping": 1896.471488824191,
+       "electron_irreversible_share": 0.001095828258814365,
+       "ion_irreversible_share": 9.719859556771143e-09
+      },
+      {
+       "electron_model": "cutoff_c",
+       "k_perp_rho_p": 4.5107560949500565,
+       "gamma_over_Omp": 0.007121605503641079,
+       "drive_over_electron_damping": 1241.2479410844207,
+       "electron_irreversible_share": 0.0016754302560036051,
+       "ion_irreversible_share": 8.654168483224895e-09
+      }
+     ]
+    },
+    "13": {
+     "drive_over_electron_damping_min": 52372.03088181234,
+     "drive_over_electron_damping_max": 52372.03088181234,
+     "gamma_over_Omp_max": 0.004836927160630651,
+     "ion_irreversible_share_max": 3.348238002640013e-05,
+     "entries": [
+      {
+       "electron_model": "cutoff_c",
+       "k_perp_rho_p": 7.88235294117647,
+       "gamma_over_Omp": 0.004836927160630651,
+       "drive_over_electron_damping": 52372.03088181234,
+       "electron_irreversible_share": 2.188983679601832e-05,
+       "ion_irreversible_share": 3.348238002640013e-05
+      }
+     ]
+    }
+   },
+   "resonant_over_strongest_competitor": 0.03621153231777373
+  },
+  "R5-L10": {
+   "resonant_branch_n": 5,
+   "branches": {
+    "3": {
+     "drive_over_electron_damping_min": 451.05402722030914,
+     "drive_over_electron_damping_max": 1674.8686439348314,
+     "gamma_over_Omp_max": 0.0027087255297733224,
+     "ion_irreversible_share_max": 1.816701911552439e-11,
+     "entries": [
+      {
+       "electron_model": "cutoff_c",
+       "k_perp_rho_p": 4.905728505002979,
+       "gamma_over_Omp": 0.002698895569285907,
+       "drive_over_electron_damping": 451.05402722030914,
+       "electron_irreversible_share": 0.0028528589432892217,
+       "ion_irreversible_share": 1.816701911552439e-11
+      },
+      {
+       "electron_model": "juttner_1d",
+       "k_perp_rho_p": 4.905728505002979,
+       "gamma_over_Omp": 0.0027087255297733224,
+       "drive_over_electron_damping": 1674.8686439348314,
+       "electron_irreversible_share": 0.0007682117305543018,
+       "ion_irreversible_share": 1.562180918957911e-11
+      },
+      {
+       "electron_model": "cutoff_c",
+       "k_perp_rho_p": 4.905728505002979,
+       "gamma_over_Omp": 0.002705848858550993,
+       "drive_over_electron_damping": 488.42048915854446,
+       "electron_irreversible_share": 0.002636322893126032,
+       "ion_irreversible_share": 4.251892357383792e-12
+      }
+     ]
+    },
+    "5": {
+     "drive_over_electron_damping_min": 11776.098591096625,
+     "drive_over_electron_damping_max": 81373.69010153542,
+     "gamma_over_Omp_max": 0.008123951175156746,
+     "ion_irreversible_share_max": 1.071682318403247e-11,
+     "entries": [
+      {
+       "electron_model": "cutoff_c",
+       "k_perp_rho_p": 4.5107560949500565,
+       "gamma_over_Omp": 0.008113169580235944,
+       "drive_over_electron_damping": 11776.098591096625,
+       "electron_irreversible_share": 0.00025269026048841775,
+       "ion_irreversible_share": 8.923705919180595e-12
+      },
+      {
+       "electron_model": "juttner_1d",
+       "k_perp_rho_p": 4.5107560949500565,
+       "gamma_over_Omp": 0.008113109577351972,
+       "drive_over_electron_damping": 81373.69010153542,
+       "electron_irreversible_share": 3.655698142029424e-05,
+       "ion_irreversible_share": 1.071682318403247e-11
+      },
+      {
+       "electron_model": "cutoff_c",
+       "k_perp_rho_p": 4.5107560949500565,
+       "gamma_over_Omp": 0.008123951175156746,
+       "drive_over_electron_damping": 12560.848763387252,
+       "electron_irreversible_share": 0.00023720625941696917,
+       "ion_irreversible_share": 2.8105847244704257e-12
+      }
+     ]
+    },
+    "13": {
+     "drive_over_electron_damping_min": 90784117.61199182,
+     "drive_over_electron_damping_max": 90784117.61199182,
+     "gamma_over_Omp_max": 0.006128485312228154,
+     "ion_irreversible_share_max": 4.913300359045627e-08,
+     "entries": [
+      {
+       "electron_model": "cutoff_c",
+       "k_perp_rho_p": 7.88235294117647,
+       "gamma_over_Omp": 0.006128485312228154,
+       "drive_over_electron_damping": 90784117.61199182,
+       "electron_irreversible_share": 1.2716405423574371e-08,
+       "ion_irreversible_share": 4.913300359045627e-08
+      }
+     ]
+    }
+   },
+   "resonant_over_strongest_competitor": 0.0008963427991812814
+  }
+ },
+ "skipped": [
+  {
+   "case": "R2-L5",
+   "harmonic_n": 5,
+   "electron_model": "cutoff_c",
+   "k_perp_rho_p": 2.453529411764706,
+   "rate_res_alpha_over_Omp": 0.1310948706294787,
+   "rate_res_e_over_Omp": 0.00011271257394259962
+  }
+ ]
+}

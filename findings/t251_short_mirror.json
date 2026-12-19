@@ -1,0 +1,258 @@
+{
+ "test": "T-251",
+ "inputs": {
+  "t243_budget.json": "fed73ab810cbd16d60686209cc3553634f83d308c0910406212f1574ab7c036d",
+  "t243_pump.json": "0333212089d276666adb554b455bec9e3ecb7e567c12061bbf3b3d55b1c43857",
+  "t249_density.json": "777a154af93c55a35f03c4050d6fad456de8a55542cc0adc77b7f326d4fb0bfc"
+ },
+ "cases": [
+  {
+   "length_m": 30,
+   "radius_m": 1.2998698082580444,
+   "barrier_radius_m": 2.3732267193428203,
+   "throat_radius_m": 0.5813194506329209,
+   "neutron_W_m2": 9809044.84074929,
+   "wall_radius_3MW_m": 4.250160412113114,
+   "heat_W": 695691476.599106,
+   "classical_W": 2648298.2543812576,
+   "max_rate_s_inv": {
+    "paired": 0.8905344428472737,
+    "end": 0.3072170150140115
+   },
+   "rows": [
+    {
+     "L_b_m": 6.0,
+     "pump_time_s": 0.01,
+     "trapped_ratio": 0.7987379420477808,
+     "parent_density": 2e+20,
+     "rate": "nominal",
+     "pump_s_inv": 2.182824606614756,
+     "paired": {
+      "residual_W": -593490509.0497591,
+      "pass_screen": false,
+      "required_fraction_reduction": 0.5920265695426792
+     },
+     "end": {
+      "residual_W": -2116863540.2106318,
+      "pass_screen": false,
+      "required_fraction_reduction": 0.8592571230491759
+     }
+    },
+    {
+     "L_b_m": 6.0,
+     "pump_time_s": 0.01,
+     "trapped_ratio": 0.7987379420477808,
+     "parent_density": 2e+20,
+     "rate": "upper",
+     "pump_s_inv": 2.8391209757034632,
+     "paired": {
+      "residual_W": -894897791.3294746,
+      "pass_screen": false,
+      "required_fraction_reduction": 0.6863344498285702
+     },
+     "end": {
+      "residual_W": -2796356724.9678645,
+      "pass_screen": false,
+      "required_fraction_reduction": 0.8917915024956304
+     }
+    },
+    {
+     "L_b_m": 3.0,
+     "pump_time_s": 0.005,
+     "trapped_ratio": 0.40052018879860884,
+     "parent_density": 1e+20,
+     "rate": "nominal",
+     "pump_s_inv": 1.0945583996099844,
+     "paired": {
+      "residual_W": -93698989.09114796,
+      "pass_screen": false,
+      "required_fraction_reduction": 0.1863984204364143
+     },
+     "end": {
+      "residual_W": -934020226.398023,
+      "pass_screen": false,
+      "required_fraction_reduction": 0.7193233224252997
+     }
+    },
+    {
+     "L_b_m": 3.0,
+     "pump_time_s": 0.005,
+     "trapped_ratio": 0.40052018879860884,
+     "parent_density": 1e+20,
+     "rate": "upper",
+     "pump_s_inv": 1.4148732429929947,
+     "paired": {
+      "residual_W": -240805130.40956283,
+      "pass_screen": false,
+      "required_fraction_reduction": 0.3705906537864446
+     },
+     "end": {
+      "residual_W": -1291452198.763074,
+      "pass_screen": false,
+      "required_fraction_reduction": 0.7828660506971418
+     }
+    },
+    {
+     "L_b_m": 1.5,
+     "pump_time_s": 0.0025,
+     "trapped_ratio": 0.2034726302459565,
+     "parent_density": 5e+19,
+     "rate": "nominal",
+     "pump_s_inv": 0.5560585527398557,
+     "paired": {
+      "residual_W": 153609670.52941188,
+      "pass_screen": true,
+      "required_fraction_reduction": 0
+     },
+     "end": {
+      "residual_W": -306827939.96650386,
+      "pass_screen": false,
+      "required_fraction_reduction": 0.4475095949873129
+     }
+    },
+    {
+     "L_b_m": 1.5,
+     "pump_time_s": 0.0025,
+     "trapped_ratio": 0.2034726302459565,
+     "parent_density": 5e+19,
+     "rate": "upper",
+     "pump_s_inv": 0.7118239559507382,
+     "paired": {
+      "residual_W": 82073655.60343197,
+      "pass_screen": true,
+      "required_fraction_reduction": 0
+     },
+     "end": {
+      "residual_W": -492494370.304095,
+      "pass_screen": false,
+      "required_fraction_reduction": 0.568408716163983
+     }
+    }
+   ]
+  },
+  {
+   "length_m": 50,
+   "radius_m": 1.0068748239242469,
+   "barrier_radius_m": 1.8382935121578412,
+   "throat_radius_m": 0.4502881102255495,
+   "neutron_W_m2": 7598053.462084756,
+   "wall_radius_3MW_m": 2.550096247267868,
+   "heat_W": 695691476.599106,
+   "classical_W": 4413830.423968762,
+   "max_rate_s_inv": {
+    "paired": 0.8866901019154767,
+    "end": 0.3058215736013321
+   },
+   "rows": [
+    {
+     "L_b_m": 6.0,
+     "pump_time_s": 0.01,
+     "trapped_ratio": 0.7987379420477808,
+     "parent_density": 2e+20,
+     "rate": "nominal",
+     "pump_s_inv": 1.3096947639688534,
+     "paired": {
+      "residual_W": -194266937.29570976,
+      "pass_screen": false,
+      "required_fraction_reduction": 0.32297957790677734
+     },
+     "end": {
+      "residual_W": -1176873180.3147337,
+      "pass_screen": false,
+      "required_fraction_reduction": 0.7664940091273015
+     }
+    },
+    {
+     "L_b_m": 6.0,
+     "pump_time_s": 0.01,
+     "trapped_ratio": 0.7987379420477808,
+     "parent_density": 2e+20,
+     "rate": "upper",
+     "pump_s_inv": 1.7034725854220778,
+     "paired": {
+      "residual_W": -375111306.66353893,
+      "pass_screen": false,
+      "required_fraction_reduction": 0.4794808501741886
+     },
+     "end": {
+      "residual_W": -1607996003.1629343,
+      "pass_screen": false,
+      "required_fraction_reduction": 0.8204716787235192
+     }
+    },
+    {
+     "L_b_m": 3.0,
+     "pump_time_s": 0.005,
+     "trapped_ratio": 0.40052018879860884,
+     "parent_density": 1e+20,
+     "rate": "nominal",
+     "pump_s_inv": 0.6567350397659907,
+     "paired": {
+      "residual_W": 105607974.67945677,
+      "pass_screen": true,
+      "required_fraction_reduction": 0
+     },
+     "end": {
+      "residual_W": -429062635.34468055,
+      "pass_screen": false,
+      "required_fraction_reduction": 0.5343303538207689
+     }
+    },
+    {
+     "L_b_m": 3.0,
+     "pump_time_s": 0.005,
+     "trapped_ratio": 0.40052018879860884,
+     "parent_density": 1e+20,
+     "rate": "upper",
+     "pump_s_inv": 0.8489239457957969,
+     "paired": {
+      "residual_W": 17344289.88840796,
+      "pass_screen": true,
+      "required_fraction_reduction": 0
+     },
+     "end": {
+      "residual_W": -654557980.1671934,
+      "pass_screen": false,
+      "required_fraction_reduction": 0.6397538612076146
+     }
+    },
+    {
+     "L_b_m": 1.5,
+     "pump_time_s": 0.0025,
+     "trapped_ratio": 0.2034726302459565,
+     "parent_density": 5e+19,
+     "rate": "nominal",
+     "pump_s_inv": 0.33363513164391345,
+     "paired": {
+      "residual_W": 253993170.45179284,
+      "pass_screen": true,
+      "required_fraction_reduction": 0
+     },
+     "end": {
+      "residual_W": -35080448.20878295,
+      "pass_screen": false,
+      "required_fraction_reduction": 0.08336519570207179
+     }
+    },
+    {
+     "L_b_m": 1.5,
+     "pump_time_s": 0.0025,
+     "trapped_ratio": 0.2034726302459565,
+     "parent_density": 5e+19,
+     "rate": "upper",
+     "pump_s_inv": 0.42709437357044294,
+     "paired": {
+      "residual_W": 211071561.4962049,
+      "pass_screen": true,
+      "required_fraction_reduction": 0
+     },
+     "end": {
+      "residual_W": -151408053.30973428,
+      "pass_screen": false,
+      "required_fraction_reduction": 0.28394848416121465
+     }
+    }
+   ]
+  }
+ ]
+}

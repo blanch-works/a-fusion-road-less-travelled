@@ -1,0 +1,4034 @@
+{
+ "metadata": {
+  "description": "Steady state of the three alpha-driven branches at mirror ratio 5, L = 10 m: model",
+  "P_alpha_W_m2": 17199999.999999996,
+  "merit_weights": {
+   "ions": 0.54,
+   "electron_cost": 4.8
+  },
+  "c_e_W_m2_per_V2m2": {
+   "n3": {
+    "cutoff_c": 7.229080289765379e-06,
+    "magnetic_factor": 2.116079705561401,
+    "magnetic_factor_weighted_with_the_electron_rate": 3.2938461598710336,
+    "juttner_1d": 1.939312575476131e-06
+   },
+   "n5": {
+    "cutoff_c": 1.3155808020835316e-06,
+    "magnetic_factor": 2.2682480154144575,
+    "magnetic_factor_weighted_with_the_electron_rate": 3.3926017086467586,
+    "juttner_1d": 1.89869371545741e-07,
+    "gate": 1.2850549935995626e-06
+   },
+   "n13": {
+    "cutoff_c": 1.5000536301691816e-11,
+    "magnetic_factor": 1.404875747110555,
+    "magnetic_factor_weighted_with_the_electron_rate": 2.20881374304232
+   }
+  },
+  "c_ion_n5_W_m2_per_V4m4": 2.180399971323262e-15,
+  "beat_n13_n3_on_boron": {
+   "W_m2_per_V4m4": 8.448417792167726e-16,
+   "n3_receives_of_what_n13_gives": 0.23104755420055234,
+   "n13_threshold_V_per_m": 168753.53785116188,
+   "source": "stage3a_cross_beat.json"
+  },
+  "boron_sink_n13": {
+   "table_V_per_m_W_m2": [
+    [
+     1000000.0,
+     38070.098197027095
+    ],
+    [
+     1500000.0,
+     477673.162139576
+    ],
+    [
+     2000000.0,
+     5954020.964518508
+    ],
+    [
+     3000000.0,
+     138369957.48325324
+    ]
+   ],
+   "net_share": 1.0,
+   "persisting_share": 0.5076598125314286,
+   "sources": [
+    "stage3a_fuel_net_share.json",
+    "stage3a_fuel_sink_reading.json"
+   ]
+  },
+  "boron_sink_n3": {
+   "table_V_per_m_W_m2": [
+    [
+     300000.0,
+     6.442441785126615
+    ],
+    [
+     1000000.0,
+     120.86701575538925
+    ],
+    [
+     2000000.0,
+     8639885.67771883
+    ]
+   ],
+   "note": "one-pass bulk heating times the strip estimate of its net share"
+  },
+  "tau_slowing_down_s": 0.5,
+  "paths": {
+   "n_K": 30,
+   "n_xi": 32,
+   "n_path": 120
+  },
+  "limits": [
+   "test particles in prescribed waves; of the couplings between waves only the beat of n13 and n3 on boron",
+   "the two beating waves taken collinear across the field; no plasma response at the beat frequency",
+   "protons left out of the balance (net source next to an empty loss cone for all three waves)",
+   "one axial mode per branch; one perpendicular wavenumber per branch",
+   "alphas born at the midplane only; no drag above the birth energy",
+   "births with pitch below 0.2 enter through the analytic kick, which the particle kernel has not checked for them (see not_followed_by_the_kernel)"
+  ]
+ },
+ "scenarios": {
+  "nominal": {
+   "converged": true,
+   "E_V_per_m": {
+    "n3": 1062755.8548268466,
+    "n5": 161069.3739505255,
+    "n13": 0.0
+   },
+   "share_of_alpha_power": {
+    "n3": 0.4747215573929895,
+    "n5": 0.0872600107076217,
+    "n13": 0.0
+   },
+   "share_lost_to_slowing_down": 0.03423844837888109,
+   "channelled_fraction": 0.5619815681006112,
+   "share_of_channelled": {
+    "n3": 0.8447279845804487,
+    "n5": 0.15527201541955127,
+    "n13": 0.0
+   },
+   "balance_residual": 2.0255223079043078e-07,
+   "P_electrons_W_m2": 8198223.406414814,
+   "P_ions_W_m2": 1467856.108873461,
+   "P_boron_W_m2": 1467856.108873461,
+   "ions_W_m2": {
+    "boron_n3_alone": 322.51960794901123,
+    "ion_sink_given_to_n3": 0.0,
+    "boron_n5": 1467533.5892655118,
+    "boron_n13_alone": 0.0,
+    "boron_at_the_beat": 0.0
+   },
+   "electrons_by_wave_W_m2": {
+    "n3": 8164884.783653099,
+    "n5": 33338.6227617149,
+    "n13": 0.0
+   },
+   "n13_to_n3_at_the_beat_W_m2": 0.0,
+   "n13_to_n3_share_of_channelled": 0.0,
+   "electron_share_of_channelled": 0.8481432893479861,
+   "ion_to_electron": 0.179045634170559,
+   "merit": -3.989085358191573,
+   "merit_if_the_ion_sink_given_to_n3_is_worth_nothing": -3.989085358191573,
+   "n5_ion_to_electron": 44.019022613939065,
+   "state": "n3+n5",
+   "states_reached_from_noise": [
+    "n3+n5"
+   ],
+   "runs_from_noise": [
+    {
+     "E_V_per_m": [
+      1062755.8548268466,
+      161069.3739505255,
+      0.29679664999269467
+     ],
+     "settled": true,
+     "mode_energies": [
+      4.067438536950599,
+      4.122779751360192,
+      1.0730419735178347
+     ],
+     "state": "n3+n5"
+    },
+    {
+     "E_V_per_m": [
+      1062756.1202655481,
+      161069.36015964756,
+      0.2967965660467404
+     ],
+     "settled": true,
+     "mode_energies": [
+      0.6563748371902103,
+      0.12347283482394814,
+      0.1254667456208568
+     ],
+     "state": "n3+n5"
+    },
+    {
+     "E_V_per_m": [
+      1062756.1202986476,
+      161069.36014865697,
+      0.29679656603660215
+     ],
+     "settled": true,
+     "mode_energies": [
+      0.7413805225666106,
+      8.857428531203096,
+      6.229630350801536
+     ],
+     "state": "n3+n5"
+    },
+    {
+     "E_V_per_m": [
+      1062756.114098653,
+      161069.36045730617,
+      0.296796567988267
+     ],
+     "settled": true,
+     "mode_energies": [
+      2.2541456194268505,
+      0.132614677091265,
+      1.2914196767275548
+     ],
+     "state": "n3+n5"
+    }
+   ],
+   "largest_log_distance_between_runs": 2.497956295144377e-07,
+   "all_three": {
+    "converged": false
+   },
+   "without_n13": {
+    "converged": true,
+    "E_V_per_m": {
+     "n3": 1062756.1168006288,
+     "n5": 161069.36163518866,
+     "n13": 0.0
+    },
+    "share_of_alpha_power": {
+     "n3": 0.4747215909441338,
+     "n5": 0.0872599838887407,
+     "n13": 0.0
+    },
+    "share_lost_to_slowing_down": 0.03423844164661768,
+    "channelled_fraction": 0.5619815748328745,
+    "share_of_channelled": {
+     "n3": 0.8447280341625246,
+     "n5": 0.15527196583747538,
+     "n13": 0.0
+    },
+    "balance_residual": 2.047287010544435e-09,
+    "P_electrons_W_m2": 8198227.42667397,
+    "P_ions_W_m2": 1467855.6613260445,
+    "P_boron_W_m2": 1467855.6613260445,
+    "ions_W_m2": {
+     "boron_n3_alone": 322.5208899523842,
+     "ion_sink_given_to_n3": 0.0,
+     "boron_n5": 1467533.1404360922,
+     "boron_n13_alone": 0.0,
+     "boron_at_the_beat": 0.0
+    },
+    "electrons_by_wave_W_m2": {
+     "n3": 8164888.809010386,
+     "n5": 33338.61766358428,
+     "n13": 0.0
+    },
+    "n13_to_n3_at_the_beat_W_m2": 0.0,
+    "n13_to_n3_share_of_channelled": 0.0,
+    "electron_share_of_channelled": 0.848143695101633,
+    "ion_to_electron": 0.17904549177913634,
+    "merit": -3.989087331793862,
+    "merit_if_the_ion_sink_given_to_n3_is_worth_nothing": -3.989087331793862,
+    "n5_ion_to_electron": 44.01901588256541,
+    "iterations": 49,
+    "state": "n3+n5",
+    "n13_supply_over_demand_at_small_amplitude": 0.08517268061052062
+   },
+   "without_n3": {
+    "converged": true,
+    "E_V_per_m": {
+     "n3": 0.0,
+     "n5": 150116.27366448194,
+     "n13": 2104935.817929493
+    },
+    "share_of_alpha_power": {
+     "n3": 0.0,
+     "n5": 0.06605887155199446,
+     "n13": 0.514749687150664
+    },
+    "share_lost_to_slowing_down": 0.015411457776833795,
+    "channelled_fraction": 0.5808085587026585,
+    "share_of_channelled": {
+     "n3": 0.0,
+     "n5": 0.1137360504802976,
+     "n13": 0.8862639495197024
+    },
+    "balance_residual": 1.1413539001761483e-09,
+    "P_electrons_W_m2": 29025.043843510062,
+    "P_ions_W_m2": 9960882.164517736,
+    "P_boron_W_m2": 9960882.164517736,
+    "ions_W_m2": {
+     "boron_n3_alone": 0.0,
+     "ion_sink_given_to_n3": 0.0,
+     "boron_n5": 1107254.02885579,
+     "boron_n13_alone": 8853628.135661947,
+     "boron_at_the_beat": 0.0
+    },
+    "electrons_by_wave_W_m2": {
+     "n3": 0.0,
+     "n5": 28958.58014532473,
+     "n13": 66.46369818533152
+    },
+    "n13_to_n3_at_the_beat_W_m2": 0.0,
+    "n13_to_n3_share_of_channelled": 0.0,
+    "electron_share_of_channelled": 0.002905436780770977,
+    "ion_to_electron": 343.18232965374034,
+    "merit": 0.5244849675190889,
+    "merit_if_the_ion_sink_given_to_n3_is_worth_nothing": 0.5244849675190889,
+    "n5_ion_to_electron": 38.235784465232236,
+    "iterations": 34,
+    "state": "n5+n13",
+    "n3_supply_over_demand_at_small_amplitude": 273.0723950648311
+   }
+  },
+  "without the beat (each wave on its own sinks)": {
+   "converged": true,
+   "E_V_per_m": {
+    "n3": 438500.6171726132,
+    "n5": 111164.87185171044,
+    "n13": 2089394.6759142822
+   },
+   "share_of_alpha_power": {
+    "n3": 0.08081651096722164,
+    "n5": 0.020282049788395932,
+    "n13": 0.48598847775985426
+   },
+   "share_lost_to_slowing_down": 0.009132977964020421,
+   "channelled_fraction": 0.5870870385154718,
+   "share_of_channelled": {
+    "n3": 0.1376567794301455,
+    "n5": 0.03454692142357939,
+    "n13": 0.8277962991462751
+   },
+   "balance_residual": 9.598340947440893e-10,
+   "P_electrons_W_m2": 1405973.4547706174,
+   "P_ions_W_m2": 8691923.607283933,
+   "P_boron_W_m2": 8691923.607283933,
+   "ions_W_m2": {
+    "boron_n3_alone": 16.23576281514467,
+    "ion_sink_given_to_n3": 0.0,
+    "boron_n5": 332971.0336872221,
+    "boron_n13_alone": 8358936.337833895,
+    "boron_at_the_beat": 0.0
+   },
+   "electrons_by_wave_W_m2": {
+    "n3": 1390027.7363642503,
+    "n5": 15880.23251342839,
+    "n13": 65.4858929387209
+   },
+   "n13_to_n3_at_the_beat_W_m2": 0.0,
+   "n13_to_n3_share_of_channelled": 0.0,
+   "electron_share_of_channelled": 0.13923428274948665,
+   "ion_to_electron": 6.182139198852804,
+   "merit": -0.20351106990426754,
+   "merit_if_the_ion_sink_given_to_n3_is_worth_nothing": -0.20351106990426754,
+   "n5_ion_to_electron": 20.9676422184411,
+   "iterations": 59,
+   "state": "n3+n5+n13"
+  },
+  "as first modelled (no beat, no magnetic energy in the damping)": {
+   "converged": true,
+   "E_V_per_m": {
+    "n3": 823750.0945882126,
+    "n5": 96241.0302994717,
+    "n13": 2064675.1465813888
+   },
+   "share_of_alpha_power": {
+    "n3": 0.13478068485496378,
+    "n5": 0.01156750048940269,
+    "n13": 0.44312125643084255
+   },
+   "share_lost_to_slowing_down": 0.006750574704283282,
+   "channelled_fraction": 0.589469441775209,
+   "share_of_channelled": {
+    "n3": 0.2286474502377371,
+    "n5": 0.019623579560912836,
+    "n13": 0.7517289702013501
+   },
+   "balance_residual": 7.882737013143164e-10,
+   "P_electrons_W_m2": 2330100.5127876946,
+   "P_ions_W_m2": 7808773.88561728,
+   "P_boron_W_m2": 7808773.88561728,
+   "ions_W_m2": {
+    "boron_n3_alone": 75.38104075363786,
+    "ion_sink_given_to_n3": 0.0,
+    "boron_n5": 187058.4030028617,
+    "boron_n13_alone": 7621640.101573665,
+    "boron_at_the_beat": 0.0
+   },
+   "electrons_by_wave_W_m2": {
+    "n3": 2318152.3849063152,
+    "n5": 11902.611017530642,
+    "n13": 45.516863848488924
+   },
+   "n13_to_n3_at_the_beat_W_m2": 0.0,
+   "n13_to_n3_share_of_channelled": 0.0,
+   "electron_share_of_channelled": 0.22981846122136618,
+   "ion_to_electron": 3.3512605326518683,
+   "merit": -0.6872305829289456,
+   "merit_if_the_ion_sink_given_to_n3_is_worth_nothing": -0.6872305829289456,
+   "n5_ion_to_electron": 15.715745287093277,
+   "iterations": 61,
+   "state": "n3+n5+n13"
+  },
+  "n3 damping weighted with the electron rate": {
+   "converged": true,
+   "E_V_per_m": {
+    "n3": 813741.3255053491,
+    "n5": 174907.37512271313,
+    "n13": 0.0
+   },
+   "share_of_alpha_power": {
+    "n3": 0.43321443233812806,
+    "n5": 0.12092812684187622,
+    "n13": 0.0
+   },
+   "share_lost_to_slowing_down": 0.04207745729948798,
+   "channelled_fraction": 0.5541425591800043,
+   "share_of_channelled": {
+    "n3": 0.7817743379594948,
+    "n5": 0.2182256620405051,
+    "n13": 0.0
+   },
+   "balance_residual": 1.7006778927130064e-08,
+   "P_electrons_W_m2": 7490527.933926828,
+   "P_ions_W_m2": 2040723.7960471238,
+   "P_boron_W_m2": 2040723.7960471238,
+   "ions_W_m2": {
+    "boron_n3_alone": 73.17015494021017,
+    "ion_sink_given_to_n3": 0.0,
+    "boron_n5": 2040650.6258921837,
+    "boron_n13_alone": 0.0,
+    "boron_at_the_beat": 0.0
+   },
+   "electrons_by_wave_W_m2": {
+    "n3": 7451214.773544263,
+    "n5": 39313.160382564995,
+    "n13": 0.0
+   },
+   "n13_to_n3_at_the_beat_W_m2": 0.0,
+   "n13_to_n3_share_of_channelled": 0.0,
+   "electron_share_of_channelled": 0.785891288978873,
+   "ion_to_electron": 0.2724405828331644,
+   "merit": -3.656659499459618,
+   "merit_if_the_ion_sink_given_to_n3_is_worth_nothing": -3.656659499459618,
+   "n5_ion_to_electron": 51.90757003594126,
+   "state": "n3+n5",
+   "states_reached_from_noise": [
+    "n3+n5"
+   ],
+   "runs_from_noise": [
+    {
+     "E_V_per_m": [
+      813741.3255053491,
+      174907.37512271313,
+      0.40774512837398197
+     ],
+     "settled": true,
+     "mode_energies": [
+      4.067438536950599,
+      4.122779751360192,
+      1.0730419735178347
+     ],
+     "state": "n3+n5"
+    },
+    {
+     "E_V_per_m": [
+      813741.3455947647,
+      174907.37370384618,
+      0.40774511547738684
+     ],
+     "settled": true,
+     "mode_energies": [
+      0.6563748371902103,
+      0.12347283482394814,
+      0.1254667456208568
+     ],
+     "state": "n3+n5"
+    },
+    {
+     "E_V_per_m": [
+      813741.3457559678,
+      174907.3736381022,
+      0.4077451153762128
+     ],
+     "settled": true,
+     "mode_energies": [
+      0.7413805225666106,
+      8.857428531203096,
+      6.229630350801536
+     ],
+     "state": "n3+n5"
+    },
+    {
+     "E_V_per_m": [
+      813741.3456002432,
+      174907.3737034836,
+      0.407745115473892
+     ],
+     "settled": true,
+     "mode_energies": [
+      2.2541456194268505,
+      0.132614677091265,
+      1.2914196767275548
+     ],
+     "state": "n3+n5"
+    }
+   ],
+   "largest_log_distance_between_runs": 2.4885817850872627e-08,
+   "all_three": {
+    "converged": false
+   },
+   "without_n13": {
+    "converged": true,
+    "E_V_per_m": {
+     "n3": 813741.3413189154,
+     "n5": 174907.37535126996,
+     "n13": 0.0
+    },
+    "share_of_alpha_power": {
+     "n3": 0.43321443497755996,
+     "n5": 0.12092812494960624,
+     "n13": 0.0
+    },
+    "share_lost_to_slowing_down": 0.04207745655232607,
+    "channelled_fraction": 0.5541425599271662,
+    "share_of_channelled": {
+     "n3": 0.7817743416685041,
+     "n5": 0.21822565833149585,
+     "n13": 0.0
+    },
+    "balance_residual": 2.808723609547976e-09,
+    "P_electrons_W_m2": 7490528.223630889,
+    "P_ions_W_m2": 2040723.80671691,
+    "P_boron_W_m2": 2040723.80671691,
+    "ions_W_m2": {
+     "boron_n3_alone": 73.17015840273274,
+     "ion_sink_given_to_n3": 0.0,
+     "boron_n5": 2040650.6365585073,
+     "boron_n13_alone": 0.0,
+     "boron_at_the_beat": 0.0
+    },
+    "electrons_by_wave_W_m2": {
+     "n3": 7451215.063145581,
+     "n5": 39313.16048530842,
+     "n13": 0.0
+    },
+    "n13_to_n3_at_the_beat_W_m2": 0.0,
+    "n13_to_n3_share_of_channelled": 0.0,
+    "electron_share_of_channelled": 0.7858913183144132,
+    "ion_to_electron": 0.27244057372067526,
+    "merit": -3.656659639821597,
+    "merit_if_the_ion_sink_given_to_n3_is_worth_nothing": -3.656659639821597,
+    "n5_ion_to_electron": 51.9075701715997,
+    "iterations": 51,
+    "state": "n3+n5",
+    "n13_supply_over_demand_at_small_amplitude": 0.17325076830551575
+   },
+   "without_n3": {
+    "converged": true,
+    "E_V_per_m": {
+     "n3": 0.0,
+     "n5": 150116.27366448194,
+     "n13": 2104935.817929493
+    },
+    "share_of_alpha_power": {
+     "n3": 0.0,
+     "n5": 0.06605887155199446,
+     "n13": 0.514749687150664
+    },
+    "share_lost_to_slowing_down": 0.015411457776833795,
+    "channelled_fraction": 0.5808085587026585,
+    "share_of_channelled": {
+     "n3": 0.0,
+     "n5": 0.1137360504802976,
+     "n13": 0.8862639495197024
+    },
+    "balance_residual": 1.1413539001761483e-09,
+    "P_electrons_W_m2": 29025.043843510062,
+    "P_ions_W_m2": 9960882.164517736,
+    "P_boron_W_m2": 9960882.164517736,
+    "ions_W_m2": {
+     "boron_n3_alone": 0.0,
+     "ion_sink_given_to_n3": 0.0,
+     "boron_n5": 1107254.02885579,
+     "boron_n13_alone": 8853628.135661947,
+     "boron_at_the_beat": 0.0
+    },
+    "electrons_by_wave_W_m2": {
+     "n3": 0.0,
+     "n5": 28958.58014532473,
+     "n13": 66.46369818533152
+    },
+    "n13_to_n3_at_the_beat_W_m2": 0.0,
+    "n13_to_n3_share_of_channelled": 0.0,
+    "electron_share_of_channelled": 0.002905436780770977,
+    "ion_to_electron": 343.18232965374034,
+    "merit": 0.5244849675190889,
+    "merit_if_the_ion_sink_given_to_n3_is_worth_nothing": 0.5244849675190889,
+    "n5_ion_to_electron": 38.235784465232236,
+    "iterations": 34,
+    "state": "n5+n13",
+    "n3_supply_over_demand_at_small_amplitude": 175.4310761230014
+   }
+  },
+  "n3 damped as with relativistic electrons (weaker)": {
+   "converged": true,
+   "E_V_per_m": {
+    "n3": 1851912.9097127903,
+    "n5": 134317.78993344173,
+    "n13": 0.0
+   },
+   "share_of_alpha_power": {
+    "n3": 0.5319799893720214,
+    "n5": 0.042609109750347325,
+    "n13": 0.0
+   },
+   "share_lost_to_slowing_down": 0.021630917357123497,
+   "channelled_fraction": 0.5745890991223688,
+   "share_of_channelled": {
+    "n3": 0.9258442079471594,
+    "n5": 0.07415579205284048,
+    "n13": 0.0
+   },
+   "balance_residual": 6.43489752397981e-12,
+   "P_electrons_W_m2": 6674214.408858174,
+   "P_ions_W_m2": 3208718.096256527,
+   "P_boron_W_m2": 3208718.096256527,
+   "ions_W_m2": {
+    "boron_n3_alone": 2499025.430875575,
+    "ion_sink_given_to_n3": 0.0,
+    "boron_n5": 709692.6653809518,
+    "boron_n13_alone": 0.0,
+    "boron_at_the_beat": 0.0
+   },
+   "electrons_by_wave_W_m2": {
+    "n3": 6651030.386433872,
+    "n5": 23184.022424302453,
+    "n13": 0.0
+   },
+   "n13_to_n3_at_the_beat_W_m2": 0.0,
+   "n13_to_n3_share_of_channelled": 0.0,
+   "electron_share_of_channelled": 0.6753273287605545,
+   "ion_to_electron": 0.48076341269436007,
+   "merit": -3.066247935569889,
+   "merit_if_the_ion_sink_given_to_n3_is_worth_nothing": -3.066247935569889,
+   "n5_ion_to_electron": 30.611282735692257,
+   "state": "n3+n5",
+   "states_reached_from_noise": [
+    "n3+n5"
+   ],
+   "runs_from_noise": [
+    {
+     "E_V_per_m": [
+      1851912.9097127903,
+      134317.78993344173,
+      0.1645112597670519
+     ],
+     "settled": true,
+     "mode_energies": [
+      4.067438536950599,
+      4.122779751360192,
+      1.0730419735178347
+     ],
+     "state": "n3+n5"
+    },
+    {
+     "E_V_per_m": [
+      1851912.9097129449,
+      134317.78993343672,
+      0.16451125976703762
+     ],
+     "settled": true,
+     "mode_energies": [
+      0.6563748371902103,
+      0.12347283482394814,
+      0.1254667456208568
+     ],
+     "state": "n3+n5"
+    },
+    {
+     "E_V_per_m": [
+      1851912.9097185372,
+      134317.78993135187,
+      0.16451125976653735
+     ],
+     "settled": true,
+     "mode_energies": [
+      0.7413805225666106,
+      8.857428531203096,
+      6.229630350801536
+     ],
+     "state": "n3+n5"
+    },
+    {
+     "E_V_per_m": [
+      1851912.8611984814,
+      134317.7911180541,
+      0.16451126419567877
+     ],
+     "settled": true,
+     "mode_energies": [
+      2.2541456194268505,
+      0.132614677091265,
+      1.2914196767275548
+     ],
+     "state": "n3+n5"
+    }
+   ],
+   "largest_log_distance_between_runs": 2.61968633452625e-08,
+   "all_three": {
+    "converged": false
+   },
+   "without_n13": {
+    "converged": true,
+    "E_V_per_m": {
+     "n3": 1851912.9089992205,
+     "n5": 134317.79103569375,
+     "n13": 0.0
+    },
+    "share_of_alpha_power": {
+     "n3": 0.5319799890196723,
+     "n5": 0.042609110158254804,
+     "n13": 0.0
+    },
+    "share_lost_to_slowing_down": 0.021630917301565196,
+    "channelled_fraction": 0.574589099177927,
+    "share_of_channelled": {
+     "n3": 0.9258442072444183,
+     "n5": 0.07415579275558182,
+     "n13": 0.0
+    },
+    "balance_residual": 9.74394463619954e-10,
+    "P_electrons_W_m2": 6674214.4041132005,
+    "P_ions_W_m2": 3208718.1040250864,
+    "P_boron_W_m2": 3208718.1040250864,
+    "ions_W_m2": {
+     "boron_n3_alone": 2499025.4153483314,
+     "ion_sink_given_to_n3": 0.0,
+     "boron_n5": 709692.6886767547,
+     "boron_n13_alone": 0.0,
+     "boron_at_the_beat": 0.0
+    },
+    "electrons_by_wave_W_m2": {
+     "n3": 6651030.381308388,
+     "n5": 23184.022804812525,
+     "n13": 0.0
+    },
+    "n13_to_n3_at_the_beat_W_m2": 0.0,
+    "n13_to_n3_share_of_channelled": 0.0,
+    "electron_share_of_channelled": 0.6753273282151377,
+    "ion_to_electron": 0.4807634142001207,
+    "merit": -3.066247932544369,
+    "merit_if_the_ion_sink_given_to_n3_is_worth_nothing": -3.066247932544369,
+    "n5_ion_to_electron": 30.611283238102974,
+    "iterations": 45,
+    "state": "n3+n5",
+    "n13_supply_over_demand_at_small_amplitude": 0.019400370418352086
+   },
+   "without_n3": {
+    "converged": true,
+    "E_V_per_m": {
+     "n3": 0.0,
+     "n5": 150116.27366448194,
+     "n13": 2104935.817929493
+    },
+    "share_of_alpha_power": {
+     "n3": 0.0,
+     "n5": 0.06605887155199446,
+     "n13": 0.514749687150664
+    },
+    "share_lost_to_slowing_down": 0.015411457776833795,
+    "channelled_fraction": 0.5808085587026585,
+    "share_of_channelled": {
+     "n3": 0.0,
+     "n5": 0.1137360504802976,
+     "n13": 0.8862639495197024
+    },
+    "balance_residual": 1.1413539001761483e-09,
+    "P_electrons_W_m2": 29025.043843510062,
+    "P_ions_W_m2": 9960882.164517736,
+    "P_boron_W_m2": 9960882.164517736,
+    "ions_W_m2": {
+     "boron_n3_alone": 0.0,
+     "ion_sink_given_to_n3": 0.0,
+     "boron_n5": 1107254.02885579,
+     "boron_n13_alone": 8853628.135661947,
+     "boron_at_the_beat": 0.0
+    },
+    "electrons_by_wave_W_m2": {
+     "n3": 0.0,
+     "n5": 28958.58014532473,
+     "n13": 66.46369818533152
+    },
+    "n13_to_n3_at_the_beat_W_m2": 0.0,
+    "n13_to_n3_share_of_channelled": 0.0,
+    "electron_share_of_channelled": 0.002905436780770977,
+    "ion_to_electron": 343.18232965374034,
+    "merit": 0.5244849675190889,
+    "merit_if_the_ion_sink_given_to_n3_is_worth_nothing": 0.5244849675190889,
+    "n5_ion_to_electron": 38.235784465232236,
+    "iterations": 34,
+    "state": "n5+n13",
+    "n3_supply_over_demand_at_small_amplitude": 1017.918252448409
+   }
+  },
+  "n3 damping x 0.1": {
+   "converged": true,
+   "E_V_per_m": {
+    "n3": 1963785.3327655375,
+    "n5": 131706.6062749428,
+    "n13": 0.0
+   },
+   "share_of_alpha_power": {
+    "n3": 0.5362036230853289,
+    "n5": 0.039441039815122196,
+    "n13": 0.0
+   },
+   "share_lost_to_slowing_down": 0.02057535357904123,
+   "channelled_fraction": 0.575644662900451,
+   "share_of_channelled": {
+    "n3": 0.9314837045193922,
+    "n5": 0.06851629548060784,
+    "n13": 0.0
+   },
+   "balance_residual": 1.1842210213978626e-08,
+   "P_electrons_W_m2": 2810152.0901577785,
+   "P_ions_W_m2": 7090935.908563595,
+   "P_boron_W_m2": 7090935.908563595,
+   "ions_W_m2": {
+    "boron_n3_alone": 6434841.396902847,
+    "ion_sink_given_to_n3": 0.0,
+    "boron_n5": 656094.5116607482,
+    "boron_n13_alone": 0.0,
+    "boron_at_the_beat": 0.0
+   },
+   "electrons_by_wave_W_m2": {
+    "n3": 2787860.7164787925,
+    "n5": 22291.373678986187,
+    "n13": 0.0
+   },
+   "n13_to_n3_at_the_beat_W_m2": 0.0,
+   "n13_to_n3_share_of_channelled": 0.0,
+   "electron_share_of_channelled": 0.28382254888124225,
+   "ion_to_electron": 2.5233281619876555,
+   "merit": -0.9756124221064183,
+   "merit_if_the_ion_sink_given_to_n3_is_worth_nothing": -0.9756124221064183,
+   "n5_ion_to_electron": 29.43266400308208,
+   "state": "n3+n5",
+   "states_reached_from_noise": [
+    "n3+n5"
+   ],
+   "runs_from_noise": [
+    {
+     "E_V_per_m": [
+      1963785.3327655375,
+      131706.6062749428,
+      0.15491744087203785
+     ],
+     "settled": true,
+     "mode_energies": [
+      4.067438536950599,
+      4.122779751360192,
+      1.0730419735178347
+     ],
+     "state": "n3+n5"
+    },
+    {
+     "E_V_per_m": [
+      1963785.3364691439,
+      131706.60616261588,
+      0.15491744057323326
+     ],
+     "settled": true,
+     "mode_energies": [
+      0.6563748371902103,
+      0.12347283482394814,
+      0.1254667456208568
+     ],
+     "state": "n3+n5"
+    },
+    {
+     "E_V_per_m": [
+      1963785.3364705078,
+      131706.60615078485,
+      0.15491744057321055
+     ],
+     "settled": true,
+     "mode_energies": [
+      0.7413805225666106,
+      8.857428531203096,
+      6.229630350801536
+     ],
+     "state": "n3+n5"
+    },
+    {
+     "E_V_per_m": [
+      1963785.382098195,
+      131706.60512102276,
+      0.15491743688561335
+     ],
+     "settled": true,
+     "mode_energies": [
+      2.2541456194268505,
+      0.132614677091265,
+      1.2914196767275548
+     ],
+     "state": "n3+n5"
+    }
+   ],
+   "largest_log_distance_between_runs": 2.5121206448375233e-08,
+   "all_three": {
+    "converged": false
+   },
+   "without_n13": {
+    "converged": true,
+    "E_V_per_m": {
+     "n3": 1963785.3362172546,
+     "n5": 131706.6069656807,
+     "n13": 0.0
+    },
+    "share_of_alpha_power": {
+     "n3": 0.5362036229910454,
+     "n5": 0.03944103998274638,
+     "n13": 0.0
+    },
+    "share_lost_to_slowing_down": 0.020575353505700476,
+    "channelled_fraction": 0.5756446629737918,
+    "share_of_channelled": {
+     "n3": 0.9314837042369277,
+     "n5": 0.06851629576307228,
+     "n13": 0.0
+    },
+    "balance_residual": 6.763903602827775e-10,
+    "P_electrons_W_m2": 2810152.1001919587,
+    "P_ions_W_m2": 7090936.104711298,
+    "P_boron_W_m2": 7090936.104711298,
+    "ions_W_m2": {
+     "boron_n3_alone": 6434841.579286948,
+     "ion_sink_given_to_n3": 0.0,
+     "boron_n5": 656094.5254243505,
+     "boron_n13_alone": 0.0,
+     "boron_at_the_beat": 0.0
+    },
+    "electrons_by_wave_W_m2": {
+     "n3": 2787860.726279157,
+     "n5": 22291.373912801282,
+     "n13": 0.0
+    },
+    "n13_to_n3_at_the_beat_W_m2": 0.0,
+    "n13_to_n3_share_of_channelled": 0.0,
+    "electron_share_of_channelled": 0.2838225498585236,
+    "ion_to_electron": 2.5233282227773093,
+    "merit": -0.9756124161488517,
+    "merit_if_the_ion_sink_given_to_n3_is_worth_nothing": -0.9756124161488517,
+    "n5_ion_to_electron": 29.432664311802455,
+    "iterations": 45,
+    "state": "n3+n5",
+    "n13_supply_over_demand_at_small_amplitude": 0.016588127582233048
+   },
+   "without_n3": {
+    "converged": true,
+    "E_V_per_m": {
+     "n3": 0.0,
+     "n5": 150116.27366448194,
+     "n13": 2104935.817929493
+    },
+    "share_of_alpha_power": {
+     "n3": 0.0,
+     "n5": 0.06605887155199446,
+     "n13": 0.514749687150664
+    },
+    "share_lost_to_slowing_down": 0.015411457776833795,
+    "channelled_fraction": 0.5808085587026585,
+    "share_of_channelled": {
+     "n3": 0.0,
+     "n5": 0.1137360504802976,
+     "n13": 0.8862639495197024
+    },
+    "balance_residual": 1.1413539001761483e-09,
+    "P_electrons_W_m2": 29025.043843510062,
+    "P_ions_W_m2": 9960882.164517736,
+    "P_boron_W_m2": 9960882.164517736,
+    "ions_W_m2": {
+     "boron_n3_alone": 0.0,
+     "ion_sink_given_to_n3": 0.0,
+     "boron_n5": 1107254.02885579,
+     "boron_n13_alone": 8853628.135661947,
+     "boron_at_the_beat": 0.0
+    },
+    "electrons_by_wave_W_m2": {
+     "n3": 0.0,
+     "n5": 28958.58014532473,
+     "n13": 66.46369818533152
+    },
+    "n13_to_n3_at_the_beat_W_m2": 0.0,
+    "n13_to_n3_share_of_channelled": 0.0,
+    "electron_share_of_channelled": 0.002905436780770977,
+    "ion_to_electron": 343.18232965374034,
+    "merit": 0.5244849675190889,
+    "merit_if_the_ion_sink_given_to_n3_is_worth_nothing": 0.5244849675190889,
+    "n5_ion_to_electron": 38.235784465232236,
+    "iterations": 34,
+    "state": "n5+n13",
+    "n3_supply_over_demand_at_small_amplitude": 2730.7212072436987
+   }
+  },
+  "n3 damping x 10": {
+   "converged": true,
+   "E_V_per_m": {
+    "n3": 184305.9585697886,
+    "n5": 198567.00033399375,
+    "n13": 349560.4975286845
+   },
+   "share_of_alpha_power": {
+    "n3": 0.08150959389101732,
+    "n5": 0.20002286394259985,
+    "n13": 0.2651405941544453
+   },
+   "share_lost_to_slowing_down": 0.04954696449142975,
+   "channelled_fraction": 0.5466730519880625,
+   "share_of_channelled": {
+    "n3": 0.14910117408311033,
+    "n5": 0.36589120904201383,
+    "n13": 0.48500761687487587
+   },
+   "balance_residual": 5.9000638768423445e-12,
+   "P_electrons_W_m2": 2506293.6888479497,
+   "P_ions_W_m2": 6896482.805644089,
+   "P_boron_W_m2": 6896482.805644089,
+   "ions_W_m2": {
+    "boron_n3_alone": 1.9671133542198425,
+    "ion_sink_given_to_n3": 0.0,
+    "boron_n5": 3389725.014675803,
+    "boron_n13_alone": 54.0560388021834,
+    "boron_at_the_beat": 3506701.76781613
+   },
+   "electrons_by_wave_W_m2": {
+    "n3": 2455623.610655901,
+    "n5": 50668.24523839504,
+    "n13": 1.8329536535542192
+   },
+   "n13_to_n3_at_the_beat_W_m2": 1053660.5627443236,
+   "n13_to_n3_share_of_channelled": 0.11205845033058688,
+   "electron_share_of_channelled": 0.2665482573573188,
+   "ion_to_electron": 2.7516658707360615,
+   "merit": -0.8833676942710047,
+   "merit_if_the_ion_sink_given_to_n3_is_worth_nothing": -0.8833676942710047,
+   "n5_ion_to_electron": 66.90038304518113,
+   "state": "n3+n5+n13",
+   "states_reached_from_noise": [
+    "n3+n5+n13"
+   ],
+   "runs_from_noise": [
+    {
+     "E_V_per_m": [
+      184305.9585697886,
+      198567.00033399375,
+      349560.4975286845
+     ],
+     "settled": true,
+     "mode_energies": [
+      4.067438536950599,
+      4.122779751360192,
+      1.0730419735178347
+     ],
+     "state": "n3+n5+n13"
+    },
+    {
+     "E_V_per_m": [
+      184305.95856987438,
+      198567.00033396343,
+      349560.49752864166
+     ],
+     "settled": true,
+     "mode_energies": [
+      0.6563748371902103,
+      0.12347283482394814,
+      0.1254667456208568
+     ],
+     "state": "n3+n5+n13"
+    },
+    {
+     "E_V_per_m": [
+      184305.95857024466,
+      198567.0003338629,
+      349560.49752863543
+     ],
+     "settled": true,
+     "mode_energies": [
+      0.7413805225666106,
+      8.857428531203096,
+      6.229630350801536
+     ],
+     "state": "n3+n5+n13"
+    },
+    {
+     "E_V_per_m": [
+      184305.95856982167,
+      198567.000333962,
+      349560.4975287031
+     ],
+     "settled": true,
+     "mode_energies": [
+      2.2541456194268505,
+      0.132614677091265,
+      1.2914196767275548
+     ],
+     "state": "n3+n5+n13"
+    }
+   ],
+   "largest_log_distance_between_runs": 2.474465077284549e-12,
+   "all_three": {
+    "converged": true,
+    "E_V_per_m": {
+     "n3": 184305.95856408967,
+     "n5": 198567.0003312365,
+     "n13": 349560.4975422025
+    },
+    "share_of_alpha_power": {
+     "n3": 0.08150959388701973,
+     "n5": 0.20002286393747162,
+     "n13": 0.2651405941641638
+    },
+    "share_lost_to_slowing_down": 0.04954696449083708,
+    "channelled_fraction": 0.5466730519886551,
+    "share_of_channelled": {
+     "n3": 0.14910117407563608,
+     "n5": 0.3658912090322364,
+     "n13": 0.4850076168921276
+    },
+    "balance_residual": 3.248799678891205e-16,
+    "P_electrons_W_m2": 2506293.6886946815,
+    "P_ions_W_m2": 6896482.805510182,
+    "P_boron_W_m2": 6896482.805510182,
+    "ions_W_m2": {
+     "boron_n3_alone": 1.9671133540717272,
+     "ion_sink_given_to_n3": 0.0,
+     "boron_n5": 3389725.0144875273,
+     "boron_n13_alone": 54.056038815224454,
+     "boron_at_the_beat": 3506701.767870486
+    },
+    "electrons_by_wave_W_m2": {
+     "n3": 2455623.61050404,
+     "n5": 50668.245236987896,
+     "n13": 1.832953653695985
+    },
+    "n13_to_n3_at_the_beat_W_m2": 1053660.562760656,
+    "n13_to_n3_share_of_channelled": 0.11205845033220238,
+    "electron_share_of_channelled": 0.26654825734072957,
+    "ion_to_electron": 2.7516658708509065,
+    "merit": -0.8833676941994959,
+    "merit_if_the_ion_sink_given_to_n3_is_worth_nothing": -0.8833676941994959,
+    "n5_ion_to_electron": 66.90038304332322,
+    "distinct_roots": 1,
+    "other_roots_E_V_per_m": [],
+    "stability": {
+     "eigenvalues_equal_mode_energies": [
+      [
+       -0.13730659743781587,
+       0.21424774367168192
+      ],
+      [
+       -0.13730659743781587,
+       -0.21424774367168192
+      ],
+      [
+       -1.0,
+       0.0
+      ]
+     ],
+     "largest_real_part_over_random_mode_energies": -3.814675796042976e-05,
+     "stable": true,
+     "share_of_random_mode_energies_with_oscillation": 0.5175
+    }
+   },
+   "without_n13": {
+    "converged": true,
+    "E_V_per_m": {
+     "n3": 165484.75325234255,
+     "n5": 234075.0217964105,
+     "n13": 0.0
+    },
+    "share_of_alpha_power": {
+     "n3": 0.11509882768719872,
+     "n5": 0.3846578521532404,
+     "n13": 0.0
+    },
+    "share_lost_to_slowing_down": 0.09646333663905317,
+    "channelled_fraction": 0.4997566798404391,
+    "share_of_channelled": {
+     "n3": 0.23030973337654465,
+     "n5": 0.7696902666234554,
+     "n13": 0.0
+    },
+    "balance_residual": 1.7343788965453592e-09,
+    "P_electrons_W_m2": 2050107.9497959146,
+    "P_ions_W_m2": 6545706.948569251,
+    "P_boron_W_m2": 6545706.948569251,
+    "ions_W_m2": {
+     "boron_n3_alone": 1.5132561556700725,
+     "ion_sink_given_to_n3": 0.0,
+     "boron_n5": 6545705.435313095,
+     "boron_n13_alone": 0.0,
+     "boron_at_the_beat": 0.0
+    },
+    "electrons_by_wave_W_m2": {
+     "n3": 1979698.3527949788,
+     "n5": 70409.59700093571,
+     "n13": 0.0
+    },
+    "n13_to_n3_at_the_beat_W_m2": 0.0,
+    "n13_to_n3_share_of_channelled": 0.0,
+    "electron_share_of_channelled": 0.238500709386433,
+    "ion_to_electron": 3.1928596487911123,
+    "merit": -0.7335937878025597,
+    "merit_if_the_ion_sink_given_to_n3_is_worth_nothing": -0.7335937878025597,
+    "n5_ion_to_electron": 92.96609715329156,
+    "iterations": 74,
+    "state": "n3+n5",
+    "n13_supply_over_demand_at_small_amplitude": 11.630483996335393
+   },
+   "without_n3": {
+    "converged": true,
+    "E_V_per_m": {
+     "n3": 0.0,
+     "n5": 150116.27366448194,
+     "n13": 2104935.817929493
+    },
+    "share_of_alpha_power": {
+     "n3": 0.0,
+     "n5": 0.06605887155199446,
+     "n13": 0.514749687150664
+    },
+    "share_lost_to_slowing_down": 0.015411457776833795,
+    "channelled_fraction": 0.5808085587026585,
+    "share_of_channelled": {
+     "n3": 0.0,
+     "n5": 0.1137360504802976,
+     "n13": 0.8862639495197024
+    },
+    "balance_residual": 1.1413539001761483e-09,
+    "P_electrons_W_m2": 29025.043843510062,
+    "P_ions_W_m2": 9960882.164517736,
+    "P_boron_W_m2": 9960882.164517736,
+    "ions_W_m2": {
+     "boron_n3_alone": 0.0,
+     "ion_sink_given_to_n3": 0.0,
+     "boron_n5": 1107254.02885579,
+     "boron_n13_alone": 8853628.135661947,
+     "boron_at_the_beat": 0.0
+    },
+    "electrons_by_wave_W_m2": {
+     "n3": 0.0,
+     "n5": 28958.58014532473,
+     "n13": 66.46369818533152
+    },
+    "n13_to_n3_at_the_beat_W_m2": 0.0,
+    "n13_to_n3_share_of_channelled": 0.0,
+    "electron_share_of_channelled": 0.002905436780770977,
+    "ion_to_electron": 343.18232965374034,
+    "merit": 0.5244849675190889,
+    "merit_if_the_ion_sink_given_to_n3_is_worth_nothing": 0.5244849675190889,
+    "n5_ion_to_electron": 38.235784465232236,
+    "iterations": 34,
+    "state": "n5+n13",
+    "n3_supply_over_demand_at_small_amplitude": 27.307242249890752
+   }
+  },
+  "n3 damping x 100": {
+   "converged": true,
+   "E_V_per_m": {
+    "n3": 52752.4087058969,
+    "n5": 151811.7105050739,
+    "n13": 1590535.0825572282
+   },
+   "share_of_alpha_power": {
+    "n3": 0.013059451653357434,
+    "n5": 0.0690550155418171,
+    "n13": 0.4961288812854946
+   },
+   "share_lost_to_slowing_down": 0.017976667998823106,
+   "channelled_fraction": 0.5782433484806692,
+   "share_of_channelled": {
+    "n3": 0.02258469844516338,
+    "n5": 0.11942206637267637,
+    "n13": 0.8579932351821602
+   },
+   "balance_residual": 2.5556466087352404e-11,
+   "P_electrons_W_m2": 2041374.8288164828,
+   "P_ions_W_m2": 7904410.765690265,
+   "P_boron_W_m2": 7904410.765690265,
+   "ions_W_m2": {
+    "boron_n3_alone": 0.09350860640419628,
+    "ion_sink_given_to_n3": 0.0,
+    "boron_n5": 1158129.8678471113,
+    "boron_n13_alone": 798616.1029186186,
+    "boron_at_the_beat": 5947664.701415929
+   },
+   "electrons_by_wave_W_m2": {
+    "n3": 2011720.480857051,
+    "n5": 29616.39957496211,
+    "n13": 37.948384469691426
+   },
+   "n13_to_n3_at_the_beat_W_m2": 1787098.0058310595,
+   "n13_to_n3_share_of_channelled": 0.17968394642781865,
+   "electron_share_of_channelled": 0.20525023484069257,
+   "ion_to_electron": 3.872101612163487,
+   "merit": -0.5560362540145911,
+   "merit_if_the_ion_sink_given_to_n3_is_worth_nothing": -0.5560362540145911,
+   "n5_ion_to_electron": 39.10434369025064,
+   "state": "n3+n5+n13",
+   "states_reached_from_noise": [
+    "n3+n5+n13"
+   ],
+   "runs_from_noise": [
+    {
+     "E_V_per_m": [
+      52752.4087058969,
+      151811.7105050739,
+      1590535.0825572282
+     ],
+     "settled": true,
+     "mode_energies": [
+      4.067438536950599,
+      4.122779751360192,
+      1.0730419735178347
+     ],
+     "state": "n3+n5+n13"
+    },
+    {
+     "E_V_per_m": [
+      52752.408704895366,
+      151811.7105051486,
+      1590535.0825538377
+     ],
+     "settled": true,
+     "mode_energies": [
+      0.6563748371902103,
+      0.12347283482394814,
+      0.1254667456208568
+     ],
+     "state": "n3+n5+n13"
+    },
+    {
+     "E_V_per_m": [
+      52752.40870515671,
+      151811.7105126808,
+      1590535.082558251
+     ],
+     "settled": true,
+     "mode_energies": [
+      0.7413805225666106,
+      8.857428531203096,
+      6.229630350801536
+     ],
+     "state": "n3+n5+n13"
+    },
+    {
+     "E_V_per_m": [
+      52752.40870476277,
+      151811.71050517017,
+      1590535.0825536032
+     ],
+     "settled": true,
+     "mode_energies": [
+      2.2541456194268505,
+      0.132614677091265,
+      1.2914196767275548
+     ],
+     "state": "n3+n5+n13"
+    }
+   ],
+   "largest_log_distance_between_runs": 5.0107473725802265e-11,
+   "all_three": {
+    "converged": true,
+    "E_V_per_m": {
+     "n3": 52752.40870287382,
+     "n5": 151811.71050030907,
+     "n13": 1590535.0825927006
+    },
+    "share_of_alpha_power": {
+     "n3": 0.013059451652857006,
+     "n5": 0.06905501553923352,
+     "n13": 0.4961288812886495
+    },
+    "share_lost_to_slowing_down": 0.017976667998752176,
+    "channelled_fraction": 0.57824334848074,
+    "share_of_channelled": {
+     "n3": 0.022584698444295184,
+     "n5": 0.11942206636819375,
+     "n13": 0.8579932351875111
+    },
+    "balance_residual": 1.0829332262970683e-16,
+    "P_electrons_W_m2": 2041374.8285840543,
+    "P_ions_W_m2": 7904410.7652846705,
+    "P_boron_W_m2": 7904410.7652846705,
+    "ions_W_m2": {
+     "boron_n3_alone": 0.09350860639114728,
+     "ion_sink_given_to_n3": 0.0,
+     "boron_n5": 1158129.8677017135,
+     "boron_n13_alone": 798616.103074815,
+     "boron_at_the_beat": 5947664.700999536
+    },
+    "electrons_by_wave_W_m2": {
+     "n3": 2011720.4806264797,
+     "n5": 29616.399573103008,
+     "n13": 37.94838447138409
+    },
+    "n13_to_n3_at_the_beat_W_m2": 1787098.0057059457,
+    "n13_to_n3_share_of_channelled": 0.17968394641521704,
+    "electron_share_of_channelled": 0.20525023481729787,
+    "ion_to_electron": 3.872101612405673,
+    "merit": -0.5560362539243706,
+    "merit_if_the_ion_sink_given_to_n3_is_worth_nothing": -0.5560362539243706,
+    "n5_ion_to_electron": 39.104343687795954,
+    "distinct_roots": 1,
+    "other_roots_E_V_per_m": [],
+    "stability": {
+     "eigenvalues_equal_mode_energies": [
+      [
+       -0.28100591187805174,
+       0.5007356990727895
+      ],
+      [
+       -0.28100591187805174,
+       -0.5007356990727895
+      ],
+      [
+       -1.0,
+       0.0
+      ]
+     ],
+     "largest_real_part_over_random_mode_energies": -7.506518430354342e-05,
+     "stable": true,
+     "share_of_random_mode_energies_with_oscillation": 0.6475
+    }
+   },
+   "without_n13": {
+    "converged": true,
+    "E_V_per_m": {
+     "n3": 1.0000000034784968,
+     "n5": 246199.90580749128,
+     "n13": 0.0
+    },
+    "share_of_alpha_power": {
+     "n3": 3.530185576000099e-11,
+     "n5": 0.47028550244036615,
+     "n13": 0.0
+    },
+    "share_lost_to_slowing_down": 0.1259345140038243,
+    "channelled_fraction": 0.470285502475668,
+    "share_of_channelled": {
+     "n3": 7.506473317626342e-11,
+     "n5": 0.9999999999249353,
+     "n13": 0.0
+    },
+    "balance_residual": 6.72768111802956e-12,
+    "P_electrons_W_m2": 77892.82992780708,
+    "P_ions_W_m2": 8011017.812769391,
+    "P_boron_W_m2": 8011017.812769391,
+    "ions_W_m2": {
+     "boron_n3_alone": 2.9632080856983556e-13,
+     "ion_sink_given_to_n3": 0.0,
+     "boron_n5": 8011017.812769391,
+     "boron_n13_alone": 0.0,
+     "boron_at_the_beat": 0.0
+    },
+    "electrons_by_wave_W_m2": {
+     "n3": 0.0007229080340058045,
+     "n5": 77892.82920489904,
+     "n13": 0.0
+    },
+    "n13_to_n3_at_the_beat_W_m2": 0.0,
+    "n13_to_n3_share_of_channelled": 0.0,
+    "electron_share_of_channelled": 0.00962958219834512,
+    "ion_to_electron": 102.84666535025357,
+    "merit": 0.4885780310685617,
+    "merit_if_the_ion_sink_given_to_n3_is_worth_nothing": 0.4885780310685617,
+    "n5_ion_to_electron": 102.84666630475326,
+    "iterations": 202,
+    "state": "n3+n5",
+    "n13_supply_over_demand_at_small_amplitude": 63740119.916648105
+   },
+   "without_n3": {
+    "converged": true,
+    "E_V_per_m": {
+     "n3": 0.0,
+     "n5": 150116.27366448194,
+     "n13": 2104935.817929493
+    },
+    "share_of_alpha_power": {
+     "n3": 0.0,
+     "n5": 0.06605887155199446,
+     "n13": 0.514749687150664
+    },
+    "share_lost_to_slowing_down": 0.015411457776833795,
+    "channelled_fraction": 0.5808085587026585,
+    "share_of_channelled": {
+     "n3": 0.0,
+     "n5": 0.1137360504802976,
+     "n13": 0.8862639495197024
+    },
+    "balance_residual": 1.1413539001761483e-09,
+    "P_electrons_W_m2": 29025.043843510062,
+    "P_ions_W_m2": 9960882.164517736,
+    "P_boron_W_m2": 9960882.164517736,
+    "ions_W_m2": {
+     "boron_n3_alone": 0.0,
+     "ion_sink_given_to_n3": 0.0,
+     "boron_n5": 1107254.02885579,
+     "boron_n13_alone": 8853628.135661947,
+     "boron_at_the_beat": 0.0
+    },
+    "electrons_by_wave_W_m2": {
+     "n3": 0.0,
+     "n5": 28958.58014532473,
+     "n13": 66.46369818533152
+    },
+    "n13_to_n3_at_the_beat_W_m2": 0.0,
+    "n13_to_n3_share_of_channelled": 0.0,
+    "electron_share_of_channelled": 0.002905436780770977,
+    "ion_to_electron": 343.18232965374034,
+    "merit": 0.5244849675190889,
+    "merit_if_the_ion_sink_given_to_n3_is_worth_nothing": 0.5244849675190889,
+    "n5_ion_to_electron": 38.235784465232236,
+    "iterations": 34,
+    "state": "n5+n13",
+    "n3_supply_over_demand_at_small_amplitude": 2.7307242524231543
+   }
+  },
+  "n3 damping x 1000": {
+   "converged": true,
+   "E_V_per_m": {
+    "n3": 0.0,
+    "n5": 150116.27289111866,
+    "n13": 2104935.819550621
+   },
+   "share_of_alpha_power": {
+    "n3": 0.0,
+    "n5": 0.06605887127689299,
+    "n13": 0.5147496874004533
+   },
+   "share_lost_to_slowing_down": 0.015411457802145907,
+   "channelled_fraction": 0.5808085586773464,
+   "share_of_channelled": {
+    "n3": 0.0,
+    "n5": 0.11373605001160172,
+    "n13": 0.8862639499883982
+   },
+   "balance_residual": 1.684660200289516e-09,
+   "P_electrons_W_m2": 29025.043545237026,
+   "P_ions_W_m2": 9960882.194604216,
+   "P_boron_W_m2": 9960882.194604216,
+   "ions_W_m2": {
+    "boron_n3_alone": 0.0,
+    "ion_sink_given_to_n3": 0.0,
+    "boron_n5": 1107254.0060385542,
+    "boron_n13_alone": 8853628.188565662,
+    "boron_at_the_beat": 0.0
+   },
+   "electrons_by_wave_W_m2": {
+    "n3": 0.0,
+    "n5": 28958.57984694932,
+    "n13": 66.4636982877063
+   },
+   "n13_to_n3_at_the_beat_W_m2": 0.0,
+   "n13_to_n3_share_of_channelled": 0.0,
+   "electron_share_of_channelled": 0.00290543675104016,
+   "ion_to_electron": 343.18233421698983,
+   "merit": 0.5244849693115735,
+   "merit_if_the_ion_sink_given_to_n3_is_worth_nothing": 0.5244849693115735,
+   "n5_ion_to_electron": 38.23578407126893,
+   "state": "n5+n13",
+   "states_reached_from_noise": [
+    "n5+n13"
+   ],
+   "runs_from_noise": [
+    {
+     "E_V_per_m": [
+      0.13794748658622966,
+      150116.27289111866,
+      2104935.819550621
+     ],
+     "settled": true,
+     "mode_energies": [
+      4.067438536950599,
+      4.122779751360192,
+      1.0730419735178347
+     ],
+     "state": "n5+n13"
+    },
+    {
+     "E_V_per_m": [
+      0.1379474865716105,
+      150116.2729100859,
+      2104935.8186480915
+     ],
+     "settled": true,
+     "mode_energies": [
+      0.6563748371902103,
+      0.12347283482394814,
+      0.1254667456208568
+     ],
+     "state": "n5+n13"
+    },
+    {
+     "E_V_per_m": [
+      0.13794748658420233,
+      150116.2728974561,
+      2104935.819458717
+     ],
+     "settled": true,
+     "mode_energies": [
+      0.7413805225666106,
+      8.857428531203096,
+      6.229630350801536
+     ],
+     "state": "n5+n13"
+    },
+    {
+     "E_V_per_m": [
+      0.1379474865747938,
+      150116.27290726278,
+      2104935.81885507
+     ],
+     "settled": true,
+     "mode_energies": [
+      2.2541456194268505,
+      0.132614677091265,
+      1.2914196767275548
+     ],
+     "state": "n5+n13"
+    }
+   ],
+   "largest_log_distance_between_runs": 4.2876813211023546e-10,
+   "all_three": {
+    "converged": false
+   },
+   "without_n13": {
+    "converged": true,
+    "E_V_per_m": {
+     "n3": 1.0000000029555405,
+     "n5": 246199.9058073312,
+     "n13": 0.0
+    },
+    "share_of_alpha_power": {
+     "n3": 3.530185572310663e-11,
+     "n5": 0.47028550244029815,
+     "n13": 0.0
+    },
+    "share_lost_to_slowing_down": 0.12593451400389227,
+    "channelled_fraction": 0.4702855024756,
+    "share_of_channelled": {
+     "n3": 7.506473309782329e-11,
+     "n5": 0.9999999999249353,
+     "n13": 0.0
+    },
+    "balance_residual": 3.84993512462555e-10,
+    "P_electrons_W_m2": 77892.83643387808,
+    "P_ions_W_m2": 8011017.812748557,
+    "P_boron_W_m2": 8011017.812748557,
+    "ions_W_m2": {
+     "boron_n3_alone": 2.963208081924851e-13,
+     "ion_sink_given_to_n3": 0.0,
+     "boron_n5": 8011017.812748557,
+     "boron_n13_alone": 0.0,
+     "boron_at_the_beat": 0.0
+    },
+    "electrons_by_wave_W_m2": {
+     "n3": 0.007229080332497057,
+     "n5": 77892.82920479774,
+     "n13": 0.0
+    },
+    "n13_to_n3_at_the_beat_W_m2": 0.0,
+    "n13_to_n3_share_of_channelled": 0.0,
+    "electron_share_of_channelled": 0.009629583002666314,
+    "ion_to_electron": 102.84665675962353,
+    "merit": 0.4885780272065064,
+    "merit_if_the_ion_sink_given_to_n3_is_worth_nothing": 0.4885780272065064,
+    "n5_ion_to_electron": 102.84666630461953,
+    "iterations": 44,
+    "state": "n3+n5",
+    "n13_supply_over_demand_at_small_amplitude": 63740119.91668888
+   },
+   "without_n3": {
+    "converged": true,
+    "E_V_per_m": {
+     "n3": 0.0,
+     "n5": 150116.27366448194,
+     "n13": 2104935.817929493
+    },
+    "share_of_alpha_power": {
+     "n3": 0.0,
+     "n5": 0.06605887155199446,
+     "n13": 0.514749687150664
+    },
+    "share_lost_to_slowing_down": 0.015411457776833795,
+    "channelled_fraction": 0.5808085587026585,
+    "share_of_channelled": {
+     "n3": 0.0,
+     "n5": 0.1137360504802976,
+     "n13": 0.8862639495197024
+    },
+    "balance_residual": 1.1413539001761483e-09,
+    "P_electrons_W_m2": 29025.043843510062,
+    "P_ions_W_m2": 9960882.164517736,
+    "P_boron_W_m2": 9960882.164517736,
+    "ions_W_m2": {
+     "boron_n3_alone": 0.0,
+     "ion_sink_given_to_n3": 0.0,
+     "boron_n5": 1107254.02885579,
+     "boron_n13_alone": 8853628.135661947,
+     "boron_at_the_beat": 0.0
+    },
+    "electrons_by_wave_W_m2": {
+     "n3": 0.0,
+     "n5": 28958.58014532473,
+     "n13": 66.46369818533152
+    },
+    "n13_to_n3_at_the_beat_W_m2": 0.0,
+    "n13_to_n3_share_of_channelled": 0.0,
+    "electron_share_of_channelled": 0.002905436780770977,
+    "ion_to_electron": 343.18232965374034,
+    "merit": 0.5244849675190889,
+    "merit_if_the_ion_sink_given_to_n3_is_worth_nothing": 0.5244849675190889,
+    "n5_ion_to_electron": 38.235784465232236,
+    "iterations": 34,
+    "state": "n5+n13",
+    "n3_supply_over_demand_at_small_amplitude": 0.2730724255166562
+   }
+  },
+  "n3 given an ion sink 10 x its electron damping": {
+   "converged": true,
+   "E_V_per_m": {
+    "n3": 173216.92953622882,
+    "n5": 195861.95847108428,
+    "n13": 387216.284879612
+   },
+   "share_of_alpha_power": {
+    "n3": 0.07232133911143473,
+    "n5": 0.1894216288020596,
+    "n13": 0.2873720605129857
+   },
+   "share_lost_to_slowing_down": 0.047104988053012276,
+   "channelled_fraction": 0.5491150284264801,
+   "share_of_channelled": {
+    "n3": 0.1317052627728576,
+    "n5": 0.34495801243112556,
+    "n13": 0.5233367247960167
+   },
+   "balance_residual": 6.504909157059915e-12,
+   "P_electrons_W_m2": 266201.490733335,
+   "P_ions_W_m2": 9178576.998510923,
+   "P_boron_W_m2": 7009556.181116028,
+   "ions_W_m2": {
+    "boron_n3_alone": 1.691243043443521,
+    "ion_sink_given_to_n3": 2169020.817394896,
+    "boron_n5": 3208754.855625738,
+    "boron_n13_alone": 102.3361440956012,
+    "boron_at_the_beat": 3800697.298103151
+   },
+   "electrons_by_wave_W_m2": {
+    "n3": 216902.0817394896,
+    "n5": 49297.15986666513,
+    "n13": 2.2491271803120165
+   },
+   "n13_to_n3_at_the_beat_W_m2": 1141997.5575608104,
+   "n13_to_n3_share_of_channelled": 0.12091311182137927,
+   "electron_share_of_channelled": 0.028185043306753005,
+   "ion_to_electron": 34.479810662313234,
+   "merit": 0.38949186875959463,
+   "merit_if_the_ion_sink_given_to_n3_is_worth_nothing": 0.26547930004076375,
+   "n5_ion_to_electron": 65.09005517365527,
+   "state": "n3+n5+n13",
+   "states_reached_from_noise": [
+    "n3+n5+n13"
+   ],
+   "runs_from_noise": [
+    {
+     "E_V_per_m": [
+      173216.92953622882,
+      195861.95847108428,
+      387216.284879612
+     ],
+     "settled": true,
+     "mode_energies": [
+      4.067438536950599,
+      4.122779751360192,
+      1.0730419735178347
+     ],
+     "state": "n3+n5+n13"
+    },
+    {
+     "E_V_per_m": [
+      173216.92953606576,
+      195861.95847117022,
+      387216.28487945447
+     ],
+     "settled": true,
+     "mode_energies": [
+      0.6563748371902103,
+      0.12347283482394814,
+      0.1254667456208568
+     ],
+     "state": "n3+n5+n13"
+    },
+    {
+     "E_V_per_m": [
+      173216.929536007,
+      195861.95847118273,
+      387216.28487944964
+     ],
+     "settled": true,
+     "mode_energies": [
+      0.7413805225666106,
+      8.857428531203096,
+      6.229630350801536
+     ],
+     "state": "n3+n5+n13"
+    },
+    {
+     "E_V_per_m": [
+      173216.9295359999,
+      195861.95847116152,
+      387216.2848796099
+     ],
+     "settled": true,
+     "mode_energies": [
+      2.2541456194268505,
+      0.132614677091265,
+      1.2914196767275548
+     ],
+     "state": "n3+n5+n13"
+    }
+   ],
+   "largest_log_distance_between_runs": 1.3216094885137863e-12,
+   "all_three": {
+    "converged": true,
+    "E_V_per_m": {
+     "n3": 173216.9295307528,
+     "n5": 195861.95846832282,
+     "n13": 387216.2848935984
+    },
+    "share_of_alpha_power": {
+     "n3": 0.07232133910787608,
+     "n5": 0.18942162879709565,
+     "n13": 0.2873720605220816
+    },
+    "share_lost_to_slowing_down": 0.04710498805243885,
+    "channelled_fraction": 0.5491150284270534,
+    "share_of_channelled": {
+     "n3": 0.1317052627662394,
+     "n5": 0.3449580124217255,
+     "n13": 0.523336724812035
+    },
+    "balance_residual": 4.873199518336808e-16,
+    "P_electrons_W_m2": 266201.490718231,
+    "P_ions_W_m2": 9178576.998227103,
+    "P_boron_W_m2": 7009556.180969348,
+    "ions_W_m2": {
+     "boron_n3_alone": 1.6912430433133252,
+     "ion_sink_given_to_n3": 2169020.8172577545,
+     "boron_n5": 3208754.8554447773,
+     "boron_n13_alone": 102.33614411866151,
+     "boron_at_the_beat": 3800697.298137408
+    },
+    "electrons_by_wave_W_m2": {
+     "n3": 216902.08172577544,
+     "n5": 49297.159865275054,
+     "n13": 2.2491271804744954
+    },
+    "n13_to_n3_at_the_beat_W_m2": 1141997.5575711036,
+    "n13_to_n3_share_of_channelled": 0.12091311182234286,
+    "electron_share_of_channelled": 0.028185043305124387,
+    "ion_to_electron": 34.4798106632034,
+    "merit": 0.3894918687506368,
+    "merit_if_the_ion_sink_given_to_n3_is_worth_nothing": 0.26547930003977643,
+    "n5_ion_to_electron": 65.09005517181987,
+    "distinct_roots": 1,
+    "other_roots_E_V_per_m": [],
+    "stability": {
+     "eigenvalues_equal_mode_energies": [
+      [
+       -0.1362877896348119,
+       0.2371413071433894
+      ],
+      [
+       -0.1362877896348119,
+       -0.2371413071433894
+      ],
+      [
+       -1.0,
+       0.0
+      ]
+     ],
+     "largest_real_part_over_random_mode_energies": -3.7687013306935564e-05,
+     "stable": true,
+     "share_of_random_mode_energies_with_oscillation": 0.5425
+    }
+   },
+   "without_n13": {
+    "converged": true,
+    "E_V_per_m": {
+     "n3": 147056.52424796257,
+     "n5": 235877.0379251449,
+     "n13": 0.0
+    },
+    "share_of_alpha_power": {
+     "n3": 0.09998069724158358,
+     "n5": 0.3965761747909618,
+     "n13": 0.0
+    },
+    "share_lost_to_slowing_down": 0.0996631444469469,
+    "channelled_fraction": 0.4965568720325454,
+    "share_of_channelled": {
+     "n3": 0.20134792784628028,
+     "n5": 0.7986520721537197,
+     "n13": 0.0
+    },
+    "balance_residual": 1.4031443441676543e-09,
+    "P_electrons_W_m2": 227831.21307024063,
+    "P_ions_W_m2": 8312946.990323028,
+    "P_boron_W_m2": 6749613.46165828,
+    "ions_W_m2": {
+     "boron_n3_alone": 1.1351580982942509,
+     "ion_sink_given_to_n3": 1563333.5286647468,
+     "boron_n5": 6749612.326500182,
+     "boron_n13_alone": 0.0,
+     "boron_at_the_beat": 0.0
+    },
+    "electrons_by_wave_W_m2": {
+     "n3": 156333.35286647468,
+     "n5": 71497.86020376594,
+     "n13": 0.0
+    },
+    "n13_to_n3_at_the_beat_W_m2": 0.0,
+    "n13_to_n3_share_of_channelled": 0.0,
+    "electron_share_of_channelled": 0.0266756971979426,
+    "ion_to_electron": 36.48730513391129,
+    "merit": 0.39755177724329877,
+    "merit_if_the_ion_sink_given_to_n3_is_worth_nothing": 0.298708312887582,
+    "n5_ion_to_electron": 94.40299761788766,
+    "iterations": 79,
+    "state": "n3+n5",
+    "n13_supply_over_demand_at_small_amplitude": 15.776039680100917
+   },
+   "without_n3": {
+    "converged": true,
+    "E_V_per_m": {
+     "n3": 0.0,
+     "n5": 150116.27366448194,
+     "n13": 2104935.817929493
+    },
+    "share_of_alpha_power": {
+     "n3": 0.0,
+     "n5": 0.06605887155199446,
+     "n13": 0.514749687150664
+    },
+    "share_lost_to_slowing_down": 0.015411457776833795,
+    "channelled_fraction": 0.5808085587026585,
+    "share_of_channelled": {
+     "n3": 0.0,
+     "n5": 0.1137360504802976,
+     "n13": 0.8862639495197024
+    },
+    "balance_residual": 1.1413539001761483e-09,
+    "P_electrons_W_m2": 29025.043843510062,
+    "P_ions_W_m2": 9960882.164517736,
+    "P_boron_W_m2": 9960882.164517736,
+    "ions_W_m2": {
+     "boron_n3_alone": 0.0,
+     "ion_sink_given_to_n3": 0.0,
+     "boron_n5": 1107254.02885579,
+     "boron_n13_alone": 8853628.135661947,
+     "boron_at_the_beat": 0.0
+    },
+    "electrons_by_wave_W_m2": {
+     "n3": 0.0,
+     "n5": 28958.58014532473,
+     "n13": 66.46369818533152
+    },
+    "n13_to_n3_at_the_beat_W_m2": 0.0,
+    "n13_to_n3_share_of_channelled": 0.0,
+    "electron_share_of_channelled": 0.002905436780770977,
+    "ion_to_electron": 343.18232965374034,
+    "merit": 0.5244849675190889,
+    "merit_if_the_ion_sink_given_to_n3_is_worth_nothing": 0.5244849675190889,
+    "n5_ion_to_electron": 38.235784465232236,
+    "iterations": 34,
+    "state": "n5+n13",
+    "n3_supply_over_demand_at_small_amplitude": 24.824765706910856
+   }
+  },
+  "n3 given an ion sink 100 x its electron damping": {
+   "converged": true,
+   "E_V_per_m": {
+    "n3": 52379.1644524522,
+    "n5": 151675.9142933644,
+    "n13": 1598762.7357786086
+   },
+   "share_of_alpha_power": {
+    "n3": 0.012965896672138549,
+    "n5": 0.06881134044202859,
+    "n13": 0.49653574188747635
+   },
+   "share_lost_to_slowing_down": 0.01790703747784877,
+   "channelled_fraction": 0.5783129790016435,
+   "share_of_channelled": {
+    "n3": 0.022420206951816832,
+    "n5": 0.11898633255788132,
+    "n13": 0.8585934604903018
+   },
+   "balance_residual": 5.892456270927608e-12,
+   "P_electrons_W_m2": 49435.31875524604,
+   "P_ions_W_m2": 9897547.92037443,
+   "P_boron_W_m2": 7914194.173850121,
+   "ions_W_m2": {
+    "boron_n3_alone": 0.09190569548455478,
+    "ion_sink_given_to_n3": 1983353.7465243095,
+    "boron_n5": 1153991.6164179568,
+    "boron_n13_alone": 835581.796544778,
+    "boron_at_the_beat": 5924620.668981692
+   },
+   "electrons_by_wave_W_m2": {
+    "n3": 19833.537465243095,
+    "n5": 29563.43928491343,
+    "n13": 38.34200508951649
+   },
+   "n13_to_n3_at_the_beat_W_m2": 1780173.9530343832,
+   "n13_to_n3_share_of_channelled": 0.1789662162177408,
+   "electron_share_of_channelled": 0.00496988057266189,
+   "ion_to_electron": 200.21207852177773,
+   "merit": 0.5134608377583484,
+   "merit_if_the_ion_sink_given_to_n3_is_worth_nothing": 0.4057888936715813,
+   "n5_ion_to_electron": 39.03441698026157,
+   "state": "n3+n5+n13",
+   "states_reached_from_noise": [
+    "n3+n5+n13"
+   ],
+   "runs_from_noise": [
+    {
+     "E_V_per_m": [
+      52379.1644524522,
+      151675.9142933644,
+      1598762.7357786086
+     ],
+     "settled": true,
+     "mode_energies": [
+      4.067438536950599,
+      4.122779751360192,
+      1.0730419735178347
+     ],
+     "state": "n3+n5+n13"
+    },
+    {
+     "E_V_per_m": [
+      52379.164452446435,
+      151675.91429336547,
+      1598762.7357786342
+     ],
+     "settled": true,
+     "mode_energies": [
+      0.6563748371902103,
+      0.12347283482394814,
+      0.1254667456208568
+     ],
+     "state": "n3+n5+n13"
+    },
+    {
+     "E_V_per_m": [
+      52379.16446416878,
+      151675.91429374457,
+      1598762.7357819967
+     ],
+     "settled": true,
+     "mode_energies": [
+      0.7413805225666106,
+      8.857428531203096,
+      6.229630350801536
+     ],
+     "state": "n3+n5+n13"
+    },
+    {
+     "E_V_per_m": [
+      52379.1644523947,
+      151675.91429338243,
+      1598762.7357781117
+     ],
+     "settled": true,
+     "mode_energies": [
+      2.2541456194268505,
+      0.132614677091265,
+      1.2914196767275548
+     ],
+     "state": "n3+n5+n13"
+    }
+   ],
+   "largest_log_distance_between_runs": 2.2368773500147654e-10,
+   "all_three": {
+    "converged": true,
+    "E_V_per_m": {
+     "n3": 52379.16445040393,
+     "n5": 151675.9142885176,
+     "n13": 1598762.735817809
+    },
+    "share_of_alpha_power": {
+     "n3": 0.012965896671867998,
+     "n5": 0.06881134043915574,
+     "n13": 0.4965357418907469
+    },
+    "share_lost_to_slowing_down": 0.017907037477721745,
+    "channelled_fraction": 0.5783129790017706,
+    "share_of_channelled": {
+     "n3": 0.022420206951344078,
+     "n5": 0.11898633255288753,
+     "n13": 0.8585934604957685
+    },
+    "balance_residual": 7.580532584079478e-16,
+    "P_electrons_W_m2": 49435.31875180737,
+    "P_ions_W_m2": 9897547.920078658,
+    "P_boron_W_m2": 7914194.173709465,
+    "ions_W_m2": {
+     "boron_n3_alone": 0.09190569547580321,
+     "ion_sink_given_to_n3": 1983353.7463691926,
+     "boron_n5": 1153991.6162704544,
+     "boron_n13_alone": 835581.7967244501,
+     "boron_at_the_beat": 5924620.668808864
+    },
+    "electrons_by_wave_W_m2": {
+     "n3": 19833.537463691926,
+     "n5": 29563.439283024043,
+     "n13": 38.34200509139671
+    },
+    "n13_to_n3_at_the_beat_W_m2": 1780173.9529824539,
+    "n13_to_n3_share_of_channelled": 0.17896621621248085,
+    "electron_share_of_channelled": 0.004969880572315097,
+    "ion_to_electron": 200.21207852972123,
+    "merit": 0.5134608377438381,
+    "merit_if_the_ion_sink_given_to_n3_is_worth_nothing": 0.4057888936655155,
+    "n5_ion_to_electron": 39.03441697776689,
+    "distinct_roots": 1,
+    "other_roots_E_V_per_m": [],
+    "stability": {
+     "eigenvalues_equal_mode_energies": [
+      [
+       -0.2832914462707437,
+       0.49935656266492806
+      ],
+      [
+       -0.2832914462707437,
+       -0.49935656266492806
+      ],
+      [
+       -1.0,
+       0.0
+      ]
+     ],
+     "largest_real_part_over_random_mode_energies": -7.570683474368955e-05,
+     "stable": true,
+     "share_of_random_mode_energies_with_oscillation": 0.6475
+    }
+   },
+   "without_n13": {
+    "converged": true,
+    "E_V_per_m": {
+     "n3": 1.0000000026738245,
+     "n5": 246199.90580749128,
+     "n13": 0.0
+    },
+    "share_of_alpha_power": {
+     "n3": 3.530185570318815e-11,
+     "n5": 0.47028550244036615,
+     "n13": 0.0
+    },
+    "share_lost_to_slowing_down": 0.1259345140038243,
+    "channelled_fraction": 0.470285502475668,
+    "share_of_channelled": {
+     "n3": 7.506473305545842e-11,
+     "n5": 0.9999999999249353,
+     "n13": 0.0
+    },
+    "balance_residual": 7.147976475134012e-12,
+    "P_electrons_W_m2": 77892.82921212813,
+    "P_ions_W_m2": 8011017.813492299,
+    "P_boron_W_m2": 8011017.812769391,
+    "ions_W_m2": {
+     "boron_n3_alone": 2.9632080798920884e-13,
+     "ion_sink_given_to_n3": 0.0007229080328423963,
+     "boron_n5": 8011017.812769391,
+     "boron_n13_alone": 0.0,
+     "boron_at_the_beat": 0.0
+    },
+    "electrons_by_wave_W_m2": {
+     "n3": 7.229080328423963e-06,
+     "n5": 77892.82920489904,
+     "n13": 0.0
+    },
+    "n13_to_n3_at_the_beat_W_m2": 0.0,
+    "n13_to_n3_share_of_channelled": 0.0,
+    "electron_share_of_channelled": 0.009629582109868563,
+    "ion_to_electron": 102.84666630448906,
+    "merit": 0.48857803154150903,
+    "merit_if_the_ion_sink_given_to_n3_is_worth_nothing": 0.4885780314932491,
+    "n5_ion_to_electron": 102.84666630475326,
+    "iterations": 194,
+    "state": "n3+n5",
+    "n13_supply_over_demand_at_small_amplitude": 63740119.916655615
+   },
+   "without_n3": {
+    "converged": true,
+    "E_V_per_m": {
+     "n3": 0.0,
+     "n5": 150116.27366448194,
+     "n13": 2104935.817929493
+    },
+    "share_of_alpha_power": {
+     "n3": 0.0,
+     "n5": 0.06605887155199446,
+     "n13": 0.514749687150664
+    },
+    "share_lost_to_slowing_down": 0.015411457776833795,
+    "channelled_fraction": 0.5808085587026585,
+    "share_of_channelled": {
+     "n3": 0.0,
+     "n5": 0.1137360504802976,
+     "n13": 0.8862639495197024
+    },
+    "balance_residual": 1.1413539001761483e-09,
+    "P_electrons_W_m2": 29025.043843510062,
+    "P_ions_W_m2": 9960882.164517736,
+    "P_boron_W_m2": 9960882.164517736,
+    "ions_W_m2": {
+     "boron_n3_alone": 0.0,
+     "ion_sink_given_to_n3": 0.0,
+     "boron_n5": 1107254.02885579,
+     "boron_n13_alone": 8853628.135661947,
+     "boron_at_the_beat": 0.0
+    },
+    "electrons_by_wave_W_m2": {
+     "n3": 0.0,
+     "n5": 28958.58014532473,
+     "n13": 66.46369818533152
+    },
+    "n13_to_n3_at_the_beat_W_m2": 0.0,
+    "n13_to_n3_share_of_channelled": 0.0,
+    "electron_share_of_channelled": 0.002905436780770977,
+    "ion_to_electron": 343.18232965374034,
+    "merit": 0.5244849675190889,
+    "merit_if_the_ion_sink_given_to_n3_is_worth_nothing": 0.5244849675190889,
+    "n5_ion_to_electron": 38.235784465232236,
+    "iterations": 34,
+    "state": "n5+n13",
+    "n3_supply_over_demand_at_small_amplitude": 2.703687378666668
+   }
+  },
+  "n3 given an ion sink 1000 x its electron damping": {
+   "converged": true,
+   "E_V_per_m": {
+    "n3": 0.0,
+    "n5": 150116.27288171303,
+    "n13": 2104935.8199930033
+   },
+   "share_of_alpha_power": {
+    "n3": 0.0,
+    "n5": 0.06605887126542573,
+    "n13": 0.5147496874142907
+   },
+   "share_lost_to_slowing_down": 0.015411457799775824,
+   "channelled_fraction": 0.5808085586797165,
+   "share_of_channelled": {
+    "n3": 0.0,
+    "n5": 0.113736049991394,
+    "n13": 0.8862639500086059
+   },
+   "balance_residual": 2.5101651459239256e-09,
+   "P_electrons_W_m2": 29025.043541636125,
+   "P_ions_W_m2": 9960882.208763374,
+   "P_boron_W_m2": 9960882.208763374,
+   "ions_W_m2": {
+    "boron_n3_alone": 0.0,
+    "ion_sink_given_to_n3": 0.0,
+    "boron_n5": 1107254.0057610513,
+    "boron_n13_alone": 8853628.203002322,
+    "boron_at_the_beat": 0.0
+   },
+   "electrons_by_wave_W_m2": {
+    "n3": 0.0,
+    "n5": 28958.579843320484,
+    "n13": 66.4636983156429
+   },
+   "n13_to_n3_at_the_beat_W_m2": 0.0,
+   "n13_to_n3_share_of_channelled": 0.0,
+   "electron_share_of_channelled": 0.0029054367506678503,
+   "ion_to_electron": 343.1823347473912,
+   "merit": 0.5244849700765304,
+   "merit_if_the_ion_sink_given_to_n3_is_worth_nothing": 0.5244849700765304,
+   "n5_ion_to_electron": 38.23578406647755,
+   "state": "n5+n13",
+   "states_reached_from_noise": [
+    "n5+n13"
+   ],
+   "runs_from_noise": [
+    {
+     "E_V_per_m": [
+      0.13785270006222053,
+      150116.27288171303,
+      2104935.8199930033
+     ],
+     "settled": true,
+     "mode_energies": [
+      4.067438536950599,
+      4.122779751360192,
+      1.0730419735178347
+     ],
+     "state": "n5+n13"
+    },
+    {
+     "E_V_per_m": [
+      0.13785270004049774,
+      150116.27291008673,
+      2104935.818648084
+     ],
+     "settled": true,
+     "mode_energies": [
+      0.6563748371902103,
+      0.12347283482394814,
+      0.1254667456208568
+     ],
+     "state": "n5+n13"
+    },
+    {
+     "E_V_per_m": [
+      0.13785270004056768,
+      150116.2729100166,
+      2104935.818652593
+     ],
+     "settled": true,
+     "mode_energies": [
+      0.7413805225666106,
+      8.857428531203096,
+      6.229630350801536
+     ],
+     "state": "n5+n13"
+    },
+    {
+     "E_V_per_m": [
+      0.13785270004327435,
+      150116.27290761904,
+      2104935.818829001
+     ],
+     "settled": true,
+     "mode_energies": [
+      2.2541456194268505,
+      0.132614677091265,
+      1.2914196767275548
+     ],
+     "state": "n5+n13"
+    }
+   ],
+   "largest_log_distance_between_runs": 6.389360152070367e-10,
+   "all_three": {
+    "converged": false
+   },
+   "without_n13": {
+    "converged": true,
+    "E_V_per_m": {
+     "n3": 1.0000000029418818,
+     "n5": 246199.9058073312,
+     "n13": 0.0
+    },
+    "share_of_alpha_power": {
+     "n3": 3.530185572214228e-11,
+     "n5": 0.47028550244029815,
+     "n13": 0.0
+    },
+    "share_lost_to_slowing_down": 0.12593451400389227,
+    "channelled_fraction": 0.4702855024756,
+    "share_of_channelled": {
+     "n3": 7.506473309577272e-11,
+     "n5": 0.9999999999249353,
+     "n13": 0.0
+    },
+    "balance_residual": 3.85413807820195e-10,
+    "P_electrons_W_m2": 77892.82921202683,
+    "P_ions_W_m2": 8011017.819977637,
+    "P_boron_W_m2": 8011017.812748557,
+    "ions_W_m2": {
+     "boron_n3_alone": 2.9632080818263036e-13,
+     "ion_sink_given_to_n3": 0.007229080332299579,
+     "boron_n5": 8011017.812748557,
+     "boron_n13_alone": 0.0,
+     "boron_at_the_beat": 0.0
+    },
+    "electrons_by_wave_W_m2": {
+     "n3": 7.229080332299579e-06,
+     "n5": 77892.82920479774,
+     "n13": 0.0
+    },
+    "n13_to_n3_at_the_beat_W_m2": 0.0,
+    "n13_to_n3_share_of_channelled": 0.0,
+    "electron_share_of_channelled": 0.009629582109857433,
+    "ion_to_electron": 102.84666638788256,
+    "merit": 0.48857803197458843,
+    "merit_if_the_ion_sink_given_to_n3_is_worth_nothing": 0.48857803149198903,
+    "n5_ion_to_electron": 102.84666630461953,
+    "iterations": 44,
+    "state": "n3+n5",
+    "n13_supply_over_demand_at_small_amplitude": 63740119.916689
+   },
+   "without_n3": {
+    "converged": true,
+    "E_V_per_m": {
+     "n3": 0.0,
+     "n5": 150116.27366448194,
+     "n13": 2104935.817929493
+    },
+    "share_of_alpha_power": {
+     "n3": 0.0,
+     "n5": 0.06605887155199446,
+     "n13": 0.514749687150664
+    },
+    "share_lost_to_slowing_down": 0.015411457776833795,
+    "channelled_fraction": 0.5808085587026585,
+    "share_of_channelled": {
+     "n3": 0.0,
+     "n5": 0.1137360504802976,
+     "n13": 0.8862639495197024
+    },
+    "balance_residual": 1.1413539001761483e-09,
+    "P_electrons_W_m2": 29025.043843510062,
+    "P_ions_W_m2": 9960882.164517736,
+    "P_boron_W_m2": 9960882.164517736,
+    "ions_W_m2": {
+     "boron_n3_alone": 0.0,
+     "ion_sink_given_to_n3": 0.0,
+     "boron_n5": 1107254.02885579,
+     "boron_n13_alone": 8853628.135661947,
+     "boron_at_the_beat": 0.0
+    },
+    "electrons_by_wave_W_m2": {
+     "n3": 0.0,
+     "n5": 28958.58014532473,
+     "n13": 66.46369818533152
+    },
+    "n13_to_n3_at_the_beat_W_m2": 0.0,
+    "n13_to_n3_share_of_channelled": 0.0,
+    "electron_share_of_channelled": 0.002905436780770977,
+    "ion_to_electron": 343.18232965374034,
+    "merit": 0.5244849675190889,
+    "merit_if_the_ion_sink_given_to_n3_is_worth_nothing": 0.5244849675190889,
+    "n5_ion_to_electron": 38.235784465232236,
+    "iterations": 34,
+    "state": "n5+n13",
+    "n3_supply_over_demand_at_small_amplitude": 0.27279962589079587
+   }
+  },
+  "beat x 0.3": {
+   "converged": true,
+   "E_V_per_m": {
+    "n3": 1062755.7740600975,
+    "n5": 161069.37814844615,
+    "n13": 0.0
+   },
+   "share_of_alpha_power": {
+    "n3": 0.4747215468507778,
+    "n5": 0.08726001920984797,
+    "n13": 0.0
+   },
+   "share_lost_to_slowing_down": 0.03423845041886647,
+   "channelled_fraction": 0.5619815660606258,
+   "share_of_channelled": {
+    "n3": 0.8447279688878007,
+    "n5": 0.15527203111219928,
+    "n13": 0.0
+   },
+   "balance_residual": 2.6418538287628535e-07,
+   "P_electrons_W_m2": 8198222.167131594,
+   "P_ions_W_m2": 1467856.2614704273,
+   "P_boron_W_m2": 1467856.2614704273,
+   "ions_W_m2": {
+    "boron_n3_alone": 322.5192127072001,
+    "ion_sink_given_to_n3": 0.0,
+    "boron_n5": 1467533.74225772,
+    "boron_n13_alone": 0.0,
+    "boron_at_the_beat": 0.0
+   },
+   "electrons_by_wave_W_m2": {
+    "n3": 8164883.542632083,
+    "n5": 33338.62449951137,
+    "n13": 0.0
+   },
+   "n13_to_n3_at_the_beat_W_m2": 0.0,
+   "n13_to_n3_share_of_channelled": 0.0,
+   "electron_share_of_channelled": 0.8481431642172802,
+   "ion_to_electron": 0.1790456798493914,
+   "merit": -3.98908474874162,
+   "merit_if_the_ion_sink_given_to_n3_is_worth_nothing": -3.98908474874162,
+   "n5_ion_to_electron": 44.019024908458036,
+   "state": "n3+n5",
+   "states_reached_from_noise": [
+    "n3+n5"
+   ],
+   "runs_from_noise": [
+    {
+     "E_V_per_m": [
+      1062755.7740600975,
+      161069.37814844615,
+      0.6124686941721372
+     ],
+     "settled": true,
+     "mode_energies": [
+      4.067438536950599,
+      4.122779751360192,
+      1.0730419735178347
+     ],
+     "state": "n3+n5"
+    },
+    {
+     "E_V_per_m": [
+      1062756.1202650233,
+      161069.36015923583,
+      0.6124683868536313
+     ],
+     "settled": true,
+     "mode_energies": [
+      0.6563748371902103,
+      0.12347283482394814,
+      0.1254667456208568
+     ],
+     "state": "n3+n5"
+    },
+    {
+     "E_V_per_m": [
+      1062756.1202636792,
+      161069.36015960894,
+      0.6124683868549124
+     ],
+     "settled": true,
+     "mode_energies": [
+      0.7413805225666106,
+      8.857428531203096,
+      6.229630350801536
+     ],
+     "state": "n3+n5"
+    },
+    {
+     "E_V_per_m": [
+      1062756.121033336,
+      161069.36012215112,
+      0.6124683861683157
+     ],
+     "settled": true,
+     "mode_energies": [
+      2.2541456194268505,
+      0.132614677091265,
+      1.2914196767275548
+     ],
+     "state": "n3+n5"
+    }
+   ],
+   "largest_log_distance_between_runs": 3.2648440040361493e-07,
+   "all_three": {
+    "converged": false
+   },
+   "without_n13": {
+    "converged": true,
+    "E_V_per_m": {
+     "n3": 1062756.1168006288,
+     "n5": 161069.36163518866,
+     "n13": 0.0
+    },
+    "share_of_alpha_power": {
+     "n3": 0.4747215909441338,
+     "n5": 0.0872599838887407,
+     "n13": 0.0
+    },
+    "share_lost_to_slowing_down": 0.03423844164661768,
+    "channelled_fraction": 0.5619815748328745,
+    "share_of_channelled": {
+     "n3": 0.8447280341625246,
+     "n5": 0.15527196583747538,
+     "n13": 0.0
+    },
+    "balance_residual": 2.047287010544435e-09,
+    "P_electrons_W_m2": 8198227.42667397,
+    "P_ions_W_m2": 1467855.6613260445,
+    "P_boron_W_m2": 1467855.6613260445,
+    "ions_W_m2": {
+     "boron_n3_alone": 322.5208899523842,
+     "ion_sink_given_to_n3": 0.0,
+     "boron_n5": 1467533.1404360922,
+     "boron_n13_alone": 0.0,
+     "boron_at_the_beat": 0.0
+    },
+    "electrons_by_wave_W_m2": {
+     "n3": 8164888.809010386,
+     "n5": 33338.61766358428,
+     "n13": 0.0
+    },
+    "n13_to_n3_at_the_beat_W_m2": 0.0,
+    "n13_to_n3_share_of_channelled": 0.0,
+    "electron_share_of_channelled": 0.848143695101633,
+    "ion_to_electron": 0.17904549177913634,
+    "merit": -3.989087331793862,
+    "merit_if_the_ion_sink_given_to_n3_is_worth_nothing": -3.989087331793862,
+    "n5_ion_to_electron": 44.01901588256541,
+    "iterations": 49,
+    "state": "n3+n5",
+    "n13_supply_over_demand_at_small_amplitude": 0.2839089273604865
+   },
+   "without_n3": {
+    "converged": true,
+    "E_V_per_m": {
+     "n3": 0.0,
+     "n5": 150116.27366448194,
+     "n13": 2104935.817929493
+    },
+    "share_of_alpha_power": {
+     "n3": 0.0,
+     "n5": 0.06605887155199446,
+     "n13": 0.514749687150664
+    },
+    "share_lost_to_slowing_down": 0.015411457776833795,
+    "channelled_fraction": 0.5808085587026585,
+    "share_of_channelled": {
+     "n3": 0.0,
+     "n5": 0.1137360504802976,
+     "n13": 0.8862639495197024
+    },
+    "balance_residual": 1.1413539001761483e-09,
+    "P_electrons_W_m2": 29025.043843510062,
+    "P_ions_W_m2": 9960882.164517736,
+    "P_boron_W_m2": 9960882.164517736,
+    "ions_W_m2": {
+     "boron_n3_alone": 0.0,
+     "ion_sink_given_to_n3": 0.0,
+     "boron_n5": 1107254.02885579,
+     "boron_n13_alone": 8853628.135661947,
+     "boron_at_the_beat": 0.0
+    },
+    "electrons_by_wave_W_m2": {
+     "n3": 0.0,
+     "n5": 28958.58014532473,
+     "n13": 66.46369818533152
+    },
+    "n13_to_n3_at_the_beat_W_m2": 0.0,
+    "n13_to_n3_share_of_channelled": 0.0,
+    "electron_share_of_channelled": 0.002905436780770977,
+    "ion_to_electron": 343.18232965374034,
+    "merit": 0.5244849675190889,
+    "merit_if_the_ion_sink_given_to_n3_is_worth_nothing": 0.5244849675190889,
+    "n5_ion_to_electron": 38.235784465232236,
+    "iterations": 34,
+    "state": "n5+n13",
+    "n3_supply_over_demand_at_small_amplitude": 164.1618491078036
+   }
+  },
+  "beat x 3": {
+   "converged": true,
+   "E_V_per_m": {
+    "n3": 1062755.8965626769,
+    "n5": 161069.37178501763,
+    "n13": 0.0
+   },
+   "share_of_alpha_power": {
+    "n3": 0.4747215628387729,
+    "n5": 0.08726000631632325,
+    "n13": 0.0
+   },
+   "share_lost_to_slowing_down": 0.034238447324396105,
+   "channelled_fraction": 0.5619815691550962,
+   "share_of_channelled": {
+    "n3": 0.8447279926857508,
+    "n5": 0.15527200731424903,
+    "n13": 0.0
+   },
+   "balance_residual": 1.707017388692949e-07,
+   "P_electrons_W_m2": 8198224.0468100635,
+   "P_ions_W_m2": 1467856.0301562916,
+   "P_boron_W_m2": 1467856.0301562916,
+   "ions_W_m2": {
+    "boron_n3_alone": 322.51981218849994,
+    "ion_sink_given_to_n3": 0.0,
+    "boron_n5": 1467533.510344103,
+    "boron_n13_alone": 0.0,
+    "boron_at_the_beat": 0.0
+   },
+   "electrons_by_wave_W_m2": {
+    "n3": 8164885.424944796,
+    "n5": 33338.62186526826,
+    "n13": 0.0
+   },
+   "n13_to_n3_at_the_beat_W_m2": 0.0,
+   "n13_to_n3_share_of_channelled": 0.0,
+   "electron_share_of_channelled": 0.8481433540083407,
+   "ion_to_electron": 0.179045610582872,
+   "merit": -3.9890856731127116,
+   "merit_if_the_ion_sink_given_to_n3_is_worth_nothing": -3.9890856731127116,
+   "n5_ion_to_electron": 44.01902143030574,
+   "state": "n3+n5",
+   "states_reached_from_noise": [
+    "n3+n5"
+   ],
+   "runs_from_noise": [
+    {
+     "E_V_per_m": [
+      1062755.8965626769,
+      161069.37178501763,
+      0.16627314616474256
+     ],
+     "settled": true,
+     "mode_energies": [
+      4.067438536950599,
+      4.122779751360192,
+      1.0730419735178347
+     ],
+     "state": "n3+n5"
+    },
+    {
+     "E_V_per_m": [
+      1062756.1202640831,
+      161069.36015981092,
+      0.16627310979797277
+     ],
+     "settled": true,
+     "mode_energies": [
+      0.6563748371902103,
+      0.12347283482394814,
+      0.1254667456208568
+     ],
+     "state": "n3+n5"
+    },
+    {
+     "E_V_per_m": [
+      1062756.120261359,
+      161069.360162,
+      0.16627310979839827
+     ],
+     "settled": true,
+     "mode_energies": [
+      0.7413805225666106,
+      8.857428531203096,
+      6.229630350801536
+     ],
+     "state": "n3+n5"
+    },
+    {
+     "E_V_per_m": [
+      1062756.1208083723,
+      161069.36013353855,
+      0.16627310970942086
+     ],
+     "settled": true,
+     "mode_energies": [
+      2.2541456194268505,
+      0.132614677091265,
+      1.2914196767275548
+     ],
+     "state": "n3+n5"
+    }
+   ],
+   "largest_log_distance_between_runs": 2.1100393077233548e-07,
+   "all_three": {
+    "converged": false
+   },
+   "without_n13": {
+    "converged": true,
+    "E_V_per_m": {
+     "n3": 1062756.1168006288,
+     "n5": 161069.36163518866,
+     "n13": 0.0
+    },
+    "share_of_alpha_power": {
+     "n3": 0.4747215909441338,
+     "n5": 0.0872599838887407,
+     "n13": 0.0
+    },
+    "share_lost_to_slowing_down": 0.03423844164661768,
+    "channelled_fraction": 0.5619815748328745,
+    "share_of_channelled": {
+     "n3": 0.8447280341625246,
+     "n5": 0.15527196583747538,
+     "n13": 0.0
+    },
+    "balance_residual": 2.047287010544435e-09,
+    "P_electrons_W_m2": 8198227.42667397,
+    "P_ions_W_m2": 1467855.6613260445,
+    "P_boron_W_m2": 1467855.6613260445,
+    "ions_W_m2": {
+     "boron_n3_alone": 322.5208899523842,
+     "ion_sink_given_to_n3": 0.0,
+     "boron_n5": 1467533.1404360922,
+     "boron_n13_alone": 0.0,
+     "boron_at_the_beat": 0.0
+    },
+    "electrons_by_wave_W_m2": {
+     "n3": 8164888.809010386,
+     "n5": 33338.61766358428,
+     "n13": 0.0
+    },
+    "n13_to_n3_at_the_beat_W_m2": 0.0,
+    "n13_to_n3_share_of_channelled": 0.0,
+    "electron_share_of_channelled": 0.848143695101633,
+    "ion_to_electron": 0.17904549177913634,
+    "merit": -3.989087331793862,
+    "merit_if_the_ion_sink_given_to_n3_is_worth_nothing": -3.989087331793862,
+    "n5_ion_to_electron": 44.01901588256541,
+    "iterations": 49,
+    "state": "n3+n5",
+    "n13_supply_over_demand_at_small_amplitude": 0.028390893765637804
+   },
+   "without_n3": {
+    "converged": true,
+    "E_V_per_m": {
+     "n3": 0.0,
+     "n5": 150116.27366448194,
+     "n13": 2104935.817929493
+    },
+    "share_of_alpha_power": {
+     "n3": 0.0,
+     "n5": 0.06605887155199446,
+     "n13": 0.514749687150664
+    },
+    "share_lost_to_slowing_down": 0.015411457776833795,
+    "channelled_fraction": 0.5808085587026585,
+    "share_of_channelled": {
+     "n3": 0.0,
+     "n5": 0.1137360504802976,
+     "n13": 0.8862639495197024
+    },
+    "balance_residual": 1.1413539001761483e-09,
+    "P_electrons_W_m2": 29025.043843510062,
+    "P_ions_W_m2": 9960882.164517736,
+    "P_boron_W_m2": 9960882.164517736,
+    "ions_W_m2": {
+     "boron_n3_alone": 0.0,
+     "ion_sink_given_to_n3": 0.0,
+     "boron_n5": 1107254.02885579,
+     "boron_n13_alone": 8853628.135661947,
+     "boron_at_the_beat": 0.0
+    },
+    "electrons_by_wave_W_m2": {
+     "n3": 0.0,
+     "n5": 28958.58014532473,
+     "n13": 66.46369818533152
+    },
+    "n13_to_n3_at_the_beat_W_m2": 0.0,
+    "n13_to_n3_share_of_channelled": 0.0,
+    "electron_share_of_channelled": 0.002905436780770977,
+    "ion_to_electron": 343.18232965374034,
+    "merit": 0.5244849675190889,
+    "merit_if_the_ion_sink_given_to_n3_is_worth_nothing": 0.5244849675190889,
+    "n5_ion_to_electron": 38.235784465232236,
+    "iterations": 34,
+    "state": "n5+n13",
+    "n3_supply_over_demand_at_small_amplitude": 584.2453835134811
+   }
+  },
+  "boron sink of n13 alone / 73 (offset scan)": {
+   "converged": true,
+   "E_V_per_m": {
+    "n3": 1062755.8545008216,
+    "n5": 161069.37396748134,
+    "n13": 0.0
+   },
+   "share_of_alpha_power": {
+    "n3": 0.4747215573504294,
+    "n5": 0.08726001074194806,
+    "n13": 0.0
+   },
+   "share_lost_to_slowing_down": 0.03423844838711482,
+   "channelled_fraction": 0.5619815680923774,
+   "share_of_channelled": {
+    "n3": 0.844727984517093,
+    "n5": 0.15527201548290714,
+    "n13": 0.0
+   },
+   "balance_residual": 2.0280101553125442e-07,
+   "P_electrons_W_m2": 8198223.401412297,
+   "P_ions_W_m2": 1467856.1094898167,
+   "P_boron_W_m2": 1467856.1094898167,
+   "ions_W_m2": {
+    "boron_n3_alone": 322.51960635356716,
+    "ion_sink_given_to_n3": 0.0,
+    "boron_n5": 1467533.5898834632,
+    "boron_n13_alone": 0.0,
+    "boron_at_the_beat": 0.0
+   },
+   "electrons_by_wave_W_m2": {
+    "n3": 8164884.778643563,
+    "n5": 33338.622768734036,
+    "n13": 0.0
+   },
+   "n13_to_n3_at_the_beat_W_m2": 0.0,
+   "n13_to_n3_share_of_channelled": 0.0,
+   "electron_share_of_channelled": 0.8481432888428795,
+   "ion_to_electron": 0.17904563435499343,
+   "merit": -3.989085355731427,
+   "merit_if_the_ion_sink_given_to_n3_is_worth_nothing": -3.989085355731427,
+   "n5_ion_to_electron": 44.01902262320687,
+   "state": "n3+n5",
+   "states_reached_from_noise": [
+    "n3+n5"
+   ],
+   "runs_from_noise": [
+    {
+     "E_V_per_m": [
+      1062755.8545008216,
+      161069.37396748134,
+      0.2967966500891813
+     ],
+     "settled": true,
+     "mode_energies": [
+      4.067438536950599,
+      4.122779751360192,
+      1.0730419735178347
+     ],
+     "state": "n3+n5"
+    },
+    {
+     "E_V_per_m": [
+      1062756.1202655463,
+      161069.36015964756,
+      0.2967965660467404
+     ],
+     "settled": true,
+     "mode_energies": [
+      0.6563748371902103,
+      0.12347283482394814,
+      0.1254667456208568
+     ],
+     "state": "n3+n5"
+    },
+    {
+     "E_V_per_m": [
+      1062756.1202986476,
+      161069.36014865697,
+      0.29679656603660215
+     ],
+     "settled": true,
+     "mode_energies": [
+      0.7413805225666106,
+      8.857428531203096,
+      6.229630350801536
+     ],
+     "state": "n3+n5"
+    },
+    {
+     "E_V_per_m": [
+      1062756.0922087017,
+      161069.3615138852,
+      0.29679657487979383
+     ],
+     "settled": true,
+     "mode_energies": [
+      2.2541456194268505,
+      0.132614677091265,
+      1.2914196767275548
+     ],
+     "state": "n3+n5"
+    }
+   ],
+   "largest_log_distance_between_runs": 2.501024027878884e-07,
+   "all_three": {
+    "converged": false
+   },
+   "without_n13": {
+    "converged": true,
+    "E_V_per_m": {
+     "n3": 1062756.1168006288,
+     "n5": 161069.36163518866,
+     "n13": 0.0
+    },
+    "share_of_alpha_power": {
+     "n3": 0.4747215909441338,
+     "n5": 0.0872599838887407,
+     "n13": 0.0
+    },
+    "share_lost_to_slowing_down": 0.03423844164661768,
+    "channelled_fraction": 0.5619815748328745,
+    "share_of_channelled": {
+     "n3": 0.8447280341625246,
+     "n5": 0.15527196583747538,
+     "n13": 0.0
+    },
+    "balance_residual": 2.047287010544435e-09,
+    "P_electrons_W_m2": 8198227.42667397,
+    "P_ions_W_m2": 1467855.6613260445,
+    "P_boron_W_m2": 1467855.6613260445,
+    "ions_W_m2": {
+     "boron_n3_alone": 322.5208899523842,
+     "ion_sink_given_to_n3": 0.0,
+     "boron_n5": 1467533.1404360922,
+     "boron_n13_alone": 0.0,
+     "boron_at_the_beat": 0.0
+    },
+    "electrons_by_wave_W_m2": {
+     "n3": 8164888.809010386,
+     "n5": 33338.61766358428,
+     "n13": 0.0
+    },
+    "n13_to_n3_at_the_beat_W_m2": 0.0,
+    "n13_to_n3_share_of_channelled": 0.0,
+    "electron_share_of_channelled": 0.848143695101633,
+    "ion_to_electron": 0.17904549177913634,
+    "merit": -3.989087331793862,
+    "merit_if_the_ion_sink_given_to_n3_is_worth_nothing": -3.989087331793862,
+    "n5_ion_to_electron": 44.01901588256541,
+    "iterations": 49,
+    "state": "n3+n5",
+    "n13_supply_over_demand_at_small_amplitude": 0.08517268061052062
+   },
+   "without_n3": {
+    "converged": true,
+    "E_V_per_m": {
+     "n3": 0.0,
+     "n5": 135336.41251404144,
+     "n13": 3686587.919899026
+    },
+    "share_of_alpha_power": {
+     "n3": 0.0,
+     "n5": 0.04389558737873189,
+     "n13": 0.5423159758960633
+    },
+    "share_lost_to_slowing_down": 0.010008453204696982,
+    "channelled_fraction": 0.5862115632747952,
+    "share_of_channelled": {
+     "n3": 0.0,
+     "n5": 0.07488011176974207,
+     "n13": 0.9251198882302579
+    },
+    "balance_residual": 6.511472815344502e-10,
+    "P_electrons_W_m2": 23740.867255465975,
+    "P_ions_W_m2": 10059098.021023253,
+    "P_boron_W_m2": 10059098.021023253,
+    "ions_W_m2": {
+     "boron_n3_alone": 0.0,
+     "ion_sink_given_to_n3": 0.0,
+     "boron_n5": 731467.1180569051,
+     "boron_n13_alone": 9327630.902966348,
+     "boron_at_the_beat": 0.0
+    },
+    "electrons_by_wave_W_m2": {
+     "n3": 0.0,
+     "n5": 23536.99600925978,
+     "n13": 203.87124620619718
+    },
+    "n13_to_n3_at_the_beat_W_m2": 0.0,
+    "n13_to_n3_share_of_channelled": 0.0,
+    "electron_share_of_channelled": 0.0023545816330510093,
+    "ion_to_electron": 423.7038989680252,
+    "merit": 0.52742653407695,
+    "merit_if_the_ion_sink_given_to_n3_is_worth_nothing": 0.52742653407695,
+    "n5_ion_to_electron": 31.077335347685654,
+    "iterations": 36,
+    "state": "n5+n13",
+    "n3_supply_over_demand_at_small_amplitude": 611.8928405179412
+   }
+  },
+  "boron sink of n13 alone x 12 (exact resonance)": {
+   "converged": true,
+   "E_V_per_m": {
+    "n3": 1062755.8544913125,
+    "n5": 161069.37396797346,
+    "n13": 0.0
+   },
+   "share_of_alpha_power": {
+    "n3": 0.47472155734918925,
+    "n5": 0.08726001074294783,
+    "n13": 0.0
+   },
+   "share_lost_to_slowing_down": 0.03423844838735518,
+   "channelled_fraction": 0.5619815680921371,
+   "share_of_channelled": {
+    "n3": 0.8447279845152474,
+    "n5": 0.15527201548475256,
+    "n13": 0.0
+   },
+   "balance_residual": 2.0280827297071043e-07,
+   "P_electrons_W_m2": 8198223.401266389,
+   "P_ions_W_m2": 1467856.1095077056,
+   "P_boron_W_m2": 1467856.1095077056,
+   "ions_W_m2": {
+    "boron_n3_alone": 322.51960630703365,
+    "ion_sink_given_to_n3": 0.0,
+    "boron_n5": 1467533.5899013984,
+    "boron_n13_alone": 0.0,
+    "boron_at_the_beat": 0.0
+   },
+   "electrons_by_wave_W_m2": {
+    "n3": 8164884.778497451,
+    "n5": 33338.62276893776,
+    "n13": 0.0
+   },
+   "n13_to_n3_at_the_beat_W_m2": 0.0,
+   "n13_to_n3_share_of_channelled": 0.0,
+   "electron_share_of_channelled": 0.8481432888281474,
+   "ion_to_electron": 0.17904563436036205,
+   "merit": -3.989085355659679,
+   "merit_if_the_ion_sink_given_to_n3_is_worth_nothing": -3.989085355659679,
+   "n5_ion_to_electron": 44.01902262347585,
+   "state": "n3+n5",
+   "states_reached_from_noise": [
+    "n3+n5"
+   ],
+   "runs_from_noise": [
+    {
+     "E_V_per_m": [
+      1062755.8544913125,
+      161069.37396797346,
+      0.2967966500942165
+     ],
+     "settled": true,
+     "mode_energies": [
+      4.067438536950599,
+      4.122779751360192,
+      1.0730419735178347
+     ],
+     "state": "n3+n5"
+    },
+    {
+     "E_V_per_m": [
+      1062756.12026555,
+      161069.36015964727,
+      0.29679656604673965
+     ],
+     "settled": true,
+     "mode_energies": [
+      0.6563748371902103,
+      0.12347283482394814,
+      0.1254667456208568
+     ],
+     "state": "n3+n5"
+    },
+    {
+     "E_V_per_m": [
+      1062756.1202986476,
+      161069.36014865697,
+      0.29679656603660237
+     ],
+     "settled": true,
+     "mode_energies": [
+      0.7413805225666106,
+      8.857428531203096,
+      6.229630350801536
+     ],
+     "state": "n3+n5"
+    },
+    {
+     "E_V_per_m": [
+      1062756.0844929954,
+      161069.3618863021,
+      0.29679657730890446
+     ],
+     "settled": true,
+     "mode_energies": [
+      2.2541456194268505,
+      0.132614677091265,
+      1.2914196767275548
+     ],
+     "state": "n3+n5"
+    }
+   ],
+   "largest_log_distance_between_runs": 2.501113502972885e-07,
+   "all_three": {
+    "converged": false
+   },
+   "without_n13": {
+    "converged": true,
+    "E_V_per_m": {
+     "n3": 1062756.1168006288,
+     "n5": 161069.36163518866,
+     "n13": 0.0
+    },
+    "share_of_alpha_power": {
+     "n3": 0.4747215909441338,
+     "n5": 0.0872599838887407,
+     "n13": 0.0
+    },
+    "share_lost_to_slowing_down": 0.03423844164661768,
+    "channelled_fraction": 0.5619815748328745,
+    "share_of_channelled": {
+     "n3": 0.8447280341625246,
+     "n5": 0.15527196583747538,
+     "n13": 0.0
+    },
+    "balance_residual": 2.047287010544435e-09,
+    "P_electrons_W_m2": 8198227.42667397,
+    "P_ions_W_m2": 1467855.6613260445,
+    "P_boron_W_m2": 1467855.6613260445,
+    "ions_W_m2": {
+     "boron_n3_alone": 322.5208899523842,
+     "ion_sink_given_to_n3": 0.0,
+     "boron_n5": 1467533.1404360922,
+     "boron_n13_alone": 0.0,
+     "boron_at_the_beat": 0.0
+    },
+    "electrons_by_wave_W_m2": {
+     "n3": 8164888.809010386,
+     "n5": 33338.61766358428,
+     "n13": 0.0
+    },
+    "n13_to_n3_at_the_beat_W_m2": 0.0,
+    "n13_to_n3_share_of_channelled": 0.0,
+    "electron_share_of_channelled": 0.848143695101633,
+    "ion_to_electron": 0.17904549177913634,
+    "merit": -3.989087331793862,
+    "merit_if_the_ion_sink_given_to_n3_is_worth_nothing": -3.989087331793862,
+    "n5_ion_to_electron": 44.01901588256541,
+    "iterations": 49,
+    "state": "n3+n5",
+    "n13_supply_over_demand_at_small_amplitude": 0.08517268061052062
+   },
+   "without_n3": {
+    "converged": true,
+    "E_V_per_m": {
+     "n3": 0.0,
+     "n5": 158808.64199738236,
+     "n13": 1568966.1540488573
+    },
+    "share_of_alpha_power": {
+     "n3": 0.0,
+     "n5": 0.08251567326802267,
+     "n13": 0.4943004995555222
+    },
+    "share_lost_to_slowing_down": 0.019403843655947415,
+    "channelled_fraction": 0.5768161728235448,
+    "share_of_channelled": {
+     "n3": 0.0,
+     "n5": 0.14305367490669377,
+     "n13": 0.8569463250933064
+    },
+    "balance_residual": 1.2446773308870753e-09,
+    "P_electrons_W_m2": 32446.25052419299,
+    "P_ions_W_m2": 9888791.909584004,
+    "P_boron_W_m2": 9888791.909584004,
+    "ions_W_m2": {
+     "boron_n3_alone": 0.0,
+     "ion_sink_given_to_n3": 0.0,
+     "boron_n5": 1386860.2344194243,
+     "boron_n13_alone": 8501931.67516458,
+     "boron_at_the_beat": 0.0
+    },
+    "electrons_by_wave_W_m2": {
+     "n3": 0.0,
+     "n5": 32409.324382115097,
+     "n13": 36.926142077892855
+    },
+    "n13_to_n3_at_the_beat_W_m2": 0.0,
+    "n13_to_n3_share_of_channelled": 0.0,
+    "electron_share_of_channelled": 0.0032703831880496587,
+    "ion_to_electron": 304.7745656223235,
+    "merit": 0.5225361530978091,
+    "merit_if_the_ion_sink_given_to_n3_is_worth_nothing": 0.5225361530978091,
+    "n5_ion_to_electron": 42.79201312770208,
+    "iterations": 32,
+    "state": "n5+n13",
+    "n3_supply_over_demand_at_small_amplitude": 195.76979554218227
+   }
+  },
+  "n3 absent": {
+   "converged": true,
+   "E_V_per_m": {
+    "n3": 0.0,
+    "n5": 150116.27366448194,
+    "n13": 2104935.817929493
+   },
+   "share_of_alpha_power": {
+    "n3": 0.0,
+    "n5": 0.06605887155199446,
+    "n13": 0.514749687150664
+   },
+   "share_lost_to_slowing_down": 0.015411457776833795,
+   "channelled_fraction": 0.5808085587026585,
+   "share_of_channelled": {
+    "n3": 0.0,
+    "n5": 0.1137360504802976,
+    "n13": 0.8862639495197024
+   },
+   "balance_residual": 1.1413539001761483e-09,
+   "P_electrons_W_m2": 29025.043843510062,
+   "P_ions_W_m2": 9960882.164517736,
+   "P_boron_W_m2": 9960882.164517736,
+   "ions_W_m2": {
+    "boron_n3_alone": 0.0,
+    "ion_sink_given_to_n3": 0.0,
+    "boron_n5": 1107254.02885579,
+    "boron_n13_alone": 8853628.135661947,
+    "boron_at_the_beat": 0.0
+   },
+   "electrons_by_wave_W_m2": {
+    "n3": 0.0,
+    "n5": 28958.58014532473,
+    "n13": 66.46369818533152
+   },
+   "n13_to_n3_at_the_beat_W_m2": 0.0,
+   "n13_to_n3_share_of_channelled": 0.0,
+   "electron_share_of_channelled": 0.002905436780770977,
+   "ion_to_electron": 343.18232965374034,
+   "merit": 0.5244849675190889,
+   "merit_if_the_ion_sink_given_to_n3_is_worth_nothing": 0.5244849675190889,
+   "n5_ion_to_electron": 38.235784465232236,
+   "iterations": 34,
+   "state": "n5+n13"
+  },
+  "n3 and n13 absent (the single-branch picture of G6b)": {
+   "converged": true,
+   "E_V_per_m": {
+    "n3": 0.0,
+    "n5": 246199.9047090578,
+    "n13": 0.0
+   },
+   "share_of_alpha_power": {
+    "n3": 0.0,
+    "n5": 0.47028550199561553,
+    "n13": 0.0
+   },
+   "share_lost_to_slowing_down": 0.12593451448387677,
+   "channelled_fraction": 0.47028550199561553,
+   "share_of_channelled": {
+    "n3": 0.0,
+    "n5": 1.0,
+    "n13": 0.0
+   },
+   "balance_residual": 7.907651408120646e-09,
+   "P_electrons_W_m2": 77892.82850985335,
+   "P_ions_W_m2": 8011017.669803128,
+   "P_boron_W_m2": 8011017.669803128,
+   "ions_W_m2": {
+    "boron_n3_alone": 0.0,
+    "ion_sink_given_to_n3": 0.0,
+    "boron_n5": 8011017.669803128,
+    "boron_n13_alone": 0.0,
+    "boron_at_the_beat": 0.0
+   },
+   "electrons_by_wave_W_m2": {
+    "n3": 0.0,
+    "n5": 77892.82850985335,
+    "n13": 0.0
+   },
+   "n13_to_n3_at_the_beat_W_m2": 0.0,
+   "n13_to_n3_share_of_channelled": 0.0,
+   "electron_share_of_channelled": 0.009629582032878685,
+   "ion_to_electron": 102.84666538704192,
+   "merit": 0.4885780228645567,
+   "merit_if_the_ion_sink_given_to_n3_is_worth_nothing": 0.4885780228645567,
+   "n5_ion_to_electron": 102.84666538704192,
+   "iterations": 30,
+   "state": "n5"
+  },
+  "n13 absent": {
+   "converged": true,
+   "E_V_per_m": {
+    "n3": 1062756.1168006288,
+    "n5": 161069.36163518866,
+    "n13": 0.0
+   },
+   "share_of_alpha_power": {
+    "n3": 0.4747215909441338,
+    "n5": 0.0872599838887407,
+    "n13": 0.0
+   },
+   "share_lost_to_slowing_down": 0.03423844164661768,
+   "channelled_fraction": 0.5619815748328745,
+   "share_of_channelled": {
+    "n3": 0.8447280341625246,
+    "n5": 0.15527196583747538,
+    "n13": 0.0
+   },
+   "balance_residual": 2.047287010544435e-09,
+   "P_electrons_W_m2": 8198227.42667397,
+   "P_ions_W_m2": 1467855.6613260445,
+   "P_boron_W_m2": 1467855.6613260445,
+   "ions_W_m2": {
+    "boron_n3_alone": 322.5208899523842,
+    "ion_sink_given_to_n3": 0.0,
+    "boron_n5": 1467533.1404360922,
+    "boron_n13_alone": 0.0,
+    "boron_at_the_beat": 0.0
+   },
+   "electrons_by_wave_W_m2": {
+    "n3": 8164888.809010386,
+    "n5": 33338.61766358428,
+    "n13": 0.0
+   },
+   "n13_to_n3_at_the_beat_W_m2": 0.0,
+   "n13_to_n3_share_of_channelled": 0.0,
+   "electron_share_of_channelled": 0.848143695101633,
+   "ion_to_electron": 0.17904549177913634,
+   "merit": -3.989087331793862,
+   "merit_if_the_ion_sink_given_to_n3_is_worth_nothing": -3.989087331793862,
+   "n5_ion_to_electron": 44.01901588256541,
+   "iterations": 49,
+   "state": "n3+n5"
+  },
+  "n5 boron sink x 94/141 (plasma response at its beat, estimate)": {
+   "converged": true,
+   "E_V_per_m": {
+    "n3": 1047057.2798228967,
+    "n5": 185572.40361329686,
+    "n13": 0.0
+   },
+   "share_of_alpha_power": {
+    "n3": 0.4607971484016571,
+    "n5": 0.1027964866377323,
+    "n13": 0.0
+   },
+   "share_lost_to_slowing_down": 0.03262638144010287,
+   "channelled_fraction": 0.5635936350393894,
+   "share_of_channelled": {
+    "n3": 0.8176053094876632,
+    "n5": 0.18239469051233675,
+    "n13": 0.0
+   },
+   "balance_residual": 4.220463921380945e-07,
+   "P_electrons_W_m2": 7969703.572664456,
+   "P_ions_W_m2": 1724099.7690396989,
+   "P_boron_W_m2": 1724099.7690396989,
+   "ions_W_m2": {
+    "boron_n3_alone": 253.70979003910222,
+    "ion_sink_given_to_n3": 0.0,
+    "boron_n5": 1723846.0592496598,
+    "boron_n13_alone": 0.0,
+    "boron_at_the_beat": 0.0
+   },
+   "electrons_by_wave_W_m2": {
+    "n3": 7925449.983520516,
+    "n5": 44253.58914394046,
+    "n13": 0.0
+   },
+   "n13_to_n3_at_the_beat_W_m2": 0.0,
+   "n13_to_n3_share_of_channelled": 0.0,
+   "electron_share_of_channelled": 0.8221435269464262,
+   "ion_to_electron": 0.21633173095085298,
+   "merit": -3.850246833914692,
+   "merit_if_the_ion_sink_given_to_n3_is_worth_nothing": -3.850246833914692,
+   "n5_ion_to_electron": 38.95381352329706,
+   "state": "n3+n5",
+   "states_reached_from_noise": [
+    "n3+n5"
+   ],
+   "runs_from_noise": [
+    {
+     "E_V_per_m": [
+      1047057.2798228967,
+      185572.40361329686,
+      0.30033313770486425
+     ],
+     "settled": true,
+     "mode_energies": [
+      4.067438536950599,
+      4.122779751360192,
+      1.0730419735178347
+     ],
+     "state": "n3+n5"
+    },
+    {
+     "E_V_per_m": [
+      1047057.8553112629,
+      185572.3691368603,
+      0.30033295354664796
+     ],
+     "settled": true,
+     "mode_energies": [
+      0.6563748371902103,
+      0.12347283482394814,
+      0.1254667456208568
+     ],
+     "state": "n3+n5"
+    },
+    {
+     "E_V_per_m": [
+      1047057.8552998353,
+      185572.36913997083,
+      0.3003329535502915
+     ],
+     "settled": true,
+     "mode_energies": [
+      0.7413805225666106,
+      8.857428531203096,
+      6.229630350801536
+     ],
+     "state": "n3+n5"
+    },
+    {
+     "E_V_per_m": [
+      1047057.9031322256,
+      185572.3664944411,
+      0.30033293820565193
+     ],
+     "settled": true,
+     "mode_energies": [
+      2.2541456194268505,
+      0.132614677091265,
+      1.2914196767275548
+     ],
+     "state": "n3+n5"
+    }
+   ],
+   "largest_log_distance_between_runs": 5.952961270594415e-07,
+   "all_three": {
+    "converged": false
+   },
+   "without_n13": {
+    "converged": true,
+    "E_V_per_m": {
+     "n3": 1047057.8516847596,
+     "n5": 185572.37060872937,
+     "n13": 0.0
+    },
+    "share_of_alpha_power": {
+     "n3": 0.4607972318331361,
+     "n5": 0.10279641691820987,
+     "n13": 0.0
+    },
+    "share_lost_to_slowing_down": 0.03262636772814628,
+    "channelled_fraction": 0.563593648751346,
+    "share_of_channelled": {
+     "n3": 0.8176054376305383,
+     "n5": 0.18239456236946172,
+     "n13": 0.0
+    },
+    "balance_residual": 2.0521064424280862e-09,
+    "P_electrons_W_m2": 7969712.214069131,
+    "P_ions_W_m2": 1724098.5449112193,
+    "P_boron_W_m2": 1724098.5449112193,
+    "ions_W_m2": {
+     "boron_n3_alone": 253.71202447358542,
+     "ion_sink_given_to_n3": 0.0,
+     "boron_n5": 1723844.8328867457,
+     "boron_n13_alone": 0.0,
+     "boron_at_the_beat": 0.0
+    },
+    "electrons_by_wave_W_m2": {
+     "n3": 7925458.640666436,
+     "n5": 44253.57340269433,
+     "n13": 0.0
+    },
+    "n13_to_n3_at_the_beat_W_m2": 0.0,
+    "n13_to_n3_share_of_channelled": 0.0,
+    "electron_share_of_channelled": 0.8221443983793341,
+    "ion_to_electron": 0.21633134278896862,
+    "merit": -3.8502510873201756,
+    "merit_if_the_ion_sink_given_to_n3_is_worth_nothing": -3.8502510873201756,
+    "n5_ion_to_electron": 38.953799667210404,
+    "iterations": 50,
+    "state": "n3+n5",
+    "n13_supply_over_demand_at_small_amplitude": 0.07959967217686607
+   },
+   "without_n3": {
+    "converged": true,
+    "E_V_per_m": {
+     "n3": 0.0,
+     "n5": 169652.84141394918,
+     "n13": 2102142.9596502366
+    },
+    "share_of_alpha_power": {
+     "n3": 0.0,
+     "n5": 0.07216053136527663,
+     "n13": 0.5094744315116148
+    },
+    "share_lost_to_slowing_down": 0.014585053602600906,
+    "channelled_fraction": 0.5816349628768914,
+    "share_of_channelled": {
+     "n3": 0.0,
+     "n5": 0.12406498228434402,
+     "n13": 0.8759350177156559
+    },
+    "balance_residual": 1.3196160800235219e-09,
+    "P_electrons_W_m2": 37052.85155658419,
+    "P_ions_W_m2": 9967068.504760168,
+    "P_boron_W_m2": 9967068.504760168,
+    "ions_W_m2": {
+     "boron_n3_alone": 0.0,
+     "ion_sink_given_to_n3": 0.0,
+     "boron_n5": 1204174.5929030546,
+     "boron_n13_alone": 8762893.911857113,
+     "boron_at_the_beat": 0.0
+    },
+    "electrons_by_wave_W_m2": {
+     "n3": 0.0,
+     "n5": 36986.564111322215,
+     "n13": 66.28744526197572
+    },
+    "n13_to_n3_at_the_beat_W_m2": 0.0,
+    "n13_to_n3_share_of_channelled": 0.0,
+    "electron_share_of_channelled": 0.003703758702812583,
+    "ion_to_electron": 268.9959904850845,
+    "merit": 0.5202219282481437,
+    "merit_if_the_ion_sink_given_to_n3_is_worth_nothing": 0.5202219282481437,
+    "n5_ion_to_electron": 32.55708178999077,
+    "iterations": 33,
+    "state": "n5+n13",
+    "n3_supply_over_demand_at_small_amplitude": 254.30747894267
+   }
+  },
+  "alphas non-relativistic (as the particle kernel)": {
+   "converged": true,
+   "E_V_per_m": {
+    "n3": 1067563.3866852694,
+    "n5": 159707.65366346008,
+    "n13": 0.0
+   },
+   "share_of_alpha_power": {
+    "n3": 0.4790273654196193,
+    "n5": 0.08437843683741451,
+    "n13": 0.0
+   },
+   "share_lost_to_slowing_down": 0.032814214222458435,
+   "channelled_fraction": 0.5634058022570338,
+   "share_of_channelled": {
+    "n3": 0.8502350588165937,
+    "n5": 0.1497649411834063,
+    "n13": 0.0
+   },
+   "balance_residual": 1.0735646772826483e-07,
+   "P_electrons_W_m2": 8271699.270284574,
+   "P_ions_W_m2": 1418878.696994177,
+   "P_boron_W_m2": 1418878.696994177,
+   "ions_W_m2": {
+    "boron_n3_alone": 346.8681084983906,
+    "ion_sink_given_to_n3": 0.0,
+    "boron_n5": 1418531.8288856787,
+    "boron_n13_alone": 0.0,
+    "boron_at_the_beat": 0.0
+   },
+   "electrons_by_wave_W_m2": {
+    "n3": 8238921.9705777075,
+    "n5": 32777.29970686586,
+    "n13": 0.0
+   },
+   "n13_to_n3_at_the_beat_W_m2": 0.0,
+   "n13_to_n3_share_of_channelled": 0.0,
+   "electron_share_of_channelled": 0.8535814617914774,
+   "ion_to_electron": 0.17153412504869306,
+   "merit": -4.018125108027752,
+   "merit_if_the_ion_sink_given_to_n3_is_worth_nothing": -4.018125108027752,
+   "n5_ion_to_electron": 43.27787345424733,
+   "state": "n3+n5",
+   "states_reached_from_noise": [
+    "n3+n5"
+   ],
+   "runs_from_noise": [
+    {
+     "E_V_per_m": [
+      1067563.3866852694,
+      159707.65366346008,
+      0.29519103954155057
+     ],
+     "settled": true,
+     "mode_energies": [
+      4.067438536950599,
+      4.122779751360192,
+      1.0730419735178347
+     ],
+     "state": "n3+n5"
+    },
+    {
+     "E_V_per_m": [
+      1067563.5263977041,
+      159707.64623312792,
+      0.29519099609750843
+     ],
+     "settled": true,
+     "mode_energies": [
+      0.6563748371902103,
+      0.12347283482394814,
+      0.1254667456208568
+     ],
+     "state": "n3+n5"
+    },
+    {
+     "E_V_per_m": [
+      1067563.5271403373,
+      159707.64608796997,
+      0.29519099586374953
+     ],
+     "settled": true,
+     "mode_energies": [
+      0.7413805225666106,
+      8.857428531203096,
+      6.229630350801536
+     ],
+     "state": "n3+n5"
+    },
+    {
+     "E_V_per_m": [
+      1067563.5250679043,
+      159707.64629868878,
+      0.2951909965120279
+     ],
+     "settled": true,
+     "mode_energies": [
+      2.2541456194268505,
+      0.132614677091265,
+      1.2914196767275548
+     ],
+     "state": "n3+n5"
+    }
+   ],
+   "largest_log_distance_between_runs": 1.3156601319508354e-07,
+   "all_three": {
+    "converged": false
+   },
+   "without_n13": {
+    "converged": true,
+    "E_V_per_m": {
+     "n3": 1067563.5237886824,
+     "n5": 159707.64737582594,
+     "n13": 0.0
+    },
+    "share_of_alpha_power": {
+     "n3": 0.4790273826398785,
+     "n5": 0.08437842303298505,
+     "n13": 0.0
+    },
+    "share_lost_to_slowing_down": 0.032814210806628684,
+    "channelled_fraction": 0.5634058056728636,
+    "share_of_channelled": {
+     "n3": 0.8502350842263442,
+     "n5": 0.14976491577365572,
+     "n13": 0.0
+    },
+    "balance_residual": 1.5381370606117474e-09,
+    "P_electrons_W_m2": 8271701.3838954205,
+    "P_ions_W_m2": 1418878.4743241293,
+    "P_boron_W_m2": 1418878.4743241293,
+    "ions_W_m2": {
+     "boron_n3_alone": 346.86882683384266,
+     "ion_sink_given_to_n3": 0.0,
+     "boron_n5": 1418531.6054972955,
+     "boron_n13_alone": 0.0,
+     "boron_at_the_beat": 0.0
+    },
+    "electrons_by_wave_W_m2": {
+     "n3": 8238924.086769416,
+     "n5": 32777.2971260044,
+     "n13": 0.0
+    },
+    "n13_to_n3_at_the_beat_W_m2": 0.0,
+    "n13_to_n3_share_of_channelled": 0.0,
+    "electron_share_of_channelled": 0.8535816747262065,
+    "ion_to_electron": 0.1715340542982624,
+    "merit": -4.018126143001929,
+    "merit_if_the_ion_sink_given_to_n3_is_worth_nothing": -4.018126143001929,
+    "n5_ion_to_electron": 43.27787004657808,
+    "iterations": 50,
+    "state": "n3+n5",
+    "n13_supply_over_demand_at_small_amplitude": 0.08350430646140669
+   },
+   "without_n3": {
+    "converged": true,
+    "E_V_per_m": {
+     "n3": 0.0,
+     "n5": 144157.4169670302,
+     "n13": 2111211.4380160817
+    },
+    "share_of_alpha_power": {
+     "n3": 0.0,
+     "n5": 0.05629904178496383,
+     "n13": 0.5267772174529295
+    },
+    "share_lost_to_slowing_down": 0.013143757241598835,
+    "channelled_fraction": 0.5830762592378933,
+    "share_of_channelled": {
+     "n3": 0.0,
+     "n5": 0.09655519478455389,
+     "n13": 0.9034448052154461
+    },
+    "balance_residual": 1.1382790195734005e-09,
+    "P_electrons_W_m2": 26772.05215187826,
+    "P_ions_W_m2": 10002139.605255328,
+    "P_boron_W_m2": 10002139.605255328,
+    "ions_W_m2": {
+     "boron_n3_alone": 0.0,
+     "ion_sink_given_to_n3": 0.0,
+     "boron_n5": 941638.345239793,
+     "boron_n13_alone": 9060501.260015534,
+     "boron_at_the_beat": 0.0
+    },
+    "electrons_by_wave_W_m2": {
+     "n3": 0.0,
+     "n5": 26705.19155542684,
+     "n13": 66.86059645141638
+    },
+    "n13_to_n3_at_the_beat_W_m2": 0.0,
+    "n13_to_n3_share_of_channelled": 0.0,
+    "electron_share_of_channelled": 0.0026694872846089743,
+    "ion_to_electron": 373.6037696517636,
+    "merit": 0.5257449378202531,
+    "merit_if_the_ion_sink_given_to_n3_is_worth_nothing": 0.5257449378202531,
+    "n5_ion_to_electron": 35.260497693319856,
+    "iterations": 34,
+    "state": "n5+n13",
+    "n3_supply_over_demand_at_small_amplitude": 300.81004084248735
+   }
+  },
+  "end-peaked birth spectrum": {
+   "converged": true,
+   "E_V_per_m": {
+    "n3": 1058329.3124661895,
+    "n5": 161385.7325348291,
+    "n13": 0.0
+   },
+   "share_of_alpha_power": {
+    "n3": 0.47077423579637945,
+    "n5": 0.08793993535412124,
+    "n13": 0.0
+   },
+   "share_lost_to_slowing_down": 0.03750584532899157,
+   "channelled_fraction": 0.5587141711505007,
+   "share_of_channelled": {
+    "n3": 0.8426029982861615,
+    "n5": 0.15739700171383855,
+    "n13": 0.0
+   },
+   "balance_residual": 2.8547532905196387e-07,
+   "P_electrons_W_m2": 8130480.131679197,
+   "P_ions_W_m2": 1479398.7409380523,
+   "P_boron_W_m2": 1479398.7409380523,
+   "ions_W_m2": {
+    "boron_n3_alone": 301.5269162308461,
+    "ion_sink_given_to_n3": 0.0,
+    "boron_n5": 1479097.2140218215,
+    "boron_n13_alone": 0.0,
+    "boron_at_the_beat": 0.0
+   },
+   "electrons_by_wave_W_m2": {
+    "n3": 8097010.418605834,
+    "n5": 33469.71307336232,
+    "n13": 0.0
+   },
+   "n13_to_n3_at_the_beat_W_m2": 0.0,
+   "n13_to_n3_share_of_channelled": 0.0,
+   "electron_share_of_channelled": 0.8460539532472876,
+   "ion_to_electron": 0.18195711901118813,
+   "merit": -3.977928384062092,
+   "merit_if_the_ion_sink_given_to_n3_is_worth_nothing": -3.977928384062092,
+   "n5_ion_to_electron": 44.19210916985711,
+   "state": "n3+n5",
+   "states_reached_from_noise": [
+    "n3+n5"
+   ],
+   "runs_from_noise": [
+    {
+     "E_V_per_m": [
+      1058329.3124661895,
+      161385.7325348291,
+      0.29675025794180665
+     ],
+     "settled": true,
+     "mode_energies": [
+      4.067438536950599,
+      4.122779751360192,
+      1.0730419735178347
+     ],
+     "state": "n3+n5"
+    },
+    {
+     "E_V_per_m": [
+      1058329.6892949212,
+      161385.71321820497,
+      0.29675014044254877
+     ],
+     "settled": true,
+     "mode_energies": [
+      0.6563748371902103,
+      0.12347283482394814,
+      0.1254667456208568
+     ],
+     "state": "n3+n5"
+    },
+    {
+     "E_V_per_m": [
+      1058329.6893285916,
+      161385.71320641015,
+      0.296750140432278
+     ],
+     "settled": true,
+     "mode_energies": [
+      0.7413805225666106,
+      8.857428531203096,
+      6.229630350801536
+     ],
+     "state": "n3+n5"
+    },
+    {
+     "E_V_per_m": [
+      1058329.6933403504,
+      161385.71302545717,
+      0.29675013917813603
+     ],
+     "settled": true,
+     "mode_energies": [
+      2.2541456194268505,
+      0.132614677091265,
+      1.2914196767275548
+     ],
+     "state": "n3+n5"
+    }
+   ],
+   "largest_log_distance_between_runs": 3.598823994366285e-07,
+   "all_three": {
+    "converged": false
+   },
+   "without_n13": {
+    "converged": true,
+    "E_V_per_m": {
+     "n3": 1058329.6859439535,
+     "n5": 161385.71462993431,
+     "n13": 0.0
+    },
+    "share_of_alpha_power": {
+     "n3": 0.4707742845996936,
+     "n5": 0.08793989705428086,
+     "n13": 0.0
+    },
+    "share_lost_to_slowing_down": 0.037505834825517725,
+    "channelled_fraction": 0.5587141816539745,
+    "share_of_channelled": {
+     "n3": 0.8426030697950957,
+     "n5": 0.15739693020490433,
+     "n13": 0.0
+    },
+    "balance_residual": 1.973429448404458e-09,
+    "P_electrons_W_m2": 8130485.83902182,
+    "P_ions_W_m2": 1479398.0862619102,
+    "P_boron_W_m2": 1479398.0862619102,
+    "ions_W_m2": {
+     "boron_n3_alone": 301.5286320799072,
+     "ion_sink_given_to_n3": 0.0,
+     "boron_n5": 1479096.5576298302,
+     "boron_n13_alone": 0.0,
+     "boron_at_the_beat": 0.0
+    },
+    "electrons_by_wave_W_m2": {
+     "n3": 8097016.133375033,
+     "n5": 33469.70564678689,
+     "n13": 0.0
+    },
+    "n13_to_n3_at_the_beat_W_m2": 0.0,
+    "n13_to_n3_share_of_channelled": 0.0,
+    "electron_share_of_channelled": 0.8460545312453958,
+    "ion_to_electron": 0.18195691076191542,
+    "merit": -3.9779311968034716,
+    "merit_if_the_ion_sink_given_to_n3_is_worth_nothing": -3.9779311968034716,
+    "n5_ion_to_electron": 44.19209936409537,
+    "iterations": 49,
+    "state": "n3+n5",
+    "n13_supply_over_demand_at_small_amplitude": 0.07721554055279366
+   },
+   "without_n3": {
+    "converged": true,
+    "E_V_per_m": {
+     "n3": 0.0,
+     "n5": 150735.83326473818,
+     "n13": 2103426.1639634673
+    },
+    "share_of_alpha_power": {
+     "n3": 0.0,
+     "n5": 0.06714215251646721,
+     "n13": 0.5118923182628006
+    },
+    "share_lost_to_slowing_down": 0.01718554570022446,
+    "channelled_fraction": 0.5790344707792678,
+    "share_of_channelled": {
+     "n3": 0.0,
+     "n5": 0.11595536346239789,
+     "n13": 0.884044636537602
+    },
+    "balance_residual": 1.0900355355684149e-09,
+    "P_electrons_W_m2": 29264.47741039443,
+    "P_ions_W_m2": 9930128.418663386,
+    "P_boron_W_m2": 9930128.418663386,
+    "ions_W_m2": {
+     "boron_n3_alone": 0.0,
+     "ion_sink_given_to_n3": 0.0,
+     "boron_n5": 1125646.9316890521,
+     "boron_n13_alone": 8804481.486974334,
+     "boron_at_the_beat": 0.0
+    },
+    "electrons_by_wave_W_m2": {
+     "n3": 0.0,
+     "n5": 29198.10901317166,
+     "n13": 66.36839722276898
+    },
+    "n13_to_n3_at_the_beat_W_m2": 0.0,
+    "n13_to_n3_share_of_channelled": 0.0,
+    "electron_share_of_channelled": 0.002938379649428653,
+    "ion_to_electron": 339.3236202173325,
+    "merit": 0.5243090525999586,
+    "merit_if_the_ion_sink_given_to_n3_is_worth_nothing": 0.5243090525999586,
+    "n5_ion_to_electron": 38.55204907897486,
+    "iterations": 34,
+    "state": "n5+n13",
+    "n3_supply_over_demand_at_small_amplitude": 300.0734368661023
+   }
+  }
+ },
+ "stability": {
+  "without the beat (each wave on its own sinks)": {
+   "eigenvalues_equal_mode_energies": [
+    [
+     -1.0,
+     0.0
+    ],
+    [
+     -0.12145793368803451,
+     0.0
+    ],
+    [
+     -0.21088117126194494,
+     0.0
+    ]
+   ],
+   "largest_real_part_over_random_mode_energies": -1.4551805896982457e-05,
+   "stable": true,
+   "share_of_random_mode_energies_with_oscillation": 0.0
+  }
+ },
+ "not_followed_by_the_kernel": {
+  "pitch_below": 0.2,
+  "number_share_of_births": 0.1875,
+  "share_of_channel_budget": 0.30990655521112254,
+  "split": {
+   "nominal": {
+    "pitch_below": {
+     "n3": 0.8022135685844258,
+     "n5": 0.19778643141557425,
+     "n13": 0.0
+    },
+    "followed_range": {
+     "n3": 0.8651163683182067,
+     "n5": 0.13488363168179324,
+     "n13": 0.0
+    }
+   },
+   "without the beat (each wave on its own sinks)": {
+    "pitch_below": {
+     "n3": 0.20314015759383994,
+     "n5": 0.05802713663826471,
+     "n13": 0.7388327057678954
+    },
+    "followed_range": {
+     "n3": 0.1078416096577672,
+     "n5": 0.023856168708168094,
+     "n13": 0.8683022216340647
+    }
+   }
+  }
+ }
+}

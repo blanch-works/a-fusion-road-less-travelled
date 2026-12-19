@@ -1,0 +1,75 @@
+[launch 09:24:26] start 'Review 7 ledger': slot cpu, expect 5 s, idle priority, 2 BLAS threads, cmd: .venv\Scripts\pythonw.exe logs/code_review_7/ledger.py
+[launch 09:24:26] Running (cpu slot)
+Source count excluding evolving note 23 mismatches []
+Archive well count, fraction 5408 0.08251953125
+v0 13028824.721274467 20 tail sum 0.013273497228799369
+
+ pair_coarse depth 4560089 hot hits 915 below 0 energies min-all/min-hit/max-hit 2577.6574559353603 2847.499624615186 3638.075773357558
+W_hot, SE, lower [11.040099028  0.344170681  9.935311143] live, charge [80.212829867  0.317566937] [88.844907745  0.348100752]
+residual mean SE z, rms, bias, drift, peak [0.870323921 1.536332275] 0.5664945893808975 139.0529241111244 2.146536023214692e-06 -0.013956732689743734 0.07351504372172712
+residual contribution keV: live/well hit/other hit 0.3889976854766931 0.00826143256654649 0.4730648030832109
+effect on W_hot of replacing E by E0-Q+bias; removing net orbit drift 0.01367404078550447 4.371310452531595e-06
+well births hits points 676 672 [8.201988636 0.303162497] above birth 308 hit time ms quartiles + ends [0.062995565 0.120836669 0.136860765 0.156459415 1.380216113] by 0.2, 1, 19 and nominal ms [np.int64(642), np.int64(671), np.int64(672), np.int64(672)]
+other births hits points 7516 243 [2.838110391 0.179526582] above birth 32 hit time ms quartiles + ends [ 0.162062625  5.767518925 11.956910263 21.095607499 34.969639463] by 0.2, 1, 19 and nominal ms [np.int64(2), np.int64(18), np.int64(167), np.int64(243)]
+clip shift and lower -0.006756524318939963 9.929241911595051
+
+ pair_fine depth 9120178 hot hits 922 below 0 energies min-all/min-hit/max-hit 2577.6841515310666 2794.416592771842 3586.0644407593913
+W_hot, SE, lower [11.1311125    0.345506539 10.022036511] live, charge [80.136409457  0.31860137 ] [88.759133889  0.349260256]
+residual mean SE z, rms, bias, drift, peak [0.692921079 1.534461301] 0.4515728605885929 138.8835828991099 1.0717172134740855e-06 -0.0004598845028400689 0.0026938090609291976
+residual contribution keV: live/well hit/other hit 0.5157073926499219 -0.005331716823303912 0.18254540332452715
+effect on W_hot of replacing E by E0-Q+bias; removing net orbit drift 0.005034479730148387 1.6581432181220465e-07
+well births hits points 676 672 [8.201731301 0.303153146] above birth 308 hit time ms quartiles + ends [ 0.062995588  0.120836516  0.136861336  0.156532183 19.744240328] by 0.2, 1, 19 and nominal ms [np.int64(642), np.int64(671), np.int64(671), np.int64(672)]
+other births hits points 7516 250 [2.929381199 0.182590735] above birth 32 hit time ms quartiles + ends [ 0.162061151  5.336561183 11.880067977 22.081892579 34.888370508] by 0.2, 1, 19 and nominal ms [np.int64(2), np.int64(17), np.int64(169), np.int64(250)]
+clip shift and lower -0.006437404245504482 10.016250094366134
+paired at 35 residual correlation and difference 0.9909954685663104 [0.177402842 0.206055403]
+all shared coarse-only fine-only 830 85 92 coarse-fine +/-SE [-0.091013472  0.1547613  ] shared-only means 10.052204180470223 10.063481053439535
+hit diff [-0.085449219  0.162411157] paired SE upper 0.40053607136181624 shared-only lower 8.990007009930695 9.000195423446472
+well shared coarse-only fine-only 672 0 0 coarse-fine +/-SE [0.000257335 0.000252473] shared-only means 8.201988636439689 8.20173130117616
+other shared coarse-only fine-only 158 85 92 coarse-fine +/-SE [-0.091270808  0.154761075] shared-only means 1.8502155440305348 1.8617497522633741
+
+ production depth 4950954 hot hits 973 below 0 energies min-all/min-hit/max-hit 2652.6944196128375 2749.9417104185127 3657.5687561250593
+W_hot, SE, lower [11.71561876   0.352799131 10.583133549] live, charge [78.820215811  0.323225637] [88.129870344  0.357498962]
+residual mean SE z, rms, bias, drift, peak [4.247633767 1.574381801] 2.6979693003860814 142.49677413993757 2.2993689548195334e-06 -0.014722502475611299 0.07794628570673012
+residual contribution keV: live/well hit/other hit 4.18115787159186 0.013500009006712313 0.052975886747694226
+effect on W_hot of replacing E by E0-Q+bias; removing net orbit drift 0.0018885197657501865 5.955916752522103e-06
+well births hits points 698 694 [8.470346093 0.307628202] above birth 344 hit time ms quartiles + ends [ 0.07000823   0.120342572  0.139119054  0.154459921 34.494239512] by 0.2, 1, 19 and nominal ms [np.int64(664), np.int64(692), np.int64(693), np.int64(694)]
+other births hits points 7494 279 [3.245272667 0.191164891] above birth 36 hit time ms quartiles + ends [ 0.162998115  7.862997089 16.132055021 25.919828811 37.831237538] by 0.2, 1, 19 and nominal ms [np.int64(1), np.int64(11), np.int64(161), np.int64(279)]
+clip shift and lower -0.0070176900555469855 10.576807593368752
+look 1 hot from terminal records [10.378110022  0.336172568  9.29899608 ]
+look 2 hot from terminal records [11.71561876   0.352799131 10.583133549]
+other deletions by descending/ascending energy
+  first failure 50 points removed 0.6134335394952979 new stats [11.102185221  0.34445416   9.996487368]
+  first failure 56 points removed 0.6063665994364271 new stats [11.109252161  0.345809969  9.99920216 ]
+  threshold scale, points 0.8036160041501716 2.607953052852404
+well deletions by descending/ascending energy
+  first failure 50 points removed 0.6117920168084201 new stats [11.103826743  0.34450678   9.99795998 ]
+  first failure 51 points removed 0.6205924424629912 new stats [11.095026318  0.344445743  9.989355483]
+  threshold scale, points 0.9237733606613006 7.824680076656744
+within-class mean reweighted to 8.29% well 11.494645347056194
+
+ confirmation depth 9901908 hot hits 968 below 0 energies min-all/min-hit/max-hit 2652.7210480383014 2788.7441642107974 3608.588654699296
+W_hot, SE, lower [11.658524767  0.352094698 10.528300785] live, charge [78.870842988  0.322497855] [88.190207653  0.356699745]
+residual mean SE z, rms, bias, drift, peak [4.289555744 1.577892989] 2.718534003453346 142.81457056103585 1.1505268634883767e-06 -0.000483521343529969 0.003795093041844666
+residual contribution keV: live/well hit/other hit 3.9959604631699635 0.010413276360134734 0.2831820048750472
+effect on W_hot of replacing E by E0-Q+bias; removing net orbit drift 0.008340775035090396 2.0582646753957257e-07
+well births hits points 698 693 [8.458295764 0.307432573] above birth 344 hit time ms quartiles + ends [0.070008164 0.120331986 0.13909933  0.154321303 2.052744873] by 0.2, 1, 19 and nominal ms [np.int64(664), np.int64(692), np.int64(693), np.int64(693)]
+other births hits points 7494 275 [3.200229003 0.189908433] above birth 22 hit time ms quartiles + ends [ 0.16299457   6.593585997 15.998533147 24.382274936 37.602144262] by 0.2, 1, 19 and nominal ms [np.int64(1), np.int64(10), np.int64(162), np.int64(275)]
+clip shift and lower -0.005476457226559988 10.523364561478022
+look 2 hot from terminal records [11.658524767  0.352094698 10.528300785]
+other deletions by descending/ascending energy
+  first failure 46 points removed 0.5622672449473867 new stats [11.096257522  0.344468834  9.990512565]
+  first failure 51 points removed 0.5512161297918129 new stats [11.107308637  0.345744517  9.997468738]
+  threshold scale, points 0.8193969075732639 2.6222577484894165
+well deletions by descending/ascending energy
+  first failure 46 points removed 0.5628826112306191 new stats [11.095642156  0.344449899  9.989957979]
+  first failure 46 points removed 0.5598158862764907 new stats [11.098708881  0.344546482  9.992714674]
+  threshold scale, points 0.9308131030847164 7.873092527029087
+within-class mean reweighted to 8.29% well 11.43776385509258
+paired at 38 residual correlation and difference 0.989831296672292 [-0.041921977  0.224799102]
+all shared coarse-only fine-only 854 119 114 coarse-fine +/-SE [0.057093993 0.17606452 ] shared-only means 10.34429249290281 10.346611966266362
+hit diff [0.061035156 0.186342399] paired SE upper 0.4092230333435618 shared-only lower 9.268485140568211 9.270604234902907
+linear extrapolation, noise included [11.601430774  0.430664088 10.218999051]
+19ms fine, retrospective [10.384316933  0.336154511  9.305260952]
+well shared coarse-only fine-only 693 1 0 coarse-fine +/-SE [0.012050329 0.012050063] shared-only means 8.458296030232578 8.458295764141742
+other shared coarse-only fine-only 161 118 114 coarse-fine +/-SE [0.045043664 0.175652053] shared-only means 1.885996462670231 1.8883162021246218
+[launch 09:24:26] done: finished (exit code 0)

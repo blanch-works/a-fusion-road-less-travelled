@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" font-family="DejaVu Sans, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+  <title>Straight legs and compensated returns</title>
+  <desc>Two straight legs are joined by opposing bends. Arrows distinguish a sideways displacement from current along the tube.</desc>
+  <rect id="paper" width="960" height="540" fill="#141c23" />
+  <g id="machine">
+    <path d="M236 112 H724 A117 117 0 0 1 724 346 H236 A117 117 0 0 1 236 112Z" fill="none" stroke="#e5ebef" stroke-width="42" opacity="0.12" />
+    <path d="M236 112 H724 A117 117 0 0 1 724 346 H236 A117 117 0 0 1 236 112Z" fill="none" stroke="#e5ebef" stroke-width="2.5" />
+    <path d="M724 112 A117 117 0 0 1 841 229" stroke="#e5ebef" stroke-width="2.5" fill="none" />
+    <polygon points="841.00,229.00 835.00,216.00 847.00,216.00" fill="#e5ebef" />
+    <path d="M118 229 L42 229" stroke="#e5ebef" stroke-width="2.5" fill="none" />
+    <polygon points="42.00,229.00 55.00,223.00 55.00,235.00" fill="#e5ebef" />
+    <text x="480" y="60" text-anchor="middle" fill="#e5ebef" font-size="21" font-weight="bold">
+      <tspan x="480" y="60">Straight legs</tspan>
+    </text>
+    <polyline points="346.00,207.00 233.00,207.00 136.00,168.00" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="136" cy="168" r="3" fill="#e5ebef" />
+    <text x="480" y="213" text-anchor="middle" fill="#e5ebef" font-size="21" font-weight="normal">
+      <tspan x="480" y="213">High-field half-turns</tspan>
+    </text>
+    <text x="276" y="284" text-anchor="middle" fill="#e5ebef" font-size="21" font-weight="normal">
+      <tspan x="276" y="284">Sideways drift</tspan>
+    </text>
+    <polyline points="681.00,246.00 681.00,199.00 806.00,145.00" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="806" cy="145" r="3" fill="#e5ebef" />
+    <text x="681" y="275" text-anchor="middle" fill="#e5ebef" font-size="21" font-weight="normal">
+      <tspan x="681" y="275">Current along the tube</tspan>
+    </text>
+  </g>
+  <g id="stop">
+    <circle cx="806" cy="312" r="10" fill="none" stroke="#ffb284" stroke-width="2.6" />
+    <polyline points="806.00,312.00 806.00,424.00 480.00,424.00 480.00,448.00" stroke="#ffb284" fill="none" stroke-width="2.6" opacity="1" />
+    <text x="480" y="479" text-anchor="middle" fill="#ffb284" font-size="22" font-weight="bold">
+      <tspan x="480" y="479">Shortening the arcs brought the centreline back into tolerance,</tspan>
+      <tspan x="480" y="507">but particles trapped inside single arcs broke the current balance.</tspan>
+    </text>
+  </g>
+</svg>

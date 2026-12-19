@@ -1,0 +1,1054 @@
+{
+ "cases": {
+  "A2": {
+   "ends": 1,
+   "open": 0.055,
+   "period": 1.5
+  },
+  "A2_double": {
+   "ends": 1,
+   "open": 0.11,
+   "period": 1.5
+  },
+  "A2_half": {
+   "ends": 1,
+   "open": 0.0275,
+   "period": 1.5
+  },
+  "C3": {
+   "ends": 2,
+   "open": 0.129,
+   "period": 5.0
+  }
+ },
+ "forecast": [
+  {
+   "brier": 0.0225,
+   "claim": "a finite-ramp case passes the stated rule",
+   "id": 1,
+   "outcome": false,
+   "p": 0.15
+  },
+  {
+   "brier": 0.25,
+   "claim": "A2's ideal square pulse holds peak ash <= 0.05",
+   "id": 2,
+   "outcome": true,
+   "p": 0.5
+  },
+  {
+   "brier": 0.6400000000000001,
+   "claim": "C3's filed timing (ideal square) misses the ash peak (> 0.05)",
+   "id": 3,
+   "outcome": false,
+   "p": 0.8
+  },
+  {
+   "brier": 0.16000000000000003,
+   "claim": "if the batch fails, the first sink to bind is the refill and electron bill, not the ash peak",
+   "id": 4,
+   "note": "closest finite-ramp case C3: peak 0.0426, worst 1028.7",
+   "outcome": true,
+   "p": 0.6
+  }
+ ],
+ "inputs": {
+  "F_e2": 3.41925101565721e-08,
+  "F_i": -74.5165254507279,
+  "K_MJ": 612.3397832155844,
+  "P_H_L3": 0.7671928405761719,
+  "P_H_ledger": 0.732103645930686,
+  "P_beam": 396.37676664704685,
+  "P_e2": 583.5601816842924,
+  "P_ext": 396.37676668123936,
+  "T_e": 41.756834344764876,
+  "U_plug_MJ": 183.39880307527523,
+  "a": 0.00835097849887049,
+  "clocks": {
+   "D": 0.0815,
+   "He": 0.02872286922633914,
+   "T": 0.0997
+  },
+  "d": 0.08071146788381661,
+  "dU_MJ": 156.62393988428218,
+  "drag": 396.376765134651,
+  "eN_C": 20411.326107186145,
+  "plug_N_1e20": 3.4248317492238383,
+  "plug_rad": 10.732734065875725,
+  "plug_ratio": 6.8496634984476765,
+  "q": 0.006406810916138987,
+  "x": 2.678282696163733,
+  "y2": 6.028587408570199
+ },
+ "marks": {
+  "B4": 789.5,
+  "D3": 800.0,
+  "H2": 1042.1,
+  "anchor": 50.0,
+  "ash": 0.05,
+  "stress": 20.0
+ },
+ "meshes": [
+  [
+   112,
+   160,
+   5,
+   8
+  ],
+  [
+   224,
+   320,
+   5,
+   16
+  ]
+ ],
+ "p0": {
+  "cpu_s": 32.265625,
+  "inputs": {
+   "F_e2": 3.41925101565721e-08,
+   "F_i": -74.5165254507279,
+   "K_MJ": 612.3397832155844,
+   "P_H_L3": 0.7671928405761719,
+   "P_H_ledger": 0.732103645930686,
+   "P_beam": 396.37676664704685,
+   "P_e2": 583.5601816842924,
+   "P_ext": 396.37676668123936,
+   "T_e": 41.756834344764876,
+   "U_plug_MJ": 183.39880307527523,
+   "a": 0.00835097849887049,
+   "clocks": {
+    "D": 0.0815,
+    "He": 0.02872286922633914,
+    "T": 0.0997
+   },
+   "d": 0.08071146788381661,
+   "dU_MJ": 156.62393988428218,
+   "drag": 396.376765134651,
+   "eN_C": 20411.326107186145,
+   "plug_N_1e20": 3.4248317492238383,
+   "plug_rad": 10.732734065875725,
+   "plug_ratio": 6.8496634984476765,
+   "q": 0.006406810916138987,
+   "x": 2.678282696163733,
+   "y2": 6.028587408570199
+  },
+  "ok": true,
+  "rows": [
+   {
+    "got": 62.66028768432782,
+    "item": "closed D x=2 mesh1 (tau0)",
+    "ok": true,
+    "ref": 62.66028768432778,
+    "rel": 6.661338147750939e-16
+   },
+   {
+    "got": 238.69910523381165,
+    "item": "closed D x=3 mesh1 (tau0)",
+    "ok": true,
+    "ref": 238.69910523381165,
+    "rel": 0.0
+   },
+   {
+    "got": 63.03448715786942,
+    "item": "closed T x=2 mesh1 (tau0)",
+    "ok": true,
+    "ref": 63.03448715786945,
+    "rel": 4.440892098500626e-16
+   },
+   {
+    "got": 226.95939132746796,
+    "item": "closed T x=3 mesh1 (tau0)",
+    "ok": true,
+    "ref": 226.95939132746796,
+    "rel": 0.0
+   },
+   {
+    "got": 3621.087469589508,
+    "item": "He at row P mesh1 (tau0_He)",
+    "ok": true,
+    "ref": 3621.08746958951,
+    "rel": 5.551115123125783e-16
+   },
+   {
+    "got": 0.025000000000000133,
+    "item": "zero-barrier cone mesh0",
+    "ok": true,
+    "ref": 0.025320565519103666,
+    "rel": 0.0003205655191035328
+   },
+   {
+    "got": 0.025000000000000022,
+    "item": "zero-barrier cone mesh1",
+    "ok": true,
+    "ref": 0.025320565519103666,
+    "rel": 0.00032056551910364384
+   },
+   {
+    "got": 0.36790023051038356,
+    "item": "stepper: principal-mode survival after one lifetime (D x=2 mesh0)",
+    "ok": true,
+    "ref": 0.3679003145325467,
+    "rel": 2.2838296076521658e-07
+   },
+   {
+    "detail": {
+     "D": {
+      "added": 0.4028739915410899,
+      "lump": 0.02231276888818931,
+      "residual": 4.647250712227713e-13
+     },
+     "He": {
+      "added": 0.0032674735672308837,
+      "lump": 3.1895513154120574e-05,
+      "residual": 1.6085227464744972e-13
+     },
+     "T": {
+      "added": 0.31084453451073946,
+      "lump": 0.022201965997769812,
+      "residual": 9.152115525002475e-14
+     },
+     "worst": 4.647250712227713e-13
+    },
+    "got": 4.647250712227713e-13,
+    "item": "loss + survivors + feed/source, switch sequence mesh0",
+    "ok": true,
+    "ref": 0.0,
+    "rel": 4.647250712227713e-13
+   },
+   {
+    "detail": {
+     "D": {
+      "added": 0.4197438812029849,
+      "lump": 0.022059578646097484,
+      "residual": 7.255238053785593e-13
+     },
+     "He": {
+      "added": 0.0032674735672308833,
+      "lump": 3.186148797361659e-05,
+      "residual": 1.4799023128390208e-12
+     },
+     "T": {
+      "added": 0.3239020560887714,
+      "lump": 0.021951432359374246,
+      "residual": 7.587225028542866e-13
+     },
+     "worst": 1.4799023128390208e-12
+    },
+    "got": 1.4799023128390208e-12,
+    "item": "loss + survivors + feed/source, switch sequence mesh1",
+    "ok": true,
+    "ref": 0.0,
+    "rel": 1.4799023128390208e-12
+   },
+   {
+    "got": 4.185494133133667e-11,
+    "item": "face sinks equal the operator's boundary flux",
+    "ok": true,
+    "ref": 0.0,
+    "rel": 4.185494133133667e-11
+   },
+   {
+    "got": 3.6452913354523275e-08,
+    "item": "vectorised Cohen y equals the ledger's solve (j .03-3 /s)",
+    "ok": true,
+    "ref": 0.0,
+    "rel": 3.6452913354523275e-08
+   },
+   {
+    "got": 396.37676668123936,
+    "item": "T-350 row P ledger reproduced (P_ext, d)",
+    "ok": true,
+    "ref": 396.37676668123936,
+    "rel": 0.0
+   }
+  ]
+ },
+ "ramp": {
+  "T": 0.055,
+  "levels": 8,
+  "levels_fine": 16
+ },
+ "rows": {
+  "A2_double_ramp": {
+   "best": 1896.024385859427,
+   "case": "A2_double",
+   "closure": {
+    "charge": 1.939019773680968e-12,
+    "energy": 1.980987723393498e-15
+   },
+   "converged": true,
+   "cycles": 6,
+   "diag": {
+    "electron_MJ_closed": -87.7819679647761,
+    "electron_MJ_first_2ms": 92.85273916073291,
+    "electron_MJ_per_pulse": 1797.5515728109858,
+    "fuel_lost_first_2ms": 0.04033424747051881,
+    "fuel_lost_per_pulse": 0.5534698079968231,
+    "fuel_lump": 0.022228886321429876,
+    "he_born_per_cycle": 0.009610216374208481,
+    "he_removed_per_pulse": 0.009515211410052356,
+    "ion_MJ_per_pulse": 219.52763682049874,
+    "keV_per_extra_electron": 153.8276735374915
+   },
+   "diag_discharge": {
+    "electron_MJ_closed": -87.7819679647761,
+    "electron_MJ_first_2ms": 93.6187646845716,
+    "electron_MJ_per_pulse": 1849.2852107163935,
+    "fuel_lost_first_2ms": 0.04033424747051881,
+    "fuel_lost_per_pulse": 0.5534698079968231,
+    "fuel_lump": 0.022228886321429876,
+    "he_born_per_cycle": 0.009610216374208481,
+    "he_removed_per_pulse": 0.009515211410052356,
+    "ion_MJ_per_pulse": 219.52763682049874,
+    "keV_per_extra_electron": 158.2548428510123
+   },
+   "levels16": {
+    "peak_ash": 0.013750750537586683,
+    "worst": 1952.0751275403416
+   },
+   "open_j_max": 101.37611972420207,
+   "open_y_min": 1.0568015285568673,
+   "peak_ash": 0.013762359012809809,
+   "peak_end_GW": 249.96447316936195,
+   "pulse_MJ": 2325.1448284727985,
+   "rail_peak_kA": 2072.3081326971114,
+   "rail_peak_kA_no_discharge": 2068.774996223295,
+   "refill_GW": 2.84770799789604,
+   "refill_impulse_MJ": null,
+   "sinks": {
+    "beam_change": -18.663390833525625,
+    "electron_bill": 1252.0323841454651,
+    "ion_deficit": 146.3517578803325,
+    "refill": 104.41595992285461,
+    "stress": 20.0
+   },
+   "sinks_clean": {
+    "beam_change": -18.663390833525625,
+    "electron_bill": 1217.5432922085265,
+    "ion_deficit": 146.3517578803325,
+    "refill": 104.41595992285461,
+    "stress": 0.0
+   },
+   "totals": {
+    "stress0_discharge0": 1896.024385859427,
+    "stress0_discharge1": 1930.513477796366,
+    "stress20_discharge0": 1916.024385859427,
+    "stress20_discharge1": 1950.513477796366
+   },
+   "variant": "ramp",
+   "worst": 1950.513477796366
+  },
+  "A2_double_square": {
+   "best": 1865.3526016017565,
+   "case": "A2_double",
+   "closure": {
+    "charge": 3.0673769329883357e-12,
+    "energy": 1.2228951376760918e-15
+   },
+   "converged": true,
+   "cycles": 6,
+   "diag": {
+    "electron_MJ_closed": -96.06846064404331,
+    "electron_MJ_first_2ms": 92.87655321692404,
+    "electron_MJ_per_pulse": 1759.0382864456228,
+    "fuel_lost_first_2ms": 0.04033448822300967,
+    "fuel_lost_per_pulse": 0.5404171641248233,
+    "fuel_lump": 0.02222900965233999,
+    "he_born_per_cycle": 0.009610216374208481,
+    "he_removed_per_pulse": 0.009512552671328972,
+    "ion_MJ_per_pulse": 213.37924499076627,
+    "keV_per_extra_electron": 154.04542113042356
+   },
+   "diag_discharge": {
+    "electron_MJ_closed": -96.06846064404331,
+    "electron_MJ_first_2ms": 93.64251031998569,
+    "electron_MJ_per_pulse": 1810.769809948074,
+    "fuel_lost_first_2ms": 0.04033448822300967,
+    "fuel_lost_per_pulse": 0.5404171641248233,
+    "fuel_lump": 0.02222900965233999,
+    "he_born_per_cycle": 0.009610216374208481,
+    "he_removed_per_pulse": 0.009512552671328972,
+    "ion_MJ_per_pulse": 213.37924499076627,
+    "keV_per_extra_electron": 158.57573998991577
+   },
+   "open_j_max": 101.39793432254822,
+   "open_y_min": 1.056701624356318,
+   "peak_ash": 0.013848806169728861,
+   "peak_end_GW": 250.00292496753028,
+   "pulse_MJ": 2254.0855814332417,
+   "rail_peak_kA": 2072.753397577852,
+   "rail_peak_kA_no_discharge": 2069.2202611040357,
+   "refill_GW": null,
+   "refill_impulse_MJ": 156.62393988428218,
+   "sinks": {
+    "beam_change": -14.224043498681226,
+    "electron_bill": 1221.018770837467,
+    "ion_deficit": 142.2528299938442,
+    "refill": 104.41595992285478,
+    "stress": 20.0
+   },
+   "sinks_clean": {
+    "beam_change": -14.224043498681226,
+    "electron_bill": 1186.5310885024994,
+    "ion_deficit": 142.2528299938442,
+    "refill": 104.41595992285478,
+    "stress": 0.0
+   },
+   "totals": {
+    "stress0_discharge0": 1865.3526016017565,
+    "stress0_discharge1": 1899.8402839367243,
+    "stress20_discharge0": 1885.3526016017565,
+    "stress20_discharge1": 1919.8402839367243
+   },
+   "variant": "square",
+   "worst": 1919.8402839367243
+  },
+  "A2_half_ramp": {
+   "best": 1049.2767320850985,
+   "case": "A2_half",
+   "closure": {
+    "charge": 7.1196069552713406e-12,
+    "energy": 6.747751028798112e-15
+   },
+   "converged": true,
+   "cycles": 6,
+   "diag": {
+    "electron_MJ_closed": -95.80959180806607,
+    "electron_MJ_first_2ms": 98.399434534282,
+    "electron_MJ_per_pulse": 655.9903872912524,
+    "fuel_lost_first_2ms": 0.04093721584928759,
+    "fuel_lost_per_pulse": 0.2087740061415178,
+    "fuel_lump": 0.022234276357621124,
+    "he_born_per_cycle": 0.009610216374208481,
+    "he_removed_per_pulse": 0.009336521107355807,
+    "ion_MJ_per_pulse": 90.48797876920815,
+    "keV_per_extra_electron": 141.3012320950246
+   },
+   "diag_discharge": {
+    "electron_MJ_closed": -95.80959180806607,
+    "electron_MJ_first_2ms": 101.38425734760085,
+    "electron_MJ_per_pulse": 703.7045925182687,
+    "fuel_lost_first_2ms": 0.04093721584928759,
+    "fuel_lost_per_pulse": 0.2087740061415178,
+    "fuel_lump": 0.022234276357621124,
+    "he_born_per_cycle": 0.009610216374208481,
+    "he_removed_per_pulse": 0.009336521107355807,
+    "ion_MJ_per_pulse": 90.48797876920815,
+    "keV_per_extra_electron": 151.57893755783175
+   },
+   "levels16": {
+    "peak_ash": 0.02941708585220083,
+    "worst": 1102.911576255499
+   },
+   "open_j_max": 105.59065636352435,
+   "open_y_min": 1.0379864154984606,
+   "peak_ash": 0.029533591767252714,
+   "peak_end_GW": 262.3520532441671,
+   "pulse_MJ": 1006.1141949408635,
+   "rail_peak_kA": 2168.931823854452,
+   "rail_peak_kA_no_discharge": 2154.799277959186,
+   "refill_GW": 2.84770799789604,
+   "refill_impulse_MJ": null,
+   "sinks": {
+    "beam_change": -7.995358209514734,
+    "electron_bill": 477.9635146623913,
+    "ion_deficit": 60.325319179472096,
+    "refill": 104.41595992285473,
+    "stress": 20.0
+   },
+   "sinks_clean": {
+    "beam_change": -7.995358209514734,
+    "electron_bill": 446.1540445110471,
+    "ion_deficit": 60.325319179472096,
+    "refill": 104.41595992285473,
+    "stress": 0.0
+   },
+   "totals": {
+    "stress0_discharge0": 1049.2767320850985,
+    "stress0_discharge1": 1081.0862022364427,
+    "stress20_discharge0": 1069.2767320850985,
+    "stress20_discharge1": 1101.0862022364427
+   },
+   "variant": "ramp",
+   "worst": 1101.0862022364427
+  },
+  "A2_half_square": {
+   "best": 1013.8081179966085,
+   "case": "A2_half",
+   "closure": {
+    "charge": 7.013107079412862e-12,
+    "energy": 9.596913105393333e-15
+   },
+   "converged": true,
+   "cycles": 6,
+   "diag": {
+    "electron_MJ_closed": -103.7637073284066,
+    "electron_MJ_first_2ms": 98.60857573108588,
+    "electron_MJ_per_pulse": 611.0057303502153,
+    "fuel_lost_first_2ms": 0.04093744390217344,
+    "fuel_lost_per_pulse": 0.1941892363906171,
+    "fuel_lump": 0.022234389582696017,
+    "he_born_per_cycle": 0.009610216374208481,
+    "he_removed_per_pulse": 0.00932101279567359,
+    "ion_MJ_per_pulse": 83.66178651199681,
+    "keV_per_extra_electron": 140.64964545170565
+   },
+   "diag_discharge": {
+    "electron_MJ_closed": -103.7637073284066,
+    "electron_MJ_first_2ms": 101.59128756770792,
+    "electron_MJ_per_pulse": 658.6975396395505,
+    "fuel_lost_first_2ms": 0.04093744390217344,
+    "fuel_lost_per_pulse": 0.1941892363906171,
+    "fuel_lump": 0.022234389582696017,
+    "he_born_per_cycle": 0.009610216374208481,
+    "he_removed_per_pulse": 0.00932101279567359,
+    "ion_MJ_per_pulse": 83.66178651199681,
+    "keV_per_extra_electron": 151.62799759195573
+   },
+   "open_j_max": 105.78488723919807,
+   "open_y_min": 1.0371421902145415,
+   "peak_ash": 0.03031956614344767,
+   "peak_end_GW": 262.6916244373267,
+   "pulse_MJ": 927.1760895181615,
+   "rail_peak_kA": 2172.896333597913,
+   "rail_peak_kA_no_discharge": 2158.763787702647,
+   "refill_GW": null,
+   "refill_impulse_MJ": 156.62393988428218,
+   "sinks": {
+    "beam_change": -3.556010874670278,
+    "electron_bill": 442.5914174520771,
+    "ion_deficit": 55.77452434133119,
+    "refill": 104.41595992285478,
+    "stress": 20.0
+   },
+   "sinks_clean": {
+    "beam_change": -3.556010874670278,
+    "electron_bill": 410.7968779258533,
+    "ion_deficit": 55.77452434133119,
+    "refill": 104.41595992285478,
+    "stress": 0.0
+   },
+   "totals": {
+    "stress0_discharge0": 1013.8081179966085,
+    "stress0_discharge1": 1045.602657522832,
+    "stress20_discharge0": 1033.8081179966084,
+    "stress20_discharge1": 1065.602657522832
+   },
+   "variant": "square",
+   "worst": 1065.602657522832
+  },
+  "A2_ramp": {
+   "best": 1345.7298860863677,
+   "case": "A2",
+   "closure": {
+    "charge": 2.6011240866452014e-12,
+    "energy": 9.20984004407425e-15
+   },
+   "converged": true,
+   "cycles": 6,
+   "diag": {
+    "electron_MJ_closed": -93.46109948279046,
+    "electron_MJ_first_2ms": 94.52997076520262,
+    "electron_MJ_per_pulse": 1055.8070168771526,
+    "fuel_lost_first_2ms": 0.04034140226136204,
+    "fuel_lost_per_pulse": 0.33031577154478897,
+    "fuel_lump": 0.02223251204136885,
+    "he_born_per_cycle": 0.009610216374208481,
+    "he_removed_per_pulse": 0.009445664612924018,
+    "ion_MJ_per_pulse": 135.48438169464964,
+    "keV_per_extra_electron": 148.1256457108558
+   },
+   "diag_discharge": {
+    "electron_MJ_closed": -93.46109948279046,
+    "electron_MJ_first_2ms": 96.04988126336052,
+    "electron_MJ_per_pulse": 1105.7870904068989,
+    "fuel_lost_first_2ms": 0.04034140226136204,
+    "fuel_lost_per_pulse": 0.33031577154478897,
+    "fuel_lump": 0.02223251204136885,
+    "he_born_per_cycle": 0.009610216374208481,
+    "he_removed_per_pulse": 0.009445664612924018,
+    "ion_MJ_per_pulse": 135.48438169464964,
+    "keV_per_extra_electron": 155.1376569457945
+   },
+   "levels16": {
+    "peak_ash": 0.019893668368171854,
+    "worst": 1400.74348217398
+   },
+   "mesh1": {
+    "closure": {
+     "charge": 1.7413451735917827e-11,
+     "energy": 3.196616972205628e-15
+    },
+    "converged": true,
+    "peak_ash": 0.019572841240690444,
+    "worst": 1419.3390140663662
+   },
+   "open_j_max": 102.90991116581048,
+   "open_y_min": 1.0498420643198212,
+   "peak_ash": 0.01993215295494083,
+   "peak_end_GW": 254.3212510975982,
+   "pulse_MJ": 1468.1216852720522,
+   "rail_peak_kA": 2107.1479864660078,
+   "rail_peak_kA_no_discharge": 2100.081713518375,
+   "refill_GW": 2.84770799789604,
+   "refill_impulse_MJ": null,
+   "sinks": {
+    "beam_change": -11.551369084185012,
+    "electron_bill": 749.485656456523,
+    "ion_deficit": 90.32292112976641,
+    "refill": 104.4159599228547,
+    "stress": 20.0
+   },
+   "sinks_clean": {
+    "beam_change": -11.551369084185012,
+    "electron_bill": 716.165607436692,
+    "ion_deficit": 90.32292112976641,
+    "refill": 104.4159599228547,
+    "stress": 0.0
+   },
+   "totals": {
+    "stress0_discharge0": 1345.7298860863677,
+    "stress0_discharge1": 1379.0499351061983,
+    "stress20_discharge0": 1365.7298860863677,
+    "stress20_discharge1": 1399.0499351061983
+   },
+   "variant": "ramp",
+   "worst": 1399.0499351061983
+  },
+  "A2_square": {
+   "best": 1313.3443761916926,
+   "case": "A2",
+   "closure": {
+    "charge": 6.071214956989916e-12,
+    "energy": 1.8783081441460726e-15
+   },
+   "converged": true,
+   "cycles": 6,
+   "diag": {
+    "electron_MJ_closed": -101.81477704856523,
+    "electron_MJ_first_2ms": 94.60281818328048,
+    "electron_MJ_per_pulse": 1014.9091495208008,
+    "fuel_lost_first_2ms": 0.04034162617728802,
+    "fuel_lost_per_pulse": 0.31668721516908854,
+    "fuel_lump": 0.022232626986658514,
+    "he_born_per_cycle": 0.009610216374208481,
+    "he_removed_per_pulse": 0.009439104020595088,
+    "ion_MJ_per_pulse": 129.20718435618875,
+    "keV_per_extra_electron": 148.176298505121
+   },
+   "diag_discharge": {
+    "electron_MJ_closed": -101.81477704856523,
+    "electron_MJ_first_2ms": 96.12233048921229,
+    "electron_MJ_per_pulse": 1064.8817181417642,
+    "fuel_lost_first_2ms": 0.04034162617728802,
+    "fuel_lost_per_pulse": 0.31668721516908854,
+    "fuel_lump": 0.022232626986658514,
+    "he_born_per_cycle": 0.009610216374208481,
+    "he_removed_per_pulse": 0.009439104020595088,
+    "ion_MJ_per_pulse": 129.20718435618875,
+    "keV_per_extra_electron": 155.47227199057411
+   },
+   "open_j_max": 102.97666997087846,
+   "open_y_min": 1.0495421073185762,
+   "peak_ash": 0.020201483225614925,
+   "peak_end_GW": 254.43857138812018,
+   "pulse_MJ": 1394.2514245059735,
+   "rail_peak_kA": 2108.5106222067766,
+   "rail_peak_kA_no_discharge": 2101.4443492591436,
+   "refill_GW": null,
+   "refill_impulse_MJ": 156.62393988428218,
+   "sinks": {
+    "beam_change": -7.112021749340499,
+    "electron_bill": 716.840594180122,
+    "ion_deficit": 86.13812290412585,
+    "refill": 104.41595992285478,
+    "stress": 20.0
+   },
+   "sinks_clean": {
+    "beam_change": -7.112021749340499,
+    "electron_bill": 683.5255484328131,
+    "ion_deficit": 86.13812290412585,
+    "refill": 104.41595992285478,
+    "stress": 0.0
+   },
+   "totals": {
+    "stress0_discharge0": 1313.3443761916926,
+    "stress0_discharge1": 1346.6594219390017,
+    "stress20_discharge0": 1333.3443761916926,
+    "stress20_discharge1": 1366.6594219390017
+   },
+   "variant": "square",
+   "worst": 1366.6594219390017
+  },
+  "C3_ramp": {
+   "best": 988.2126522424675,
+   "case": "C3",
+   "closure": {
+    "charge": 0.004319276854011259,
+    "energy": 0.006871082905694159
+   },
+   "converged": true,
+   "cycles": 3,
+   "diag": {
+    "electron_MJ_closed": -314.41384276842973,
+    "electron_MJ_first_2ms": 100.56578264651944,
+    "electron_MJ_per_pulse": 2156.954706450843,
+    "fuel_lost_first_2ms": 0.040363888342406465,
+    "fuel_lost_per_pulse": 0.6277257886934089,
+    "fuel_lump": 0.022236914210467813,
+    "he_born_per_cycle": 0.032034054580694936,
+    "he_removed_per_pulse": 0.030864242136439117,
+    "ion_MJ_per_pulse": 239.59798412022468,
+    "keV_per_extra_electron": 153.27253368298506
+   },
+   "diag_discharge": {
+    "electron_MJ_closed": -314.41384276842973,
+    "electron_MJ_first_2ms": 101.83536282389935,
+    "electron_MJ_per_pulse": 2259.4802113386922,
+    "fuel_lost_first_2ms": 0.040363888342406465,
+    "fuel_lost_per_pulse": 0.6277257886934089,
+    "fuel_lump": 0.022236914210467813,
+    "he_born_per_cycle": 0.032034054580694936,
+    "he_removed_per_pulse": 0.030864242136439117,
+    "ion_MJ_per_pulse": 239.59798412022468,
+    "keV_per_extra_electron": 160.5579643201193
+   },
+   "levels16": {
+    "peak_ash": 0.04252829976944301,
+    "worst": 1029.1708156577254
+   },
+   "mesh1": {
+    "closure": {
+     "charge": 0.0030575421523038908,
+     "energy": 0.004680881441520328
+    },
+    "converged": true,
+    "peak_ash": 0.04190943106575846,
+    "worst": 1038.7842803171268
+   },
+   "mesh2": {
+    "closure": {
+     "charge": 0.002459057698714395,
+     "energy": 0.0036893246890392245
+    },
+    "converged": true,
+    "cycles": 3,
+    "diag": {
+     "electron_MJ_closed": -310.8688717723518,
+     "electron_MJ_first_2ms": 123.31841454115145,
+     "electron_MJ_per_pulse": 2218.586739141276,
+     "fuel_lost_first_2ms": 0.051318179445738576,
+     "fuel_lost_per_pulse": 0.6556835733119561,
+     "fuel_lump": 0.021807983825440063,
+     "he_born_per_cycle": 0.032034054580694936,
+     "he_removed_per_pulse": 0.030604984460598453,
+     "ion_MJ_per_pulse": 251.14500035426548,
+     "keV_per_extra_electron": 151.61791607055386
+    },
+    "peak_ash": 0.04158107142597014,
+    "peak_end_GW": 137.2674868768219,
+    "pulse_MJ": 1533.0150557102584,
+    "rail_peak_kA": 1182.952370084693,
+    "rail_peak_kA_no_discharge": 1179.9396180527565,
+    "sinks": {
+     "beam_change": -12.672162644524235,
+     "electron_bill": 476.6621384600133,
+     "ion_deficit": 50.229000070853104,
+     "refill": 62.64957595371273,
+     "stress": 20.0
+    },
+    "sinks_clean": {
+     "beam_change": -12.672162644524235,
+     "electron_bill": 456.2744673284508,
+     "ion_deficit": 50.229000070853104,
+     "refill": 62.64957595371273,
+     "stress": 0.0
+    },
+    "worst": 1043.2453185212944
+   },
+   "open_j_max": 108.45985491623446,
+   "open_y_min": 1.0257107454249286,
+   "peak_ash": 0.04255356578708693,
+   "peak_end_GW": 131.91838445004527,
+   "pulse_MJ": 1495.083592295617,
+   "rail_peak_kA": 1109.694464674346,
+   "rail_peak_kA_no_discharge": 1106.6817126424094,
+   "refill_GW": 5.69541599579208,
+   "refill_impulse_MJ": null,
+   "sinks": {
+    "beam_change": -12.672162644524235,
+    "electron_bill": 464.44397640556446,
+    "ion_deficit": 47.91959682404494,
+    "refill": 62.64957595371273,
+    "stress": 20.0
+   },
+   "sinks_clean": {
+    "beam_change": -12.672162644524235,
+    "electron_bill": 443.9388754279947,
+    "ion_deficit": 47.91959682404494,
+    "refill": 62.64957595371273,
+    "stress": 0.0
+   },
+   "three_mesh": {
+    "MW": {
+     "diffs": [
+      10.06652709708942,
+      4.4610382041676075
+     ],
+     "margin": -1.1453185212944845,
+     "order": 1.1741146379409466,
+     "passes": false,
+     "richardson_first": 1047.706356725462,
+     "richardson_observed": 1046.7955640465639,
+     "spread": [
+      1046.7955640465639,
+      1047.706356725462
+     ],
+     "straddles": false,
+     "values": [
+      1028.7177532200374,
+      1038.7842803171268,
+      1043.2453185212944
+     ]
+    },
+    "ash": {
+     "diffs": [
+      -0.0006441347213284737,
+      -0.00032835963978831983
+     ],
+     "margin": 0.008418928574029864,
+     "order": 0.9720856511515783,
+     "passes": true,
+     "richardson_first": 0.04125271178618182,
+     "richardson_observed": 0.04123962569657301,
+     "spread": [
+      0.04123962569657301,
+      0.04125271178618182
+     ],
+     "straddles": false,
+     "values": [
+      0.04255356578708693,
+      0.04190943106575846,
+      0.04158107142597014
+     ]
+    }
+   },
+   "totals": {
+    "stress0_discharge0": 988.2126522424675,
+    "stress0_discharge1": 1008.7177532200374,
+    "stress20_discharge0": 1008.2126522424675,
+    "stress20_discharge1": 1028.7177532200374
+   },
+   "variant": "ramp",
+   "worst": 1028.7177532200374
+  },
+  "C3_square": {
+   "best": 979.3397353538701,
+   "case": "C3",
+   "closure": {
+    "charge": 0.001292634537837953,
+    "energy": 0.002062329584698952
+   },
+   "converged": true,
+   "cycles": 4,
+   "diag": {
+    "electron_MJ_closed": -322.50829105388664,
+    "electron_MJ_first_2ms": 100.65086510684867,
+    "electron_MJ_per_pulse": 2118.914300054154,
+    "fuel_lost_first_2ms": 0.04036388844424556,
+    "fuel_lost_per_pulse": 0.6147423310356023,
+    "fuel_lump": 0.0222369142514764,
+    "he_born_per_cycle": 0.032034054580694936,
+    "he_removed_per_pulse": 0.03094785341114346,
+    "ion_MJ_per_pulse": 234.00767710908684,
+    "keV_per_extra_electron": 153.42133664959294
+   },
+   "diag_discharge": {
+    "electron_MJ_closed": -322.50829105388664,
+    "electron_MJ_first_2ms": 101.92008063195429,
+    "electron_MJ_per_pulse": 2221.426531448229,
+    "fuel_lost_first_2ms": 0.04036388844424556,
+    "fuel_lost_per_pulse": 0.6147423310356023,
+    "fuel_lump": 0.0222369142514764,
+    "he_born_per_cycle": 0.032034054580694936,
+    "he_removed_per_pulse": 0.03094785341114346,
+    "ion_MJ_per_pulse": 234.00767710908684,
+    "keV_per_extra_electron": 160.8437999191123
+   },
+   "open_j_max": 108.5390947720057,
+   "open_y_min": 1.025377562866607,
+   "peak_ash": 0.042778980124999456,
+   "peak_end_GW": 131.98741574649932,
+   "pulse_MJ": 1451.743529167546,
+   "rail_peak_kA": 1110.5031599427625,
+   "rail_peak_kA_no_discharge": 1107.490407910826,
+   "refill_GW": null,
+   "refill_impulse_MJ": 313.24787976856436,
+   "sinks": {
+    "beam_change": -10.008554243617596,
+    "electron_bill": 454.022857819533,
+    "ion_deficit": 46.80153542181737,
+    "refill": 62.64957595371287,
+    "stress": 20.0
+   },
+   "sinks_clean": {
+    "beam_change": -10.008554243617596,
+    "electron_bill": 433.52041154071804,
+    "ion_deficit": 46.80153542181737,
+    "refill": 62.64957595371287,
+    "stress": 0.0
+   },
+   "totals": {
+    "stress0_discharge0": 979.3397353538701,
+    "stress0_discharge1": 999.8421816326851,
+    "stress20_discharge0": 999.3397353538701,
+    "stress20_discharge1": 1019.8421816326851
+   },
+   "variant": "square",
+   "worst": 1019.8421816326851
+  }
+ },
+ "sources": {
+  "findings/t350_plant_ledger.json": "fd31f702e479be091e5961de93aba98e5be65005904f9c29f47a7761e39f20f1",
+  "findings/t362_helium_debt.json": "0f05937fc903973607f25e348cda2779bc92bed9aab9672acafee37d06b3983e",
+  "scripts/t271_mirror.py": "15a3ca9038266b94d7b58ecf7d94f67675750c82473cf2c4e2ca897ef7602a8a",
+  "scripts/t275_closure.py": "f7dd83fb03b5a8e8ae3757ce424f7b926616059dde1837c7d0969a4ef2b1b4c2",
+  "scripts/t277_split.py": "a85bb4196911d97f83daa8dbf1c6bf213ddc286803613d23e987921c08aea419",
+  "scripts/t278_map.py": "c7a8bbf6798a35388f4e7558f768c0dfe9a673d06402487f5106346ed166a44f",
+  "scripts/t350_plant_ledger.py": "68c7441c83daf4f6f6aaa31f3d9368b8ed325b9e2562cb67d0f64cea45bf1cfd",
+  "scripts/t362_helium_debt.py": "b79f8ef3d819c64158715d8408402f9decb38b582eea4d0fdec51ba4d13c1adc",
+  "scripts/t377_pulsed_purge.py": "c3bd2836dc69664fab65e28b14928499b1ab16e52bfa4accd1ed496d996ced1e"
+ },
+ "spec": "notes/council20_kill_round.md section 4 (P0, P1, P2)",
+ "t362_identity": "2d7c841bf961c616",
+ "test": "T-377",
+ "verdict": {
+  "cases": {
+   "A2_double_ramp": {
+    "B4": false,
+    "D3": false,
+    "MW_margin": -908.4134777963661,
+    "ash_margin": 0.03623764098719019,
+    "binding": "fuel-current electron bill",
+    "fine": {
+     "MW_extrapolated": 1950.513477796366,
+     "MW_margin": -908.4134777963661,
+     "ash_extrapolated": 0.013762359012809809,
+     "ash_margin": 0.03623764098719019,
+     "passes": false
+    },
+    "move_MW": 1.5616497439755221,
+    "move_ash": 1.1608475223126233e-05,
+    "passes": false,
+    "refined": false,
+    "resolved": true
+   },
+   "A2_half_ramp": {
+    "B4": false,
+    "D3": false,
+    "MW_margin": -58.98620223644275,
+    "ash_margin": 0.02046640823274729,
+    "binding": "fuel-current electron bill",
+    "fine": {
+     "MW_extrapolated": 1101.0862022364427,
+     "MW_margin": -58.98620223644275,
+     "ash_extrapolated": 0.029533591767252714,
+     "ash_margin": 0.02046640823274729,
+     "passes": false
+    },
+    "move_MW": 1.8253740190564258,
+    "move_ash": 0.00011650591505188435,
+    "passes": false,
+    "refined": false,
+    "resolved": true
+   },
+   "A2_ramp": {
+    "B4": false,
+    "D3": false,
+    "MW_margin": -356.9499351061984,
+    "ash_margin": 0.030067847045059173,
+    "binding": "fuel-current electron bill",
+    "fine": {
+     "MW_extrapolated": 1439.628093026534,
+     "MW_margin": -377.2390140663663,
+     "ash_extrapolated": 0.019213529526440058,
+     "ash_margin": 0.03042715875930956,
+     "passes": false
+    },
+    "move_MW": 20.2890789601679,
+    "move_ash": 0.0003593117142503856,
+    "passes": false,
+    "refined": true,
+    "resolved": true
+   },
+   "C3_ramp": {
+    "B4": false,
+    "D3": false,
+    "MW_margin": 13.382246779962543,
+    "ash_margin": 0.007446434212913071,
+    "binding": null,
+    "fine": {
+     "MW_extrapolated": 1048.8508074142162,
+     "MW_margin": 3.315719682873123,
+     "ash_extrapolated": 0.041265296344429984,
+     "ash_margin": 0.008090568934241545,
+     "passes": false
+    },
+    "move_MW": 10.06652709708942,
+    "move_ash": 0.0006441347213284737,
+    "passes": true,
+    "refined": true,
+    "resolved": true,
+    "three_mesh": {
+     "MW": {
+      "diffs": [
+       10.06652709708942,
+       4.4610382041676075
+      ],
+      "margin": -1.1453185212944845,
+      "order": 1.1741146379409466,
+      "passes": false,
+      "richardson_first": 1047.706356725462,
+      "richardson_observed": 1046.7955640465639,
+      "spread": [
+       1046.7955640465639,
+       1047.706356725462
+      ],
+      "straddles": false,
+      "values": [
+       1028.7177532200374,
+       1038.7842803171268,
+       1043.2453185212944
+      ]
+     },
+     "ash": {
+      "diffs": [
+       -0.0006441347213284737,
+       -0.00032835963978831983
+      ],
+      "margin": 0.008418928574029864,
+      "order": 0.9720856511515783,
+      "passes": true,
+      "richardson_first": 0.04125271178618182,
+      "richardson_observed": 0.04123962569657301,
+      "spread": [
+       0.04123962569657301,
+       0.04125271178618182
+      ],
+      "straddles": false,
+      "values": [
+       0.04255356578708693,
+       0.04190943106575846,
+       0.04158107142597014
+      ]
+     },
+     "passes": false
+    }
+   }
+  },
+  "final": false,
+  "passes": true,
+  "passes_fine": false,
+  "passes_three_mesh": false
+ }
+}

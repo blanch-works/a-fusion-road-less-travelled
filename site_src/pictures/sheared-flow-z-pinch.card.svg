@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540">
+  <title>Sheared-flow pinch</title>
+  <desc>Plasma flows at different speeds in layers along a column carrying electric current.</desc>
+  <rect id="paper" width="960" height="540" fill="#ffffff" />
+  <g fill="none">
+    <path d="M117 179.0 H843 L843 361.0 H117Z" fill="#176497" opacity="0.022" />
+    <path d="M117 183.6 H843 L843 356.4 H117Z" fill="#176497" opacity="0.022" />
+    <path d="M117 188.1 H843 L843 351.9 H117Z" fill="#176497" opacity="0.022" />
+    <path d="M117 192.7 H843 L843 347.3 H117Z" fill="#176497" opacity="0.022" />
+    <path d="M117 197.3 H843 L843 342.7 H117Z" fill="#176497" opacity="0.022" />
+    <path d="M117 201.9 H843 L843 338.1 H117Z" fill="#176497" opacity="0.022" />
+    <path d="M117 206.4 H843 L843 333.6 H117Z" fill="#176497" opacity="0.022" />
+    <path d="M117 211.0 H843 L843 329.0 H117Z" fill="#176497" opacity="0.022" />
+    <path d="M117 215.6 H843 L843 324.4 H117Z" fill="#176497" opacity="0.022" />
+    <path d="M117 220.2 H843 L843 319.8 H117Z" fill="#176497" opacity="0.022" />
+    <path d="M117 224.7 H843 L843 315.3 H117Z" fill="#176497" opacity="0.022" />
+    <path d="M117 229.3 H843 L843 310.7 H117Z" fill="#176497" opacity="0.022" />
+    <path d="M117 233.9 H843 L843 306.1 H117Z" fill="#176497" opacity="0.022" />
+    <path d="M117 238.5 H843 L843 301.5 H117Z" fill="#176497" opacity="0.022" />
+    <path d="M117 243.0 H843 L843 297.0 H117Z" fill="#176497" opacity="0.022" />
+    <path d="M117 247.6 H843 L843 292.4 H117Z" fill="#176497" opacity="0.022" />
+    <path d="M117 252.2 H843 L843 287.8 H117Z" fill="#176497" opacity="0.022" />
+    <path d="M117 256.8 H843 L843 283.2 H117Z" fill="#176497" opacity="0.022" />
+    <path d="M117 261.3 H843 L843 278.7 H117Z" fill="#176497" opacity="0.022" />
+    <path d="M117 265.9 H843 L843 274.1 H117Z" fill="#176497" opacity="0.022" />
+    <path d="M117 386.5 H843" stroke="#52606c" stroke-width="1.8" opacity="0.8" />
+    <path d="M117 361 H843" stroke="#176497" stroke-width="1.6" opacity="0.78" />
+    <path d="M117 320.1 H843" stroke="#52606c" stroke-width="1.4" opacity="0.5" />
+    <path d="M117 153.5 H843" stroke="#52606c" stroke-width="1.8" opacity="0.8" />
+    <path d="M117 179 H843" stroke="#176497" stroke-width="1.6" opacity="0.78" />
+    <path d="M117 219.9 H843" stroke="#52606c" stroke-width="1.4" opacity="0.5" />
+    <ellipse cx="177" cy="270" rx="37" ry="150" stroke="#52606c" stroke-width="1.8" />
+    <ellipse cx="780" cy="270" rx="37" ry="150" stroke="#52606c" stroke-width="1.8" />
+    <path d="M117 208H843" stroke="#176497" stroke-width="1.4" opacity="0.7" />
+    <path d="M117 249H843" stroke="#176497" stroke-width="1.4" opacity="0.7" />
+    <path d="M117 291H843" stroke="#176497" stroke-width="1.4" opacity="0.7" />
+    <path d="M117 332H843" stroke="#176497" stroke-width="1.4" opacity="0.7" />
+    <path d="M259 228H419" stroke="#aa430a" stroke-width="3.5" opacity="1" />
+    <polygon points="419.0,228.0 400.0,236.0 404.0,228.0 400.0,220.0" fill="#aa430a" />
+    <path d="M259 270H716" stroke="#aa430a" stroke-width="3.5" opacity="1" />
+    <polygon points="716.0,270.0 697.0,278.0 701.0,270.0 697.0,262.0" fill="#aa430a" />
+    <path d="M259 312H419" stroke="#aa430a" stroke-width="3.5" opacity="1" />
+    <polygon points="419.0,312.0 400.0,320.0 404.0,312.0 400.0,304.0" fill="#aa430a" />
+  </g>
+</svg>

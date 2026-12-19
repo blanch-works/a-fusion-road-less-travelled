@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" font-family="DejaVu Sans, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+  <title>Neutron blanket and possible products</title>
+  <desc>Neutrons cross from the plasma into a surrounding blanket. Arrows show possible outputs of heat and tritium.</desc>
+  <rect id="paper" width="960" height="540" fill="#141c23" />
+  <g id="machine">
+    <ellipse cx="347" cy="218" rx="182" ry="182" fill="#e5ebef" fill-opacity="0.06" stroke="#e5ebef" stroke-width="2.6" />
+    <ellipse cx="347" cy="218" rx="122" ry="122" fill="#e5ebef" fill-opacity="0.13" stroke="#e5ebef" stroke-width="2.6" />
+    <path d="M411.0 218.0 L511.0 218.0" stroke="#e5ebef" stroke-width="2.5" fill="none" />
+    <polygon points="511.00,218.00 498.00,224.00 498.00,212.00" fill="#e5ebef" />
+    <path d="M392.25483399593907 259.01219330881975 L462.9655121145938 333.9655121145938" stroke="#e5ebef" stroke-width="2.5" fill="none" />
+    <polygon points="462.97,333.97 449.68,328.63 458.41,320.39" fill="#e5ebef" />
+    <path d="M347.0 276.0 L347.0 382.0" stroke="#e5ebef" stroke-width="2.5" fill="none" />
+    <polygon points="347.00,382.00 341.00,369.00 353.00,369.00" fill="#e5ebef" />
+    <path d="M301.74516600406093 259.01219330881975 L231.03448788540624 333.9655121145938" stroke="#e5ebef" stroke-width="2.5" fill="none" />
+    <polygon points="231.03,333.97 235.59,320.39 244.32,328.63" fill="#e5ebef" />
+    <path d="M283.0 218.0 L183.0 218.00000000000003" stroke="#e5ebef" stroke-width="2.5" fill="none" />
+    <polygon points="183.00,218.00 196.00,212.00 196.00,224.00" fill="#e5ebef" />
+    <path d="M301.74516600406093 176.98780669118025 L231.03448788540618 102.03448788540622" stroke="#e5ebef" stroke-width="2.5" fill="none" />
+    <polygon points="231.03,102.03 244.32,107.37 235.59,115.61" fill="#e5ebef" />
+    <path d="M347.0 160.0 L346.99999999999994 54.0" stroke="#e5ebef" stroke-width="2.5" fill="none" />
+    <polygon points="347.00,54.00 353.00,67.00 341.00,67.00" fill="#e5ebef" />
+    <path d="M392.254833995939 176.98780669118023 L462.96551211459376 102.03448788540618" stroke="#e5ebef" stroke-width="2.5" fill="none" />
+    <polygon points="462.97,102.03 458.41,115.61 449.68,107.37" fill="#e5ebef" />
+    <text x="347" y="225" text-anchor="middle" fill="#e5ebef" font-size="21" font-weight="bold">
+      <tspan x="347" y="225">Plasma</tspan>
+    </text>
+    <polyline points="110.00,101.00 205.00,156.00" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="205" cy="156" r="3" fill="#e5ebef" />
+    <text x="110" y="85" text-anchor="middle" fill="#e5ebef" font-size="21" font-weight="normal">
+      <tspan x="110" y="85">Blanket</tspan>
+    </text>
+    <polyline points="659.00,89.00 560.00,89.00 450.00,115.00" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="450" cy="115" r="3" fill="#e5ebef" />
+    <text x="659" y="74" text-anchor="middle" fill="#e5ebef" font-size="21" font-weight="normal">
+      <tspan x="659" y="74">Neutrons</tspan>
+    </text>
+    <path d="M530 171 L659 171" stroke="#e5ebef" stroke-width="2.5" fill="none" />
+    <polygon points="659.00,171.00 646.00,177.00 646.00,165.00" fill="#e5ebef" />
+    <text x="770" y="178" text-anchor="middle" fill="#e5ebef" font-size="21" font-weight="bold">
+      <tspan x="770" y="178">Process heat</tspan>
+    </text>
+    <path d="M530 267 L659 267" stroke="#e5ebef" stroke-width="2.5" fill="none" />
+    <polygon points="659.00,267.00 646.00,273.00 646.00,261.00" fill="#e5ebef" />
+    <text x="770" y="274" text-anchor="middle" fill="#e5ebef" font-size="21" font-weight="bold">
+      <tspan x="770" y="274">Tritium</tspan>
+    </text>
+  </g>
+  <g id="stop">
+    <circle cx="491" cy="320" r="10" fill="none" stroke="#ffb284" stroke-width="2.6" />
+    <polyline points="491.00,320.00 553.00,394.00 480.00,424.00 480.00,448.00" stroke="#ffb284" fill="none" stroke-width="2.6" opacity="1" />
+    <text x="480" y="479" text-anchor="middle" fill="#ffb284" font-size="22" font-weight="bold">
+      <tspan x="480" y="479">None of the four original blanket products survived once</tspan>
+      <tspan x="480" y="507">we lowered the electric barrier to let helium ash out.</tspan>
+    </text>
+  </g>
+</svg>

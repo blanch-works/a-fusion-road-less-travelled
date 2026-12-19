@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" font-family="DejaVu Sans, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+  <title>Open diamagnetic bubble</title>
+  <desc>Field lines skirt the core and crowd into the boundary. Ions can escape through either mirror end.</desc>
+  <rect id="paper" width="960" height="540" fill="#141c23" />
+  <g id="machine">
+    <path d="M161 220 C185 60 775 60 799 220 C775 380 185 380 161 220Z" fill="#e5ebef" fill-opacity=".11" />
+    <path d="M38 110 Q100 208 194 155 C300 67 660 67 766 155 Q860 208 922 110" fill="none" stroke="#e5ebef" stroke-width="1.62" />
+    <path d="M38 101 Q100 203 194 149 C300 61 660 61 766 149 Q860 203 922 101" fill="none" stroke="#e5ebef" stroke-width="1.62" />
+    <path d="M38 92 Q100 198 194 143 C300 55 660 55 766 143 Q860 198 922 92" fill="none" stroke="#e5ebef" stroke-width="1.62" />
+    <path d="M38 83 Q100 193 194 137 C300 49 660 49 766 137 Q860 193 922 83" fill="none" stroke="#e5ebef" stroke-width="1.62" />
+    <path d="M38 74 Q100 188 194 131 C300 43 660 43 766 131 Q860 188 922 74" fill="none" stroke="#e5ebef" stroke-width="1.62" />
+    <path d="M38 330 Q100 232 194 285 C300 373 660 373 766 285 Q860 232 922 330" fill="none" stroke="#e5ebef" stroke-width="1.62" />
+    <path d="M38 339 Q100 237 194 291 C300 379 660 379 766 291 Q860 237 922 339" fill="none" stroke="#e5ebef" stroke-width="1.62" />
+    <path d="M38 348 Q100 242 194 297 C300 385 660 385 766 297 Q860 242 922 348" fill="none" stroke="#e5ebef" stroke-width="1.62" />
+    <path d="M38 357 Q100 247 194 303 C300 391 660 391 766 303 Q860 247 922 357" fill="none" stroke="#e5ebef" stroke-width="1.62" />
+    <path d="M38 366 Q100 252 194 309 C300 397 660 397 766 309 Q860 252 922 366" fill="none" stroke="#e5ebef" stroke-width="1.62" />
+    <polyline points="480.00,61.00 480.00,78.00" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="480" cy="78" r="3" fill="#e5ebef" />
+    <text x="480" y="49" text-anchor="middle" fill="#e5ebef" font-size="21" font-weight="normal">
+      <tspan x="480" y="49">Magnetic field at the edge</tspan>
+    </text>
+    <text x="480" y="229" text-anchor="middle" fill="#e5ebef" font-size="21" font-weight="bold">
+      <tspan x="480" y="229">Field-free core</tspan>
+    </text>
+    <circle cx="272" cy="220" r="9" fill="#e5ebef" fill-opacity=".12" stroke="#e5ebef" stroke-width="2.5" />
+    <path d="M259 220 L57 220" stroke="#e5ebef" stroke-width="2.5" fill="none" />
+    <polygon points="57.00,220.00 70.00,214.00 70.00,226.00" fill="#e5ebef" />
+    <polyline points="185.00,355.00 149.00,245.00" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="149" cy="245" r="3" fill="#e5ebef" />
+    <text x="185" y="386" text-anchor="middle" fill="#e5ebef" font-size="21" font-weight="normal">
+      <tspan x="185" y="386">Open end</tspan>
+    </text>
+    <circle cx="688" cy="220" r="9" fill="#e5ebef" fill-opacity=".12" stroke="#e5ebef" stroke-width="2.5" />
+    <path d="M701 220 L903 220" stroke="#e5ebef" stroke-width="2.5" fill="none" />
+    <polygon points="903.00,220.00 890.00,226.00 890.00,214.00" fill="#e5ebef" />
+    <polyline points="775.00,355.00 811.00,245.00" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="811" cy="245" r="3" fill="#e5ebef" />
+    <text x="775" y="386" text-anchor="middle" fill="#e5ebef" font-size="21" font-weight="normal">
+      <tspan x="775" y="386">Open end</tspan>
+    </text>
+  </g>
+  <g id="stop">
+    <circle cx="856" cy="220" r="10" fill="none" stroke="#ffb284" stroke-width="2.6" />
+    <polyline points="856.00,220.00 926.00,286.00 926.00,424.00 480.00,424.00 480.00,448.00" stroke="#ffb284" fill="none" stroke-width="2.6" opacity="1" />
+    <text x="480" y="479" text-anchor="middle" fill="#ffb284" font-size="22" font-weight="bold">
+      <tspan x="480" y="479">We found that even if every ion followed an orderly orbit,</tspan>
+      <tspan x="480" y="507">the open-ended bubble still leaked ions too fast.</tspan>
+    </text>
+  </g>
+</svg>

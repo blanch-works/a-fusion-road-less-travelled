@@ -1,0 +1,14 @@
+[launch 09:29:05] start 'Review 7 tests': slot cpu, expect 6 s, idle priority, 2 BLAS threads, cmd: .venv\Scripts\pythonw.exe -m pytest -p no:cacheprovider --basetemp=logs/code_review_7/pytest-tmp -q tests/test_t395_direct_slowing.py tests/test_t398_capped_trace.py tests/test_t399_capped_trace.py
+[launch 09:29:05] Running (cpu slot)
+....sssss.........ss............s                                        [100%]
+=========================== short test summary info ===========================
+SKIPPED [1] tests\test_t395_direct_slowing.py:53: GPU slot only, use the stage-0 identity launcher
+SKIPPED [1] tests\test_t395_direct_slowing.py:66: GPU slot only, use the stage-0 identity launcher
+SKIPPED [1] tests\test_t395_direct_slowing.py:86: GPU slot only, use the stage-0 identity launcher
+SKIPPED [1] tests\test_t395_direct_slowing.py:103: GPU slot only, use the stage-0 identity launcher
+SKIPPED [1] tests\test_t395_direct_slowing.py:133: GPU slot only, use the stage-0 identity launcher
+SKIPPED [1] tests\test_t398_capped_trace.py:108: only via T-398 GPU verify
+SKIPPED [1] tests\test_t398_capped_trace.py:130: only via T-398 GPU verify
+SKIPPED [1] tests\test_t399_capped_trace.py:131: via GPU verify only
+25 passed, 8 skipped in 1.63s
+[launch 09:29:08] done: finished (exit code 0)

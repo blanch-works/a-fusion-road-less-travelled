@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" font-family="DejaVu Sans, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+  <title>Restoring a displaced plasma column</title>
+  <desc>A cross-section shows the column slipping sideways. A return arrow points towards its original centre. The labels name alternative restraints.</desc>
+  <rect id="paper" width="960" height="540" fill="#ffffff" />
+  <g id="machine">
+    <ellipse cx="463" cy="222" rx="168" ry="168" fill="#303841" fill-opacity="0.02" stroke="#303841" stroke-width="2.6" />
+    <ellipse cx="463" cy="222" rx="101" ry="101" fill="#303841" fill-opacity="0" stroke="#303841" stroke-width="1.8" stroke-dasharray="7 5" />
+    <ellipse cx="530" cy="222" rx="101" ry="101" fill="#303841" fill-opacity="0.16" stroke="#303841" stroke-width="2.6" />
+    <path d="M463 177 L530 177" stroke="#303841" stroke-width="2.5" fill="none" />
+    <polygon points="530.00,177.00 517.00,183.00 517.00,171.00" fill="#303841" />
+    <path d="M530 270 L463 270" stroke="#303841" stroke-width="2.5" fill="none" />
+    <polygon points="463.00,270.00 476.00,264.00 476.00,276.00" fill="#303841" />
+    <polyline points="193.00,165.00 249.00,177.00 463.00,177.00" stroke="#303841" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="463" cy="177" r="3" fill="#303841" />
+    <text x="193" y="151" text-anchor="middle" fill="#303841" font-size="21" font-weight="normal">
+      <tspan x="193" y="151">Sideways slip</tspan>
+    </text>
+    <polyline points="185.00,290.00 258.00,270.00 463.00,270.00" stroke="#303841" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="463" cy="270" r="3" fill="#303841" />
+    <text x="185" y="316" text-anchor="middle" fill="#303841" font-size="21" font-weight="normal">
+      <tspan x="185" y="316">Restoring force</tspan>
+    </text>
+    <text x="500" y="231" text-anchor="middle" fill="#303841" font-size="21" font-weight="bold">
+      <tspan x="500" y="231">Plasma</tspan>
+    </text>
+    <text x="778" y="102" text-anchor="middle" fill="#303841" font-size="21" font-weight="bold">
+      <tspan x="778" y="102">Proposed anchors</tspan>
+    </text>
+    <text x="778" y="162" text-anchor="middle" fill="#303841" font-size="21" font-weight="normal">
+      <tspan x="778" y="162">Standing wave</tspan>
+    </text>
+    <text x="778" y="222" text-anchor="middle" fill="#303841" font-size="21" font-weight="normal">
+      <tspan x="778" y="222">Conducting wall</tspan>
+    </text>
+    <text x="778" y="282" text-anchor="middle" fill="#303841" font-size="21" font-weight="normal">
+      <tspan x="778" y="282">Beam pressure</tspan>
+    </text>
+  </g>
+  <g id="stop">
+    <circle cx="593" cy="301" r="10" fill="none" stroke="#B3480C" stroke-width="2.6" />
+    <polyline points="593.00,301.00 690.00,372.00 690.00,424.00 480.00,424.00 480.00,448.00" stroke="#B3480C" fill="none" stroke-width="2.6" opacity="1" />
+    <text x="480" y="479" text-anchor="middle" fill="#B3480C" font-size="22" font-weight="bold">
+      <tspan x="480" y="479">Including electron motion flipped the wave force from restoring</tspan>
+      <tspan x="480" y="507">to destabilising in all 106 rising-wave cases tested.</tspan>
+    </text>
+  </g>
+</svg>

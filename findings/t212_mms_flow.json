@@ -1,0 +1,25 @@
+{
+  "test": "T-212",
+  "source": "https://raw.githubusercontent.com/danbgraham/anomres/2ecd40aafe336b12782d9edf91c4835ad7421e01/data/Figure3data.mat",
+  "sha256": "b1e2a53bfee2e69937bc57f35573927600e77002d167fb07c6c8e648ebbea54d",
+  "delays_s": [
+    0.0,
+    0.3055,
+    0.5375,
+    0.5298
+  ],
+  "normal_gse": [
+    0.8617,
+    -0.4267,
+    -0.2746
+  ],
+  "window_utc": "2015-12-06 23:38:30.9 to 23:38:34.2",
+  "n_samples": 440,
+  "peak_s_past_233800": 31.275132000000003,
+  "peak_km_s": -20.48608142331854,
+  "background_cm3": 9.759348932342997,
+  "target_km_s": -20.5,
+  "relative_error": 0.0006789549600711986,
+  "verdict": "HIT",
+  "scope": "One known event, author-processed electron moments. No heat flux or box prediction."
+}

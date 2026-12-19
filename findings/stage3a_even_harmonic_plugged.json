@@ -1,0 +1,131 @@
+{
+ "metadata": {
+  "script": "scripts/check_stage3a_even_harmonic_plugged.py",
+  "plug_MV": 1.13,
+  "protons_over_drive_at_2_per_cent_L10m": {
+   "8": 1.31,
+   "6": 1.98
+  },
+  "status": "PRELIMINARY: local alpha term at the open-mirror root; proton absorption of the axial mode taken as fixed; blind pump"
+ },
+ "open_mirror": {
+  "8": {
+   "k_perp_rho_p": 9.504,
+   "omega_re_over_Omp": 4.02822373901258,
+   "gamma_over_Omp": 0.00129605955741435,
+   "alpha_fraction": 0.0122276241314047,
+   "alpha_work": -4.257833593839377,
+   "electron_work": 1.8728726470699824e-05
+  },
+  "6": {
+   "k_perp_rho_p": 11.172,
+   "omega_re_over_Omp": 3.021563027656873,
+   "gamma_over_Omp": 0.0007603010368672628,
+   "alpha_fraction": 0.0122276241314047,
+   "alpha_work": -1.2045279713753392,
+   "electron_work": 1.7947005108789307e-05
+  },
+  "13": {
+   "k_perp_rho_p": 7.722,
+   "omega_re_over_Omp": 6.5447476555418165,
+   "gamma_over_Omp": 0.008035794349212012,
+   "alpha_fraction": 0.0122276241314047,
+   "alpha_work": -3.5829393415029993,
+   "electron_work": 2.0372319942599233e-05
+  },
+  "5": {
+   "k_perp_rho_p": 4.51,
+   "omega_re_over_Omp": 2.5182869751919488,
+   "gamma_over_Omp": 0.007973769956144001,
+   "alpha_fraction": 0.0122276241314047,
+   "alpha_work": -9.245477220855966,
+   "electron_work": 2.7977386522049627e-05
+  }
+ },
+ "plugged": [
+  {
+   "pump_time_s": 0.054,
+   "e_phi_c_MV": 1.13,
+   "alphas_and_helium_over_fuel_ions": 0.0009592786324994245,
+   "share_above_1MeV": 0.8576370265459298,
+   "modes": {
+    "8": {
+     "alpha_work": 0.080370901507696,
+     "over_open_mirror_drive": 0.01887600812393983,
+     "proton_absorption_of_the_axial_mode": 9.123214694838376,
+     "share_of_the_wave_power_to_protons": 0.9912674358633006
+    },
+    "6": {
+     "alpha_work": 0.029314852539998878,
+     "over_open_mirror_drive": 0.02433721195077517,
+     "proton_absorption_of_the_axial_mode": 3.9009465088115833,
+     "share_of_the_wave_power_to_protons": 0.992541246027995
+    },
+    "13": {
+     "alpha_work": 0.527595996369138,
+     "over_open_mirror_drive": 0.14725228257641054
+    },
+    "5": {
+     "alpha_work": 0.3896810926447523,
+     "over_open_mirror_drive": 0.042148294061631446
+    }
+   }
+  },
+  {
+   "pump_time_s": 0.27,
+   "e_phi_c_MV": 1.13,
+   "alphas_and_helium_over_fuel_ions": 0.004690640539775904,
+   "share_above_1MeV": 0.7648296718789938,
+   "modes": {
+    "8": {
+     "alpha_work": 2.7472852626404056,
+     "over_open_mirror_drive": 0.6452307733715636,
+     "proton_absorption_of_the_axial_mode": 9.123214694838376,
+     "share_of_the_wave_power_to_protons": 0.7685619584279152
+    },
+    "6": {
+     "alpha_work": 0.9424143257857697,
+     "over_open_mirror_drive": 0.7823930603369167,
+     "proton_absorption_of_the_axial_mode": 3.9009465088115833,
+     "share_of_the_wave_power_to_protons": 0.805421409230164
+    },
+    "13": {
+     "alpha_work": 6.410822733680209,
+     "over_open_mirror_drive": 1.7892635410877336
+    },
+    "5": {
+     "alpha_work": 5.285788062304606,
+     "over_open_mirror_drive": 0.5717160873406204
+    }
+   }
+  },
+  {
+   "pump_time_s": 2.4,
+   "e_phi_c_MV": 1.13,
+   "alphas_and_helium_over_fuel_ions": 0.040300267885747525,
+   "share_above_1MeV": 0.3169994073284646,
+   "modes": {
+    "8": {
+     "alpha_work": 117.19668218468837,
+     "over_open_mirror_drive": 27.52495596686992,
+     "proton_absorption_of_the_axial_mode": 9.123214694838376,
+     "share_of_the_wave_power_to_protons": 0.07222310119156705
+    },
+    "6": {
+     "alpha_work": 40.05710647920806,
+     "over_open_mirror_drive": 33.2554390027743,
+     "proton_absorption_of_the_axial_mode": 3.9009465088115833,
+     "share_of_the_wave_power_to_protons": 0.08874247705817975
+    },
+    "13": {
+     "alpha_work": 252.77367936398315,
+     "over_open_mirror_drive": 70.54924889070203
+    },
+    "5": {
+     "alpha_work": 212.06930111475384,
+     "over_open_mirror_drive": 22.937626262965367
+    }
+   }
+  }
+ ]
+}

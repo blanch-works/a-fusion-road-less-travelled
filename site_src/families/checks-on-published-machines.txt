@@ -1,0 +1,6 @@
+These studies check a published power balance and test our particle tracking in stellarator fields. OpenStar’s proposed ring magnet docks for cooling. We reproduced the duty cycle and net electricity for both OpenStar designs, but installed space and power accounting remain open. The analytic stellarator field passed both checks for confinement and prompt escape. In the scaled coil field, taking smaller steps changed which particles escaped. Their identity remains unresolved.
+[report/dossiers/26_levitated_dipole_and_openstar.md:11]
+[report/dossiers/27_stellarator_controls.md:11]
+[report/dossiers/26_levitated_dipole_and_openstar.md:4]
+[report/dossiers/27_stellarator_controls.md:4]
+[report/dossiers/27_stellarator_controls.md:6]

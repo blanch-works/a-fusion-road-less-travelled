@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" font-family="DejaVu Sans, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+  <title>Reversed-field pinch and spheromak</title>
+  <desc>Opposing arrows follow the pinch ring. A separate liquid shell surrounds a spheromak.</desc>
+  <rect id="paper" width="960" height="540" fill="#ffffff" />
+  <g id="machine">
+    <polyline points="480.00,42.00 480.00,509.00" stroke="#303841" fill="none" stroke-width="0.9" opacity="0.4" />
+    <text x="240" y="56" text-anchor="middle" fill="#303841" font-size="21" font-weight="bold">
+      <tspan x="240" y="56">Reversed-field pinch</tspan>
+    </text>
+    <text x="720" y="56" text-anchor="middle" fill="#303841" font-size="21" font-weight="bold">
+      <tspan x="720" y="56">Spheromak</tspan>
+    </text>
+    <ellipse cx="240" cy="223" rx="151" ry="94" stroke="#303841" stroke-width="78" stroke-opacity="0.12" fill="none" />
+    <ellipse cx="240" cy="223" rx="112" ry="55" fill="#303841" fill-opacity="0" stroke="#303841" stroke-width="2.6" />
+    <ellipse cx="240" cy="223" rx="190" ry="133" fill="#303841" fill-opacity="0" stroke="#303841" stroke-width="2.6" />
+    <path d="M89 223 A151 94 0 1 1 240 317" stroke="#303841" stroke-width="2.5" fill="none" />
+    <polygon points="240.00,317.00 253.00,311.00 253.00,323.00" fill="#303841" />
+    <path d="M418 223 A178 121 0 1 0 240 344" stroke="#303841" stroke-width="2.5" fill="none" />
+    <polygon points="240.00,344.00 227.00,350.00 227.00,338.00" fill="#303841" />
+    <text x="240" y="217" text-anchor="middle" fill="#303841" font-size="21" font-weight="normal">
+      <tspan x="240" y="217">Field</tspan>
+      <tspan x="240" y="244">reversal</tspan>
+    </text>
+    <ellipse cx="720" cy="223" rx="143" ry="143" fill="#303841" fill-opacity="0.04" stroke="#303841" stroke-width="2.6" />
+    <ellipse cx="720" cy="223" rx="121" ry="121" fill="#303841" fill-opacity="0.04" stroke="#303841" stroke-width="2.6" />
+    <ellipse cx="667" cy="223" rx="46" ry="87" fill="#303841" fill-opacity="0.14" stroke="#303841" stroke-width="2.6" />
+    <ellipse cx="667" cy="223" rx="27" ry="62" fill="#303841" fill-opacity="0" stroke="#303841" stroke-width="2.5" />
+    <ellipse cx="773" cy="223" rx="46" ry="87" fill="#303841" fill-opacity="0.14" stroke="#303841" stroke-width="2.6" />
+    <ellipse cx="773" cy="223" rx="27" ry="62" fill="#303841" fill-opacity="0" stroke="#303841" stroke-width="2.5" />
+    <polyline points="799.00,384.00 776.00,344.00" stroke="#303841" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="776" cy="344" r="3" fill="#303841" />
+    <text x="720" y="406" text-anchor="middle" fill="#303841" font-size="21" font-weight="normal">
+      <tspan x="720" y="406">Liquid-metal shell</tspan>
+    </text>
+  </g>
+  <g id="stop">
+    <circle cx="311" cy="306" r="10" fill="none" stroke="#B3480C" stroke-width="2.6" />
+    <polyline points="311.00,306.00 311.00,428.00 240.00,428.00 240.00,446.00" stroke="#B3480C" fill="none" stroke-width="2.6" opacity="1" />
+    <text x="240" y="479" text-anchor="middle" fill="#B3480C" font-size="18" font-weight="bold">
+      <tspan x="240" y="479">The pinch missed its gain target</tspan>
+      <tspan x="240" y="503">by a sliver smaller than our uncertainty.</tspan>
+    </text>
+    <circle cx="844" cy="270" r="10" fill="none" stroke="#B3480C" stroke-width="2.6" />
+    <polyline points="844.00,270.00 905.00,320.00 905.00,435.00 720.00,435.00 720.00,446.00" stroke="#B3480C" fill="none" stroke-width="2.6" opacity="1" />
+    <text x="720" y="479" text-anchor="middle" fill="#B3480C" font-size="18" font-weight="bold">
+      <tspan x="720" y="479">The spheromak failed its</tspan>
+      <tspan x="720" y="503">heated-cycle calculation.</tspan>
+    </text>
+  </g>
+</svg>

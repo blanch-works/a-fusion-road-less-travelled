@@ -1,0 +1,1474 @@
+{
+ "metadata": {
+  "script": "scripts/estimate_stage3a_exit_price.py",
+  "exit_energies_MeV": {
+   "nothing (the balance as published)": 0.0,
+   "thermal helium, 3/2 T_i": 0.45,
+   "helium at 500 keV (Ochs, Kolmes & Fisch 2025)": 0.75,
+   "the parallel third of the birth energy": 0.97,
+   "radial exit at Neon's parameters": 2.0
+  },
+  "returned": [
+   0.0,
+   0.5
+  ],
+  "status": "PRELIMINARY: first order in the exit energy; helium at the fuel temperature for its radiation only"
+ },
+ "exit_share_of_fusion_power": {
+  "nothing (the balance as published)": 0.0,
+  "thermal helium, 3/2 T_i": 0.1555299539170507,
+  "helium at 500 keV (Ochs, Kolmes & Fisch 2025)": 0.25921658986175117,
+  "the parallel third of the birth energy": 0.3352534562211982,
+  "radial exit at Neon's parameters": 0.6912442396313364
+ },
+ "cases": {
+  "no channelling": [
+   {
+    "helium_held_s": 0.0,
+    "helium_per_cent_of_fuel_ions": 0.0,
+    "ignited": true,
+    "loss_budget_over_fusion_power": 0.027776758693358362,
+    "T_e_keV": 161.21015605627696,
+    "radiation_over_fusion_power": 0.9722232413066416,
+    "time_left_s": {
+     "nothing (the balance as published)": {
+      "0% returned": 560.6166248487251,
+      "50% returned": 560.6166248487251
+     },
+     "thermal helium, 3/2 T_i": {
+      "0% returned": null,
+      "50% returned": null
+     },
+     "helium at 500 keV (Ochs, Kolmes & Fisch 2025)": {
+      "0% returned": null,
+      "50% returned": null
+     },
+     "the parallel third of the birth energy": {
+      "0% returned": null,
+      "50% returned": null
+     },
+     "radial exit at Neon's parameters": {
+      "0% returned": null,
+      "50% returned": null
+     }
+    },
+    "time_left_with_converter_on_all_end_loss_s": {
+     "nothing (the balance as published)": {
+      "eta_L 0": 560.6166248487251,
+      "eta_L 0.5": 280.30831242436255,
+      "eta_L 0.6": 224.24664993949006,
+      "eta_L 0.9": 56.06166248487251
+     },
+     "thermal helium, 3/2 T_i": {
+      "eta_L 0": null,
+      "eta_L 0.5": null,
+      "eta_L 0.6": null,
+      "eta_L 0.9": 127.39213222332177
+     },
+     "helium at 500 keV (Ochs, Kolmes & Fisch 2025)": {
+      "eta_L 0": null,
+      "eta_L 0.5": null,
+      "eta_L 0.6": null,
+      "eta_L 0.9": 839.4218729920705
+     },
+     "the parallel third of the birth energy": {
+      "eta_L 0": null,
+      "eta_L 0.5": null,
+      "eta_L 0.6": null,
+      "eta_L 0.9": null
+     },
+     "radial exit at Neon's parameters": {
+      "eta_L 0": null,
+      "eta_L 0.5": null,
+      "eta_L 0.6": null,
+      "eta_L 0.9": null
+     }
+    }
+   },
+   {
+    "helium_held_s": 0.054,
+    "helium_per_cent_of_fuel_ions": 0.10057897334094244,
+    "ignited": true,
+    "loss_budget_over_fusion_power": 0.02630411084053269,
+    "T_e_keV": 161.09991238563788,
+    "radiation_over_fusion_power": 0.9736958891594673,
+    "time_left_s": {
+     "nothing (the balance as published)": {
+      "0% returned": 591.8153609804779,
+      "50% returned": 591.8153609804779
+     },
+     "thermal helium, 3/2 T_i": {
+      "0% returned": null,
+      "50% returned": null
+     },
+     "helium at 500 keV (Ochs, Kolmes & Fisch 2025)": {
+      "0% returned": null,
+      "50% returned": null
+     },
+     "the parallel third of the birth energy": {
+      "0% returned": null,
+      "50% returned": null
+     },
+     "radial exit at Neon's parameters": {
+      "0% returned": null,
+      "50% returned": null
+     }
+    },
+    "time_left_with_converter_on_all_end_loss_s": {
+     "nothing (the balance as published)": {
+      "eta_L 0": 591.8153609804779,
+      "eta_L 0.5": 295.90768049023893,
+      "eta_L 0.6": 236.72614439219115,
+      "eta_L 0.9": 59.18153609804777
+     },
+     "thermal helium, 3/2 T_i": {
+      "eta_L 0": null,
+      "eta_L 0.5": null,
+      "eta_L 0.6": null,
+      "eta_L 0.9": 144.79592305055107
+     },
+     "helium at 500 keV (Ochs, Kolmes & Fisch 2025)": {
+      "eta_L 0": null,
+      "eta_L 0.5": null,
+      "eta_L 0.6": null,
+      "eta_L 0.9": 4070.362497917339
+     },
+     "the parallel third of the birth energy": {
+      "eta_L 0": null,
+      "eta_L 0.5": null,
+      "eta_L 0.6": null,
+      "eta_L 0.9": null
+     },
+     "radial exit at Neon's parameters": {
+      "eta_L 0": null,
+      "eta_L 0.5": null,
+      "eta_L 0.6": null,
+      "eta_L 0.9": null
+     }
+    }
+   },
+   {
+    "helium_held_s": 0.27,
+    "helium_per_cent_of_fuel_ions": 0.5028948667047122,
+    "ignited": true,
+    "loss_budget_over_fusion_power": 0.020409397446799055,
+    "T_e_keV": 160.66046751535126,
+    "radiation_over_fusion_power": 0.979590602553201,
+    "time_left_s": {
+     "nothing (the balance as published)": {
+      "0% returned": 761.7814950271351,
+      "50% returned": 761.7814950271351
+     },
+     "thermal helium, 3/2 T_i": {
+      "0% returned": null,
+      "50% returned": null
+     },
+     "helium at 500 keV (Ochs, Kolmes & Fisch 2025)": {
+      "0% returned": null,
+      "50% returned": null
+     },
+     "the parallel third of the birth energy": {
+      "0% returned": null,
+      "50% returned": null
+     },
+     "radial exit at Neon's parameters": {
+      "0% returned": null,
+      "50% returned": null
+     }
+    },
+    "time_left_with_converter_on_all_end_loss_s": {
+     "nothing (the balance as published)": {
+      "eta_L 0": 761.7814950271351,
+      "eta_L 0.5": 380.89074751356753,
+      "eta_L 0.6": 304.71259801085404,
+      "eta_L 0.9": 76.1781495027135
+     },
+     "thermal helium, 3/2 T_i": {
+      "eta_L 0": null,
+      "eta_L 0.5": null,
+      "eta_L 0.6": null,
+      "eta_L 0.9": 320.14444280447196
+     },
+     "helium at 500 keV (Ochs, Kolmes & Fisch 2025)": {
+      "eta_L 0": null,
+      "eta_L 0.5": null,
+      "eta_L 0.6": null,
+      "eta_L 0.9": null
+     },
+     "the parallel third of the birth energy": {
+      "eta_L 0": null,
+      "eta_L 0.5": null,
+      "eta_L 0.6": null,
+      "eta_L 0.9": null
+     },
+     "radial exit at Neon's parameters": {
+      "eta_L 0": null,
+      "eta_L 0.5": null,
+      "eta_L 0.6": null,
+      "eta_L 0.9": null
+     }
+    }
+   },
+   {
+    "helium_held_s": 1.0,
+    "helium_per_cent_of_fuel_ions": 1.8625735803878232,
+    "ignited": true,
+    "loss_budget_over_fusion_power": 0.00043877836498461487,
+    "T_e_keV": 159.19318875724164,
+    "radiation_over_fusion_power": 0.9995612216350154,
+    "time_left_s": {
+     "nothing (the balance as published)": {
+      "0% returned": 35283.869440128474,
+      "50% returned": 35283.869440128474
+     },
+     "thermal helium, 3/2 T_i": {
+      "0% returned": null,
+      "50% returned": null
+     },
+     "helium at 500 keV (Ochs, Kolmes & Fisch 2025)": {
+      "0% returned": null,
+      "50% returned": null
+     },
+     "the parallel third of the birth energy": {
+      "0% returned": null,
+      "50% returned": null
+     },
+     "radial exit at Neon's parameters": {
+      "0% returned": null,
+      "50% returned": null
+     }
+    },
+    "time_left_with_converter_on_all_end_loss_s": {
+     "nothing (the balance as published)": {
+      "eta_L 0": 35283.869440128474,
+      "eta_L 0.5": 17641.934720064237,
+      "eta_L 0.6": 14113.547776051391,
+      "eta_L 0.9": 3528.386944012847
+     },
+     "thermal helium, 3/2 T_i": {
+      "eta_L 0": null,
+      "eta_L 0.5": null,
+      "eta_L 0.6": null,
+      "eta_L 0.9": null
+     },
+     "helium at 500 keV (Ochs, Kolmes & Fisch 2025)": {
+      "eta_L 0": null,
+      "eta_L 0.5": null,
+      "eta_L 0.6": null,
+      "eta_L 0.9": null
+     },
+     "the parallel third of the birth energy": {
+      "eta_L 0": null,
+      "eta_L 0.5": null,
+      "eta_L 0.6": null,
+      "eta_L 0.9": null
+     },
+     "radial exit at Neon's parameters": {
+      "eta_L 0": null,
+      "eta_L 0.5": null,
+      "eta_L 0.6": null,
+      "eta_L 0.9": null
+     }
+    }
+   },
+   {
+    "helium_held_s": 2.4,
+    "helium_per_cent_of_fuel_ions": 4.470176592930776,
+    "ignited": false,
+    "loss_budget_over_fusion_power": null,
+    "T_e_keV": 156.45415828850884,
+    "radiation_over_fusion_power": 1.0380698526083019,
+    "time_left_s": {
+     "nothing (the balance as published)": {
+      "0% returned": null,
+      "50% returned": null
+     },
+     "thermal helium, 3/2 T_i": {
+      "0% returned": null,
+      "50% returned": null
+     },
+     "helium at 500 keV (Ochs, Kolmes & Fisch 2025)": {
+      "0% returned": null,
+      "50% returned": null
+     },
+     "the parallel third of the birth energy": {
+      "0% returned": null,
+      "50% returned": null
+     },
+     "radial exit at Neon's parameters": {
+      "0% returned": null,
+      "50% returned": null
+     }
+    },
+    "time_left_with_converter_on_all_end_loss_s": {
+     "nothing (the balance as published)": {
+      "eta_L 0": null,
+      "eta_L 0.5": null,
+      "eta_L 0.6": null,
+      "eta_L 0.9": null
+     },
+     "thermal helium, 3/2 T_i": {
+      "eta_L 0": null,
+      "eta_L 0.5": null,
+      "eta_L 0.6": null,
+      "eta_L 0.9": null
+     },
+     "helium at 500 keV (Ochs, Kolmes & Fisch 2025)": {
+      "eta_L 0": null,
+      "eta_L 0.5": null,
+      "eta_L 0.6": null,
+      "eta_L 0.9": null
+     },
+     "the parallel third of the birth energy": {
+      "eta_L 0": null,
+      "eta_L 0.5": null,
+      "eta_L 0.6": null,
+      "eta_L 0.9": null
+     },
+     "radial exit at Neon's parameters": {
+      "eta_L 0": null,
+      "eta_L 0.5": null,
+      "eta_L 0.6": null,
+      "eta_L 0.9": null
+     }
+    }
+   },
+   {
+    "helium_held_s": 5.0,
+    "helium_per_cent_of_fuel_ions": 9.312867901939114,
+    "ignited": false,
+    "loss_budget_over_fusion_power": null,
+    "T_e_keV": 151.61356441308922,
+    "radiation_over_fusion_power": 1.1103052440744594,
+    "time_left_s": {
+     "nothing (the balance as published)": {
+      "0% returned": null,
+      "50% returned": null
+     },
+     "thermal helium, 3/2 T_i": {
+      "0% returned": null,
+      "50% returned": null
+     },
+     "helium at 500 keV (Ochs, Kolmes & Fisch 2025)": {
+      "0% returned": null,
+      "50% returned": null
+     },
+     "the parallel third of the birth energy": {
+      "0% returned": null,
+      "50% returned": null
+     },
+     "radial exit at Neon's parameters": {
+      "0% returned": null,
+      "50% returned": null
+     }
+    },
+    "time_left_with_converter_on_all_end_loss_s": {
+     "nothing (the balance as published)": {
+      "eta_L 0": null,
+      "eta_L 0.5": null,
+      "eta_L 0.6": null,
+      "eta_L 0.9": null
+     },
+     "thermal helium, 3/2 T_i": {
+      "eta_L 0": null,
+      "eta_L 0.5": null,
+      "eta_L 0.6": null,
+      "eta_L 0.9": null
+     },
+     "helium at 500 keV (Ochs, Kolmes & Fisch 2025)": {
+      "eta_L 0": null,
+      "eta_L 0.5": null,
+      "eta_L 0.6": null,
+      "eta_L 0.9": null
+     },
+     "the parallel third of the birth energy": {
+      "eta_L 0": null,
+      "eta_L 0.5": null,
+      "eta_L 0.6": null,
+      "eta_L 0.9": null
+     },
+     "radial exit at Neon's parameters": {
+      "eta_L 0": null,
+      "eta_L 0.5": null,
+      "eta_L 0.6": null,
+      "eta_L 0.9": null
+     }
+    }
+   }
+  ],
+  "all to protons": [
+   {
+    "helium_held_s": 0.0,
+    "helium_per_cent_of_fuel_ions": 0.0,
+    "ignited": true,
+    "loss_budget_over_fusion_power": 0.09282387107659752,
+    "T_e_keV": 149.6113343966623,
+    "radiation_over_fusion_power": 0.9071761289234024,
+    "time_left_s": {
+     "nothing (the balance as published)": {
+      "0% returned": 161.573723819811,
+      "50% returned": 161.573723819811
+     },
+     "thermal helium, 3/2 T_i": {
+      "0% returned": null,
+      "50% returned": 995.9495293360848
+     },
+     "helium at 500 keV (Ochs, Kolmes & Fisch 2025)": {
+      "0% returned": null,
+      "50% returned": null
+     },
+     "the parallel third of the birth energy": {
+      "0% returned": null,
+      "50% returned": null
+     },
+     "radial exit at Neon's parameters": {
+      "0% returned": null,
+      "50% returned": null
+     }
+    },
+    "time_left_with_converter_on_all_end_loss_s": {
+     "nothing (the balance as published)": {
+      "eta_L 0": 161.573723819811,
+      "eta_L 0.5": 80.7868619099055,
+      "eta_L 0.6": 64.62948952792439,
+      "eta_L 0.9": 16.157372381981094
+     },
+     "thermal helium, 3/2 T_i": {
+      "eta_L 0": null,
+      "eta_L 0.5": 497.9747646680424,
+      "eta_L 0.6": 195.97481566011376,
+      "eta_L 0.9": 19.40951021491815
+     },
+     "helium at 500 keV (Ochs, Kolmes & Fisch 2025)": {
+      "eta_L 0": null,
+      "eta_L 0.5": null,
+      "eta_L 0.6": null,
+      "eta_L 0.9": 22.41764216846124
+     },
+     "the parallel third of the birth energy": {
+      "eta_L 0": null,
+      "eta_L 0.5": null,
+      "eta_L 0.6": null,
+      "eta_L 0.9": 25.292194695008888
+     },
+     "radial exit at Neon's parameters": {
+      "eta_L 0": null,
+      "eta_L 0.5": null,
+      "eta_L 0.6": null,
+      "eta_L 0.9": 63.283748508611616
+     }
+    }
+   },
+   {
+    "helium_held_s": 0.054,
+    "helium_per_cent_of_fuel_ions": 0.100104645929928,
+    "ignited": true,
+    "loss_budget_over_fusion_power": 0.09142325453237907,
+    "T_e_keV": 149.51276744692458,
+    "radiation_over_fusion_power": 0.908576745467621,
+    "time_left_s": {
+     "nothing (the balance as published)": {
+      "0% returned": 164.00058479455194,
+      "50% returned": 164.00058479455194
+     },
+     "thermal helium, 3/2 T_i": {
+      "0% returned": null,
+      "50% returned": 1097.7568090894276
+     },
+     "helium at 500 keV (Ochs, Kolmes & Fisch 2025)": {
+      "0% returned": null,
+      "50% returned": null
+     },
+     "the parallel third of the birth energy": {
+      "0% returned": null,
+      "50% returned": null
+     },
+     "radial exit at Neon's parameters": {
+      "0% returned": null,
+      "50% returned": null
+     }
+    },
+    "time_left_with_converter_on_all_end_loss_s": {
+     "nothing (the balance as published)": {
+      "eta_L 0": 164.00058479455194,
+      "eta_L 0.5": 82.00029239727597,
+      "eta_L 0.6": 65.60023391782079,
+      "eta_L 0.9": 16.40005847945519
+     },
+     "thermal helium, 3/2 T_i": {
+      "eta_L 0": null,
+      "eta_L 0.5": 548.8784045447138,
+      "eta_L 0.6": 205.31069939758143,
+      "eta_L 0.9": 19.76198233267052
+     },
+     "helium at 500 keV (Ochs, Kolmes & Fisch 2025)": {
+      "eta_L 0": null,
+      "eta_L 0.5": null,
+      "eta_L 0.6": null,
+      "eta_L 0.9": 22.890232034966452
+     },
+     "the parallel third of the birth energy": {
+      "eta_L 0": null,
+      "eta_L 0.5": null,
+      "eta_L 0.6": null,
+      "eta_L 0.9": 25.89638812408743
+     },
+     "radial exit at Neon's parameters": {
+      "eta_L 0": null,
+      "eta_L 0.5": null,
+      "eta_L 0.6": null,
+      "eta_L 0.9": 67.23880501522952
+     }
+    }
+   },
+   {
+    "helium_held_s": 0.27,
+    "helium_per_cent_of_fuel_ions": 0.5005232296496401,
+    "ignited": true,
+    "loss_budget_over_fusion_power": 0.08581639939395089,
+    "T_e_keV": 149.1198156947544,
+    "radiation_over_fusion_power": 0.9141836006060491,
+    "time_left_s": {
+     "nothing (the balance as published)": {
+      "0% returned": 174.5097765515112,
+      "50% returned": 174.5097765515112
+     },
+     "thermal helium, 3/2 T_i": {
+      "0% returned": null,
+      "50% returned": 1860.0192453946324
+     },
+     "helium at 500 keV (Ochs, Kolmes & Fisch 2025)": {
+      "0% returned": null,
+      "50% returned": null
+     },
+     "the parallel third of the birth energy": {
+      "0% returned": null,
+      "50% returned": null
+     },
+     "radial exit at Neon's parameters": {
+      "0% returned": null,
+      "50% returned": null
+     }
+    },
+    "time_left_with_converter_on_all_end_loss_s": {
+     "nothing (the balance as published)": {
+      "eta_L 0": 174.5097765515112,
+      "eta_L 0.5": 87.2548882757556,
+      "eta_L 0.6": 69.80391062060448,
+      "eta_L 0.9": 17.450977655151117
+     },
+     "thermal helium, 3/2 T_i": {
+      "eta_L 0": null,
+      "eta_L 0.5": 930.0096226973162,
+      "eta_L 0.6": 253.77962366825466,
+      "eta_L 0.9": 21.31379897594335
+     },
+     "helium at 500 keV (Ochs, Kolmes & Fisch 2025)": {
+      "eta_L 0": null,
+      "eta_L 0.5": null,
+      "eta_L 0.6": null,
+      "eta_L 0.9": 25.003532164486
+     },
+     "the parallel third of the birth energy": {
+      "eta_L 0": null,
+      "eta_L 0.5": null,
+      "eta_L 0.6": null,
+      "eta_L 0.9": 28.63931705801843
+     },
+     "radial exit at Neon's parameters": {
+      "eta_L 0": null,
+      "eta_L 0.5": null,
+      "eta_L 0.6": null,
+      "eta_L 0.9": 89.71856413738068
+     }
+    }
+   },
+   {
+    "helium_held_s": 1.0,
+    "helium_per_cent_of_fuel_ions": 1.8537897394431113,
+    "ignited": true,
+    "loss_budget_over_fusion_power": 0.0668154980609677,
+    "T_e_keV": 147.8071782048471,
+    "radiation_over_fusion_power": 0.9331845019390322,
+    "time_left_s": {
+     "nothing (the balance as published)": {
+      "0% returned": 223.25330541946178,
+      "50% returned": 223.25330541946178
+     },
+     "thermal helium, 3/2 T_i": {
+      "0% returned": null,
+      "50% returned": null
+     },
+     "helium at 500 keV (Ochs, Kolmes & Fisch 2025)": {
+      "0% returned": null,
+      "50% returned": null
+     },
+     "the parallel third of the birth energy": {
+      "0% returned": null,
+      "50% returned": null
+     },
+     "radial exit at Neon's parameters": {
+      "0% returned": null,
+      "50% returned": null
+     }
+    },
+    "time_left_with_converter_on_all_end_loss_s": {
+     "nothing (the balance as published)": {
+      "eta_L 0": 223.25330541946178,
+      "eta_L 0.5": 111.62665270973089,
+      "eta_L 0.6": 89.30132216778472,
+      "eta_L 0.9": 22.325330541946176
+     },
+     "thermal helium, 3/2 T_i": {
+      "eta_L 0": null,
+      "eta_L 0.5": null,
+      "eta_L 0.6": 1296.1205473531206,
+      "eta_L 0.9": 29.098814959541343
+     },
+     "helium at 500 keV (Ochs, Kolmes & Fisch 2025)": {
+      "eta_L 0": null,
+      "eta_L 0.5": null,
+      "eta_L 0.6": null,
+      "eta_L 0.9": 36.47684133562687
+     },
+     "the parallel third of the birth energy": {
+      "eta_L 0": null,
+      "eta_L 0.5": null,
+      "eta_L 0.6": null,
+      "eta_L 0.9": 44.80838837479027
+     },
+     "radial exit at Neon's parameters": {
+      "eta_L 0": null,
+      "eta_L 0.5": null,
+      "eta_L 0.6": null,
+      "eta_L 0.9": null
+     }
+    }
+   },
+   {
+    "helium_held_s": 2.4,
+    "helium_per_cent_of_fuel_ions": 4.449095374663467,
+    "ignited": true,
+    "loss_budget_over_fusion_power": 0.030153300914521067,
+    "T_e_keV": 145.3543939646758,
+    "radiation_over_fusion_power": 0.9698466990854789,
+    "time_left_s": {
+     "nothing (the balance as published)": {
+      "0% returned": 491.03985682807615,
+      "50% returned": 491.03985682807615
+     },
+     "thermal helium, 3/2 T_i": {
+      "0% returned": null,
+      "50% returned": null
+     },
+     "helium at 500 keV (Ochs, Kolmes & Fisch 2025)": {
+      "0% returned": null,
+      "50% returned": null
+     },
+     "the parallel third of the birth energy": {
+      "0% returned": null,
+      "50% returned": null
+     },
+     "radial exit at Neon's parameters": {
+      "0% returned": null,
+      "50% returned": null
+     }
+    },
+    "time_left_with_converter_on_all_end_loss_s": {
+     "nothing (the balance as published)": {
+      "eta_L 0": 491.03985682807615,
+      "eta_L 0.5": 245.51992841403808,
+      "eta_L 0.6": 196.4159427312305,
+      "eta_L 0.9": 49.103985682807604
+     },
+     "thermal helium, 3/2 T_i": {
+      "eta_L 0": null,
+      "eta_L 0.5": null,
+      "eta_L 0.6": null,
+      "eta_L 0.9": 101.4120734721759
+     },
+     "helium at 500 keV (Ochs, Kolmes & Fisch 2025)": {
+      "eta_L 0": null,
+      "eta_L 0.5": null,
+      "eta_L 0.6": null,
+      "eta_L 0.9": 349.89899463794654
+     },
+     "the parallel third of the birth energy": {
+      "eta_L 0": null,
+      "eta_L 0.5": null,
+      "eta_L 0.6": null,
+      "eta_L 0.9": null
+     },
+     "radial exit at Neon's parameters": {
+      "eta_L 0": null,
+      "eta_L 0.5": null,
+      "eta_L 0.6": null,
+      "eta_L 0.9": null
+     }
+    }
+   },
+   {
+    "helium_held_s": 5.0,
+    "helium_per_cent_of_fuel_ions": 9.268948697215556,
+    "ignited": false,
+    "loss_budget_over_fusion_power": null,
+    "T_e_keV": 141.01210118883898,
+    "radiation_over_fusion_power": 1.0386977447627266,
+    "time_left_s": {
+     "nothing (the balance as published)": {
+      "0% returned": null,
+      "50% returned": null
+     },
+     "thermal helium, 3/2 T_i": {
+      "0% returned": null,
+      "50% returned": null
+     },
+     "helium at 500 keV (Ochs, Kolmes & Fisch 2025)": {
+      "0% returned": null,
+      "50% returned": null
+     },
+     "the parallel third of the birth energy": {
+      "0% returned": null,
+      "50% returned": null
+     },
+     "radial exit at Neon's parameters": {
+      "0% returned": null,
+      "50% returned": null
+     }
+    },
+    "time_left_with_converter_on_all_end_loss_s": {
+     "nothing (the balance as published)": {
+      "eta_L 0": null,
+      "eta_L 0.5": null,
+      "eta_L 0.6": null,
+      "eta_L 0.9": null
+     },
+     "thermal helium, 3/2 T_i": {
+      "eta_L 0": null,
+      "eta_L 0.5": null,
+      "eta_L 0.6": null,
+      "eta_L 0.9": null
+     },
+     "helium at 500 keV (Ochs, Kolmes & Fisch 2025)": {
+      "eta_L 0": null,
+      "eta_L 0.5": null,
+      "eta_L 0.6": null,
+      "eta_L 0.9": null
+     },
+     "the parallel third of the birth energy": {
+      "eta_L 0": null,
+      "eta_L 0.5": null,
+      "eta_L 0.6": null,
+      "eta_L 0.9": null
+     },
+     "radial exit at Neon's parameters": {
+      "eta_L 0": null,
+      "eta_L 0.5": null,
+      "eta_L 0.6": null,
+      "eta_L 0.9": null
+     }
+    }
+   }
+  ],
+  "all to boron": [
+   {
+    "helium_held_s": 0.0,
+    "helium_per_cent_of_fuel_ions": 0.0,
+    "ignited": true,
+    "loss_budget_over_fusion_power": 0.0656763467079265,
+    "T_e_keV": 155.86698277786232,
+    "radiation_over_fusion_power": 0.9343236532920735,
+    "time_left_s": {
+     "nothing (the balance as published)": {
+      "0% returned": 234.672881609547,
+      "50% returned": 234.672881609547
+     },
+     "thermal helium, 3/2 T_i": {
+      "0% returned": null,
+      "50% returned": null
+     },
+     "helium at 500 keV (Ochs, Kolmes & Fisch 2025)": {
+      "0% returned": null,
+      "50% returned": null
+     },
+     "the parallel third of the birth energy": {
+      "0% returned": null,
+      "50% returned": null
+     },
+     "radial exit at Neon's parameters": {
+      "0% returned": null,
+      "50% returned": null
+     }
+    },
+    "time_left_with_converter_on_all_end_loss_s": {
+     "nothing (the balance as published)": {
+      "eta_L 0": 234.672881609547,
+      "eta_L 0.5": 117.3364408047735,
+      "eta_L 0.6": 93.86915264381881,
+      "eta_L 0.9": 23.467288160954695
+     },
+     "thermal helium, 3/2 T_i": {
+      "eta_L 0": null,
+      "eta_L 0.5": null,
+      "eta_L 0.6": 1779.5419256083837,
+      "eta_L 0.9": 30.74905633963237
+     },
+     "helium at 500 keV (Ochs, Kolmes & Fisch 2025)": {
+      "eta_L 0": null,
+      "eta_L 0.5": null,
+      "eta_L 0.6": null,
+      "eta_L 0.9": 38.76890605558452
+     },
+     "the parallel third of the birth energy": {
+      "eta_L 0": null,
+      "eta_L 0.5": null,
+      "eta_L 0.6": null,
+      "eta_L 0.9": 47.937722046050816
+     },
+     "radial exit at Neon's parameters": {
+      "eta_L 0": null,
+      "eta_L 0.5": null,
+      "eta_L 0.6": null,
+      "eta_L 0.9": null
+     }
+    }
+   },
+   {
+    "helium_held_s": 0.054,
+    "helium_per_cent_of_fuel_ions": 0.10119611591360564,
+    "ignited": true,
+    "loss_budget_over_fusion_power": 0.06423557430498252,
+    "T_e_keV": 155.7614647833518,
+    "radiation_over_fusion_power": 0.9357644256950175,
+    "time_left_s": {
+     "nothing (the balance as published)": {
+      "0% returned": 239.8633171847895,
+      "50% returned": 239.8633171847895
+     },
+     "thermal helium, 3/2 T_i": {
+      "0% returned": null,
+      "50% returned": null
+     },
+     "helium at 500 keV (Ochs, Kolmes & Fisch 2025)": {
+      "0% returned": null,
+      "50% returned": null
+     },
+     "the parallel third of the birth energy": {
+      "0% returned": null,
+      "50% returned": null
+     },
+     "radial exit at Neon's parameters": {
+      "0% returned": null,
+      "50% returned": null
+     }
+    },
+    "time_left_with_converter_on_all_end_loss_s": {
+     "nothing (the balance as published)": {
+      "eta_L 0": 239.8633171847895,
+      "eta_L 0.5": 119.93165859239475,
+      "eta_L 0.6": 95.9453268739158,
+      "eta_L 0.9": 23.986331718478944
+     },
+     "thermal helium, 3/2 T_i": {
+      "eta_L 0": null,
+      "eta_L 0.5": null,
+      "eta_L 0.6": 3045.6242787382303,
+      "eta_L 0.9": 31.649428354053146
+     },
+     "helium at 500 keV (Ochs, Kolmes & Fisch 2025)": {
+      "eta_L 0": null,
+      "eta_L 0.5": null,
+      "eta_L 0.6": null,
+      "eta_L 0.9": 40.214522076003604
+     },
+     "the parallel third of the birth energy": {
+      "eta_L 0": null,
+      "eta_L 0.5": null,
+      "eta_L 0.6": null,
+      "eta_L 0.9": 50.17142038626744
+     },
+     "radial exit at Neon's parameters": {
+      "eta_L 0": null,
+      "eta_L 0.5": null,
+      "eta_L 0.6": null,
+      "eta_L 0.9": null
+     }
+    }
+   },
+   {
+    "helium_held_s": 0.27,
+    "helium_per_cent_of_fuel_ions": 0.5059805795680283,
+    "ignited": true,
+    "loss_budget_over_fusion_power": 0.05846812773436299,
+    "T_e_keV": 155.3408505168899,
+    "radiation_over_fusion_power": 0.9415318722656371,
+    "time_left_s": {
+     "nothing (the balance as published)": {
+      "0% returned": 263.2036356596963,
+      "50% returned": 263.2036356596963
+     },
+     "thermal helium, 3/2 T_i": {
+      "0% returned": null,
+      "50% returned": null
+     },
+     "helium at 500 keV (Ochs, Kolmes & Fisch 2025)": {
+      "0% returned": null,
+      "50% returned": null
+     },
+     "the parallel third of the birth energy": {
+      "0% returned": null,
+      "50% returned": null
+     },
+     "radial exit at Neon's parameters": {
+      "0% returned": null,
+      "50% returned": null
+     }
+    },
+    "time_left_with_converter_on_all_end_loss_s": {
+     "nothing (the balance as published)": {
+      "eta_L 0": 263.2036356596963,
+      "eta_L 0.5": 131.60181782984816,
+      "eta_L 0.6": 105.28145426387853,
+      "eta_L 0.9": 26.320363565969622
+     },
+     "thermal helium, 3/2 T_i": {
+      "eta_L 0": null,
+      "eta_L 0.5": null,
+      "eta_L 0.6": null,
+      "eta_L 0.9": 35.85920152133159
+     },
+     "helium at 500 keV (Ochs, Kolmes & Fisch 2025)": {
+      "eta_L 0": null,
+      "eta_L 0.5": null,
+      "eta_L 0.6": null,
+      "eta_L 0.9": 47.28323649783568
+     },
+     "the parallel third of the birth energy": {
+      "eta_L 0": null,
+      "eta_L 0.5": null,
+      "eta_L 0.6": null,
+      "eta_L 0.9": 61.69730273330714
+     },
+     "radial exit at Neon's parameters": {
+      "eta_L 0": null,
+      "eta_L 0.5": null,
+      "eta_L 0.6": null,
+      "eta_L 0.9": null
+     }
+    }
+   },
+   {
+    "helium_held_s": 1.0,
+    "helium_per_cent_of_fuel_ions": 1.8740021465482528,
+    "ignited": true,
+    "loss_budget_over_fusion_power": 0.0389248527181915,
+    "T_e_keV": 153.93637143975906,
+    "radiation_over_fusion_power": 0.9610751472818084,
+    "time_left_s": {
+     "nothing (the balance as published)": {
+      "0% returned": 393.74485687579454,
+      "50% returned": 393.74485687579454
+     },
+     "thermal helium, 3/2 T_i": {
+      "0% returned": null,
+      "50% returned": null
+     },
+     "helium at 500 keV (Ochs, Kolmes & Fisch 2025)": {
+      "0% returned": null,
+      "50% returned": null
+     },
+     "the parallel third of the birth energy": {
+      "0% returned": null,
+      "50% returned": null
+     },
+     "radial exit at Neon's parameters": {
+      "0% returned": null,
+      "50% returned": null
+     }
+    },
+    "time_left_with_converter_on_all_end_loss_s": {
+     "nothing (the balance as published)": {
+      "eta_L 0": 393.74485687579454,
+      "eta_L 0.5": 196.87242843789727,
+      "eta_L 0.6": 157.49794275031783,
+      "eta_L 0.9": 39.374485687579444
+     },
+     "thermal helium, 3/2 T_i": {
+      "eta_L 0": null,
+      "eta_L 0.5": null,
+      "eta_L 0.6": null,
+      "eta_L 0.9": 65.57656222326327
+     },
+     "helium at 500 keV (Ochs, Kolmes & Fisch 2025)": {
+      "eta_L 0": null,
+      "eta_L 0.5": null,
+      "eta_L 0.6": null,
+      "eta_L 0.9": 117.86689392082936
+     },
+     "the parallel third of the birth energy": {
+      "eta_L 0": null,
+      "eta_L 0.5": null,
+      "eta_L 0.6": null,
+      "eta_L 0.9": 283.8492530843448
+     },
+     "radial exit at Neon's parameters": {
+      "eta_L 0": null,
+      "eta_L 0.5": null,
+      "eta_L 0.6": null,
+      "eta_L 0.9": null
+     }
+    }
+   },
+   {
+    "helium_held_s": 2.4,
+    "helium_per_cent_of_fuel_ions": 4.497605151715807,
+    "ignited": true,
+    "loss_budget_over_fusion_power": 0.0012239380692223032,
+    "T_e_keV": 151.31427458867267,
+    "radiation_over_fusion_power": 0.9987760619307777,
+    "time_left_s": {
+     "nothing (the balance as published)": {
+      "0% returned": 12426.792840597935,
+      "50% returned": 12426.792840597935
+     },
+     "thermal helium, 3/2 T_i": {
+      "0% returned": null,
+      "50% returned": null
+     },
+     "helium at 500 keV (Ochs, Kolmes & Fisch 2025)": {
+      "0% returned": null,
+      "50% returned": null
+     },
+     "the parallel third of the birth energy": {
+      "0% returned": null,
+      "50% returned": null
+     },
+     "radial exit at Neon's parameters": {
+      "0% returned": null,
+      "50% returned": null
+     }
+    },
+    "time_left_with_converter_on_all_end_loss_s": {
+     "nothing (the balance as published)": {
+      "eta_L 0": 12426.792840597935,
+      "eta_L 0.5": 6213.396420298967,
+      "eta_L 0.6": 4970.717136239175,
+      "eta_L 0.9": 1242.6792840597932
+     },
+     "thermal helium, 3/2 T_i": {
+      "eta_L 0": null,
+      "eta_L 0.5": null,
+      "eta_L 0.6": null,
+      "eta_L 0.9": null
+     },
+     "helium at 500 keV (Ochs, Kolmes & Fisch 2025)": {
+      "eta_L 0": null,
+      "eta_L 0.5": null,
+      "eta_L 0.6": null,
+      "eta_L 0.9": null
+     },
+     "the parallel third of the birth energy": {
+      "eta_L 0": null,
+      "eta_L 0.5": null,
+      "eta_L 0.6": null,
+      "eta_L 0.9": null
+     },
+     "radial exit at Neon's parameters": {
+      "eta_L 0": null,
+      "eta_L 0.5": null,
+      "eta_L 0.6": null,
+      "eta_L 0.9": null
+     }
+    }
+   },
+   {
+    "helium_held_s": 5.0,
+    "helium_per_cent_of_fuel_ions": 9.370010732741264,
+    "ignited": false,
+    "loss_budget_over_fusion_power": null,
+    "T_e_keV": 146.67944517969704,
+    "radiation_over_fusion_power": 1.0695519459304519,
+    "time_left_s": {
+     "nothing (the balance as published)": {
+      "0% returned": null,
+      "50% returned": null
+     },
+     "thermal helium, 3/2 T_i": {
+      "0% returned": null,
+      "50% returned": null
+     },
+     "helium at 500 keV (Ochs, Kolmes & Fisch 2025)": {
+      "0% returned": null,
+      "50% returned": null
+     },
+     "the parallel third of the birth energy": {
+      "0% returned": null,
+      "50% returned": null
+     },
+     "radial exit at Neon's parameters": {
+      "0% returned": null,
+      "50% returned": null
+     }
+    },
+    "time_left_with_converter_on_all_end_loss_s": {
+     "nothing (the balance as published)": {
+      "eta_L 0": null,
+      "eta_L 0.5": null,
+      "eta_L 0.6": null,
+      "eta_L 0.9": null
+     },
+     "thermal helium, 3/2 T_i": {
+      "eta_L 0": null,
+      "eta_L 0.5": null,
+      "eta_L 0.6": null,
+      "eta_L 0.9": null
+     },
+     "helium at 500 keV (Ochs, Kolmes & Fisch 2025)": {
+      "eta_L 0": null,
+      "eta_L 0.5": null,
+      "eta_L 0.6": null,
+      "eta_L 0.9": null
+     },
+     "the parallel third of the birth energy": {
+      "eta_L 0": null,
+      "eta_L 0.5": null,
+      "eta_L 0.6": null,
+      "eta_L 0.9": null
+     },
+     "radial exit at Neon's parameters": {
+      "eta_L 0": null,
+      "eta_L 0.5": null,
+      "eta_L 0.6": null,
+      "eta_L 0.9": null
+     }
+    }
+   }
+  ]
+ },
+ "most_favourable_published_case_66_s": [
+  {
+   "helium_held_s": 0.0,
+   "helium_per_cent_of_fuel_ions": 0.0,
+   "loss_budget_over_fusion_power": 0.17073170731707316,
+   "time_left_s": {
+    "nothing (the balance as published)": {
+     "0% returned": 66.0,
+     "50% returned": 66.0
+    },
+    "thermal helium, 3/2 T_i": {
+     "0% returned": 741.2495378927928,
+     "50% returned": 121.20779809581384
+    },
+    "helium at 500 keV (Ochs, Kolmes & Fisch 2025)": {
+     "0% returned": null,
+     "50% returned": 274.0116159890674
+    },
+    "the parallel third of the birth energy": {
+     "0% returned": null,
+     "50% returned": 3629.1040723982187
+    },
+    "radial exit at Neon's parameters": {
+     "0% returned": null,
+     "50% returned": null
+    }
+   },
+   "time_left_with_converter_on_all_end_loss_s": {
+    "nothing (the balance as published)": {
+     "eta_L 0.5": 33.0,
+     "eta_L 0.6": 26.400000000000002,
+     "eta_L 0.9": 6.599999999999999
+    },
+    "thermal helium, 3/2 T_i": {
+     "eta_L 0.5": 60.60389904790692,
+     "eta_L 0.6": 41.534541688244445,
+     "eta_L 0.9": 7.261493888637391
+    },
+    "helium at 500 keV (Ochs, Kolmes & Fisch 2025)": {
+     "eta_L 0.5": 137.0058079945337,
+     "eta_L 0.6": 67.22816429170162,
+     "eta_L 0.9": 7.781430096051226
+    },
+    "the parallel third of the birth energy": {
+     "eta_L 0.5": 1814.5520361991094,
+     "eta_L 0.6": 123.0487879717706,
+     "eta_L 0.9": 8.212660509123674
+    },
+    "radial exit at Neon's parameters": {
+     "eta_L 0.5": null,
+     "eta_L 0.6": null,
+     "eta_L 0.9": 11.090044247787606
+    }
+   }
+  },
+  {
+   "helium_held_s": 0.054,
+   "helium_per_cent_of_fuel_ions": 0.14328146292362345,
+   "loss_budget_over_fusion_power": 0.16823651306030565,
+   "time_left_s": {
+    "nothing (the balance as published)": {
+     "0% returned": 66.97887680831582,
+     "50% returned": 66.97887680831582
+    },
+    "thermal helium, 3/2 T_i": {
+     "0% returned": 886.8091318733135,
+     "50% returned": 124.55069482019209
+    },
+    "helium at 500 keV (Ochs, Kolmes & Fisch 2025)": {
+     "0% returned": null,
+     "50% returned": 291.71142829241046
+    },
+    "the parallel third of the birth energy": {
+     "0% returned": null,
+     "50% returned": 18479.12561362697
+    },
+    "radial exit at Neon's parameters": {
+     "0% returned": null,
+     "50% returned": null
+    }
+   },
+   "time_left_with_converter_on_all_end_loss_s": {
+    "nothing (the balance as published)": {
+     "eta_L 0.5": 33.48943840415791,
+     "eta_L 0.6": 26.79155072332633,
+     "eta_L 0.9": 6.697887680831581
+    },
+    "thermal helium, 3/2 T_i": {
+     "eta_L 0.5": 62.275347410096046,
+     "eta_L 0.6": 42.512020658612215,
+     "eta_L 0.9": 7.3801631341666125
+    },
+    "helium at 500 keV (Ochs, Kolmes & Fisch 2025)": {
+     "eta_L 0.5": 145.85571414620523,
+     "eta_L 0.6": 69.82688851751617,
+     "eta_L 0.9": 7.917861249435896
+    },
+    "the parallel third of the birth energy": {
+     "eta_L 0.5": 9239.562806813485,
+     "eta_L 0.6": 132.0433523371629,
+     "eta_L 0.9": 8.364779919302121
+    },
+    "radial exit at Neon's parameters": {
+     "eta_L 0.5": null,
+     "eta_L 0.6": null,
+     "eta_L 0.9": 11.369241417037536
+    }
+   }
+  },
+  {
+   "helium_held_s": 0.27,
+   "helium_per_cent_of_fuel_ions": 0.7164073146181174,
+   "loss_budget_over_fusion_power": 0.1582557360332357,
+   "time_left_s": {
+    "nothing (the balance as published)": {
+     "0% returned": 71.20306009357124,
+     "50% returned": 71.20306009357124
+    },
+    "thermal helium, 3/2 T_i": {
+     "0% returned": 4133.966767196331,
+     "50% returned": 139.99486167682633
+    },
+    "helium at 500 keV (Ochs, Kolmes & Fisch 2025)": {
+     "0% returned": null,
+     "50% returned": 393.3437769420352
+    },
+    "the parallel third of the birth energy": {
+     "0% returned": null,
+     "50% returned": null
+    },
+    "radial exit at Neon's parameters": {
+     "0% returned": null,
+     "50% returned": null
+    }
+   },
+   "time_left_with_converter_on_all_end_loss_s": {
+    "nothing (the balance as published)": {
+     "eta_L 0.5": 35.60153004678562,
+     "eta_L 0.6": 28.481224037428497,
+     "eta_L 0.9": 7.120306009357122
+    },
+    "thermal helium, 3/2 T_i": {
+     "eta_L 0.5": 69.99743083841317,
+     "eta_L 0.6": 46.92983003644293,
+     "eta_L 0.9": 7.89633936410008
+    },
+    "helium at 500 keV (Ochs, Kolmes & Fisch 2025)": {
+     "eta_L 0.5": 196.6718884710176,
+     "eta_L 0.6": 82.59833982707924,
+     "eta_L 0.9": 8.515034777413833
+    },
+    "the parallel third of the birth energy": {
+     "eta_L 0.5": null,
+     "eta_L 0.6": 186.60474869753696,
+     "eta_L 0.9": 9.034119628573377
+    },
+    "radial exit at Neon's parameters": {
+     "eta_L 0.5": null,
+     "eta_L 0.6": null,
+     "eta_L 0.9": 12.642350282091973
+    }
+   }
+  },
+  {
+   "helium_held_s": 1.0,
+   "helium_per_cent_of_fuel_ions": 2.6533604245115456,
+   "loss_budget_over_fusion_power": 0.12452440626582331,
+   "time_left_s": {
+    "nothing (the balance as published)": {
+     "0% returned": 90.49063569813221,
+     "50% returned": 90.49063569813221
+    },
+    "thermal helium, 3/2 T_i": {
+     "0% returned": null,
+     "50% returned": 240.98439287769781
+    },
+    "helium at 500 keV (Ochs, Kolmes & Fisch 2025)": {
+     "0% returned": null,
+     "50% returned": null
+    },
+    "the parallel third of the birth energy": {
+     "0% returned": null,
+     "50% returned": null
+    },
+    "radial exit at Neon's parameters": {
+     "0% returned": null,
+     "50% returned": null
+    }
+   },
+   "time_left_with_converter_on_all_end_loss_s": {
+    "nothing (the balance as published)": {
+     "eta_L 0.5": 45.245317849066105,
+     "eta_L 0.6": 36.196254279252884,
+     "eta_L 0.9": 9.04906356981322
+    },
+    "thermal helium, 3/2 T_i": {
+     "eta_L 0.5": 120.49219643884891,
+     "eta_L 0.6": 72.33416280851044,
+     "eta_L 0.9": 10.340595384181775
+    },
+    "helium at 500 keV (Ochs, Kolmes & Fisch 2025)": {
+     "eta_L 0.5": null,
+     "eta_L 0.6": 216.30515183295557,
+     "eta_L 0.9": 11.427970308949622
+    },
+    "the parallel third of the birth energy": {
+     "eta_L 0.5": null,
+     "eta_L 0.6": null,
+     "eta_L 0.9": 12.382867035349463
+    },
+    "radial exit at Neon's parameters": {
+     "eta_L 0.5": null,
+     "eta_L 0.6": null,
+     "eta_L 0.9": 20.3398849865332
+    }
+   }
+  },
+  {
+   "helium_held_s": 2.4,
+   "helium_per_cent_of_fuel_ions": 6.36806501882771,
+   "loss_budget_over_fusion_power": 0.059834184794073514,
+   "time_left_s": {
+    "nothing (the balance as published)": {
+     "0% returned": 188.32533144235194,
+     "50% returned": 188.32533144235194
+    },
+    "thermal helium, 3/2 T_i": {
+     "0% returned": null,
+     "50% returned": null
+    },
+    "helium at 500 keV (Ochs, Kolmes & Fisch 2025)": {
+     "0% returned": null,
+     "50% returned": null
+    },
+    "the parallel third of the birth energy": {
+     "0% returned": null,
+     "50% returned": null
+    },
+    "radial exit at Neon's parameters": {
+     "0% returned": null,
+     "50% returned": null
+    }
+   },
+   "time_left_with_converter_on_all_end_loss_s": {
+    "nothing (the balance as published)": {
+     "eta_L 0.5": 94.16266572117597,
+     "eta_L 0.6": 75.33013257694078,
+     "eta_L 0.9": 18.83253314423519
+    },
+    "thermal helium, 3/2 T_i": {
+     "eta_L 0.5": null,
+     "eta_L 0.6": null,
+     "eta_L 0.9": 25.447131919912078
+    },
+    "helium at 500 keV (Ochs, Kolmes & Fisch 2025)": {
+     "eta_L 0.5": null,
+     "eta_L 0.6": null,
+     "eta_L 0.9": 33.22752409171004
+    },
+    "the parallel third of the birth energy": {
+     "eta_L 0.5": null,
+     "eta_L 0.6": null,
+     "eta_L 0.9": 42.83082430690931
+    },
+    "radial exit at Neon's parameters": {
+     "eta_L 0.5": null,
+     "eta_L 0.6": null,
+     "eta_L 0.9": null
+    }
+   }
+  },
+  {
+   "helium_held_s": 5.0,
+   "helium_per_cent_of_fuel_ions": 13.266802122557728,
+   "loss_budget_over_fusion_power": -0.06030479793917612,
+   "time_left_s": {
+    "nothing (the balance as published)": {
+     "0% returned": null,
+     "50% returned": null
+    },
+    "thermal helium, 3/2 T_i": {
+     "0% returned": null,
+     "50% returned": null
+    },
+    "helium at 500 keV (Ochs, Kolmes & Fisch 2025)": {
+     "0% returned": null,
+     "50% returned": null
+    },
+    "the parallel third of the birth energy": {
+     "0% returned": null,
+     "50% returned": null
+    },
+    "radial exit at Neon's parameters": {
+     "0% returned": null,
+     "50% returned": null
+    }
+   },
+   "time_left_with_converter_on_all_end_loss_s": {
+    "nothing (the balance as published)": {
+     "eta_L 0.5": null,
+     "eta_L 0.6": null,
+     "eta_L 0.9": null
+    },
+    "thermal helium, 3/2 T_i": {
+     "eta_L 0.5": null,
+     "eta_L 0.6": null,
+     "eta_L 0.9": null
+    },
+    "helium at 500 keV (Ochs, Kolmes & Fisch 2025)": {
+     "eta_L 0.5": null,
+     "eta_L 0.6": null,
+     "eta_L 0.9": null
+    },
+    "the parallel third of the birth energy": {
+     "eta_L 0.5": null,
+     "eta_L 0.6": null,
+     "eta_L 0.9": null
+    },
+    "radial exit at Neon's parameters": {
+     "eta_L 0.5": null,
+     "eta_L 0.6": null,
+     "eta_L 0.9": null
+    }
+   }
+  }
+ ]
+}

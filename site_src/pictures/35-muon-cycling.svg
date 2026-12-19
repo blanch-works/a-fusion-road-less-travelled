@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" font-family="DejaVu Sans, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+  <title>Muon cycling in cold fuel</title>
+  <desc>After fusion a muon can return directly or stick to helium. An arrow shows how a collision can free it. The decay clock runs throughout.</desc>
+  <rect id="paper" width="960" height="540" fill="#ffffff" />
+  <g id="machine">
+    <circle cx="115" cy="151" r="24" fill="#303841" fill-opacity=".12" stroke="#303841" stroke-width="2.5" />
+    <circle cx="185" cy="151" r="24" fill="#303841" fill-opacity=".12" stroke="#303841" stroke-width="2.5" />
+    <circle cx="150" cy="151" r="8" fill="#303841" />
+    <polyline points="150.00,108.00 150.00,137.00" stroke="#303841" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="150" cy="137" r="3" fill="#303841" />
+    <text x="150" y="97" text-anchor="middle" fill="#303841" font-size="21" font-weight="normal">
+      <tspan x="150" y="97">Negative muon</tspan>
+    </text>
+    <text x="150" y="207" text-anchor="middle" fill="#303841" font-size="21" font-weight="bold">
+      <tspan x="150" y="207">Deuterium and tritium</tspan>
+    </text>
+    <path d="M228 151 H386" stroke="#303841" stroke-width="2.5" fill="none" />
+    <polygon points="386.00,151.00 373.00,157.00 373.00,145.00" fill="#303841" />
+    <circle cx="419" cy="151" r="24" fill="#303841" fill-opacity=".12" stroke="#303841" stroke-width="2.5" />
+    <circle cx="459" cy="151" r="24" fill="#303841" fill-opacity=".12" stroke="#303841" stroke-width="2.5" />
+    <circle cx="439" cy="130" r="8" fill="#303841" />
+    <text x="439" y="207" text-anchor="middle" fill="#303841" font-size="21" font-weight="bold">
+      <tspan x="439" y="207">Fusion</tspan>
+    </text>
+    <path d="M503 151 H681" stroke="#303841" stroke-width="2.5" fill="none" />
+    <polygon points="681.00,151.00 668.00,157.00 668.00,145.00" fill="#303841" />
+    <circle cx="708" cy="151" r="8" fill="#303841" />
+    <text x="734" y="207" text-anchor="middle" fill="#303841" font-size="21" font-weight="bold">
+      <tspan x="734" y="207">Muon comes free</tspan>
+    </text>
+    <path d="M708 128 V72 Q708 36 672 36 H186 Q150 36 150 72" stroke="#303841" stroke-width="2.5" fill="none" />
+    <polygon points="150.00,72.00 144.00,59.00 156.00,59.00" fill="#303841" />
+    <path d="M503 166 C571 182 527 330 637 330" stroke="#303841" stroke-width="2.5" fill="none" />
+    <polygon points="637.00,330.00 624.00,336.00 624.00,324.00" fill="#303841" />
+    <circle cx="682" cy="330" r="28" fill="#303841" fill-opacity=".12" stroke="#303841" stroke-width="2.5" />
+    <circle cx="710" cy="330" r="8" fill="#303841" />
+    <text x="682" y="399" text-anchor="middle" fill="#303841" font-size="21" font-weight="bold">
+      <tspan x="682" y="399">Muon attached to helium</tspan>
+    </text>
+    <path d="M735 330 H857 Q907 330 907 280 V201 Q907 151 857 151 H735" stroke="#303841" stroke-width="2.5" fill="none" />
+    <polygon points="735.00,151.00 748.00,145.00 748.00,157.00" fill="#303841" />
+    <text x="787" y="254" text-anchor="middle" fill="#303841" font-size="19" font-weight="normal">
+      <tspan x="787" y="254">A collision can</tspan>
+      <tspan x="787" y="279">strip it loose</tspan>
+    </text>
+    <circle cx="107" cy="335" r="38" stroke="#303841" stroke-width="2.6" fill="none" />
+    <polyline points="107.00,306.00 107.00,335.00 126.00,346.00" stroke="#303841" fill="none" stroke-width="2.5" opacity="1" />
+    <text x="311" y="324" text-anchor="middle" fill="#303841" font-size="21" font-weight="bold">
+      <tspan x="311" y="324">The clock runs throughout</tspan>
+    </text>
+    <text x="311" y="360" text-anchor="middle" fill="#303841" font-size="21" font-weight="normal">
+      <tspan x="311" y="360">Mean life of about 2.2 µs</tspan>
+    </text>
+  </g>
+  <g id="stop">
+    <circle cx="710" cy="330" r="10" fill="none" stroke="#B3480C" stroke-width="2.6" />
+    <polyline points="710.00,330.00 710.00,360.00 869.00,360.00 869.00,449.00 480.00,449.00 480.00,465.00" stroke="#B3480C" fill="none" stroke-width="2.6" opacity="1" />
+    <text x="480" y="502" text-anchor="middle" fill="#B3480C" font-size="22" font-weight="bold">
+      <tspan x="480" y="502">Permanent sticking and radioactive decay are the local limits.</tspan>
+    </text>
+  </g>
+</svg>

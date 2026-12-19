@@ -1,0 +1,12 @@
+[launch 09:26:11] start 'Review 7 geometry': slot cpu, expect 6 s, idle priority, 2 BLAS threads, cmd: .venv\Scripts\pythonw.exe logs/code_review_7/geometry.py
+[launch 09:26:11] Running (cpu slot)
+kept, max wt 65536 0.9999999999905691
+archive s max error 357.9081658343009
+Traceback (most recent call last):
+  File "logs\code_review_7\geometry.py", line 157, in <module>
+    births(raw)
+  File "logs\code_review_7\geometry.py", line 104, in births
+    assert err < 1e-10
+           ^^^^^^^^^^^
+AssertionError
+[launch 09:26:12] failed: exited with code 1 (exit code 1)

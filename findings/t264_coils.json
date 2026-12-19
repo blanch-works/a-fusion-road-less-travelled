@@ -1,0 +1,27 @@
+{
+  "test": "T-264",
+  "sources": {
+    "t263_flare.json": "f9a81f7c738ee28d5583d5c902eda16dcc4b7d0fbe135d0456341203b94cfd7b",
+    "t252_barrier.json": "45239876f4e33d4514cd9d8ca21054da0e023ce129685c5d017b04f4919dfaf0",
+    "t264_coils.py": "6105c3b8d644ecd4044855c081f8c0ce8a61a3390f4e5d16261164e8afdcf31f"
+  },
+  "f_out": 0.010511933864095581,
+  "f_return": 0.009739510380630598,
+  "f_used": 0.03488333495958415,
+  "length_per_radius": 2.2628916564520654,
+  "weighted_per_radius": 1.925418307649227,
+  "grids": [
+    1.9254197463578528,
+    1.925418667326219,
+    1.925418397568462
+  ],
+  "radius_m": 1.45,
+  "minimum_flare_m": 3.2811929018554946,
+  "minimum_weighted_m": 2.7918565460913793,
+  "equivalent_m": 1.6208062459609904,
+  "required_m": 1.5,
+  "maximum_min_radius_m": 1.3419247398756309,
+  "outgoing_only_radius_m": 2.585244009480663,
+  "required_return_fraction": 0.8450194623820058,
+  "excluded": true
+}

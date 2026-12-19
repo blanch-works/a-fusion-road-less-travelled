@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" font-family="DejaVu Sans, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+  <title>Brief opening and gradual refill</title>
+  <desc>Helium and fuel escape at both ends. The plugs then refill and the electron heater replaces lost heating.</desc>
+  <rect id="paper" width="960" height="540" fill="#141c23" />
+  <g id="machine">
+    <path d="M184 63 H776 V161 H184Z" fill="#e5ebef" fill-opacity=".11" />
+    <polyline points="184.00,63.00 776.00,63.00" stroke="#e5ebef" fill="none" stroke-width="2.5" opacity="1" />
+    <polyline points="184.00,161.00 776.00,161.00" stroke="#e5ebef" fill="none" stroke-width="2.5" opacity="1" />
+    <path d="M184 254 H776 V352 H184Z" fill="#e5ebef" fill-opacity=".11" />
+    <polyline points="184.00,254.00 776.00,254.00" stroke="#e5ebef" fill="none" stroke-width="2.5" opacity="1" />
+    <polyline points="184.00,352.00 776.00,352.00" stroke="#e5ebef" fill="none" stroke-width="2.5" opacity="1" />
+    <path d="M299 94 L74 94" stroke="#e5ebef" stroke-width="2.5" fill="none" />
+    <polygon points="74.00,94.00 87.00,88.00 87.00,100.00" fill="#e5ebef" />
+    <path d="M299 130 L74 130" stroke="#e5ebef" stroke-width="2.5" fill="none" />
+    <polygon points="74.00,130.00 87.00,124.00 87.00,136.00" fill="#e5ebef" />
+    <ellipse cx="184" cy="303" rx="30.74" ry="53" fill="#e5ebef" fill-opacity="0.2" stroke="#e5ebef" stroke-width="2.6" />
+    <ellipse cx="184" cy="303" rx="7.685" ry="13.25" fill="#e5ebef" fill-opacity="0.08" stroke="#e5ebef" stroke-width="0.9" />
+    <ellipse cx="184" cy="303" rx="15.37" ry="26.5" fill="#e5ebef" fill-opacity="0.08" stroke="#e5ebef" stroke-width="0.9" />
+    <ellipse cx="184" cy="303" rx="23.055" ry="39.75" fill="#e5ebef" fill-opacity="0.08" stroke="#e5ebef" stroke-width="0.9" />
+    <path d="M661 94 L886 94" stroke="#e5ebef" stroke-width="2.5" fill="none" />
+    <polygon points="886.00,94.00 873.00,100.00 873.00,88.00" fill="#e5ebef" />
+    <path d="M661 130 L886 130" stroke="#e5ebef" stroke-width="2.5" fill="none" />
+    <polygon points="886.00,130.00 873.00,136.00 873.00,124.00" fill="#e5ebef" />
+    <ellipse cx="776" cy="303" rx="30.74" ry="53" fill="#e5ebef" fill-opacity="0.2" stroke="#e5ebef" stroke-width="2.6" />
+    <ellipse cx="776" cy="303" rx="7.685" ry="13.25" fill="#e5ebef" fill-opacity="0.08" stroke="#e5ebef" stroke-width="0.9" />
+    <ellipse cx="776" cy="303" rx="15.37" ry="26.5" fill="#e5ebef" fill-opacity="0.08" stroke="#e5ebef" stroke-width="0.9" />
+    <ellipse cx="776" cy="303" rx="23.055" ry="39.75" fill="#e5ebef" fill-opacity="0.08" stroke="#e5ebef" stroke-width="0.9" />
+    <text x="480" y="41" text-anchor="middle" fill="#e5ebef" font-size="21" font-weight="bold">
+      <tspan x="480" y="41">Both ends open briefly</tspan>
+    </text>
+    <text x="480" y="100" text-anchor="middle" fill="#e5ebef" font-size="21" font-weight="normal">
+      <tspan x="480" y="100">Helium ash</tspan>
+    </text>
+    <text x="480" y="137" text-anchor="middle" fill="#e5ebef" font-size="21" font-weight="normal">
+      <tspan x="480" y="137">Fuel</tspan>
+    </text>
+    <path d="M316 174 L316 236" stroke="#e5ebef" stroke-width="2.5" fill="none" />
+    <polygon points="316.00,236.00 310.00,223.00 322.00,223.00" fill="#e5ebef" />
+    <text x="480" y="215" text-anchor="middle" fill="#e5ebef" font-size="21" font-weight="bold">
+      <tspan x="480" y="215">Gradual refill</tspan>
+    </text>
+    <text x="480" y="311" text-anchor="middle" fill="#e5ebef" font-size="21" font-weight="bold">
+      <tspan x="480" y="311">Electron heater</tspan>
+    </text>
+    <polyline points="798.00,367.00 785.00,351.00" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="785" cy="351" r="3" fill="#e5ebef" />
+    <text x="798" y="391" text-anchor="middle" fill="#e5ebef" font-size="21" font-weight="normal">
+      <tspan x="798" y="391">Electric plug</tspan>
+    </text>
+  </g>
+  <g id="stop">
+    <circle cx="480" cy="330" r="10" fill="none" stroke="#ffb284" stroke-width="2.6" />
+    <polyline points="480.00,330.00 480.00,424.00 480.00,448.00" stroke="#ffb284" fill="none" stroke-width="2.6" opacity="1" />
+    <text x="480" y="479" text-anchor="middle" fill="#ffb284" font-size="22" font-weight="bold">
+      <tspan x="480" y="479">We closed the plain tandem mirror because gradual refill</tspan>
+      <tspan x="480" y="507">pushed the adverse case over the plant's power limit.</tspan>
+    </text>
+  </g>
+</svg>

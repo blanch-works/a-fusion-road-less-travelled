@@ -1,0 +1,252 @@
+# Glossary
+
+Terms collected from the three editorial logs. Chapter numbers refer to dossiers. Definitions apply to the particular calculations described.
+
+- **a** — Plasma radius in the bend calculations. In the repeated-crossing wave model (29), the wave’s electric field amplitude divided by its saturation value.
+- **A and B** — The two proposed dipole plants in the OpenStar study.
+- **A2** — Purge timing that opens one end. The refill can be instant or gradual.
+- **Ablation** — Material stripped from a surface by intense heating.
+- **Adverse** — Purge budget including stabilisation, lost alpha heating and the plug discharge current.
+- **Alpha particle** — A helium-4 nucleus. Newly born fusion alphas carry energy that can heat the fuel.
+- **AmPS** — Amsterdam Pulse Stretcher, an electron storage ring used for the polarised-target experiment in 20.
+- **ARIES-CS** — Study of a compact stellarator power plant.
+- **ARIES-III** — Study of a deuterium–helium-3 power plant.
+- **ASCOT5** — Software for following individual particle orbits.
+- **Ash fraction** — Number of thermal helium nuclei per remaining fuel ion.
+- **Ash limit** — The permitted ash inventory, or the longest helium stay consistent with ignition in the fuel comparison.
+- **Astra** — OpenAI GPT model used for analysis and review.
+- **Axial removal** — In the charge budget, balancing electrons escape along the magnetic field.
+- **AXUV** — Absolute extreme ultraviolet: a radiation detector used to infer plasma temperature from filtered signals.
+- **Ballooning** — A local outward bulge driven by plasma pressure.
+- **Barrier height x** — Energy a singly charged fuel ion needs to climb the voltage barrier, divided by its thermal energy scale.
+- **Batch** — One fill of fuel for a burn.
+- **Beam turnover law** — Rule that scales a reference beam power to estimate the power needed to replace ions lost from the end plugs.
+- **Beat** — Oscillation at the difference between two wave frequencies.
+- **Bennett profile** — Radial density distribution of a current-carrying plasma column in force balance.
+- **Bessel functions** — Solutions of Bessel’s equation that describe how waves and fields vary with radius in cylindrical geometry.
+- **Bicusp** — A pair of magnetic cusps.
+- **Bin** — One interval in a calculation. In the split plug, bin 2 is near the throat and bin 20 just below the ridge.
+- **Bounce action** — Momentum integrated along a complete bounce path. It can stay nearly constant as conditions change slowly.
+- **Bracket of two clocks** — Two models of the delay before a particle is lost. One aims to predict a lower loss and the other a higher loss than the direct traces.
+- **Bremsstrahlung** — Radiation from electrons deflected by charged particles.
+- **Buffer** — Margin in particle direction used to decide when to reset accumulated drift.
+- **Bulk modulus** — Pressure increase divided by the resulting small fractional decrease in volume.
+- **C-2W** — Experimental device that confines plasma in a field-reversed configuration.
+- **C3** — Purge timing that opens both ends. The refill can be instant or gradual.
+- **Canonical angular momentum** — Angular momentum including the contribution from the magnetic field.
+- **Capture and stripping** — An ion gains an electron in capture and loses one in stripping.
+- **Capture heat** — Heat released when a nucleus absorbs a neutron without fission in this comparison.
+- **Carry-over** — Giving full credit for heat stored in the fuel from one part of the cycle to the next.
+- **Case F** — Voltage peak beyond the throat, with one extra net pair per incident beam atom.
+- **Case P** — Voltage peak at the magnetic throat, with no extra net pairs.
+- **Case S** — Voltage peak beyond the throat, with half an extra net pair per incident beam atom on average.
+- **Chair** — Person or model responsible for choosing tests and deciding what their results establish.
+- **Child–Langmuir limit** — Maximum steady current a gap can transmit under the assumed voltage and space charge.
+- **Chord** — Straight line through the plasma, either a viewing path or a particle flight across the core.
+- **Classical resistive diffusion** — Spreading of a magnetic field through a plasma due to electrical resistance from particle collisions.
+- **Clean** — Purge budget charging stabilisation alone among the additional loads.
+- **Cohen estimate** — Reference estimate of how long electrons stay behind an electric barrier.
+- **Cold capture** — Trapping slow ions in a shallow dip in electric potential so a pump can remove them. Both helium and fuel ions can be caught.
+- **Cold-electron limit** — In the pulse estimate, assigning the entire thermal energy to ions.
+- **Council** — Reviewers asked to examine the same question.
+- **Cusp** — A region where magnetic field lines fan out. The collector uses this shape to separate streams.
+- **Degenerate electron gas** — Gas in which electrons fill the low-energy quantum states.
+- **Deposition** — Energy a particle leaves in the plasma as it slows.
+- **Deuteron** — The nucleus of deuterium.
+- **Diffusion depth** — Estimated distance a magnetic field penetrates a conducting shell by diffusion in the time available.
+- **Discrete screen** — A check using a finite set of wave modes on a grid. Each mode is tested separately against the absorption limits.
+- **Diversion** — Radiation escaping sideways from the piston region.
+- **Door** — Proposed selective outlet for cooled helium.
+- **Drag** — Transfer of power back to slow helium in the wave calculation.
+- **Dwell** — Time the fuel spends near peak compression.
+- **E-foldings** — Number of factors of about 2.718 by which wave power falls along its path.
+- **Electrode fall** — Voltage drop across the thin charged layer next to an electrode.
+- **Electron pocket** — A region of the plug that can trap extra electrons.
+- **ELMO** — Bumpy torus with hot electron rings intended to stabilise the plasma.
+- **Energy classes** — Fixed energy intervals used to group particles.
+- **Erosion** — In the cusp calculation, the speed at which plasma from the core feeds the open outer layer.
+- **Exit ring** — Annular outlet where an electric barrier is proposed.
+- **External quality factor** — Angular frequency times stored wave energy divided by power leaking through external coupling.
+- **EXTRAP** — Straight plasma pinch held in place by external conductors.
+- **F** — Signed radial electromagnetic force on a singly charged positive ion in the dipole comparison.
+- **Fable** — Anthropic Claude model that chaired the later research.
+- **Fermi energy** — Energy at the top of the occupied electron states at zero temperature.
+- **Flat-angle calculation** — Model in which pitch takes random steps on a line. It omits the drift that arises when directions scatter over a sphere.
+- **Flat burn** — Burn held at constant temperature in the model.
+- **Flat disc** — Plasma with uniform density across a full circular cross-section.
+- **Flight-time check** — Comparison of particle travel times calculated in single and double precision on the same field profile.
+- **Flux conserver** — Conducting shell that slows the loss of magnetic flux, here made of liquid metal.
+- **Fold** — Where the calculated offset wall doubles back on itself.
+- **Force-free field** — Magnetic field in which the current has no component across the field, so the magnetic force on the current is zero.
+- **Frozen baths** — Background particle distributions held fixed during a calculation.
+- **FRX-C/LSM** — Field-reversed plasma experiment used for a lifetime comparison.
+- **Full orbit** — Calculation following each turn of a charged particle around the magnetic field.
+- **Fusion triple product** — Fuel density times temperature times energy confinement time.
+- **G** — Spin multiplier, the reaction rate divided by the rate with unaligned fuel under the same conditions.
+- **Gap recovery** — Reaccelerating a particle in the gap between thin targets.
+- **Geometric β** — Ratio of plasma pressure to magnetic pressure for the specified geometry.
+- **Guiding centre** — Centre of a particle’s rapid spiral around the field.
+- **Gyro-envelope** — Outer edge of a particle’s spiral around the magnetic field. In the figure-eight calculation we count a wall hit as soon as this edge touches the wall.
+- **Gyrophase** — Position around that spiral, expressed as an angle.
+- **H** — Slab profile in which density alone supplies the pressure gradient.
+- **Halo scraper** — Collector intercepting plasma at the outer edge.
+- **Handover** — Point at which a slowing alpha enters the thermal helium inventory.
+- **Hard core** — Central lithium conductor in the pinch proposal.
+- **Harmonics** — Numbered patterns of oscillation or spatial variation.
+- **Heat score** — Measure of heating that weights contributions by the local fusion reaction rate.
+- **Helicity** — Measure of how magnetic flux is linked and twisted.
+- **Hoop balance** — Balance between outward expansion of a ring and the forces restraining it.
+- **Hot loss** — Energy carried to the wall by alphas still at or above 1 MeV in the figure-eight test. One point is 1% of the energy of all the alphas at birth.
+- **Instantaneous metering** — Charging each instant’s positive ion heating deficit separately.
+- **INTEREX** — Laser experiment used to check whether a receiver could miss a wave signal.
+- **Internal tilt** — Tilting motion inside the plasma boundary.
+- **Intrusion** — Depth of the cold layer extending into the hot column.
+- **Invariants** — Quantities conserved along an orbit under the assumed conditions.
+- **Ion** — Atom or group of atoms carrying a net electric charge. A bare nucleus is a positive ion.
+- **Ion inertial length** — Length scale for the response of ions to an electromagnetic disturbance.
+- **Island chain** — Set of magnetic islands interrupting the nested magnetic surfaces.
+- **Isobaric** — At constant pressure.
+- **J** — Slab profile with the temperature gradient assigned to ions.
+- **Junior** — OpenStar experiment whose first helium campaign used mechanical support.
+- **k** — Wavenumber in the slab. In the bubble, shell length divided by twice the thermal ion gyroradius.
+- **K∞** — In the electron-pocket calculation, an electron’s kinetic energy minus its electric potential energy, with the potential measured from the central cell.
+- **Kill round** — Review looking for the cheapest decisive objection or test.
+- **Kinematic test** — Calculation of motion in a prescribed field with the plasma profiles held fixed.
+- **kT** — Thermal energy scale, Boltzmann’s constant times absolute temperature.
+- **Launch** — Starting a simulated particle at a chosen position.
+- **Leading-order calculation** — Approximation that keeps the first non-zero contribution in an expansion.
+- **Light line** — Boundary where the phase speed of a wave equals the speed of light.
+- **Liner** — Wall or moving sleeve around the fuel, specified in the light-sleeve test by mass per area.
+- **LMC** — Compression shot series including LMC-9 and LMC-11.
+- **LSX** — Large s Experiment, a source of hot deuterium confinement measurements.
+- **M** — Confinement multiplier for the cold jacket. In blanket calculations M = 1 means no extra neutron heat.
+- **MagLIF** — Magnetised liner inertial fusion, compressing magnetised fuel with a moving sleeve.
+- **Markers** — Numerical samples representing a population of particles.
+- **MARS** — Open mirror reference design used for comparison.
+- **Merit** — Score for how wave heating is divided between ions and electrons.
+- **Migma** — Concept with circulating beams that repeatedly collide.
+- **Monoenergetic** — All particles in the group have one energy.
+- **MWth** — Megawatts of thermal power.
+- **n₀ m³** — Particle inventory expressed as reference number density times an equivalent volume in cubic metres.
+- **NIAC** — NASA Innovative Advanced Concepts, a programme funding early-stage studies.
+- **Negative wave share** — Helium takes more energy from the waves than it supplies.
+- **Neon** — Google Gemini model used for review and performance work.
+- **NRL** — Naval Research Laboratory, source of reference plasma formulae.
+- **Nuclear elastic scattering** — Collision between nuclei that redirects motion without changing their internal states.
+- **Null** — Point or line where the magnetic field vanishes.
+- **Null radius** — Distance from the axis to the zero-field ring.
+- **Numerical load** — Simulated drain used to take energy out of the wave calculation.
+- **Ohmic** — Due to electrical resistance.
+- **Opacity** — How strongly the material blocks radiation, here through reabsorption.
+- **Optically thin** — Most emitted radiation escapes without being absorbed again.
+- **Opus** — Anthropic Claude model used for implementation and review.
+- **Orbit-weighted beam** — Beam pressure calculated from the distribution of bouncing ions along their orbits between turning points.
+- **Orders 2 and 3** — Quadrupole and hexapole field patterns.
+- **P_beam** — Power launched in the beam.
+- **Parallel index** — Component of the wave refractive index along the magnetic field.
+- **Periodic slab** — Flat model with repeating boundaries, excluding the open ends of a cusp.
+- **Phase-change stores** — Reservoirs that absorb heat by melting material during flight.
+- **Pitch** — Angle between a particle’s velocity and the magnetic field.
+- **Pitch spacing** — Step between particle directions represented in the calculation.
+- **Plug** — Region near a column end that raises an electric barrier to fuel escape.
+- **Pocket upkeep** — Power needed to sustain the trapped electrons.
+- **Polarisation probe** — Proposed test of how well a deuterium beam retains its spin alignment in a tritium-bearing target. It uses the change in neutron yield in a given direction as the alignment rotates.
+- **Price** — Power required to maintain the stated condition.
+- **Project killer** — Physical problem that prevents the specified design from meeting a necessary condition.
+- **Prompt export** — Sending escaping particle energy straight to a converter.
+- **Protecting births** — Keeping fusion alphas from escaping through the helium exhaust while they still carry much of their birth energy.
+- **PROTO-SPHERA** — Experiment using a plasma column as the centre post of a magnetic ring.
+- **PW** — Petawatt, one million billion watts.
+- **r** — Distance from the rotation axis in the dipole force balance.
+- **R** — Mirror ratio, local magnetic field divided by central field. R = 4 identifies a coil candidate in dossier 12.
+- **Radial action** — Orbit quantity obtained by integrating radial momentum over one cycle of radial motion.
+- **Radial mode** — Wave pattern across the radius of the machine.
+- **Reduced stopping** — Slower loss of particle energy to electrons.
+- **Relaxation** — Rearrangement of plasma and magnetic field towards a different state.
+- **Repeat** — Run with the same settings and a different random seed.
+- **Reservoir** — Stored core heat available to supply losses in the bubble estimate.
+- **Resonant charge states** — Ion charge states that can absorb power from a wave at the chosen frequency.
+- **Return-rail charge current** — Estimated rate of charge flow in the return path at each opened end during a purge and refill. Count one elementary charge per escaping fuel ion, two per escaping thermal helium ion and any charge released by the plug.
+- **Reversal symmetry** — Using the same rule to classify an arc travelled in either direction.
+- **Reversed-field pinch** — Plasma ring in which the current reverses the axial field near the edge.
+- **Rigidity** — Resistance to magnetic bending of a charged particle’s path, measured by momentum per unit charge.
+- **Rings and shells** — Model distributions of alpha velocities, concentrated on a ring or a sphere in velocity space.
+- **Ripple crossing** — Ripple amplitude where retention falls below its required level.
+- **RMS** — Root mean square. Square the values, average them and take the square root.
+- **Sealing** — Recording a prediction before seeing the result.
+- **Seeds** — Starting values used to generate different random particle samples.
+- **Shelf** — Region of nearly constant magnetic field. In the helium pump, the shelf lies between two stronger fields. Zero bias means no voltage offset is applied to the shelf.
+- **Signed miss** — Observed outcome, scored as 100% or zero, minus forecast probability in percentage points.
+- **Six-pole shaping field** — A sextupole field with six alternating magnetic poles around the tube, used to shape the magnetic surfaces.
+- **SLAM-A** — Published linked-mirror design.
+- **Slopes** — In the wave test, fractional change in ion energy gain per fractional change in wave amplitude.
+- **Sol** — OpenAI GPT model used for focused code review.
+- **Spherical diffusion** — Scattering of the direction of motion over the sphere of possible directions.
+- **Spheromak** — Compact ring of magnetised plasma, formed by a plasma gun in the example.
+- **Spin alignment** — Preparing fuel nuclei with a preferred spin orientation, which can bias alpha birth directions.
+- **Spin multiplier** — See G.
+- **Stages A, B and C** — Fitting coils, checking vacuum magnetic surfaces, then following particles.
+- **Standard error** — Estimate of how much a sample result would vary from one random sample to the next. For paired traces we estimate it from the differences for the same starting particles.
+- **Station** — Fixed location at the potential dip or peak where the calculation checks conditions.
+- **Steady turnover reference** — The 40 MW used as the starting estimate for replacing beam ions in both plugs together during steady operation.
+- **Stops** — Times at which the pulse is shut off in the calculation.
+- **Straight guards** — Strong magnetic throats on the straight sections on either side of a bend. They enclose a region of weaker field where particles can become trapped.
+- **Tagging** — Changing charge state to distinguish particles, here by making helium singly charged.
+- **TCS** — Rotating magnetic field experiment.
+- **Template debit** — Power needed to maintain a prescribed profile.
+- **Tensor alignment** — Preference for a spin axis, even if the two directions along it are equally populated.
+- **Throat** — Narrowest section of a magnetic flux tube, where the field is strongest locally.
+- **Tiles** — Surface pieces exposed to radiation from the plasma.
+- **Tormac** — Toroidal plasma with a closed core and an outer layer of open cusp field lines.
+- **Tritide** — Material containing chemically bound tritium.
+- **TS-3** — Experiment that converted a flattened field-reversed plasma to a spherical tokamak.
+- **Turning stress** — Pressure exerted where beam ions reverse direction.
+- **u** — Atomic mass unit. In dossier 12, u = (1 − pitch²) × 25 T / |B|, where pitch is the cosine of the angle between velocity and field and |B| is the local field strength. Values u ≥ 1 label the trapped side of the nominal 25 T boundary. This label alone cannot establish trapping in a particular local mirror.
+- **Vector polarisation** — Preference for one spin direction over its opposite.
+- **Virtual electrode** — Voltage barrier created by accumulated charge in a gap.
+- **W** — Slab profile assigning the temperature gradient to electrons.
+- **W7-X** — Wendelstein 7-X stellarator.
+- **Walk** — One evaluation of a trial voltage profile using sampled particle paths. A search chain contains several walks.
+- **Warm tail** — Beam pressure beyond the voltage peak counted as part of the warm plasma pressure in the simplified model.
+- **Wave mode** — Distinct wave pattern, represented by a line in the calculated spectrum.
+- **Weighted overlap** — Measure of contact between hot and cold electron populations allowing for attenuation and magnetic connection.
+- **Work factor** — Fraction of expansion work credited to the cycle.
+- **x** — Dimensionless particle speed in dossier 28. See also barrier height.
+- **Z_eff** — Effective charge of the ion mixture as seen by electrons.
+- **β** — Plasma pressure divided by the magnetic pressure specified for the comparison.
+- **γ** — Growth rate of a wave or instability.
+- **Δ** — Length used to size the magnetic shell. The physical gap also depends on the field profile.
+- **κ** — Extra net electron–ion pairs exhausted along the field per incident beam atom in the tandem budget.
+- **μa** — Dimensionless measure of field twist in the pinch model.
+- **ρᵢ** — Radius of an ion’s spiral around the magnetic field.
+- **τ_E** — Time for the plasma to lose its stored energy at the stated loss power. 5 τ_E means five such times.
+- **φ_B** — Angle measuring position around the linked-mirror circuit.
+- **Ω** — Angular velocity of the rotating plasma in the dipole calculation.
+- **Ωᵢ** — Angular frequency of an ion circling the magnetic field.
+
+## Where the editors differed
+
+- **Walk.** M1 calls it a state and M2 a profile search. T-322 used four search chains of seven walks each. A walk evaluates one trial state. Counting states need not count distinct profiles (findings/t322_charge.md:15,21,27).
+- **A2 and C3.** M2 calls these ramps. M1 uses the opening schedules. Each schedule was tried with both instant and gradual refill (killers:198–202).
+- **Chord.** M2’s viewing path (17) and M3’s particle path (33) are different uses of the same geometry. A diagnostic integrates along the first. A particle crosses the core on the second.
+- **Throat.** The local field maximum and narrowest section describe the same conserved flux tube. The voltage maximum can sit elsewhere (killers:55–57).
+
+## Symbols to read locally
+
+- **A, B, C** — stages of the coil, surface and particle checks in 12. A and B also name the proposed plants in 26. A2 in the early shortlist (36:50) is a selection code. The purge timings occur in killers:198.
+- **a, b** — radii in the column (18:57). In 14:21 a is the equatorial radius. The unit b in 34:17 is the barn, a unit of cross-sectional area. In killers:116 b counts alpha births per resident fuel ion per second.
+- **d** — fuel loss rate per resident ion in killers:150. In 19:17 it is the ratio of ion gyroradius to density scale length.
+- **E** — elongation in 14:21 and kinetic energy in 36:399.
+- **F, S, P** — plug cases in killers:55–57. F also denotes radial force (26:23), S summed energy flow (19:21) and P with a subscript can denote power (06:23) or a probability (killers:116).
+- **h** — current profile depression (13:33), fractional torque variation (15:41) or fraction of returning fuel realigned (20:68).
+- **H, J, W** — profile labels in 19:17. In dimensional expressions J and W mean joules and watts. H can identify hydrogen.
+- **k** — wavenumber in 19:17 and dimensionless shell length in 33:58. In kT it is Boltzmann’s constant.
+- **M** — blanket heat multiplier in 06:23 and 36:347, confinement multiplier in 14.
+- **Q** — fusion power per absorbed heating power (killers:71) or per launched beam power (06:23). For pulses compare yield with net driver energy (23:19) or the specified cycle inputs (24:19). Q_fill charges the initial hot fill (16:25).
+- **q** — fusion yield per electrical energy cycled (16:25) or toroidal turns per poloidal circuit (21:19).
+- **r** — share of beam heat available to the turbine (06:23) or distance from the axis (26:23).
+- **s** — fraction of magnetic flux enclosed in 27:21 and seconds after a time value.
+- **T** — tritium in D–T, tesla after a field value, temperature in thermal expressions.
+- **x** — dimensionless barrier energy (killers:144) or dimensionless particle speed (28:44).
+- **β** — pressure ratio. Check which magnetic field and which pressure enter each calculation before comparing geometries.
+- **γ** — growth of a wave in 19:17 or the undriven tilt in 15:41.

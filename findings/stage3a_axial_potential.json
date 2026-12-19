@@ -1,0 +1,1376 @@
+{
+ "metadata": {
+  "script": "scripts/estimate_stage3a_axial_potential.py",
+  "mirror_ratio": 5.0,
+  "T_i_eV": 300000.0,
+  "T_e_eV": 150000.0,
+  "ln_lambda": 20.0,
+  "alpha_power_W_per_m3": 860000.0,
+  "kinetic_energy_content_J_per_m3": 12977630.735399999,
+  "alphas_born_per_m3_s": 1.855195093560918e+18,
+  "distance_to_the_mirror_m": 20.0,
+  "status": "PRELIMINARY: estimates with the limits stated in the script; corrected after Council 8 Round 1"
+ },
+ "vacuum_loss_cone": {
+  "p": {
+   "tau_refilled_s": 0.0924638109177113,
+   "tau_alone_s": 0.64160221034232,
+   "lost_energy_refilled_J": 1.503920499693828e-14,
+   "lost_energy_alone_J": 7.209800276045248e-14,
+   "hole_J": 0.0,
+   "share_inside": 0.8944271909999159,
+   "share_inside_numerical": 0.8944272074331613
+  },
+  "B11": {
+   "tau_refilled_s": 0.029827392303947695,
+   "tau_alone_s": 0.11597962712305028,
+   "lost_energy_refilled_J": 2.128701716768753e-14,
+   "lost_energy_alone_J": 7.209800276045248e-14,
+   "hole_J": 0.0,
+   "share_inside": 0.8944271909999159,
+   "share_inside_numerical": 0.8944272074331613
+  }
+ },
+ "natural_potential": {
+  "Z_eff": 2.875,
+  "tau0_e_s": 0.00469902484248237,
+  "Z_electrons": 1.9375,
+  "relativistic_factor_applied": false,
+  "tau_refilled_s": {
+   "x": 1.6756771316618961,
+   "e_Phi_keV": 251.3515697492844,
+   "tau_e_s": 0.030072325568299158,
+   "tau_p_s": 0.06830073510880882,
+   "tau_B_s": 0.01840034625128075,
+   "boron_hole_keV": 314.18946218660557,
+   "boron_share_inside": 0.313840625839968,
+   "proton_hole_keV": 62.8378924373211,
+   "proton_share_inside": 0.7254004606425611,
+   "lost_ion_energy_over_T": {
+    "p": 0.4845409923346309,
+    "B11": 1.4380914362232737
+   },
+   "power_leaving_the_plasma_W_m3": 427460233.9382905,
+   "power_arriving_at_the_ends_W_m3": 427460233.8627864,
+   "end_loss_power_over_alpha_power": 497.046783649175,
+   "the_same_with_1p5_T_per_ion": 570.4974230273302,
+   "energy_time_s": 0.030359855034546888,
+   "electron_part": 0.8003733301004714,
+   "boron_share_of_the_ion_charge": 0.7660944214094076,
+   "alpha_current_over_ion_current": 0.0006973753858241888
+  },
+  "tau_alone_s": {
+   "x": 2.7747861092594235,
+   "e_Phi_keV": 416.2179163889135,
+   "tau_e_s": 0.1608150657835617,
+   "tau_p_s": 0.5748624832076058,
+   "tau_B_s": 0.08854047664531851,
+   "boron_hole_keV": 520.2723954861418,
+   "boron_share_inside": 0.15789688368102944,
+   "proton_hole_keV": 104.05447909722838,
+   "proton_share_inside": 0.6322818371923683,
+   "lost_ion_energy_over_T": {
+    "p": 1.8468493919236326,
+    "B11": 3.2342424465533437
+   },
+   "power_leaving_the_plasma_W_m3": 129720119.66296776,
+   "power_arriving_at_the_ends_W_m3": 129720119.66296786,
+   "end_loss_power_over_alpha_power": 150.83734844531133,
+   "the_same_with_1p5_T_per_ion": 131.550271087171,
+   "energy_time_s": 0.10004331455380878,
+   "electron_part": 0.6957927678524767,
+   "boron_share_of_the_ion_charge": 0.851385320501662,
+   "alpha_current_over_ion_current": 0.0037292915126542433
+  }
+ },
+ "natural_potential_relativistic_electrons": {
+  "Z_eff": 2.875,
+  "tau0_e_s": 0.00469902484248237,
+  "Z_electrons": 1.9375,
+  "relativistic_factor_applied": true,
+  "tau_refilled_s": {
+   "x": 1.86193590033918,
+   "e_Phi_keV": 279.290385050877,
+   "tau_e_s": 0.03033891344908476,
+   "tau_p_s": 0.06899959480296367,
+   "tau_B_s": 0.018555795860147346,
+   "boron_hole_keV": 349.11298131359626,
+   "boron_share_inside": 0.279352259869039,
+   "proton_hole_keV": 69.82259626271924,
+   "proton_share_inside": 0.7087065271332622,
+   "lost_ion_energy_over_T": {
+    "p": 0.5116959643983922,
+    "B11": 1.558246716308124
+   },
+   "power_leaving_the_plasma_W_m3": 453571681.63517076,
+   "power_arriving_at_the_ends_W_m3": 453571681.635171,
+   "end_loss_power_over_alpha_power": 527.4089321339195,
+   "the_same_with_1p5_T_per_ion": 592.8223431954377,
+   "energy_time_s": 0.028612083295443746,
+   "electron_part": 0.799715627934013,
+   "boron_share_of_the_ion_charge": 0.7664109794289112,
+   "alpha_current_over_ion_current": 0.0007035575421838916
+  },
+  "tau_alone_s": {
+   "x": 3.227436466673717,
+   "e_Phi_keV": 484.1154700010575,
+   "tau_e_s": 0.16030915275262878,
+   "tau_p_s": 0.5696628802124082,
+   "tau_B_s": 0.08835374370646149,
+   "boron_hole_keV": 605.144337501322,
+   "boron_share_inside": 0.11898955446501798,
+   "proton_hole_keV": 121.02886750026437,
+   "proton_share_inside": 0.5974997975581625,
+   "lost_ion_energy_over_T": {
+    "p": 1.903430686600419,
+    "B11": 3.517148919937278
+   },
+   "power_leaving_the_plasma_W_m3": 143752187.54027325,
+   "power_arriving_at_the_ends_W_m3": 143752187.54027334,
+   "end_loss_power_over_alpha_power": 167.1537064421782,
+   "the_same_with_1p5_T_per_ion": 144.6495383030338,
+   "energy_time_s": 0.09027779651536932,
+   "electron_part": 0.7053845510228449,
+   "boron_share_of_the_ion_charge": 0.8505006375558838,
+   "alpha_current_over_ion_current": 0.0037175594204948035
+  }
+ },
+ "at_the_natural_potential": {
+  "non_relativistic_tau_refilled_s": {
+   "x": 1.6756771316618961,
+   "ions": {
+    "p": {
+     "lost_below_keV": 62.8378924373211,
+     "share_of_300keV_Maxwellian_inside": 0.7254004606425611
+    },
+    "B11": {
+     "lost_below_keV": 314.18946218660557,
+     "share_of_300keV_Maxwellian_inside": 0.313840625839968
+    },
+    "He4": {
+     "lost_below_keV": 125.6757848746422,
+     "share_of_300keV_Maxwellian_inside": 0.5883160011181833
+    },
+    "Xe136q51": {
+     "lost_below_keV": 3204.732514303376,
+     "share_of_300keV_Maxwellian_inside": 2.0521991514617815e-05
+    },
+    "W184q69": {
+     "lost_below_keV": 4335.814578175156,
+     "share_of_300keV_Maxwellian_inside": 4.729448571915459e-07
+    },
+    "O16 bare": {
+     "lost_below_keV": 502.7031394985688,
+     "share_of_300keV_Maxwellian_inside": 0.16742012496756245
+    }
+   },
+   "alphas": {
+    "delta_2p9": {
+     "budget_over_birth_energy": 0.5579465802080797,
+     "born_outside": 0.1251719348451241
+    },
+    "flat_secondary": {
+     "budget_over_birth_energy": 0.5582103438628743,
+     "born_outside": 0.13775979663139726
+    },
+    "end_peaked": {
+     "budget_over_birth_energy": 0.5583993017134643,
+     "born_outside": 0.14687338245280854
+    }
+   }
+  },
+  "non_relativistic_tau_alone_s": {
+   "x": 2.7747861092594235,
+   "ions": {
+    "p": {
+     "lost_below_keV": 104.05447909722838,
+     "share_of_300keV_Maxwellian_inside": 0.6322818371923683
+    },
+    "B11": {
+     "lost_below_keV": 520.2723954861418,
+     "share_of_300keV_Maxwellian_inside": 0.15789688368102944
+    },
+    "He4": {
+     "lost_below_keV": 208.10895819445676,
+     "share_of_300keV_Maxwellian_inside": 0.4469679876306378
+    },
+    "Xe136q51": {
+     "lost_below_keV": 5306.778433958647,
+     "share_of_300keV_Maxwellian_inside": 1.8586446173907777e-08
+    },
+    "W184q69": {
+     "lost_below_keV": 7179.759057708758,
+     "share_of_300keV_Maxwellian_inside": 3.612261588200704e-11
+    },
+    "O16 bare": {
+     "lost_below_keV": 832.435832777827,
+     "share_of_300keV_Maxwellian_inside": 0.0557789966309247
+    }
+   },
+   "alphas": {
+    "delta_2p9": {
+     "budget_over_birth_energy": 0.5332650715952839,
+     "born_outside": 0.13826947806357384
+    },
+    "flat_secondary": {
+     "budget_over_birth_energy": 0.5340282442456871,
+     "born_outside": 0.16109163061212062
+    },
+    "end_peaked": {
+     "budget_over_birth_energy": 0.5345861645468655,
+     "born_outside": 0.17820453879950374
+    }
+   }
+  },
+  "relativistic_tau_refilled_s": {
+   "x": 1.86193590033918,
+   "ions": {
+    "p": {
+     "lost_below_keV": 69.82259626271924,
+     "share_of_300keV_Maxwellian_inside": 0.7087065271332622
+    },
+    "B11": {
+     "lost_below_keV": 349.11298131359626,
+     "share_of_300keV_Maxwellian_inside": 0.279352259869039
+    },
+    "He4": {
+     "lost_below_keV": 139.6451925254385,
+     "share_of_300keV_Maxwellian_inside": 0.5615492760677225
+    },
+    "Xe136q51": {
+     "lost_below_keV": 3560.952409398682,
+     "share_of_300keV_Maxwellian_inside": 6.259481897097214e-06
+    },
+    "W184q69": {
+     "lost_below_keV": 4817.759142127628,
+     "share_of_300keV_Maxwellian_inside": 9.486899319358646e-08
+    },
+    "O16 bare": {
+     "lost_below_keV": 558.580770101754,
+     "share_of_300keV_Maxwellian_inside": 0.1389685436697595
+    }
+   },
+   "alphas": {
+    "delta_2p9": {
+     "budget_over_birth_energy": 0.5537378112186839,
+     "born_outside": 0.1273776519643301
+    },
+    "flat_secondary": {
+     "budget_over_birth_energy": 0.5540661849013305,
+     "born_outside": 0.141564719524511
+    },
+    "end_peaked": {
+     "budget_over_birth_energy": 0.554302134976444,
+     "born_outside": 0.15189358950898682
+    }
+   }
+  },
+  "relativistic_tau_alone_s": {
+   "x": 3.227436466673717,
+   "ions": {
+    "p": {
+     "lost_below_keV": 121.02886750026437,
+     "share_of_300keV_Maxwellian_inside": 0.5974997975581625
+    },
+    "B11": {
+     "lost_below_keV": 605.144337501322,
+     "share_of_300keV_Maxwellian_inside": 0.11898955446501798
+    },
+    "He4": {
+     "lost_below_keV": 242.05773500052874,
+     "share_of_300keV_Maxwellian_inside": 0.3991448512236462
+    },
+    "Xe136q51": {
+     "lost_below_keV": 6172.472242513483,
+     "share_of_300keV_Maxwellian_inside": 1.0374715865027866e-09
+    },
+    "W184q69": {
+     "lost_below_keV": 8350.991857518242,
+     "share_of_300keV_Maxwellian_inside": 7.281922508655701e-13
+    },
+    "O16 bare": {
+     "lost_below_keV": 968.230940002115,
+     "share_of_300keV_Maxwellian_inside": 0.03547212002955359
+    }
+   },
+   "alphas": {
+    "delta_2p9": {
+     "budget_over_birth_energy": 0.5232091246290933,
+     "born_outside": 0.14372174404379218
+    },
+    "flat_secondary": {
+     "budget_over_birth_energy": 0.5242675859138916,
+     "born_outside": 0.17134104226983
+    },
+    "end_peaked": {
+     "budget_over_birth_energy": 0.5250487025007833,
+     "born_outside": 0.1923311552802865
+    }
+   }
+  }
+ },
+ "drop_table": [
+  {
+   "x": 0.5,
+   "e_Phi_keV": 75.0,
+   "ions": {
+    "p": {
+     "lost_below_keV": 18.75,
+     "share_of_300keV_Maxwellian_inside": 0.8402365869608847,
+     "tau_refilled_s": 0.06633822720861085,
+     "tau_alone_s": 0.6214603790241024
+    },
+    "B11": {
+     "lost_below_keV": 93.75,
+     "share_of_300keV_Maxwellian_inside": 0.6543769118903815,
+     "tau_refilled_s": 0.0183301627469571,
+     "tau_alone_s": 0.10075355335933672
+    },
+    "He4": {
+     "lost_below_keV": 37.5,
+     "share_of_300keV_Maxwellian_inside": 0.7893292256448661,
+     "tau_refilled_s": 0.04945272402043523,
+     "tau_alone_s": 0.3400349331058138
+    },
+    "Xe136q51": {
+     "lost_below_keV": 956.25,
+     "share_of_300keV_Maxwellian_inside": 0.036917419149258786,
+     "tau_refilled_s": 0.001721420452791057,
+     "tau_alone_s": 0.0061698357709115215
+    },
+    "W184q69": {
+     "lost_below_keV": 1293.7499999999998,
+     "share_of_300keV_Maxwellian_inside": 0.011985331215309251,
+     "tau_refilled_s": 0.0012565528295728138,
+     "tau_alone_s": 0.004344776322155995
+    }
+   },
+   "alphas": {
+    "delta_2p9": {
+     "budget_over_birth_energy": 0.5847564029514214,
+     "born_outside": 0.11137567176369535
+    },
+    "flat_secondary": {
+     "budget_over_birth_energy": 0.5847790019733249,
+     "born_outside": 0.11484314264522291
+    },
+    "end_peaked": {
+     "budget_over_birth_energy": 0.5847950552810146,
+     "born_outside": 0.11727653166059007
+    }
+   }
+  },
+  {
+   "x": 1.0,
+   "e_Phi_keV": 150.0,
+   "ions": {
+    "p": {
+     "lost_below_keV": 37.5,
+     "share_of_300keV_Maxwellian_inside": 0.7893292256448661,
+     "tau_refilled_s": 0.06623767985365268,
+     "tau_alone_s": 0.6067439990329979
+    },
+    "B11": {
+     "lost_below_keV": 187.5,
+     "share_of_300keV_Maxwellian_inside": 0.47875237596084264,
+     "tau_refilled_s": 0.018032374365262466,
+     "tau_alone_s": 0.09466409572438832
+    },
+    "He4": {
+     "lost_below_keV": 75.0,
+     "share_of_300keV_Maxwellian_inside": 0.6965805967510915,
+     "tau_refilled_s": 0.048212520308372475,
+     "tau_alone_s": 0.3267090447053895
+    },
+    "Xe136q51": {
+     "lost_below_keV": 1912.5,
+     "share_of_300keV_Maxwellian_inside": 0.0015237638684915465,
+     "tau_refilled_s": 0.0017584178840964553,
+     "tau_alone_s": 0.005922059173197596
+    },
+    "W184q69": {
+     "lost_below_keV": 2587.4999999999995,
+     "share_of_300keV_Maxwellian_inside": 0.00016060353015439564,
+     "tau_refilled_s": 0.0012893144399985098,
+     "tau_alone_s": 0.0042223088462684764
+    }
+   },
+   "alphas": {
+    "delta_2p9": {
+     "budget_over_birth_energy": 0.5733032947793343,
+     "born_outside": 0.11721668558330225
+    },
+    "flat_secondary": {
+     "budget_over_birth_energy": 0.5733947547422852,
+     "born_outside": 0.12438083965077575
+    },
+    "end_peaked": {
+     "budget_over_birth_energy": 0.5734597143097503,
+     "born_outside": 0.1294731671159121
+    }
+   }
+  },
+  {
+   "x": 1.6,
+   "e_Phi_keV": 240.0,
+   "ions": {
+    "p": {
+     "lost_below_keV": 60.0,
+     "share_of_300keV_Maxwellian_inside": 0.732295047660785,
+     "tau_refilled_s": 0.06802593814982891,
+     "tau_alone_s": 0.5932623932898925
+    },
+    "B11": {
+     "lost_below_keV": 300.0,
+     "share_of_300keV_Maxwellian_inside": 0.32904137519359195,
+     "tau_refilled_s": 0.01834159905210055,
+     "tau_alone_s": 0.09104630398751316
+    },
+    "He4": {
+     "lost_below_keV": 120.0,
+     "share_of_300keV_Maxwellian_inside": 0.5995524758465912,
+     "tau_refilled_s": 0.04858846880758517,
+     "tau_alone_s": 0.3161977811152155
+    },
+    "Xe136q51": {
+     "lost_below_keV": 3060.0000000000005,
+     "share_of_300keV_Maxwellian_inside": 3.32461437292151e-05,
+     "tau_refilled_s": 0.0018290505256535864,
+     "tau_alone_s": 0.005960017831567445
+    },
+    "W184q69": {
+     "lost_below_keV": 4140.0,
+     "share_of_300keV_Maxwellian_inside": 9.084084036998698e-07,
+     "tau_refilled_s": 0.0013440914353862658,
+     "tau_alone_s": 0.004284123950243925
+    }
+   },
+   "alphas": {
+    "delta_2p9": {
+     "budget_over_birth_energy": 0.5596596405889626,
+     "born_outside": 0.1242773372031886
+    },
+    "flat_secondary": {
+     "budget_over_birth_energy": 0.5598993327295764,
+     "born_outside": 0.13622974299605906
+    },
+    "end_peaked": {
+     "budget_over_birth_energy": 0.5600708477357498,
+     "born_outside": 0.14486447879269712
+    }
+   }
+  },
+  {
+   "x": 2.0,
+   "e_Phi_keV": 300.0,
+   "ions": {
+    "p": {
+     "lost_below_keV": 75.0,
+     "share_of_300keV_Maxwellian_inside": 0.6965805967510915,
+     "tau_refilled_s": 0.06953257534418408,
+     "tau_alone_s": 0.5860309505135499
+    },
+    "B11": {
+     "lost_below_keV": 375.0,
+     "share_of_300keV_Maxwellian_inside": 0.2562576806636613,
+     "tau_refilled_s": 0.01867905927696436,
+     "tau_alone_s": 0.08973509139464506
+    },
+    "He4": {
+     "lost_below_keV": 150.0,
+     "share_of_300keV_Maxwellian_inside": 0.5424975142220966,
+     "tau_refilled_s": 0.04922770444192008,
+     "tau_alone_s": 0.3111951901329536
+    },
+    "Xe136q51": {
+     "lost_below_keV": 3825.0,
+     "share_of_300keV_Maxwellian_inside": 2.595914290490909e-06,
+     "tau_refilled_s": 0.0018799332554371227,
+     "tau_alone_s": 0.006046698430577266
+    },
+    "W184q69": {
+     "lost_below_keV": 5174.999999999999,
+     "share_of_300keV_Maxwellian_inside": 2.8838002866637237e-08,
+     "tau_refilled_s": 0.0013826630081418675,
+     "tau_alone_s": 0.00436163140617073
+    }
+   },
+   "alphas": {
+    "delta_2p9": {
+     "budget_over_birth_energy": 0.550624930038163,
+     "born_outside": 0.12901624283967056
+    },
+    "flat_secondary": {
+     "budget_over_birth_energy": 0.5510062306251611,
+     "born_outside": 0.14442116680547823
+    },
+    "end_peaked": {
+     "budget_over_birth_energy": 0.5512808565696452,
+     "born_outside": 0.15568442186646106
+    }
+   }
+  },
+  {
+   "x": 3.0,
+   "e_Phi_keV": 450.0,
+   "ions": {
+    "p": {
+     "lost_below_keV": 112.5,
+     "share_of_300keV_Maxwellian_inside": 0.6147302190333673,
+     "tau_refilled_s": 0.07350996087585884,
+     "tau_alone_s": 0.5721710118720791
+    },
+    "B11": {
+     "lost_below_keV": 562.5,
+     "share_of_300keV_Maxwellian_inside": 0.1371648522209946,
+     "tau_refilled_s": 0.01968166260560795,
+     "tau_alone_s": 0.08841204229788395
+    },
+    "He4": {
+     "lost_below_keV": 225.0,
+     "share_of_300keV_Maxwellian_inside": 0.42249748889045935,
+     "tau_refilled_s": 0.05132517791094123,
+     "tau_alone_s": 0.30293126404044973
+    },
+    "Xe136q51": {
+     "lost_below_keV": 5737.499999999999,
+     "share_of_300keV_Maxwellian_inside": 4.422450973487106e-09,
+     "tau_refilled_s": 0.0020093472014363887,
+     "tau_alone_s": 0.006336535762737278
+    },
+    "W184q69": {
+     "lost_below_keV": 7762.5,
+     "share_of_300keV_Maxwellian_inside": 5.178157718804142e-12,
+     "tau_refilled_s": 0.0014797308023721347,
+     "tau_alone_s": 0.004596326297704475
+    }
+   },
+   "alphas": {
+    "delta_2p9": {
+     "budget_over_birth_energy": 0.5282538080603553,
+     "born_outside": 0.14097789875473601
+    },
+    "flat_secondary": {
+     "budget_over_birth_energy": 0.5291568788919639,
+     "born_outside": 0.16614788727587437
+    },
+    "end_peaked": {
+     "budget_over_birth_energy": 0.5298201730336218,
+     "born_outside": 0.18515478193877277
+    }
+   }
+  },
+  {
+   "x": 4.0,
+   "e_Phi_keV": 600.0,
+   "ions": {
+    "p": {
+     "lost_below_keV": 150.0,
+     "share_of_300keV_Maxwellian_inside": 0.5424975142220966,
+     "tau_refilled_s": 0.07739595474802752,
+     "tau_alone_s": 0.562479906981395
+    },
+    "B11": {
+     "lost_below_keV": 750.0,
+     "share_of_300keV_Maxwellian_inside": 0.07341905474240573,
+     "tau_refilled_s": 0.02075252424974996,
+     "tau_alone_s": 0.08855973582883342
+    },
+    "He4": {
+     "lost_below_keV": 300.0,
+     "share_of_300keV_Maxwellian_inside": 0.32904137519359195,
+     "tau_refilled_s": 0.05366707303501511,
+     "tau_alone_s": 0.29840453638460446
+    },
+    "Xe136q51": {
+     "lost_below_keV": 7650.0,
+     "share_of_300keV_Maxwellian_inside": 7.534175024398998e-12,
+     "tau_refilled_s": 0.002136732653206161,
+     "tau_alone_s": 0.006661645787562918
+    },
+    "W184q69": {
+     "lost_below_keV": 10349.999999999998,
+     "share_of_300keV_Maxwellian_inside": 9.297910637158343e-16,
+     "tau_refilled_s": 0.0015746855168198646,
+     "tau_alone_s": 0.0048485209070097835
+    }
+   },
+   "alphas": {
+    "delta_2p9": {
+     "budget_over_birth_energy": 0.5061942088840325,
+     "born_outside": 0.1531085248970574
+    },
+    "flat_secondary": {
+     "budget_over_birth_energy": 0.5078911200104851,
+     "born_outside": 0.18939120465676923
+    },
+    "end_peaked": {
+     "budget_over_birth_energy": 0.5091611591982133,
+     "born_outside": 0.2172458000437421
+    }
+   }
+  }
+ ],
+ "cold_xenon_carried_out_s": {
+  "x = 1.68": {
+   "charge 1": 6.694992487960065e-05,
+   "charge 10": 2.1171425179671233e-05,
+   "charge 51": 9.374864643607614e-06
+  },
+  "x = 2.77": {
+   "charge 1": 5.2027206698908595e-05,
+   "charge 10": 1.645244734649213e-05,
+   "charge 51": 7.285266136809035e-06
+  }
+ },
+ "confining_potential": {
+  "tau_s": {
+   "p": 0.7636939277111967,
+   "B11": 0.009241188416957098
+  },
+  "Z": {
+   "p": 1.9276139545671542,
+   "B11": 0.17640750363144497
+  },
+  "relativistic_factor_applied": false,
+  "rows": [
+   {
+    "e_phi_c_over_T_i": 0.5,
+    "e_phi_c_keV": 150.0,
+    "tau_p_s": 0.3399585961555511,
+    "tau_B_s": 1.4749022868906803,
+    "electron_barrier_over_T_e": 3.6624679201027863,
+    "electron_barrier_keV": 549.370188015418,
+    "energy_time_s": 0.24279136828346026,
+    "energy_lost_per_proton_MeV": 1.3343165651323103,
+    "density_ratio_for_boltzmann_electrons": 2.718281828459045,
+    "barrier_for_alpha_MeV": 0.3,
+    "barrier_for_charge_51_MeV": 7.6499999999999995,
+    "alphas": {
+     "held": 0.37043798640017844,
+     "budget_of_those_that_leave": 0.31502784957973384
+    }
+   },
+   {
+    "e_phi_c_over_T_i": 1.0,
+    "e_phi_c_keV": 300.0,
+    "tau_p_s": 1.3459700987181107,
+    "tau_B_s": 38.601365526204326,
+    "electron_barrier_over_T_e": 4.880509294864787,
+    "electron_barrier_keV": 732.0763942297181,
+    "energy_time_s": 0.8436745164896615,
+    "energy_lost_per_proton_MeV": 1.520290472566843,
+    "density_ratio_for_boltzmann_electrons": 7.38905609893065,
+    "barrier_for_alpha_MeV": 0.6,
+    "barrier_for_charge_51_MeV": 15.299999999999999,
+    "alphas": {
+     "held": 0.5124387840820962,
+     "budget_of_those_that_leave": 0.22129719318191654
+    }
+   },
+   {
+    "e_phi_c_over_T_i": 1.5,
+    "e_phi_c_keV": 450.0,
+    "tau_p_s": 3.614151961775989,
+    "tau_B_s": 724.7530562709969,
+    "electron_barrier_over_T_e": 5.72297245406547,
+    "electron_barrier_keV": 858.4458681098204,
+    "energy_time_s": 1.951176308250421,
+    "energy_lost_per_proton_MeV": 1.7651271224621032,
+    "density_ratio_for_boltzmann_electrons": 20.085536923187668,
+    "barrier_for_alpha_MeV": 0.9,
+    "barrier_for_charge_51_MeV": 22.95,
+    "alphas": {
+     "held": 0.6105222892261906,
+     "budget_of_those_that_leave": 0.16033926167600032
+    }
+   },
+   {
+    "e_phi_c_over_T_i": 2.0,
+    "e_phi_c_keV": 600.0,
+    "tau_p_s": 8.334374294111754,
+    "tau_B_s": 11942.046203322348,
+    "electron_barrier_over_T_e": 6.436846929758935,
+    "electron_barrier_keV": 965.5270394638401,
+    "energy_time_s": 3.938355696563083,
+    "energy_lost_per_proton_MeV": 2.016620401226847,
+    "density_ratio_for_boltzmann_electrons": 54.598150033144236,
+    "barrier_for_alpha_MeV": 1.2,
+    "barrier_for_charge_51_MeV": 30.599999999999998,
+    "alphas": {
+     "held": 0.6858236669132547,
+     "budget_of_those_that_leave": 0.11670935104125231
+    }
+   },
+   {
+    "e_phi_c_over_T_i": 3.0,
+    "e_phi_c_keV": 900.0,
+    "tau_p_s": 35.86889699929597,
+    "tau_B_s": 2698416.793098875,
+    "electron_barrier_over_T_e": 7.70627135131397,
+    "electron_barrier_keV": 1155.9407026970955,
+    "energy_time_s": 13.639822509743174,
+    "energy_lost_per_proton_MeV": 2.5059672793245933,
+    "density_ratio_for_boltzmann_electrons": 403.4287934927351,
+    "barrier_for_alpha_MeV": 1.8,
+    "barrier_for_charge_51_MeV": 45.9,
+    "alphas": {
+     "held": 0.7969665682971238,
+     "budget_of_those_that_leave": 0.059725818376030464
+    }
+   },
+   {
+    "e_phi_c_over_T_i": 4.0,
+    "e_phi_c_keV": 1200.0,
+    "tau_p_s": 133.9558787456808,
+    "tau_B_s": 538092617.8458409,
+    "electron_barrier_over_T_e": 8.87537865537089,
+    "electron_barrier_keV": 1331.3067983056335,
+    "energy_time_s": 42.81748090369663,
+    "energy_lost_per_proton_MeV": 2.9813074004556803,
+    "density_ratio_for_boltzmann_electrons": 2980.9579870417283,
+    "barrier_for_alpha_MeV": 2.4,
+    "barrier_for_charge_51_MeV": 61.199999999999996,
+    "alphas": {
+     "held": 0.8758906090836183,
+     "budget_of_those_that_leave": 0.027210108629612612
+    }
+   },
+   {
+    "e_phi_c_over_T_i": 5.0,
+    "e_phi_c_keV": 1500.0,
+    "tau_p_s": 463.9526028531423,
+    "tau_B_s": 100294478475.63045,
+    "electron_barrier_over_T_e": 9.9935190663188,
+    "electron_barrier_keV": 1499.02785994782,
+    "energy_time_s": 128.1867109989467,
+    "energy_lost_per_proton_MeV": 3.4490278730460435,
+    "density_ratio_for_boltzmann_electrons": 22026.465794806754,
+    "barrier_for_alpha_MeV": 3.0,
+    "barrier_for_charge_51_MeV": 76.5,
+    "alphas": {
+     "held": 0.9342043538556342,
+     "budget_of_those_that_leave": 0.009693497600712376
+    }
+   },
+   {
+    "e_phi_c_over_T_i": 6.0,
+    "e_phi_c_keV": 1800.0,
+    "tau_p_s": 1533.6444581677736,
+    "tau_B_s": 17918614653136.016,
+    "electron_barrier_over_T_e": 11.08147589597133,
+    "electron_barrier_keV": 1662.2213843956993,
+    "energy_time_s": 373.5660154559843,
+    "energy_lost_per_proton_MeV": 3.9122213846730265,
+    "density_ratio_for_boltzmann_electrons": 162754.79141900392,
+    "barrier_for_alpha_MeV": 3.6,
+    "barrier_for_charge_51_MeV": 91.8,
+    "alphas": {
+     "held": 0.9764850351925258,
+     "budget_of_those_that_leave": 0.0020038449819662764
+    }
+   }
+  ],
+  "for_a_proton_particle_time": {
+   "2 s": {
+    "e_phi_c_over_T_i": 1.1873115019117728,
+    "e_phi_c_keV": 356.19345057353183,
+    "tau_p_s": 1.999999999999999,
+    "tau_B_s": 118.40518498816895,
+    "electron_barrier_over_T_e": 5.219641212052513,
+    "electron_barrier_keV": 782.9461818078769,
+    "energy_time_s": 1.1843316608760148,
+    "energy_lost_per_proton_MeV": 1.6092471525513816,
+    "density_ratio_for_boltzmann_electrons": 10.74696085911608,
+    "barrier_for_alpha_MeV": 0.7123869011470637,
+    "barrier_for_charge_51_MeV": 18.165865979250125,
+    "alphas": {
+     "held": 0.5526987378935027,
+     "budget_of_those_that_leave": 0.1958064521887346
+    }
+   },
+   "10 s": {
+    "e_phi_c_over_T_i": 2.1169094459084956,
+    "e_phi_c_keV": 635.0728337725486,
+    "tau_p_s": 9.999999999999996,
+    "tau_B_s": 22733.6869862541,
+    "electron_barrier_over_T_e": 6.59367723831663,
+    "electron_barrier_keV": 989.0515857474945,
+    "energy_time_s": 4.59284995572664,
+    "energy_lost_per_proton_MeV": 2.074836290444028,
+    "density_ratio_for_boltzmann_electrons": 68.98015757176626,
+    "barrier_for_alpha_MeV": 1.2701456675450973,
+    "barrier_for_charge_51_MeV": 32.38871452239998,
+    "alphas": {
+     "held": 0.7011348969235367,
+     "budget_of_those_that_leave": 0.1082684928145408
+    }
+   },
+   "66 s": {
+    "e_phi_c_over_T_i": 3.453540013744113,
+    "e_phi_c_keV": 1036.0620041232337,
+    "tau_p_s": 66.0,
+    "tau_B_s": 30119360.31230351,
+    "electron_barrier_over_T_e": 8.244903259901909,
+    "electron_barrier_keV": 1236.7354889852863,
+    "energy_time_s": 23.09903946969717,
+    "energy_lost_per_proton_MeV": 2.72280229355716,
+    "density_ratio_for_boltzmann_electrons": 999.3249764370721,
+    "barrier_for_alpha_MeV": 2.0721240082464676,
+    "barrier_for_charge_51_MeV": 52.839162210284925,
+    "alphas": {
+     "held": 0.8358577208436636,
+     "budget_of_those_that_leave": 0.04266598410812504
+    }
+   },
+   "170 s": {
+    "e_phi_c_over_T_i": 4.188116113640327,
+    "e_phi_c_keV": 1256.4348340920983,
+    "tau_p_s": 169.99999999996655,
+    "tau_B_s": 1444641023.3092916,
+    "electron_barrier_over_T_e": 9.088766227272604,
+    "electron_barrier_keV": 1363.3149340908903,
+    "energy_time_s": 52.773026053572565,
+    "energy_lost_per_proton_MeV": 3.0697500620016323,
+    "density_ratio_for_boltzmann_electrons": 4342.616072951986,
+    "barrier_for_alpha_MeV": 2.5128696681841967,
+    "barrier_for_charge_51_MeV": 64.07817653869701,
+    "alphas": {
+     "held": 0.888207834975,
+     "budget_of_those_that_leave": 0.022961996487089298
+    }
+   },
+   "458 s": {
+    "e_phi_c_over_T_i": 4.989379949896984,
+    "e_phi_c_keV": 1496.8139849690951,
+    "tau_p_s": 458.00000000007157,
+    "tau_B_s": 94901917580.87045,
+    "electron_barrier_over_T_e": 9.981827718071306,
+    "electron_barrier_keV": 1497.2741577106958,
+    "energy_time_s": 126.72354452432991,
+    "energy_lost_per_proton_MeV": 3.444088156323652,
+    "density_ratio_for_boltzmann_electrons": 21563.55499311978,
+    "barrier_for_alpha_MeV": 2.9936279699381902,
+    "barrier_for_charge_51_MeV": 76.33751323342385,
+    "alphas": {
+     "held": 0.9336706587569665,
+     "budget_of_those_that_leave": 0.00982071042093007
+    }
+   }
+  },
+  "for_an_energy_time": {
+   "2 s": {
+    "e_phi_c_over_T_i": 1.516501988536806,
+    "e_phi_c_keV": 454.9505965610418,
+    "tau_p_s": 3.722053185282966,
+    "tau_B_s": 796.2343852344422,
+    "electron_barrier_over_T_e": 5.747995734894585,
+    "electron_barrier_keV": 862.1993602341877,
+    "energy_time_s": 1.9999999999993119,
+    "energy_lost_per_proton_MeV": 1.773448870635435,
+    "density_ratio_for_boltzmann_electrons": 20.759500079807555,
+    "barrier_for_alpha_MeV": 0.9099011931220835,
+    "barrier_for_charge_51_MeV": 23.202480424613128,
+    "alphas": {
+     "held": 0.6133080100158648,
+     "budget_of_those_that_leave": 0.1586695214506097
+    }
+   },
+   "10 s": {
+    "e_phi_c_over_T_i": 2.7397259103941387,
+    "e_phi_c_keV": 821.9177731182416,
+    "tau_p_s": 24.978566803414655,
+    "tau_B_s": 668755.740095101,
+    "electron_barrier_over_T_e": 7.388814503204714,
+    "electron_barrier_keV": 1108.322175480707,
+    "energy_time_s": 10.0,
+    "energy_lost_per_proton_MeV": 2.380310483619514,
+    "density_ratio_for_boltzmann_electrons": 239.7152644257101,
+    "barrier_for_alpha_MeV": 1.643835546236483,
+    "barrier_for_charge_51_MeV": 41.91780642903032,
+    "alphas": {
+     "held": 0.7718400912577872,
+     "budget_of_those_that_leave": 0.0716452549624249
+    }
+   },
+   "33 s": {
+    "e_phi_c_over_T_i": 3.7676617208176983,
+    "e_phi_c_keV": 1130.2985162453094,
+    "tau_p_s": 99.44629803361187,
+    "tau_B_s": 158390811.38776946,
+    "electron_barrier_over_T_e": 8.609408706222633,
+    "electron_barrier_keV": 1291.4113059333947,
+    "energy_time_s": 32.999999999983416,
+    "energy_lost_per_proton_MeV": 2.8717112801164384,
+    "density_ratio_for_boltzmann_electrons": 1873.0500831749073,
+    "barrier_for_alpha_MeV": 2.260597032490619,
+    "barrier_for_charge_51_MeV": 57.64522432851078,
+    "alphas": {
+     "held": 0.8596856781492475,
+     "budget_of_those_that_leave": 0.033179349546448036
+    }
+   },
+   "66 s": {
+    "e_phi_c_over_T_i": 4.390814279242019,
+    "e_phi_c_keV": 1317.2442837726055,
+    "tau_p_s": 219.19076822898012,
+    "tau_B_s": 4177225884.843297,
+    "electron_barrier_over_T_e": 9.316947159708999,
+    "electron_barrier_keV": 1397.54207395635,
+    "energy_time_s": 66.00000000001035,
+    "energy_lost_per_proton_MeV": 3.1647864931452054,
+    "density_ratio_for_boltzmann_electrons": 6513.476117295681,
+    "barrier_for_alpha_MeV": 2.634488567545211,
+    "barrier_for_charge_51_MeV": 67.17945847240289,
+    "alphas": {
+     "held": 0.900734231801726,
+     "budget_of_those_that_leave": 0.018920433679572468
+    }
+   },
+   "162 s": {
+    "e_phi_c_over_T_i": 5.21715102772732,
+    "e_phi_c_keV": 1565.1453083181962,
+    "tau_p_s": 603.4873810663314,
+    "tau_B_s": 310184291033.4746,
+    "electron_barrier_over_T_e": 10.231869713187471,
+    "electron_barrier_keV": 1534.7804569781206,
+    "energy_time_s": 162.00000000000009,
+    "energy_lost_per_proton_MeV": 3.549925770978418,
+    "density_ratio_for_boltzmann_electrons": 34006.33315287813,
+    "barrier_for_alpha_MeV": 3.130290616636392,
+    "barrier_for_charge_51_MeV": 79.822410724228,
+    "alphas": {
+     "held": 0.9447479042528149,
+     "budget_of_those_that_leave": 0.007326265093403987
+    }
+   },
+   "235 s": {
+    "e_phi_c_over_T_i": 5.564294245465928,
+    "e_phi_c_keV": 1669.288273639778,
+    "tau_p_s": 915.1111319023154,
+    "tau_B_s": 1878888044184.3892,
+    "electron_barrier_over_T_e": 10.610335715757515,
+    "electron_barrier_keV": 1591.5503573636272,
+    "energy_time_s": 234.99999999999997,
+    "energy_lost_per_proton_MeV": 3.7108386324949962,
+    "density_ratio_for_boltzmann_electrons": 68090.19422392729,
+    "barrier_for_alpha_MeV": 3.338576547279556,
+    "barrier_for_charge_51_MeV": 85.13370195562868,
+    "alphas": {
+     "held": 0.9601209905582779,
+     "budget_of_those_that_leave": 0.004398304914519973
+    }
+   },
+   "458 s": {
+    "e_phi_c_over_T_i": 6.192526904530392,
+    "e_phi_c_keV": 1857.7580713591174,
+    "tau_p_s": 1922.962525509568,
+    "tau_B_s": 48450986311934.68,
+    "electron_barrier_over_T_e": 11.288456690322299,
+    "electron_barrier_keV": 1693.2685035483446,
+    "energy_time_s": 458.0000000000001,
+    "energy_lost_per_proton_MeV": 4.001026575039171,
+    "density_ratio_for_boltzmann_electrons": 239199.6431143849,
+    "barrier_for_alpha_MeV": 3.7155161427182346,
+    "barrier_for_charge_51_MeV": 94.74566163931499,
+    "alphas": {
+     "held": 0.9824459363965703,
+     "budget_of_those_that_leave": 0.001322403896267593
+    }
+   },
+   "561 s": {
+    "e_phi_c_over_T_i": 6.384715837124803,
+    "e_phi_c_keV": 1915.4147511374408,
+    "tau_p_s": 2407.5489889438227,
+    "tau_B_s": 130650454986360.83,
+    "electron_barrier_over_T_e": 11.4944134344799,
+    "electron_barrier_keV": 1724.162015171985,
+    "energy_time_s": 560.9999999999999,
+    "energy_lost_per_proton_MeV": 4.089576766372018,
+    "density_ratio_for_boltzmann_electrons": 351312.58941086085,
+    "barrier_for_alpha_MeV": 3.8308295022748817,
+    "barrier_for_charge_51_MeV": 97.68615230800948,
+    "alphas": {
+     "held": 0.9874894074317844,
+     "budget_of_those_that_leave": 0.0008282484824868268
+    }
+   }
+  },
+  "note": "the Pastukhov form is an asymptote for q phi / T above about 2 and goes to zero with the barrier, where a mirror still confines; for boron 5 e phi_c / T_i reaches (m_B / m_e)^(1/3) = 27 at 1.6 MV, where drag on electrons enters and the form no longer holds (the boron times are then only an order of magnitude)"
+ },
+ "confining_potential_relativistic_electrons": {
+  "tau_s": {
+   "p": 0.7636939277111967,
+   "B11": 0.009241188416957098
+  },
+  "Z": {
+   "p": 1.9276139545671542,
+   "B11": 0.17640750363144497
+  },
+  "relativistic_factor_applied": true,
+  "rows": [
+   {
+    "e_phi_c_over_T_i": 0.5,
+    "e_phi_c_keV": 150.0,
+    "tau_p_s": 0.3399585961555511,
+    "tau_B_s": 1.4749022868906803,
+    "electron_barrier_over_T_e": 4.307487245288445,
+    "electron_barrier_keV": 646.1230867932667,
+    "energy_time_s": 0.22330603538968477,
+    "energy_lost_per_proton_MeV": 1.4507469267743993,
+    "density_ratio_for_boltzmann_electrons": 2.718281828459045,
+    "barrier_for_alpha_MeV": 0.3,
+    "barrier_for_charge_51_MeV": 7.6499999999999995,
+    "alphas": {
+     "held": 0.37043798640017844,
+     "budget_of_those_that_leave": 0.31502784957973384
+    }
+   },
+   {
+    "e_phi_c_over_T_i": 1.0,
+    "e_phi_c_keV": 300.0,
+    "tau_p_s": 1.3459700987181107,
+    "tau_B_s": 38.601365526204326,
+    "electron_barrier_over_T_e": 5.742246690759276,
+    "electron_barrier_keV": 861.3370036138914,
+    "energy_time_s": 0.7756931648257168,
+    "energy_lost_per_proton_MeV": 1.65352795090679,
+    "density_ratio_for_boltzmann_electrons": 7.38905609893065,
+    "barrier_for_alpha_MeV": 0.6,
+    "barrier_for_charge_51_MeV": 15.299999999999999,
+    "alphas": {
+     "held": 0.5124387840820962,
+     "budget_of_those_that_leave": 0.22129719318191654
+    }
+   },
+   {
+    "e_phi_c_over_T_i": 1.5,
+    "e_phi_c_keV": 450.0,
+    "tau_p_s": 3.614151961775989,
+    "tau_B_s": 724.7530562709969,
+    "electron_barrier_over_T_e": 6.712017678458963,
+    "electron_barrier_keV": 1006.8026517688445,
+    "energy_time_s": 1.7992833267183344,
+    "energy_lost_per_proton_MeV": 1.9141366850099435,
+    "density_ratio_for_boltzmann_electrons": 20.085536923187668,
+    "barrier_for_alpha_MeV": 0.9,
+    "barrier_for_charge_51_MeV": 22.95,
+    "alphas": {
+     "held": 0.6105222892261906,
+     "budget_of_those_that_leave": 0.16033926167600032
+    }
+   },
+   {
+    "e_phi_c_over_T_i": 2.0,
+    "e_phi_c_keV": 600.0,
+    "tau_p_s": 8.334374294111754,
+    "tau_B_s": 11942.046203322348,
+    "electron_barrier_over_T_e": 7.522570793798718,
+    "electron_barrier_keV": 1128.3856190698077,
+    "energy_time_s": 3.643899792959333,
+    "energy_lost_per_proton_MeV": 2.1795792684317976,
+    "density_ratio_for_boltzmann_electrons": 54.598150033144236,
+    "barrier_for_alpha_MeV": 1.2,
+    "barrier_for_charge_51_MeV": 30.599999999999998,
+    "alphas": {
+     "held": 0.6858236669132547,
+     "budget_of_those_that_leave": 0.11670935104125231
+    }
+   },
+   {
+    "e_phi_c_over_T_i": 3.0,
+    "e_phi_c_keV": 900.0,
+    "tau_p_s": 35.86889699929597,
+    "tau_B_s": 2698416.793098875,
+    "electron_barrier_over_T_e": 8.943871318742962,
+    "electron_barrier_keV": 1341.5806978114442,
+    "energy_time_s": 12.699074482308472,
+    "energy_lost_per_proton_MeV": 2.6916094517620266,
+    "density_ratio_for_boltzmann_electrons": 403.4287934927351,
+    "barrier_for_alpha_MeV": 1.8,
+    "barrier_for_charge_51_MeV": 45.9,
+    "alphas": {
+     "held": 0.7969665682971238,
+     "budget_of_those_that_leave": 0.059725818376030464
+    }
+   },
+   {
+    "e_phi_c_over_T_i": 4.0,
+    "e_phi_c_keV": 1200.0,
+    "tau_p_s": 133.9558787456808,
+    "tau_B_s": 538092617.8458409,
+    "electron_barrier_over_T_e": 10.234996916533547,
+    "electron_barrier_keV": 1535.249537480032,
+    "energy_time_s": 40.07599569764862,
+    "energy_lost_per_proton_MeV": 3.1852501844277388,
+    "density_ratio_for_boltzmann_electrons": 2980.9579870417283,
+    "barrier_for_alpha_MeV": 2.4,
+    "barrier_for_charge_51_MeV": 61.199999999999996,
+    "alphas": {
+     "held": 0.8758906090836183,
+     "budget_of_those_that_leave": 0.027210108629612612
+    }
+   },
+   {
+    "e_phi_c_over_T_i": 5.0,
+    "e_phi_c_keV": 1500.0,
+    "tau_p_s": 463.9526028531423,
+    "tau_B_s": 100294478475.63045,
+    "electron_barrier_over_T_e": 11.457326850487135,
+    "electron_barrier_keV": 1718.59902757307,
+    "energy_time_s": 120.51454361187339,
+    "energy_lost_per_proton_MeV": 3.6685990415675134,
+    "density_ratio_for_boltzmann_electrons": 22026.465794806754,
+    "barrier_for_alpha_MeV": 3.0,
+    "barrier_for_charge_51_MeV": 76.5,
+    "alphas": {
+     "held": 0.9342043538556342,
+     "budget_of_those_that_leave": 0.009693497600712376
+    }
+   },
+   {
+    "e_phi_c_over_T_i": 6.0,
+    "e_phi_c_keV": 1800.0,
+    "tau_p_s": 1533.6444581677736,
+    "tau_B_s": 17918614653136.016,
+    "electron_barrier_over_T_e": 12.637149729103498,
+    "electron_barrier_keV": 1895.5724593655248,
+    "energy_time_s": 352.53827269339104,
+    "energy_lost_per_proton_MeV": 4.145572459660474,
+    "density_ratio_for_boltzmann_electrons": 162754.79141900392,
+    "barrier_for_alpha_MeV": 3.6,
+    "barrier_for_charge_51_MeV": 91.8,
+    "alphas": {
+     "held": 0.9764850351925258,
+     "budget_of_those_that_leave": 0.0020038449819662764
+    }
+   }
+  ],
+  "for_a_proton_particle_time": {
+   "2 s": {
+    "e_phi_c_over_T_i": 1.1873115019117728,
+    "e_phi_c_keV": 356.19345057353183,
+    "tau_p_s": 1.999999999999999,
+    "tau_B_s": 118.40518498816895,
+    "electron_barrier_over_T_e": 6.134538051619602,
+    "electron_barrier_keV": 920.1807077429403,
+    "energy_time_s": 1.0899930829908944,
+    "energy_lost_per_proton_MeV": 1.748527016071988,
+    "density_ratio_for_boltzmann_electrons": 10.74696085911608,
+    "barrier_for_alpha_MeV": 0.7123869011470637,
+    "barrier_for_charge_51_MeV": 18.165865979250125,
+    "alphas": {
+     "held": 0.5526987378935027,
+     "budget_of_those_that_leave": 0.1958064521887346
+    }
+   },
+   "10 s": {
+    "e_phi_c_over_T_i": 2.1169094459084956,
+    "e_phi_c_keV": 635.0728337725486,
+    "tau_p_s": 9.999999999999996,
+    "tau_B_s": 22733.6869862541,
+    "electron_barrier_over_T_e": 7.699455740587799,
+    "electron_barrier_keV": 1154.9183610881698,
+    "energy_time_s": 4.2527446543724015,
+    "energy_lost_per_proton_MeV": 2.2407674429520106,
+    "density_ratio_for_boltzmann_electrons": 68.98015757176626,
+    "barrier_for_alpha_MeV": 1.2701456675450973,
+    "barrier_for_charge_51_MeV": 32.38871452239998,
+    "alphas": {
+     "held": 0.7011348969235367,
+     "budget_of_those_that_leave": 0.1082684928145408
+    }
+   },
+   "66 s": {
+    "e_phi_c_over_T_i": 3.453540013744113,
+    "e_phi_c_keV": 1036.0620041232337,
+    "tau_p_s": 66.0,
+    "tau_B_s": 30119360.31230351,
+    "electron_barrier_over_T_e": 9.540578588127197,
+    "electron_barrier_keV": 1431.0867882190796,
+    "energy_time_s": 21.560095327424644,
+    "energy_lost_per_proton_MeV": 2.917153968566034,
+    "density_ratio_for_boltzmann_electrons": 999.3249764370721,
+    "barrier_for_alpha_MeV": 2.0721240082464676,
+    "barrier_for_charge_51_MeV": 52.839162210284925,
+    "alphas": {
+     "held": 0.8358577208436636,
+     "budget_of_those_that_leave": 0.04266598410812504
+    }
+   },
+   "170 s": {
+    "e_phi_c_over_T_i": 4.188116113640327,
+    "e_phi_c_keV": 1256.4348340920983,
+    "tau_p_s": 169.99999999996655,
+    "tau_B_s": 1444641023.3092916,
+    "electron_barrier_over_T_e": 10.469128823430916,
+    "electron_barrier_keV": 1570.3693235146375,
+    "energy_time_s": 49.43840907767,
+    "energy_lost_per_proton_MeV": 3.2768044729242543,
+    "density_ratio_for_boltzmann_electrons": 4342.616072951986,
+    "barrier_for_alpha_MeV": 2.5128696681841967,
+    "barrier_for_charge_51_MeV": 64.07817653869701,
+    "alphas": {
+     "held": 0.888207834975,
+     "budget_of_those_that_leave": 0.022961996487089298
+    }
+   },
+   "458 s": {
+    "e_phi_c_over_T_i": 4.989379949896984,
+    "e_phi_c_keV": 1496.8139849690951,
+    "tau_p_s": 458.00000000007157,
+    "tau_B_s": 94901917580.87045,
+    "electron_barrier_over_T_e": 11.444600678647546,
+    "electron_barrier_keV": 1716.6901017971318,
+    "energy_time_s": 119.13377104271069,
+    "energy_lost_per_proton_MeV": 3.6635041013444196,
+    "density_ratio_for_boltzmann_electrons": 21563.55499311978,
+    "barrier_for_alpha_MeV": 2.9936279699381902,
+    "barrier_for_charge_51_MeV": 76.33751323342385,
+    "alphas": {
+     "held": 0.9336706587569665,
+     "budget_of_those_that_leave": 0.00982071042093007
+    }
+   }
+  },
+  "for_an_energy_time": {
+   "2 s": {
+    "e_phi_c_over_T_i": 1.570912116962077,
+    "e_phi_c_keV": 471.27363508862305,
+    "tau_p_s": 4.0968293720356215,
+    "tau_B_s": 1084.7727722484028,
+    "electron_barrier_over_T_e": 6.833726382927738,
+    "electron_barrier_keV": 1025.0589574391606,
+    "energy_time_s": 2.0000000000000004,
+    "energy_lost_per_proton_MeV": 1.952018700793443,
+    "density_ratio_for_boltzmann_electrons": 23.146052182675735,
+    "barrier_for_alpha_MeV": 0.9425472701772462,
+    "barrier_for_charge_51_MeV": 24.034955389519777,
+    "alphas": {
+     "held": 0.6223283070365497,
+     "budget_of_those_that_leave": 0.15328973498708803
+    }
+   },
+   "10 s": {
+    "e_phi_c_over_T_i": 2.8001105444246916,
+    "e_phi_c_keV": 840.0331633274074,
+    "tau_p_s": 27.19049479155347,
+    "tau_B_s": 925057.5745865749,
+    "electron_barrier_over_T_e": 8.673333810342566,
+    "electron_barrier_keV": 1301.000071551385,
+    "energy_time_s": 10.0,
+    "energy_lost_per_proton_MeV": 2.5910942095480363,
+    "density_ratio_for_boltzmann_electrons": 270.48620229915963,
+    "barrier_for_alpha_MeV": 1.6800663266548148,
+    "barrier_for_charge_51_MeV": 42.84169132969778,
+    "alphas": {
+     "held": 0.7778725644601274,
+     "budget_of_those_that_leave": 0.0687250616646893
+    }
+   },
+   "33 s": {
+    "e_phi_c_over_T_i": 3.8272224725922466,
+    "e_phi_c_keV": 1148.166741777674,
+    "tau_p_s": 107.38132829593238,
+    "tau_B_s": 216791841.36084184,
+    "electron_barrier_over_T_e": 10.017887995521209,
+    "electron_barrier_keV": 1502.6831993281814,
+    "energy_time_s": 33.000000000016065,
+    "energy_lost_per_proton_MeV": 3.1008511914318317,
+    "density_ratio_for_boltzmann_electrons": 2110.00362649046,
+    "barrier_for_alpha_MeV": 2.296333483555348,
+    "barrier_for_charge_51_MeV": 58.55650383066137,
+    "alphas": {
+     "held": 0.8639492378261936,
+     "budget_of_those_that_leave": 0.03156892749017111
+    }
+   },
+   "66 s": {
+    "e_phi_c_over_T_i": 4.449142558890277,
+    "e_phi_c_keV": 1334.7427676670834,
+    "tau_p_s": 235.7113594681478,
+    "tau_B_s": 5667598744.535721,
+    "electron_barrier_over_T_e": 10.79050806783421,
+    "electron_barrier_keV": 1618.5762101751313,
+    "energy_time_s": 66.00000000000809,
+    "energy_lost_per_proton_MeV": 3.4033190939247113,
+    "density_ratio_for_boltzmann_electrons": 7319.410842951145,
+    "barrier_for_alpha_MeV": 2.6694855353341667,
+    "barrier_for_charge_51_MeV": 68.07188115102124,
+    "alphas": {
+     "held": 0.9042028326507423,
+     "budget_of_those_that_leave": 0.017854119523865467
+    }
+   },
+   "162 s": {
+    "e_phi_c_over_T_i": 5.273555864255567,
+    "e_phi_c_keV": 1582.06675927667,
+    "tau_p_s": 645.9324876844374,
+    "tau_B_s": 415772546468.5505,
+    "electron_barrier_over_T_e": 11.783574030505441,
+    "electron_barrier_keV": 1767.5361045758161,
+    "energy_time_s": 162.00000000000003,
+    "energy_lost_per_proton_MeV": 3.799602868731984,
+    "density_ratio_for_boltzmann_electrons": 38067.33059224554,
+    "barrier_for_alpha_MeV": 3.16413351855334,
+    "barrier_for_charge_51_MeV": 80.68540472311017,
+    "alphas": {
+     "held": 0.9473715859309,
+     "budget_of_those_that_leave": 0.006781587973940899
+    }
+   },
+   "235 s": {
+    "e_phi_c_over_T_i": 5.619856201470967,
+    "e_phi_c_keV": 1685.9568604412902,
+    "tau_p_s": 977.7514504728243,
+    "tau_B_s": 2505766444606.404,
+    "electron_barrier_over_T_e": 12.192617163243096,
+    "electron_barrier_keV": 1828.8925744864646,
+    "energy_time_s": 235.00000000000009,
+    "energy_lost_per_proton_MeV": 3.9648494362101996,
+    "density_ratio_for_boltzmann_electrons": 76093.0644929722,
+    "barrier_for_alpha_MeV": 3.3719137208825805,
+    "barrier_for_charge_51_MeV": 85.9837998825058,
+    "alphas": {
+     "held": 0.9624027153560666,
+     "budget_of_those_that_leave": 0.004019003868909581
+    }
+   },
+   "458 s": {
+    "e_phi_c_over_T_i": 6.246562527505292,
+    "e_phi_c_keV": 1873.9687582515874,
+    "tau_p_s": 2048.6097106856023,
+    "tau_B_s": 64042843083337.664,
+    "electron_barrier_over_T_e": 12.923243908276318,
+    "electron_barrier_keV": 1938.4865862414476,
+    "energy_time_s": 458.0000000000002,
+    "energy_lost_per_proton_MeV": 4.262455344606568,
+    "density_ratio_for_boltzmann_electrons": 266498.80939326796,
+    "barrier_for_alpha_MeV": 3.7479375165031747,
+    "barrier_for_charge_51_MeV": 95.57240667083096,
+    "alphas": {
+     "held": 0.9839586952138359,
+     "budget_of_those_that_leave": 0.0011660947129717716
+    }
+   },
+   "561 s": {
+    "e_phi_c_over_T_i": 6.438289356438273,
+    "e_phi_c_keV": 1931.4868069314819,
+    "tau_p_s": 2562.731882323186,
+    "tau_B_s": 172237367915234.94,
+    "electron_barrier_over_T_e": 13.144606490800793,
+    "electron_barrier_keV": 1971.6909736201187,
+    "energy_time_s": 560.9999999999999,
+    "energy_lost_per_proton_MeV": 4.353177780605601,
+    "density_ratio_for_boltzmann_electrons": 391045.30932346993,
+    "barrier_for_alpha_MeV": 3.862973613862964,
+    "barrier_for_charge_51_MeV": 98.50582715350558,
+    "alphas": {
+     "held": 0.9887254276978907,
+     "budget_of_those_that_leave": 0.0007191600221605379
+    }
+   }
+  },
+  "note": "the Pastukhov form is an asymptote for q phi / T above about 2 and goes to zero with the barrier, where a mirror still confines; for boron 5 e phi_c / T_i reaches (m_B / m_e)^(1/3) = 27 at 1.6 MV, where drag on electrons enters and the form no longer holds (the boron times are then only an order of magnitude)"
+ }
+}

@@ -1,0 +1,28 @@
+{
+  "reason": "Four points at about 50, 75, 125 and 200 V (x about 1.0, 1.5, 2.5, 4.0 on the printed second axis). Horizontal bars span about 0.9 in x each. Only the 125 V point lies wholly inside 2 to 4; the 200 V point spans about 3.6 to 4.5; the other two are below 2. Three disjoint eligible intervals are required and one exists. The reproduction gives no per-point density, parallel temperature, collision time or flow correction. A bar of 0.9 in x is a factor 2.5 in exp(x), against a 20% difference between the laws.",
+  "review": {
+    "anchor": null,
+    "evidence": {
+      "axis_mapping": null,
+      "censoring": null,
+      "collision_inputs": null,
+      "flow_correction": null,
+      "mirror_ratio": null,
+      "parallel_temperature": null,
+      "shared_analyser_errors": null
+    },
+    "figure": "Inutake 1985 Fig. 3 via FPA-92-11 Fig. 2.12",
+    "page": 27,
+    "pdf_sha256": "161d15636bfaaae81c03c9122f4db39662f914411ef1f68e651f0f7d20b7d0d5",
+    "points": [],
+    "stop_reason": "Four points at about 50, 75, 125 and 200 V (x about 1.0, 1.5, 2.5, 4.0 on the printed second axis). Horizontal bars span about 0.9 in x each. Only the 125 V point lies wholly inside 2 to 4; the 200 V point spans about 3.6 to 4.5; the other two are below 2. Three disjoint eligible intervals are required and one exists. The reproduction gives no per-point density, parallel temperature, collision time or flow correction. A bar of 0.9 in x is a factor 2.5 in exp(x), against a 20% difference between the laws."
+  },
+  "review_sha256": "b89959bda9978efd5623382689d9f0c6153eb632e15a3de0c591ac54c253191e",
+  "scripts_sha256": {
+    "c17_io.py": "89e218c222e1f6472b826c79e2d7ee02523e97f240033efa606c962ff08f16eb",
+    "t269_scan.py": "ad7a1e6a09354b7cbf6b69878a1d86d0e2b04b3a2dce8e09dd70a77ce0148d88"
+  },
+  "status": "PRELIMINARY",
+  "test": "T-269",
+  "verdict": "INCONCLUSIVE"
+}

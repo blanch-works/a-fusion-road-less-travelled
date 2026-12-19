@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" font-family="DejaVu Sans, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+  <title>Liquid sleeve around magnetised gas</title>
+  <desc>An annular sleeve moves towards the centre of a circular gas column.</desc>
+  <rect id="paper" width="960" height="540" fill="#141c23" />
+  <g id="machine">
+    <circle cx="480" cy="220" r="145" fill="none" stroke="#e5ebef" stroke-opacity="0.23" stroke-width="60" />
+    <ellipse cx="480" cy="220" rx="115" ry="115" fill="#e5ebef" fill-opacity="0" stroke="#e5ebef" stroke-width="2.6" />
+    <ellipse cx="480" cy="220" rx="175" ry="175" fill="#e5ebef" fill-opacity="0" stroke="#e5ebef" stroke-width="2.6" />
+    <ellipse cx="480" cy="220" rx="110" ry="110" fill="#e5ebef" fill-opacity="0.07" stroke="#e5ebef" stroke-width="0.9" />
+    <path d="M633.3640023968736 283.52544977260493 L596.4088210964221 268.21811247800133" stroke="#e5ebef" stroke-width="2.5" fill="none" />
+    <polygon points="596.41,268.22 610.72,267.65 606.12,278.74" fill="#e5ebef" />
+    <path d="M543.5254497726049 373.3640023968736 L528.2181124780013 336.4088210964221" stroke="#e5ebef" stroke-width="2.5" fill="none" />
+    <polygon points="528.22,336.41 538.74,346.12 527.65,350.72" fill="#e5ebef" />
+    <path d="M416.4745502273951 373.3640023968736 L431.78188752199867 336.4088210964221" stroke="#e5ebef" stroke-width="2.5" fill="none" />
+    <polygon points="431.78,336.41 432.35,350.72 421.26,346.12" fill="#e5ebef" />
+    <path d="M326.6359976031264 283.52544977260493 L363.5911789035779 268.21811247800133" stroke="#e5ebef" stroke-width="2.5" fill="none" />
+    <polygon points="363.59,268.22 353.88,278.74 349.28,267.65" fill="#e5ebef" />
+    <path d="M326.6359976031264 156.47455022739513 L363.5911789035779 171.7818875219987" stroke="#e5ebef" stroke-width="2.5" fill="none" />
+    <polygon points="363.59,171.78 349.28,172.35 353.88,161.26" fill="#e5ebef" />
+    <path d="M416.474550227395 66.63599760312644 L431.7818875219986 103.5911789035779" stroke="#e5ebef" stroke-width="2.5" fill="none" />
+    <polygon points="431.78,103.59 421.26,93.88 432.35,89.28" fill="#e5ebef" />
+    <path d="M543.5254497726049 66.63599760312641 L528.2181124780013 103.59117890357788" stroke="#e5ebef" stroke-width="2.5" fill="none" />
+    <polygon points="528.22,103.59 527.65,89.28 538.74,93.88" fill="#e5ebef" />
+    <path d="M633.3640023968735 156.47455022739499 L596.4088210964221 171.7818875219986" stroke="#e5ebef" stroke-width="2.5" fill="none" />
+    <polygon points="596.41,171.78 606.12,161.26 610.72,172.35" fill="#e5ebef" />
+    <text x="480" y="214" text-anchor="middle" fill="#e5ebef" font-size="21" font-weight="bold">
+      <tspan x="480" y="214">Gas and its</tspan>
+      <tspan x="480" y="241">magnetic field</tspan>
+    </text>
+    <polyline points="258.00,149.00 306.00,149.00 346.00,177.00" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="346" cy="177" r="3" fill="#e5ebef" />
+    <text x="180" y="155" text-anchor="middle" fill="#e5ebef" font-size="21" font-weight="normal">
+      <tspan x="180" y="155">Liquid sleeve</tspan>
+    </text>
+    <polyline points="700.00,285.00 660.00,285.00 622.00,242.00" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="622" cy="242" r="3" fill="#e5ebef" />
+    <text x="773" y="291" text-anchor="middle" fill="#e5ebef" font-size="21" font-weight="normal">
+      <tspan x="773" y="291">Compression</tspan>
+    </text>
+  </g>
+  <g id="stop">
+    <circle cx="480" cy="335" r="10" fill="none" stroke="#ffb284" stroke-width="2.6" />
+    <polyline points="480.00,335.00 480.00,424.00 480.00,448.00" stroke="#ffb284" fill="none" stroke-width="2.6" opacity="1" />
+    <text x="480" y="479" text-anchor="middle" fill="#ffb284" font-size="22" font-weight="bold">
+      <tspan x="480" y="479">We closed the liquid-liner cycle because the fuel expands</tspan>
+      <tspan x="480" y="507">too quickly to repay the energy put into the stroke.</tspan>
+    </text>
+  </g>
+</svg>

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" font-family="DejaVu Sans, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+  <title>The two branches of the catalysed deuterium cycle</title>
+  <desc>One deuterium branch makes helium-3 and a neutron, the other tritium and a proton. The diagram follows both bred fuels into further burns.</desc>
+  <rect id="paper" width="960" height="540" fill="#141c23" />
+  <g id="machine">
+    <text x="480" y="65" text-anchor="middle" fill="#e5ebef" font-size="21" font-weight="bold">
+      <tspan x="480" y="65">Deuterium + deuterium</tspan>
+    </text>
+    <polyline points="480.00,86.00 480.00,115.00 258.00,115.00" stroke="#e5ebef" fill="none" stroke-width="2.5" opacity="1" />
+    <polyline points="480.00,115.00 702.00,115.00" stroke="#e5ebef" fill="none" stroke-width="2.5" opacity="1" />
+    <path d="M258 115 L258 166" stroke="#e5ebef" stroke-width="2.5" fill="none" />
+    <polygon points="258.00,166.00 252.00,153.00 264.00,153.00" fill="#e5ebef" />
+    <ellipse cx="258" cy="213" rx="94" ry="39" fill="#e5ebef" fill-opacity="0.11" stroke="#e5ebef" stroke-width="2.6" />
+    <text x="258" y="221" text-anchor="middle" fill="#e5ebef" font-size="21" font-weight="bold">
+      <tspan x="258" y="221">Helium-3</tspan>
+    </text>
+    <polyline points="258.00,135.00 80.00,135.00" stroke="#e5ebef" fill="none" stroke-width="2.5" opacity="1" />
+    <path d="M80 135 L80 183" stroke="#e5ebef" stroke-width="2.5" fill="none" />
+    <polygon points="80.00,183.00 74.00,170.00 86.00,170.00" fill="#e5ebef" />
+    <text x="80" y="221" text-anchor="middle" fill="#e5ebef" font-size="21" font-weight="normal">
+      <tspan x="80" y="221">Neutron</tspan>
+    </text>
+    <path d="M258 255 L258 315" stroke="#e5ebef" stroke-width="2.5" fill="none" />
+    <polygon points="258.00,315.00 252.00,302.00 264.00,302.00" fill="#e5ebef" />
+    <text x="258" y="351" text-anchor="middle" fill="#e5ebef" font-size="21" font-weight="bold">
+      <tspan x="258" y="351">Helium burn</tspan>
+    </text>
+    <path d="M702 115 L702 166" stroke="#e5ebef" stroke-width="2.5" fill="none" />
+    <polygon points="702.00,166.00 696.00,153.00 708.00,153.00" fill="#e5ebef" />
+    <ellipse cx="702" cy="213" rx="94" ry="39" fill="#e5ebef" fill-opacity="0.11" stroke="#e5ebef" stroke-width="2.6" />
+    <text x="702" y="221" text-anchor="middle" fill="#e5ebef" font-size="21" font-weight="bold">
+      <tspan x="702" y="221">Tritium</tspan>
+    </text>
+    <polyline points="702.00,135.00 880.00,135.00" stroke="#e5ebef" fill="none" stroke-width="2.5" opacity="1" />
+    <path d="M880 135 L880 183" stroke="#e5ebef" stroke-width="2.5" fill="none" />
+    <polygon points="880.00,183.00 874.00,170.00 886.00,170.00" fill="#e5ebef" />
+    <text x="880" y="221" text-anchor="middle" fill="#e5ebef" font-size="21" font-weight="normal">
+      <tspan x="880" y="221">Proton</tspan>
+    </text>
+    <path d="M702 255 L702 315" stroke="#e5ebef" stroke-width="2.5" fill="none" />
+    <polygon points="702.00,315.00 696.00,302.00 708.00,302.00" fill="#e5ebef" />
+    <text x="702" y="351" text-anchor="middle" fill="#e5ebef" font-size="21" font-weight="bold">
+      <tspan x="702" y="351">D–T burn</tspan>
+    </text>
+    <text x="702" y="391" text-anchor="middle" fill="#e5ebef" font-size="21" font-weight="normal">
+      <tspan x="702" y="391">Neutron</tspan>
+    </text>
+  </g>
+  <g id="stop">
+    <circle cx="702" cy="287" r="10" fill="none" stroke="#ffb284" stroke-width="2.6" />
+    <polyline points="702.00,287.00 575.00,287.00 575.00,424.00 480.00,424.00 480.00,448.00" stroke="#ffb284" fill="none" stroke-width="2.6" opacity="1" />
+    <text x="480" y="479" text-anchor="middle" fill="#ffb284" font-size="19" font-weight="bold">
+      <tspan x="480" y="479">Storing tritium returns only 25% of its helium-3 flow after five years,</tspan>
+      <tspan x="480" y="504">whereas burning it sends 38% of fusion power into neutrons.</tspan>
+    </text>
+  </g>
+</svg>

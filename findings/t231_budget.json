@@ -1,0 +1,53 @@
+{
+  "test": "T-231",
+  "status": "PRELIMINARY",
+  "rows": [
+    {
+      "B_T": 3.0,
+      "a_m": 1.0,
+      "c_m": 5.0,
+      "T_keV": 12.0,
+      "volume_m3": 20.943951023931955,
+      "mean_p_Pa": 1653392.4947386775,
+      "fusion_W": 674555386.5902056,
+      "brems_W": 10802174.844500475,
+      "thermal_J": 51942857.149715304,
+      "quadrature_error": 1.2212453270876722e-15,
+      "required_fraction": 0.41507321850798357,
+      "max_immediate_loss_fraction": 0.5849267814920165,
+      "breakeven_s_by_deposition": {
+        "0.0": 1.1460673659152278,
+        "0.4737": 0.5401817895616711,
+        "0.7": 0.43126279372418297,
+        "1.0": 0.3403002398028942
+      },
+      "assumed_seconds": 0.578
+    },
+    {
+      "B_T": 4.0,
+      "a_m": 1.0,
+      "c_m": 5.0,
+      "T_keV": 12.0,
+      "volume_m3": 20.943951023931955,
+      "mean_p_Pa": 2939364.435090982,
+      "fusion_W": 2131928135.3962038,
+      "brems_W": 34140206.9159521,
+      "thermal_J": 92342857.15504941,
+      "quadrature_error": 1.7763568394002505e-15,
+      "required_fraction": 0.048708979513096384,
+      "max_immediate_loss_fraction": 0.9512910204869036,
+      "breakeven_s_by_deposition": {
+        "0.0": 0.644662893327316,
+        "0.4737": 0.3038522566284401,
+        "0.7": 0.24258532146985304,
+        "1.0": 0.19141888488912806
+      },
+      "assumed_seconds": 0.578
+    }
+  ],
+  "scope": "Full Hill interior. Assumed 0.578 s at both fields, Q10, 20% reserve. Unclipped thresholds. No transport or alpha deposition prediction.",
+  "forecasts": {
+    "below_unity": true,
+    "lower_at_4T": true
+  }
+}

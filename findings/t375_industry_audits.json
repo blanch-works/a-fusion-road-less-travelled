@@ -1,0 +1,788 @@
+{
+ "test": "T-375",
+ "note": "checks of published arithmetic, not verdicts on the companies",
+ "realta": {
+  "inputs": {
+   "a0": {
+    "value": 1.62,
+    "paper": "Frank et al. 2026, J. Plasma Phys. 92, E94 (corrigendum)",
+    "page": 3,
+    "where": "table 1, central cell a0 [m]"
+   },
+   "length": {
+    "value": 50.0,
+    "paper": "Frank et al. 2026, J. Plasma Phys. 92, E94 (corrigendum)",
+    "page": 3,
+    "where": "table 1, central cell length [m]"
+   },
+   "Bm": {
+    "value": 25.0,
+    "paper": "Frank et al. 2026, J. Plasma Phys. 92, E94 (corrigendum)",
+    "page": 3,
+    "where": "table 1, Bm [T] (throat)"
+   },
+   "B0c": {
+    "value": 1.62,
+    "paper": "Frank et al. 2026, J. Plasma Phys. 92, E94 (corrigendum)",
+    "page": 3,
+    "where": "table 1, central cell B0 [T]"
+   },
+   "B0p": {
+    "value": 6.5,
+    "paper": "Frank et al. 2026, J. Plasma Phys. 92, E94 (corrigendum)",
+    "page": 3,
+    "where": "table 1, end plug B0 [T]"
+   },
+   "nc": {
+    "value": 5.1e+19,
+    "paper": "Frank et al. 2026, J. Plasma Phys. 92, E94 (corrigendum)",
+    "page": 3,
+    "where": "table 1, central cell ne0 [m^-3]"
+   },
+   "np": {
+    "value": 2.03e+20,
+    "paper": "Frank et al. 2026, J. Plasma Phys. 92, E94 (corrigendum)",
+    "page": 3,
+    "where": "table 1, end plug ne0 [m^-3]"
+   },
+   "Ti": {
+    "value": 42.0,
+    "paper": "Frank et al. 2026, J. Plasma Phys. 92, E94 (corrigendum)",
+    "page": 3,
+    "where": "table 1, central cell Ti [keV]"
+   },
+   "Te": {
+    "value": 50.0,
+    "paper": "Frank et al. 2026, J. Plasma Phys. 92, E94 (corrigendum)",
+    "page": 3,
+    "where": "table 1, central cell Te [keV]"
+   },
+   "phip": {
+    "value": 230.0,
+    "paper": "Frank et al. 2026, J. Plasma Phys. 92, E94 (corrigendum)",
+    "page": 3,
+    "where": "table 1, end plug phi [kV]"
+   },
+   "phic": {
+    "value": 160.0,
+    "paper": "Frank et al. 2026, J. Plasma Phys. 92, E94 (corrigendum)",
+    "page": 3,
+    "where": "table 1, central cell phi [kV]"
+   },
+   "Pfus": {
+    "value": 633.0,
+    "paper": "Frank et al. 2026, J. Plasma Phys. 92, E94 (corrigendum)",
+    "page": 3,
+    "where": "table 1, Pfus [MW]"
+   },
+   "PRF": {
+    "value": 20.0,
+    "paper": "Frank et al. 2026, J. Plasma Phys. 92, E94 (corrigendum)",
+    "page": 3,
+    "where": "table 1, central cell PRF [MW]"
+   },
+   "PNBI": {
+    "value": 35.0,
+    "paper": "Frank et al. 2026, J. Plasma Phys. 92, E94 (corrigendum)",
+    "page": 3,
+    "where": "table 1, end plug PNBI [MW]"
+   },
+   "Q": {
+    "value": 7.0,
+    "paper": "Frank et al. 2026, J. Plasma Phys. 92, E94 (corrigendum)",
+    "page": 3,
+    "where": "table 1, Q"
+   }
+  },
+  "control": {
+   "Q": {
+    "printed": 7.0,
+    "ours": 7.033333333333333,
+    "convention": "Q = P_fus / (2 P_NBI + P_RF), two end plugs (corrigendum table 1)"
+   },
+   "potential_kV": {
+    "printed": 70.0,
+    "ours": 69.06901731587308,
+    "convention": "Boltzmann electrons, e(phi_p - phi_c) = T_e ln(n_p / n_c)"
+   }
+  },
+  "volume_m3": 412.2397880040527,
+  "births_per_s": 2.2448154796213997e+20,
+  "thermal_allowance_if_all_thermalise_s": 4.682841280066488,
+  "allowance_note": "the 5 % thermal ash cap is the lab's, not the paper's",
+  "clock_He_s": 0.04664656869011426,
+  "barrier_fuel_Ti": 1.6666666666666667,
+  "brackets": {
+   "throat_at_zero_potential": {
+    "rt": 15.432098765432098,
+    "rp": 4.012345679012346,
+    "chi_He": 3.3333333333333335,
+    "meshes": [
+     [
+      224,
+      320,
+      5,
+      16
+     ],
+     [
+      448,
+      640,
+      5,
+      32
+     ]
+    ],
+    "points": [
+     {
+      "principal": 154.1355331579491,
+      "mean_exit": 154.71686858623522,
+      "prompt_loss": 0.0,
+      "lost": 0.0018446962186413618,
+      "cells": 70186
+     },
+     {
+      "principal": 152.92807576864988,
+      "mean_exit": 153.50354428321728,
+      "prompt_loss": 0.0,
+      "lost": 0.0017869190510532151,
+      "cells": 281005
+     }
+    ],
+    "placement": "assumed field placement (lab scenario, vacuum ratios; no ordering around the real finite-beta profile is guaranteed)",
+    "mean_exit_s": [
+     7.217011038027202,
+     7.16041362258309
+    ],
+    "principal_s": [
+     7.189893735039657,
+     7.133569990989324
+    ],
+    "mean_exit_extrap_s": 7.103816207138978,
+    "mesh_shift": 0.007842223760763822,
+    "ratio_to_thermal_allowance_if_all_thermalise": 1.5169884653955465,
+    "arrival_fraction_permitted_thermal_only": 0.6592007934214947
+   },
+   "full_potential_at_throat": {
+    "rt": 15.432098765432098,
+    "rp": 15.432098765432098,
+    "chi_He": 3.3333333333333335,
+    "meshes": [
+     [
+      224,
+      320,
+      5,
+      16
+     ],
+     [
+      448,
+      640,
+      5,
+      32
+     ]
+    ],
+    "points": [
+     {
+      "principal": 297.06378366998143,
+      "mean_exit": 297.95377603144027,
+      "prompt_loss": 0.0,
+      "lost": 0.0005815051292331619,
+      "cells": 70730
+     },
+     {
+      "principal": 281.23298040015555,
+      "mean_exit": 282.08682585590077,
+      "prompt_loss": 0.0,
+      "lost": 0.000579643492986226,
+      "cells": 282931
+     }
+    ],
+    "placement": "assumed field placement (lab scenario, vacuum ratios; no ordering around the real finite-beta profile is guaranteed)",
+    "mean_exit_s": [
+     13.898521280129497,
+     13.158382498863574
+    ],
+    "principal_s": [
+     13.85700619030703,
+     13.118553538161413
+    ],
+    "mean_exit_extrap_s": 12.418243717597651,
+    "mesh_shift": 0.05325305954123971,
+    "ratio_to_thermal_allowance_if_all_thermalise": 2.6518609055699907,
+    "arrival_fraction_permitted_thermal_only": 0.3770936846271204
+   }
+  },
+  "model": "lab axial-only, trace, ion-only helium estimate at the corrected design point; no radial or driven exhaust term (the T-374 radial term is absent); table averages used as uniform values",
+  "fast": {
+   "lnL": 19.038354910083847,
+   "t_s": 7.222481427322462,
+   "E_c_keV": 1645.170952202303,
+   "t_slow": 3.39632338627364,
+   "inventory": 7.624119311307237e+20,
+   "fraction_of_ash_budget": 0.7252698059041236,
+   "note": "only if every birth is retained to handoff; for partial escape subtract the mean fast time over all births; not to be combined with the thermal-only allowance"
+  },
+  "allowance_if_every_birth_retained_s": 1.2865178937928485,
+  "margin": {
+   "axial_estimate_lower_placement_s": 7.103816207138978,
+   "claim": "the paper recognises central-cell alpha accumulation and proposes drift pumping without sizing it (Frank 2025 section 3, p. 18)"
+  },
+  "paper_addresses": {
+   "Frank2025": "Section 3, p. 18: 'Alpha particles are well confined in the central cell by the end plug's ambipolar potential. Without a method to deconfine them, they will accumulate.' Drift pumping is proposed; no removal rate, inventory or power is given.",
+   "corrigendum": "No helium or ash item."
+  },
+  "flip": "radial or driven helium exhaust (absent from the lab model, not sized in the paper), or fewer alphas reaching the thermal population (the thermal-only cap permits arrival fractions up to 'arrival_fraction_permitted_thermal_only')",
+  "cpu_s": 9.96875
+ },
+ "pacific": {
+  "inputs": {
+   "E_store": {
+    "value": 80.0,
+    "paper": "Pacific Fusion 2025, arXiv:2504.10680 (AMPS), page numbers of the PDF",
+    "page": 15,
+    "where": "table 1, energy stored in capacitors (Be and Al DS) [MJ]"
+   },
+   "E_target_Be": {
+    "value": 8.3,
+    "paper": "Pacific Fusion 2025, arXiv:2504.10680 (AMPS), page numbers of the PDF",
+    "page": 15,
+    "where": "table 1, energy delivered to target, Be [MJ]"
+   },
+   "E_target_Al": {
+    "value": 8.4,
+    "paper": "Pacific Fusion 2025, arXiv:2504.10680 (AMPS), page numbers of the PDF",
+    "page": 15,
+    "where": "table 1, energy delivered to target, Al [MJ]"
+   },
+   "Y_Be": {
+    "value": 109.0,
+    "paper": "Pacific Fusion 2025, arXiv:2504.10680 (AMPS), page numbers of the PDF",
+    "page": 15,
+    "where": "table 1, nuclear energy yield, Be [MJ]"
+   },
+   "Y_Al": {
+    "value": 380.0,
+    "paper": "Pacific Fusion 2025, arXiv:2504.10680 (AMPS), page numbers of the PDF",
+    "page": 15,
+    "where": "table 1, nuclear energy yield, Al [MJ]"
+   },
+   "Gf_Be": {
+    "value": 1.36,
+    "paper": "Pacific Fusion 2025, arXiv:2504.10680 (AMPS), page numbers of the PDF",
+    "page": 15,
+    "where": "table 1, facility gain, Be"
+   },
+   "Gf_Al": {
+    "value": 4.75,
+    "paper": "Pacific Fusion 2025, arXiv:2504.10680 (AMPS), page numbers of the PDF",
+    "page": 15,
+    "where": "table 1, facility gain, Al"
+   },
+   "Y_plant": {
+    "value": 816.0,
+    "paper": "Pacific Fusion 2025, arXiv:2504.10680 (AMPS), page numbers of the PDF",
+    "page": 15,
+    "where": "text below table 1: 65 MA scaling, 816 MJ, Q_f >~ 7 (an inequality; the text extract loses the sign); the stored energy for that case is not given"
+   },
+   "pulse_fraction": {
+    "value": 0.9,
+    "paper": "Pacific Fusion 2025, arXiv:2504.10680 (AMPS), page numbers of the PDF",
+    "page": 7,
+    "where": "section 2.3 text: ~90 % of stored energy to the electrical pulse (separate from charger efficiency)"
+   }
+  },
+  "control": {
+   "Gf_Be": {
+    "printed": 1.36,
+    "ours": 1.3625
+   },
+   "Gf_Al": {
+    "printed": 4.75,
+    "ours": 4.75
+   },
+   "convention": "facility gain = fusion yield / energy stored in the capacitors"
+  },
+  "conventions": {
+   "eta_th": 0.4,
+   "blanket_M": 1.0,
+   "charger": 1.0,
+   "recovery": 0.0,
+   "auxiliaries": 0.0,
+   "source": "lab convention (T-374 note), not the paper's; results are before other loads"
+  },
+  "rows": [
+   {
+    "case": "Be",
+    "Y": 109.0,
+    "base": -36.4,
+    "eta_charger": {
+     "1.0": -36.4,
+     "0.9": -45.288888888888884,
+     "0.8": -56.4
+    },
+    "recovery": {
+     "0.0": -36.4,
+     "0.25": -16.4,
+     "0.5": 3.6000000000000014
+    },
+    "blanket_M": {
+     "1.0": -36.4,
+     "1.15": -29.860000000000007
+    },
+    "recovery_for_zero": 0.45499999999999996,
+    "eta_th_M_for_zero": 0.7339449541284404
+   },
+   {
+    "case": "Al",
+    "Y": 380.0,
+    "base": 72.0,
+    "eta_charger": {
+     "1.0": 72.0,
+     "0.9": 63.111111111111114,
+     "0.8": 52.0
+    },
+    "recovery": {
+     "0.0": 72.0,
+     "0.25": 92.0,
+     "0.5": 112.0
+    },
+    "blanket_M": {
+     "1.0": 72.0,
+     "1.15": 94.79999999999998
+    },
+    "recovery_for_zero": 0.0,
+    "eta_th_M_for_zero": 0.21052631578947367
+   }
+  ],
+  "plant_scaling": {
+   "Y": 816.0,
+   "note": "65 MA scaling with Q_f >~ 7; its stored energy is not given, so no plant electricity balance follows (not computed)"
+  },
+  "margin": {
+   "Be_MJ_per_shot": -36.4,
+   "Al_MJ_per_shot": 72.0,
+   "claim": "facility gain > 1 on the DS (table 1); a separate 65 MA scaling with Q_f >~ 7 (p. 15)"
+  },
+  "paper_addresses": "The paper does not give a per-shot electricity balance, a thermal conversion efficiency, a blanket multiplier or stored-energy recovery; 'energy recovery and heat exchange' is listed as a chamber design item (p. 25) without numbers.",
+  "flip": "recovering at least the 'recovery_for_zero' share of the stored energy each shot, or eta_th x M >= 0.73 at 109 MJ",
+  "cpu_s": 0.0
+ },
+ "novatron": {
+  "inputs": {
+   "Q_target": {
+    "value": 30.0,
+    "paper": "Scheffel et al. 2025, Nucl. Fusion 65, 066011",
+    "page": 2,
+    "where": "abstract: Q >= 30 of fusion power to heating power"
+   },
+   "R_M": {
+    "value": 10.0,
+    "paper": "Scheffel et al. 2025, Nucl. Fusion 65, 066011",
+    "page": 11,
+    "where": "Eq. (41)-(42) text: R_M = 10"
+   },
+   "X25": {
+    "value": 2.5,
+    "paper": "Scheffel et al. 2025, Nucl. Fusion 65, 066011",
+    "page": 11,
+    "where": "Eq. (41): (e dphi + Psi)/T_i = 2.5 gives tau_i = 92 tau_ii"
+   },
+   "tau41": {
+    "value": 92.0,
+    "paper": "Scheffel et al. 2025, Nucl. Fusion 65, 066011",
+    "page": 11,
+    "where": "Eq. (41)"
+   },
+   "tau42": {
+    "value": 2200.0,
+    "paper": "Scheffel et al. 2025, Nucl. Fusion 65, 066011",
+    "page": 11,
+    "where": "Eq. (42), (e dphi + Psi)/T_i = 5"
+   },
+   "dphi_Tic": {
+    "value": 5.0,
+    "paper": "Scheffel et al. 2025, Nucl. Fusion 65, 066011",
+    "page": 12,
+    "where": "Eq. (46) text: e dphi / T_ic = 5"
+   },
+   "np_nM": {
+    "value": 10.0,
+    "paper": "Scheffel et al. 2025, Nucl. Fusion 65, 066011",
+    "page": 12,
+    "where": "Eq. (46) text: n_p0 / n_M = 10 (and 100)"
+   },
+   "Tep_Tec": {
+    "value": 2.5,
+    "paper": "Scheffel et al. 2025, Nucl. Fusion 65, 066011",
+    "page": 12,
+    "where": "Eq. (46): T_ep / T_ec = 2.5 (1.9 at 100)"
+   },
+   "Tc": {
+    "value": 20.0,
+    "paper": "Scheffel et al. 2025, Nucl. Fusion 65, 066011",
+    "page": 11,
+    "where": "Eq. (43): T = 20 keV case"
+   },
+   "Q43_DT": {
+    "value": 340.0,
+    "paper": "Scheffel et al. 2025, Nucl. Fusion 65, 066011",
+    "page": 11,
+    "where": "Eq. (43): D-T Q = 3.4e2 at 20 keV"
+   },
+   "Tec_eq_Tic": {
+    "value": 1.0,
+    "paper": "Scheffel et al. 2025, Nucl. Fusion 65, 066011",
+    "page": 11,
+    "where": "Eq. (44): T_ec = T_ic; Eq. (45) assumes n_p0 = n_c0"
+   },
+   "Q_def": {
+    "value": "P_fus / (3 n T / tau_E)",
+    "paper": "Scheffel et al. 2025, Nucl. Fusion 65, 066011",
+    "page": 6,
+    "where": "Eq. (14): Q = P_fus / P_in, P_in = 3 n T / tau_E"
+   }
+  },
+  "control": {
+   "Eq46": {
+    "printed": [
+     2.5,
+     1.9
+    ],
+    "ours": [
+     2.5139655328205692,
+     1.892033575090921
+    ]
+   },
+   "Eq41_42": {
+    "printed": [
+     92.0,
+     2200.0
+    ],
+    "ours": [
+     91.77381998501812,
+     2236.0680154363417
+    ]
+   },
+   "convention": "Eq. (45) T_ep/T_ec = 1 + (e dphi/T_ic)/(1 + ln(n_p0/n_M)); Eq. (40) Cohen-Pastukhov"
+  },
+  "T_ep_keV": [
+   50.27931065641138,
+   37.84067150181842
+  ],
+  "heating_allowance_MW_per_GW_fusion": 33.333333333333336,
+  "allowance_note": "all heating at Q >= 30 (an aim, p. 2); plug and wave demand unresolved",
+  "open_items": [
+   "plug volumes and operating profiles (relative peak densities only are given)",
+   "plug electron heating and ponderomotive (wave) barrier power",
+   "electrostatic isolation of plug electrons (discussed, p. 12)",
+   "plug ion supply and end losses"
+  ],
+  "blocked": "blocked on input: plug volume, plug density profile and plug drive power; the paper gives none, so no plug demand is computed",
+  "margin": {
+   "claim": "Q >= 30 aim (abstract, p. 2); Eq. (43) D-T Q ~ 3.4e2 at 20 keV",
+   "note": "Eq. (14) counts P_in = 3nT/tau_E of the central cell; plug and wave demand are outside it"
+  },
+  "paper_addresses": "The paper does not size plug heating or the wave barrier power; it allows extra wave support and discusses electrostatic isolation (p. 12).",
+  "flip": "plug and wave demand together below 33.3 MW per GW of fusion (with the central heating)",
+  "cpu_s": 0.0
+ },
+ "zap": {
+  "inputs": {
+   "Y": {
+    "value": 125000.0,
+    "paper": "Zhang et al. 2019, Phys. Rev. Lett. 122, 135001 (arXiv:1806.05894v4 pages)",
+    "page": 4,
+    "where": "text: (1.25 +- 0.45) x 10^5 neutrons/pulse, 36 % uncertainty"
+   },
+   "Y_rel_err": {
+    "value": 0.36,
+    "paper": "Zhang et al. 2019, Phys. Rev. Lett. 122, 135001 (arXiv:1806.05894v4 pages)",
+    "page": 4,
+    "where": "text: 36 % uncertainty"
+   },
+   "tau": {
+    "value": 5e-06,
+    "paper": "Zhang et al. 2019, Phys. Rev. Lett. 122, 135001 (arXiv:1806.05894v4 pages)",
+    "page": 4,
+    "where": "text: neutron-emission pulse length 5 us"
+   },
+   "ni0": {
+    "value": 1e+23,
+    "paper": "Zhang et al. 2019, Phys. Rev. Lett. 122, 135001 (arXiv:1806.05894v4 pages)",
+    "page": 4,
+    "where": "Eq. (1) parameters: peak ion density 10^17 cm^-3"
+   },
+   "fD": {
+    "value": 0.2,
+    "paper": "Zhang et al. 2019, Phys. Rev. Lett. 122, 135001 (arXiv:1806.05894v4 pages)",
+    "page": 4,
+    "where": "Eq. (1) parameters: n_D = 0.2 n_i"
+   },
+   "r0": {
+    "value": 0.003,
+    "paper": "Zhang et al. 2019, Phys. Rev. Lett. 122, 135001 (arXiv:1806.05894v4 pages)",
+    "page": 4,
+    "where": "Eq. (1) parameters: pinch radius r0 = 0.3 cm"
+   },
+   "length": {
+    "value": 0.5,
+    "paper": "Zhang et al. 2019, Phys. Rev. Lett. 122, 135001 (arXiv:1806.05894v4 pages)",
+    "page": 4,
+    "where": "Eq. (1) parameters: pinch length 50 cm"
+   },
+   "T_meas": {
+    "value": [
+     1.0,
+     2.0
+    ],
+    "paper": "Zhang et al. 2019, Phys. Rev. Lett. 122, 135001 (arXiv:1806.05894v4 pages)",
+    "page": 1,
+    "where": "abstract: plasma temperatures of 1-2 keV (Fig. 4(b), p. 3)"
+   },
+   "T_inferred": {
+    "value": [
+     1.1,
+     1.3
+    ],
+    "paper": "Zhang et al. 2019, Phys. Rev. Lett. 122, 135001 (arXiv:1806.05894v4 pages)",
+    "page": 4,
+    "where": "text: Eq. (1) gives an ion temperature of 1.1-1.3 keV"
+   },
+   "profile": {
+    "value": "n_i(r) = n_i0 / [1 + (r/r0)^2]",
+    "paper": "Zhang et al. 2019, Phys. Rev. Lett. 122, 135001 (arXiv:1806.05894v4 pages)",
+    "page": 4,
+    "where": "Bennett-type profile as printed (exponent 1)"
+   }
+  },
+  "control": {
+   "as_printed_exp1": {
+    "T_keV": [
+     0.6271658251639659,
+     0.6710602749461391,
+     0.703772786363929
+    ],
+    "sv_needed_m3_s": 8.841941282883075e-30
+   },
+   "printed_ion_keV": [
+    1.1,
+    1.3
+   ],
+   "convention": "Eq. (1): Y = 1/2 int n_D^2 <sv>_DD->n 2 pi r dr l tau, Bosch-Hale D(d,n)3He, uniform temperature, full radial integration over the 50 cm column"
+  },
+  "statement": "With the printed density law and dimensions, a uniform-temperature full-column evaluation of Eq. (1) gives 0.63-0.70 keV from the count uncertainty, below the printed 1.1-1.3 keV ion temperature (p. 4).",
+  "margin": {
+   "claim": "yield consistent with thermonuclear production at the measured temperature (p. 4)"
+  },
+  "paper_addresses": "Eq. (1) is the paper's own check; it gives no radial integration limit and no temperature profile, and no shot-matched density and temperature history for the yield ensemble.",
+  "charitable_readings": [
+   "a small hot region (e.g. a hot radius of about 0.56 mm under the printed density law at 1.2 keV, hand estimate)",
+   "a different joint density and temperature history over the neutron plateau"
+  ],
+  "flip": "the emitting integral (radial limit, temperature profile, joint density-temperature history), which the measurements leave open",
+  "cpu_s": 0.0
+ },
+ "zapq": {
+  "fit_over_table": {
+   "0.5": -0.0002662641041148994,
+   "1.0": -1.7866703000413153e-06,
+   "1.5": 4.381534288855349e-05,
+   "2.0": 0.00014121415306922458
+  },
+  "printed_p1_b_r0": {
+   "p": 1,
+   "b_m": 0.003,
+   "area_quad": 1.130973355292323e+40,
+   "area_analytic": 1.1309733552923255e+40,
+   "quad_rel": -2.1094237467877974e-15,
+   "T_keV_fit": [
+    0.6271658251641834,
+    0.6710602749460088,
+    0.7037727863639295
+   ],
+   "T_keV_table": [
+    0.6281545927250365,
+    0.6722551165353234,
+    0.7050690905344927
+   ]
+  },
+  "fixed_half_width_p2": {
+   "p": 2,
+   "b_m": 0.004661321922090111,
+   "area_quad": 9.101370710097768e+39,
+   "area_analytic": 9.101370710097788e+39,
+   "quad_rel": -2.220446049250313e-15,
+   "T_keV_fit": [
+    0.6480268250433079,
+    0.6939502922501132,
+    0.7282083865130676
+   ],
+   "T_keV_table": [
+    0.6491233148744203,
+    0.6952209161433239,
+    0.7295504501551902
+   ]
+  },
+  "printed_ion_keV": [
+   1.1,
+   1.3
+  ],
+  "cpu_s": 0.0
+ },
+ "tae": {
+  "inputs": {
+   "W": {
+    "value": 13000.0,
+    "paper": "Gota et al. 2024, Nucl. Fusion 64, 112014",
+    "page": 2,
+    "where": "abstract: approximate total plasma energy ~13 kJ (also p. 13); a separate summary from the 40 ms duration"
+   },
+   "P_max": {
+    "value": 20000000.0,
+    "paper": "Gota et al. 2024, Nucl. Fusion 64, 112014",
+    "page": 4,
+    "where": "section 2: injected neutral power up to ~20 MW (includes neutralisation); a ceiling"
+   },
+   "P_15": {
+    "value": 13000000.0,
+    "paper": "Gota et al. 2024, Nucl. Fusion 64, 112014",
+    "page": 4,
+    "where": "section 2: ~13 MW with all 15 keV beams"
+   },
+   "shine": {
+    "value": 0.15,
+    "paper": "Gota et al. 2024, Nucl. Fusion 64, 112014",
+    "page": 9,
+    "where": "section 3.3: shine-through 15 +- 5 % for the figure 8(a) data set (not used)"
+   },
+   "beams": {
+    "value": [
+     8,
+     140.0,
+     15000.0
+    ],
+    "paper": "Gota et al. 2024, Nucl. Fusion 64, 112014",
+    "page": 4,
+    "where": "section 2: eight injectors, ~140 A each, 15 keV (four tunable 15-40)"
+   },
+   "pairing": {
+    "value": "figure 4 pairs peak total energy with injected neutral power",
+    "paper": "Gota et al. 2024, Nucl. Fusion 64, 112014",
+    "page": 5,
+    "where": "figure 4 (pp. 5-7)"
+   }
+  },
+  "control": {
+   "ion_source_MW": 16.8,
+   "printed_input_MW": 13.0,
+   "ratio": 0.7738095238095238,
+   "printed_number_to_reproduce": false,
+   "convention": "no printed derived number to reproduce; only a nominal comparison of 8 x 140 A x 15 kV with the stated ~13 MW"
+  },
+  "bounds": {
+   "W_over_P_at_least_ms_20MW_ceiling": 0.65,
+   "W_over_P_at_13MW_ms": 1.0,
+   "note": "inequality: injected neutral power, not electrical and not absorbed; neither stored energy nor injected power fixes the loss power"
+  },
+  "blocked": "blocked on input: absolute absorbed (or injected) power per figure 8(a) bin; the figure gives I_inj normalised to I_nominal after duct losses, so no per-bin W/P pairing can be made",
+  "margin": {
+   "claim": "~13 kJ and sustainment to ~40 ms (separate summaries)",
+   "W_over_P_lower_bound_ms": 0.65
+  },
+  "paper_addresses": "Figure 4 relates peak stored energy to injected neutral power; the paper gives no absorbed-power pairing for figure 8 and no energy confinement time.",
+  "flip": "13 kJ reached well below the 20 MW ceiling, which raises the W/P scale",
+  "cpu_s": 0.0
+ },
+ "gf": {
+  "inputs": {
+   "LMC9": {
+    "value": {
+     "t0": 3.5,
+     "Te0": 239.0,
+     "s0": 57.0,
+     "t1": 6.38,
+     "Te1": 546.0,
+     "s1": 100.0
+    },
+    "paper": "Howard et al. 2026, Nucl. Fusion 67, 026048",
+    "page": 25,
+    "where": "table 2 (filtered AXUV ratios), LMC-9"
+   },
+   "LMC11": {
+    "value": {
+     "t0": 2.49,
+     "Te0": 210.0,
+     "s0": 53.0,
+     "t1": 5.47,
+     "Te1": 667.0,
+     "s1": 134.0
+    },
+    "paper": "Howard et al. 2026, Nucl. Fusion 67, 026048",
+    "page": 25,
+    "where": "table 2 (filtered AXUV ratios), LMC-11"
+   },
+   "dens9": {
+    "value": {
+     "factor": 8.0,
+     "t": 6.55
+    },
+    "paper": "Howard et al. 2026, Nucl. Fusion 67, 026048",
+    "page": 20,
+    "where": "section 3.2: core density x8 for LMC-9 at 6.55 ms"
+   },
+   "dens11": {
+    "value": {
+     "factor": 10.0,
+     "t": 5.36
+    },
+    "paper": "Howard et al. 2026, Nucl. Fusion 67, 026048",
+    "page": 20,
+    "where": "section 3.2: core density x10 for LMC-11 at 5.36 ms"
+   },
+   "claim": {
+    "value": "more than a three-fold increase in electron temperature, ten-fold density",
+    "paper": "Howard et al. 2026, Nucl. Fusion 67, 026048",
+    "page": 2,
+    "where": "abstract"
+   },
+   "model": {
+    "value": "pV^(5/3) constant in the ideal adiabatic case",
+    "paper": "Howard et al. 2026, Nucl. Fusion 67, 026048",
+    "page": 53,
+    "where": "appendix, ISM-plasma Eqs. (22)-(23)"
+   }
+  },
+  "control": {
+   "max_Te_ratio_table2": 3.176190476190476,
+   "printed": "more than three-fold",
+   "convention": "T_e(final) / T_e(initial) from table 2"
+  },
+  "rows": [
+   {
+    "shot": "LMC9",
+    "density_factor": 8.0,
+    "Te_ratio": 2.284518828451883,
+    "ideal_ratio": 3.9999999999999996,
+    "fraction_of_ideal": 0.5711297071129708,
+    "time_mismatch_ms": -0.16999999999999993
+   },
+   {
+    "shot": "LMC11",
+    "density_factor": 10.0,
+    "Te_ratio": 3.176190476190476,
+    "ideal_ratio": 4.641588833612778,
+    "fraction_of_ideal": 0.684289494405365,
+    "time_mismatch_ms": 0.10999999999999943
+   }
+  ],
+  "margin": {
+   "claim": "over three-fold electron heating with ten-fold density (abstract)",
+   "fraction_of_ideal": [
+    0.5711297071129708,
+    0.684289494405365
+   ],
+   "note": "ratios against the ideal (n2/n1)^(2/3) from nearby core-density measurements, with unmatched sampling and timing; the paper's uncertainties are not independent standard errors, so no significance is attached"
+  },
+  "paper_addresses": "The paper's model (section 4.5, pp. 39-42) already includes compression, Ohmic heating, exchange and transport; it does not set the measured ratio against the ideal (n2/n1)^(2/3) factor.",
+  "flip": "a smaller core density rise where the AXUV ratios sample (x3.45 / x5.66 would close the two gaps)",
+  "cpu_s": 0.0
+ }
+}

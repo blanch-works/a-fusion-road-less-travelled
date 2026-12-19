@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" font-family="DejaVu Sans, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+  <title>Cross-section of a levitated dipole</title>
+  <desc>A floating ring above a cross-section showing the plasma and magnetic field around the two cut faces of that same ring.</desc>
+  <rect id="paper" width="960" height="540" fill="#ffffff" />
+  <g id="machine">
+    <path d="M433.8,235 C433.8,25.69999999999999 94.09,25.69999999999999 94.09,235 C94.09,444.3 433.8,444.3 433.8,235Z" fill="#303841" fill-opacity=".11" />
+    <path d="M356.2,235 C356.2,151.8 221.16,151.8 221.16,235 C221.16,318.2 356.2,318.2 356.2,235Z" stroke="#303841" stroke-width="1.53" opacity=".76" fill="none" />
+    <path d="M377.8,235 C377.8,116.7 185.79,116.7 185.79,235 C185.79,353.3 377.8,353.3 377.8,235Z" stroke="#303841" stroke-width="1.53" opacity=".76" fill="none" />
+    <path d="M405.0,235 C405.0,72.5 141.25,72.5 141.25,235 C141.25,397.5 405.0,397.5 405.0,235Z" stroke="#303841" stroke-width="1.53" opacity=".76" fill="none" />
+    <path d="M433.8,235 C433.8,25.69999999999999 94.09,25.69999999999999 94.09,235 C94.09,444.3 433.8,444.3 433.8,235Z" stroke="#303841" stroke-width="1.53" opacity=".76" fill="none" />
+    <circle cx="305" cy="235" r="42" stroke="#303841" fill="none" stroke-width="2.6" />
+    <polyline points="275.30,205.30 275.30,205.30" stroke="#303841" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="263.83,226.67 296.67,193.83" stroke="#303841" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="263.07,237.34 307.34,193.07" stroke="#303841" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="264.43,245.87 315.87,194.43" stroke="#303841" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="267.10,253.10 323.10,197.10" stroke="#303841" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="270.77,259.33 329.33,200.77" stroke="#303841" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="275.30,264.70 334.70,205.30" stroke="#303841" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="280.67,269.23 339.23,210.67" stroke="#303841" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="286.90,272.90 342.90,216.90" stroke="#303841" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="294.13,275.57 345.57,224.13" stroke="#303841" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="302.66,276.93 346.93,232.66" stroke="#303841" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="313.33,276.17 346.17,243.33" stroke="#303841" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="334.70,264.70 334.70,264.70" stroke="#303841" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <path d="M526.2,235 C526.2,25.69999999999999 865.91,25.69999999999999 865.91,235 C865.91,444.3 526.2,444.3 526.2,235Z" fill="#303841" fill-opacity=".11" />
+    <path d="M603.8,235 C603.8,151.8 738.84,151.8 738.84,235 C738.84,318.2 603.8,318.2 603.8,235Z" stroke="#303841" stroke-width="1.53" opacity=".76" fill="none" />
+    <path d="M582.2,235 C582.2,116.7 774.21,116.7 774.21,235 C774.21,353.3 582.2,353.3 582.2,235Z" stroke="#303841" stroke-width="1.53" opacity=".76" fill="none" />
+    <path d="M555.0,235 C555.0,72.5 818.75,72.5 818.75,235 C818.75,397.5 555.0,397.5 555.0,235Z" stroke="#303841" stroke-width="1.53" opacity=".76" fill="none" />
+    <path d="M526.2,235 C526.2,25.69999999999999 865.91,25.69999999999999 865.91,235 C865.91,444.3 526.2,444.3 526.2,235Z" stroke="#303841" stroke-width="1.53" opacity=".76" fill="none" />
+    <circle cx="655" cy="235" r="42" stroke="#303841" fill="none" stroke-width="2.6" />
+    <polyline points="625.30,205.30 625.30,205.30" stroke="#303841" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="613.83,226.67 646.67,193.83" stroke="#303841" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="613.07,237.34 657.34,193.07" stroke="#303841" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="614.43,245.87 665.87,194.43" stroke="#303841" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="617.10,253.10 673.10,197.10" stroke="#303841" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="620.77,259.33 679.33,200.77" stroke="#303841" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="625.30,264.70 684.70,205.30" stroke="#303841" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="630.67,269.23 689.23,210.67" stroke="#303841" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="636.90,272.90 692.90,216.90" stroke="#303841" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="644.13,275.57 695.57,224.13" stroke="#303841" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="652.66,276.93 696.93,232.66" stroke="#303841" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="663.33,276.17 696.17,243.33" stroke="#303841" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="684.70,264.70 684.70,264.70" stroke="#303841" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="153.00,60.00 153.00,108.00 203.00,149.00" stroke="#303841" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="203" cy="149" r="3" fill="#303841" />
+    <text x="153" y="48" text-anchor="middle" fill="#303841" font-size="21" font-weight="bold">
+      <tspan x="153" y="48">Plasma</tspan>
+    </text>
+    <text x="480" y="48" text-anchor="middle" fill="#303841" font-size="21" font-weight="bold">
+      <tspan x="480" y="48">Levitated ring magnet</tspan>
+    </text>
+    <ellipse cx="480" cy="98" rx="89" ry="30" fill="none" stroke="#303841" stroke-width="2.6" />
+    <ellipse cx="480" cy="98" rx="66" ry="14" fill="none" stroke="#303841" stroke-width="2.6" />
+    <path d="M391 98 V109 A89 30 0 0 0 569 109 V98" fill="none" stroke="#303841" stroke-width="2.6" />
+    <polyline points="402.00,98.00 305.00,193.00" stroke="#303841" fill="none" stroke-width="1.4400000000000002" opacity="1" stroke-dasharray="5 4" />
+    <polyline points="558.00,98.00 655.00,193.00" stroke="#303841" fill="none" stroke-width="1.4400000000000002" opacity="1" stroke-dasharray="5 4" />
+    <polyline points="808.00,61.00 864.00,126.00 836.00,183.00" stroke="#303841" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="836" cy="183" r="3" fill="#303841" />
+    <text x="808" y="48" text-anchor="middle" fill="#303841" font-size="21" font-weight="normal">
+      <tspan x="808" y="48">Magnetic field</tspan>
+    </text>
+    <polyline points="408.00,323.00 386.00,323.00 333.00,263.00" stroke="#303841" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="333" cy="263" r="3" fill="#303841" />
+    <text x="480" y="332" text-anchor="middle" fill="#303841" font-size="21" font-weight="normal">
+      <tspan x="480" y="332">Heat stored</tspan>
+      <tspan x="480" y="359">in flight</tspan>
+    </text>
+    <polyline points="384.00,389.00 305.00,389.00 305.00,277.00" stroke="#303841" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="305" cy="277" r="3" fill="#303841" />
+    <text x="480" y="396" text-anchor="middle" fill="#303841" font-size="21" font-weight="normal">
+      <tspan x="480" y="396">Docks for cooling</tspan>
+    </text>
+  </g>
+  <g id="stop">
+    <circle cx="655" cy="267" r="10" fill="none" stroke="#B3480C" stroke-width="2.6" />
+    <polyline points="655.00,267.00 655.00,420.00 480.00,420.00 480.00,442.00" stroke="#B3480C" fill="none" stroke-width="2.6" opacity="1" />
+    <text x="480" y="474" text-anchor="middle" fill="#B3480C" font-size="22" font-weight="bold">
+      <tspan x="480" y="474">The minimum thermal-storage volumes fit inside the gross envelope</tspan>
+      <tspan x="480" y="502">limits, leaving the installed space and the power accounting open.</tspan>
+    </text>
+  </g>
+</svg>

@@ -1,0 +1,77 @@
+{
+  "test": "T-255",
+  "sources": {
+    "t254_linked_pressure.json": "01ac3ff7683a8664b888a99c65c9f67e43c5ee21cbefad86ef2063ea7544e14a",
+    "Qiu_2026_Novel_Linked_Mirror_2610.33529.pdf": "1e2d2aeb47df491d05044dd7f3fa897f24eaa3162d30f32bdd359637cb3fd0bc",
+    "t255_linked_wall.py": "c74286090a7a49b0d825805d572e2e51e6e23c662b4108dff9ca66e77956f5ae"
+  },
+  "neutron_MW": 2403.4090909090914,
+  "volume_m3": 159.2468463997253,
+  "rows": [
+    {
+      "mean_Bmin_over_B": 0.25,
+      "load_MW_m2": 2,
+      "scale": 6.662515264990059,
+      "straight_m": 31.980073271952282,
+      "bend_m": 7.9950183179880705,
+      "axis_loop_m": 114.19432817011887,
+      "midpoint_radius_m": 1.332503052998012,
+      "first_order_major_bound_m": 2.0599266831658958,
+      "radius_for_load_m": 1.6748399120153177,
+      "zero_gap_wall_m": 2.0599266831658958,
+      "radial_space_m": 5.935091634822175,
+      "minimum_bend_infimum_m": 2.4165746144816644,
+      "wall_outer_length_m": 52.089963274260214,
+      "wall_outer_width_m": 20.10989000230793
+    },
+    {
+      "mean_Bmin_over_B": 1.0,
+      "load_MW_m2": 2,
+      "scale": 4.197121613803447,
+      "straight_m": 20.146183746256547,
+      "bend_m": 5.036545936564137,
+      "axis_loop_m": 71.93791892006793,
+      "midpoint_radius_m": 0.8394243227606895,
+      "first_order_major_bound_m": 1.2976724946804197,
+      "radius_for_load_m": 2.6586426382114414,
+      "zero_gap_wall_m": 2.6586426382114414,
+      "radial_space_m": 2.3779032983526953,
+      "minimum_bend_infimum_m": 3.1748817415085604,
+      "wall_outer_length_m": 35.5365608958077,
+      "wall_outer_width_m": 15.390377149551156
+    },
+    {
+      "mean_Bmin_over_B": 0.25,
+      "load_MW_m2": 3,
+      "scale": 6.662515264990059,
+      "straight_m": 31.980073271952282,
+      "bend_m": 7.9950183179880705,
+      "axis_loop_m": 114.19432817011887,
+      "midpoint_radius_m": 1.332503052998012,
+      "first_order_major_bound_m": 2.0599266831658958,
+      "radius_for_load_m": 1.1165599413435452,
+      "zero_gap_wall_m": 2.0599266831658958,
+      "radial_space_m": 5.935091634822175,
+      "minimum_bend_infimum_m": 2.0599266831658958,
+      "wall_outer_length_m": 52.089963274260214,
+      "wall_outer_width_m": 20.10989000230793
+    },
+    {
+      "mean_Bmin_over_B": 1.0,
+      "load_MW_m2": 3,
+      "scale": 4.197121613803447,
+      "straight_m": 20.146183746256547,
+      "bend_m": 5.036545936564137,
+      "axis_loop_m": 71.93791892006793,
+      "midpoint_radius_m": 0.8394243227606895,
+      "first_order_major_bound_m": 1.2976724946804197,
+      "radius_for_load_m": 1.7724284254742946,
+      "zero_gap_wall_m": 1.7724284254742946,
+      "radial_space_m": 3.264117511089842,
+      "minimum_bend_infimum_m": 2.3229929133727465,
+      "wall_outer_length_m": 33.76413247033341,
+      "wall_outer_width_m": 13.617948724076863
+    }
+  ],
+  "assumptions": "First order, circular swept tube, global mean, no build or axis shift."
+}

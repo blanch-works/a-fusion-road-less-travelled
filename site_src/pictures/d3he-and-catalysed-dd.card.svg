@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540">
+  <title>Deuterium cycles</title>
+  <desc>Deuterium breeds helium-3 and tritium. Tritium can return to burn, go to storage for decay or leave as a product.</desc>
+  <rect id="paper" width="960" height="540" fill="#ffffff" />
+  <g fill="none">
+    <ellipse cx="205" cy="265" rx="137.0" ry="99.0" fill="#176497" opacity="0.035" />
+    <ellipse cx="205" cy="265" rx="132.13" ry="95.48" fill="#176497" opacity="0.035" />
+    <ellipse cx="205" cy="265" rx="127.26" ry="91.96" fill="#176497" opacity="0.035" />
+    <ellipse cx="205" cy="265" rx="122.39" ry="88.44" fill="#176497" opacity="0.035" />
+    <ellipse cx="205" cy="265" rx="117.52" ry="84.92" fill="#176497" opacity="0.035" />
+    <ellipse cx="205" cy="265" rx="112.64" ry="81.4" fill="#176497" opacity="0.035" />
+    <ellipse cx="205" cy="265" rx="107.77" ry="77.88" fill="#176497" opacity="0.035" />
+    <ellipse cx="205" cy="265" rx="102.9" ry="74.36" fill="#176497" opacity="0.035" />
+    <ellipse cx="205" cy="265" rx="98.03" ry="70.84" fill="#176497" opacity="0.035" />
+    <ellipse cx="205" cy="265" rx="93.16" ry="67.32" fill="#176497" opacity="0.035" />
+    <ellipse cx="205" cy="265" rx="88.29" ry="63.8" fill="#176497" opacity="0.035" />
+    <ellipse cx="205" cy="265" rx="83.42" ry="60.28" fill="#176497" opacity="0.035" />
+    <ellipse cx="205" cy="265" rx="78.55" ry="56.76" fill="#176497" opacity="0.035" />
+    <ellipse cx="205" cy="265" rx="73.68" ry="53.24" fill="#176497" opacity="0.035" />
+    <ellipse cx="205" cy="265" rx="68.8" ry="49.72" fill="#176497" opacity="0.035" />
+    <ellipse cx="205" cy="265" rx="63.93" ry="46.2" fill="#176497" opacity="0.035" />
+    <ellipse cx="205" cy="265" rx="59.06" ry="42.68" fill="#176497" opacity="0.035" />
+    <ellipse cx="205" cy="265" rx="54.19" ry="39.16" fill="#176497" opacity="0.035" />
+    <ellipse cx="205" cy="265" rx="49.32" ry="35.64" fill="#176497" opacity="0.035" />
+    <ellipse cx="205" cy="265" rx="44.45" ry="32.12" fill="#176497" opacity="0.035" />
+    <ellipse cx="205" cy="265" rx="39.58" ry="28.6" fill="#176497" opacity="0.035" />
+    <ellipse cx="205" cy="265" rx="34.71" ry="25.08" fill="#176497" opacity="0.035" />
+    <ellipse cx="205" cy="265" rx="29.84" ry="21.56" fill="#176497" opacity="0.035" />
+    <ellipse cx="205" cy="265" rx="24.96" ry="18.04" fill="#176497" opacity="0.035" />
+    <ellipse cx="205" cy="265" rx="20.09" ry="14.52" fill="#176497" opacity="0.035" />
+    <ellipse cx="205" cy="265" rx="15.22" ry="11.0" fill="#176497" opacity="0.035" />
+    <ellipse cx="205" cy="265" rx="10.35" ry="7.48" fill="#176497" opacity="0.035" />
+    <ellipse cx="205" cy="265" rx="5.48" ry="3.96" fill="#176497" opacity="0.035" />
+    <ellipse cx="205" cy="265" rx="137" ry="99" stroke="#176497" stroke-width="1.8" />
+    <ellipse cx="157" cy="257" rx="18" ry="18" stroke="#176497" stroke-width="2.4" fill="#f3f6f8" />
+    <ellipse cx="157" cy="257" rx="14.94" ry="14.94" stroke="#176497" stroke-width="1.4" fill="#176497" fill-opacity="0.26" />
+    <ellipse cx="208" cy="284" rx="18" ry="18" stroke="#176497" stroke-width="2.4" fill="#f3f6f8" />
+    <ellipse cx="208" cy="284" rx="14.94" ry="14.94" stroke="#176497" stroke-width="1.4" fill="#176497" fill-opacity="0.26" />
+    <ellipse cx="235" cy="236" rx="18" ry="18" stroke="#176497" stroke-width="2.4" fill="#f3f6f8" />
+    <ellipse cx="235" cy="236" rx="14.94" ry="14.94" stroke="#176497" stroke-width="1.4" fill="#176497" fill-opacity="0.26" />
+    <path d="M297 194Q344 132 440 132" stroke="#146f60" stroke-width="2.4" opacity="1" />
+    <path d="M-12 -6L0 0L-12 6" stroke="#146f60" stroke-width="2.4" opacity="1" transform="translate(440 132) rotate(0)" />
+    <ellipse cx="466" cy="132" rx="24" ry="24" stroke="#146f60" stroke-width="2.4" fill="#f3f6f8" />
+    <ellipse cx="466" cy="132" rx="19.919999999999998" ry="19.919999999999998" stroke="#146f60" stroke-width="1.4" fill="#146f60" fill-opacity="0.26" />
+    <path d="M466 159C466 228 399 238 340 238" stroke="#aa430a" stroke-width="3.5" opacity="1" />
+    <polygon points="340.0,238.0 359.0,230.0 355.0,238.0 359.0,246.0" fill="#aa430a" />
+    <path d="M341 284H524" stroke="#146f60" stroke-width="2.4" opacity="1" />
+    <path d="M-12 -6L0 0L-12 6" stroke="#146f60" stroke-width="2.4" opacity="1" transform="translate(524 284) rotate(0)" />
+    <ellipse cx="553" cy="284" rx="26" ry="26" stroke="#176497" stroke-width="2.4" fill="#f3f6f8" />
+    <ellipse cx="553" cy="284" rx="21.58" ry="21.58" stroke="#176497" stroke-width="1.4" fill="#176497" fill-opacity="0.26" />
+    <path d="M553 313V392H366Q309 392 286 347" stroke="#146f60" stroke-width="2.4" opacity="1" />
+    <path d="M-12 -6L0 0L-12 6" stroke="#146f60" stroke-width="2.4" opacity="1" transform="translate(286 347) rotate(-117)" />
+    <path d="M583 284H877" stroke="#146f60" stroke-width="2.4" opacity="1" />
+    <path d="M-12 -6L0 0L-12 6" stroke="#146f60" stroke-width="2.4" opacity="1" transform="translate(877 284) rotate(0)" />
+    <path d="M577 265L693 163" stroke="#146f60" stroke-width="2.4" opacity="1" />
+    <path d="M-12 -6L0 0L-12 6" stroke="#146f60" stroke-width="2.4" opacity="1" transform="translate(693 163) rotate(-41)" />
+    <path d="M694 98H842V163H694Z" stroke="#303841" stroke-width="2.4" opacity="1" fill="#f3f6f8" />
+    <ellipse cx="732" cy="130" rx="13" ry="13" stroke="#146f60" stroke-width="2.4" fill="#f3f6f8" />
+    <ellipse cx="732" cy="130" rx="10.79" ry="10.79" stroke="#146f60" stroke-width="1.4" fill="#146f60" fill-opacity="0.26" />
+    <ellipse cx="768" cy="130" rx="13" ry="13" stroke="#146f60" stroke-width="2.4" fill="#f3f6f8" />
+    <ellipse cx="768" cy="130" rx="10.79" ry="10.79" stroke="#146f60" stroke-width="1.4" fill="#146f60" fill-opacity="0.26" />
+    <ellipse cx="804" cy="130" rx="13" ry="13" stroke="#146f60" stroke-width="2.4" fill="#f3f6f8" />
+    <ellipse cx="804" cy="130" rx="10.79" ry="10.79" stroke="#146f60" stroke-width="1.4" fill="#146f60" fill-opacity="0.26" />
+    <path d="M694 132H495" stroke="#146f60" stroke-width="2.4" opacity="1" />
+    <path d="M-12 -6L0 0L-12 6" stroke="#146f60" stroke-width="2.4" opacity="1" transform="translate(495 132) rotate(180)" />
+  </g>
+</svg>

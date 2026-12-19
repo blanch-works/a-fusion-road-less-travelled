@@ -1,0 +1,66 @@
+{
+  "test": "T-254",
+  "reference_m3": 159.2468463997253,
+  "reference_W": 3000000000.0000014,
+  "sources": {
+    "t243_budget.json": "fed73ab810cbd16d60686209cc3553634f83d308c0910406212f1574ab7c036d",
+    "t251_short_mirror.json": "b3beb3590ce90c49d10c5b40f23a0ad0fd348f28043a6c1b95611c799766e4c8",
+    "Qiu_2026_Novel_Linked_Mirror_2610.33529.pdf": "1e2d2aeb47df491d05044dd7f3fa897f24eaa3162d30f32bdd359637cb3fd0bc",
+    "t254_linked_pressure.py": "3aaf446923adeb12b372b423ad15650bef791b881976868357b7e7a63c696b46"
+  },
+  "assumption": "R=4, isothermal 30 keV pure 50:50 DT, constant dV/ds. Shift reference from Qiu et al. section II, Fig. 9. Screen only, no stability or heating inference.",
+  "rows": [
+    {
+      "m": 1,
+      "moment_exact": "8/15",
+      "moment_quad": 0.5333333333333333,
+      "peak_over_uniform": 1.3693063937629153,
+      "peak_Pa": 2632644.8506484954,
+      "shift_beta": 0.25,
+      "mid_T_at_shift": 5.144534255682645,
+      "max_axis_T_at_shift": 20.57813702273058,
+      "fields": [
+        {
+          "mid_T": 5.0,
+          "max_axis_T": 20.0,
+          "beta": 0.26466232707892184,
+          "below_shift_reference": false,
+          "volume_at_shift_over_reference": 1.1207383579972834
+        },
+        {
+          "mid_T": 6.25,
+          "max_axis_T": 25.0,
+          "beta": 0.16938388933051,
+          "below_shift_reference": true,
+          "volume_at_shift_over_reference": 0.4590544314356873
+        }
+      ]
+    },
+    {
+      "m": 3,
+      "moment_exact": "1024/3003",
+      "moment_quad": 0.340992340992341,
+      "peak_over_uniform": 1.7124885948525321,
+      "peak_Pa": 3292451.0551970634,
+      "shift_beta": 0.15,
+      "mid_T_at_shift": 7.427351271598015,
+      "max_axis_T_at_shift": 29.70940508639206,
+      "fields": [
+        {
+          "mid_T": 5.0,
+          "max_axis_T": 20.0,
+          "beta": 0.3309932814702519,
+          "below_shift_reference": false,
+          "volume_at_shift_over_reference": 4.8691801057086845
+        },
+        {
+          "mid_T": 6.25,
+          "max_axis_T": 25.0,
+          "beta": 0.2118357001409612,
+          "below_shift_reference": false,
+          "volume_at_shift_over_reference": 1.9944161712982773
+        }
+      ]
+    }
+  ]
+}

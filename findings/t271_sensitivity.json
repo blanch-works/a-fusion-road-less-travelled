@@ -1,0 +1,44 @@
+{
+ "after40_MW": {
+  "0.6": {
+   "nominal_full": 150.02083791097073,
+   "nominal_partial70": -28.956434816302043,
+   "upper_full": 71.65798135475852,
+   "upper_partial70": -107.31929137251426
+  },
+  "0.8": {
+   "nominal_full": 237.29903001290913,
+   "nominal_partial70": 58.32175728563635,
+   "upper_full": 158.0017314599005,
+   "upper_partial70": -20.97554126737229
+  },
+  "1.0": {
+   "nominal_full": 290.0668748540822,
+   "nominal_partial70": 111.08960212680942,
+   "upper_full": 210.15059917532216,
+   "upper_partial70": 31.17332644804938
+  },
+  "1.2": {
+   "nominal_full": 325.4286123469241,
+   "nominal_partial70": 146.45133961965135,
+   "upper_full": 245.07095546463609,
+   "upper_partial70": 66.09368273736332
+  },
+  "1.4": {
+   "nominal_full": 350.78266764829755,
+   "nominal_partial70": 171.80539492102477,
+   "upper_full": 270.0939278683872,
+   "upper_partial70": 91.11665514111445
+  }
+ },
+ "flips": [
+  "nominal_partial70",
+  "upper_partial70"
+ ],
+ "sources": {
+  "findings/t249_density.json": "777a154af93c55a35f03c4050d6fad456de8a55542cc0adc77b7f326d4fb0bfc",
+  "scripts/c17_batches.py": "ea3ee1c4252e643401a53bd369179dc8899e3a581b6d2b1c3e13bd62784ad4ce",
+  "scripts/t271_mirror.py": "15a3ca9038266b94d7b58ecf7d94f67675750c82473cf2c4e2ca897ef7602a8a",
+  "scripts/t271_paths.py": "4efff6c8d35c501a4b55689830574d0692e8d466fb89d707dd0ccdf772f130ef"
+ }
+}

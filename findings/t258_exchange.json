@@ -1,0 +1,163 @@
+{
+  "test": "T-258",
+  "sources": {
+    "t243_budget.json": "fed73ab810cbd16d60686209cc3553634f83d308c0910406212f1574ab7c036d",
+    "t251_short_mirror.json": "b3beb3590ce90c49d10c5b40f23a0ad0fd348f28043a6c1b95611c799766e4c8",
+    "t252_barrier.json": "45239876f4e33d4514cd9d8ca21054da0e023ce129685c5d017b04f4919dfaf0",
+    "t253_requirements.json": "890451bf5468cab9f910f23643b45b39946c3d9a84164f90a80327e7a855426d",
+    "t257_linked_budget.json": "615c20c1bbad107c00f570eb474ff79110cf22824db874c2737575e769d4e620",
+    "t258_exchange.py": "b7ac6855307e6681c00d2524cc3ac5bd0f4bf463a789237522d2a99b12444bae"
+  },
+  "rows": {
+    "nominal": {
+      "pump_A": 1416.0915002675986,
+      "outward": {
+        "retained": 0.0,
+        "escaping_replacement_A": 1416.0915002675986,
+        "electron_end_A": 2018.3192661239186,
+        "electron_x": 6.687660756511468,
+        "min_beam_W": 202501084.5382666,
+        "margin_W": -126550740.88138139
+      },
+      "retained": {
+        "retained": 1.0,
+        "escaping_replacement_A": 0.0,
+        "electron_end_A": 602.22776585632,
+        "electron_x": 7.7421164119058545,
+        "min_beam_W": 42482745.008027956,
+        "margin_W": 341009856.06967556
+      },
+      "thresholds": [
+        {
+          "other_unreturned_W": 0.0,
+          "goal_W": 0.0,
+          "limit": {
+            "retained": 0.2789111267226588,
+            "escaping_replacement_A": 1021.1278243855825,
+            "electron_end_A": 1623.3555902419025,
+            "electron_x": 6.875965300674641,
+            "min_beam_W": 157870189.16359878,
+            "margin_W": -5.960464477539063e-08,
+            "fits_gross_aux_floor": true
+          }
+        },
+        {
+          "other_unreturned_W": 0.0,
+          "goal_W": 236451086.44285774,
+          "limit": {
+            "retained": 0.7848496185042338,
+            "escaping_replacement_A": 304.67262651548566,
+            "electron_end_A": 906.9003923718058,
+            "electron_x": 7.3828801860672115,
+            "min_beam_W": 76910751.80427784,
+            "margin_W": 236451086.4428579,
+            "fits_gross_aux_floor": true
+          }
+        },
+        {
+          "other_unreturned_W": 40000000.0,
+          "goal_W": 0.0,
+          "limit": {
+            "retained": 0.3660162591449101,
+            "escaping_replacement_A": 897.7789867327486,
+            "electron_end_A": 1500.0067525890686,
+            "electron_x": 6.944479516947707,
+            "min_beam_W": 143931770.50882855,
+            "margin_W": -1.1920928955078125e-07,
+            "fits_gross_aux_floor": true
+          }
+        },
+        {
+          "other_unreturned_W": 40000000.0,
+          "goal_W": 236451086.44285774,
+          "limit": {
+            "retained": 0.8679287936767792,
+            "escaping_replacement_A": 187.02491270440126,
+            "electron_end_A": 789.2526785607213,
+            "electron_x": 7.504556146555053,
+            "min_beam_W": 63616560.1436253,
+            "margin_W": 236451086.4428575,
+            "fits_gross_aux_floor": true
+          }
+        }
+      ]
+    },
+    "upper": {
+      "pump_A": 1907.9854176743925,
+      "outward": {
+        "retained": 0.0,
+        "escaping_replacement_A": 1907.9854176743925,
+        "electron_end_A": 2510.2131835307127,
+        "electron_x": 6.499829230630683,
+        "min_beam_W": 272841914.7274381,
+        "margin_W": -318327289.13384664
+      },
+      "retained": {
+        "retained": 1.0,
+        "escaping_replacement_A": 0.0,
+        "electron_end_A": 602.22776585632,
+        "electron_x": 7.7421164119058545,
+        "min_beam_W": 57239562.530231774,
+        "margin_W": 304117812.264166
+      },
+      "thresholds": [
+        {
+          "other_unreturned_W": 0.0,
+          "goal_W": 0.0,
+          "limit": {
+            "retained": 0.52445375777801,
+            "escaping_replacement_A": 907.3352955894114,
+            "electron_end_A": 1509.5630614457314,
+            "electron_x": 6.938970114662889,
+            "min_beam_W": 159768450.93183526,
+            "margin_W": 0.0,
+            "fits_gross_aux_floor": true
+          }
+        },
+        {
+          "other_unreturned_W": 0.0,
+          "goal_W": 236451086.44285774,
+          "limit": {
+            "retained": 0.8972105487537194,
+            "escaping_replacement_A": 196.12077406865626,
+            "electron_end_A": 798.3485399249763,
+            "electron_x": 7.494511909907058,
+            "min_beam_W": 79401209.99998993,
+            "margin_W": 236451086.44285712,
+            "fits_gross_aux_floor": true
+          }
+        },
+        {
+          "other_unreturned_W": 40000000.0,
+          "goal_W": 0.0,
+          "limit": {
+            "retained": 0.5887201029763617,
+            "escaping_replacement_A": 784.7160461037276,
+            "electron_end_A": 1386.9438119600477,
+            "electron_x": 7.012515317190713,
+            "min_beam_W": 145912475.73995298,
+            "margin_W": -5.960464477539063e-08,
+            "fits_gross_aux_floor": true
+          }
+        },
+        {
+          "other_unreturned_W": 40000000.0,
+          "goal_W": 236451086.44285774,
+          "limit": {
+            "retained": 0.9582372089058974,
+            "escaping_replacement_A": 79.68279640892982,
+            "electron_end_A": 681.9105622652498,
+            "electron_x": 7.632848972078801,
+            "min_beam_W": 66243718.52444084,
+            "margin_W": 236451086.44285768,
+            "fits_gross_aux_floor": true
+          }
+        }
+      ]
+    }
+  },
+  "direct_A": 602.22776585632,
+  "dip_V": 30000.0,
+  "crest_V": 113000.0,
+  "scope": "Ideal exchange, no exhaust recovery. Endpoints use zero other overhead."
+}

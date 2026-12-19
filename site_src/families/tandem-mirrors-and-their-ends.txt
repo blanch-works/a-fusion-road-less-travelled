@@ -1,0 +1,13 @@
+A plain tandem mirror holds hot fuel between strong magnetic fields and electric hills built by beams. Each helium nucleus carries twice a fuel ion’s charge, so the hills also trap cooled ash. In our calculations, gradual refill after clearing the ash put the adverse case over budget. We closed the plain tandem. In the pumped version, local charge imbalance closed the prescribed profiles. The split-ridge proposal stays parked and exhaust collection remains conditional.
+[report/dossiers/01_plain_dt_tandem.md:4]
+[report/dossiers/01_plain_dt_tandem.md:11]
+[report/dossiers/04_helium_exits.md:11]
+[report/dossiers/01_plain_dt_tandem.md:6]
+[report/dossiers/02_sloshing_pumped_tandem.md:4]
+[report/dossiers/02_sloshing_pumped_tandem.md:6]
+[report/dossiers/02_sloshing_pumped_tandem.md:11]
+[report/dossiers/03_split_ridge_and_rings.md:4]
+[report/dossiers/03_split_ridge_and_rings.md:7]
+[report/dossiers/03_split_ridge_and_rings.md:11]
+[report/dossiers/05_end_conversion.md:7]
+[report/dossiers/05_end_conversion.md:11]

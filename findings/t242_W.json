@@ -1,0 +1,345 @@
+{
+ "test": "T-242",
+ "arm": "W",
+ "what": "T-242: offline score of the local 96 x 180 resonance box, W gate (--arm W) or W/H pair (--arm H) (numpy only, no runs).",
+ "seed": 1,
+ "inputs": {
+  "W": "logs/t242/W"
+ },
+ "W": {
+  "config": {
+   "d": 0.2,
+   "eta_e": 0.5,
+   "eta_i": 0.0,
+   "kappa_b": 0.1875,
+   "d_kappa_b": 0.037500000000000006,
+   "total_pressure_slope_d_2_plus_eta_e": 0.5
+  },
+  "grid": {
+   "nx": 96,
+   "ny": 180,
+   "lx": 3.191060780883806,
+   "ly": 5.9832389641571355,
+   "n_my": 91,
+   "kept_modes": 3062
+  },
+  "visibility": {
+   "m4": {
+    "m_y": 4,
+    "k_x": 0,
+    "column": 128,
+    "early_mean_sq": 4.28986365908013e-17,
+    "peak_mean_sq": 4.7252607293310606e-07,
+    "window_end_index": 402,
+    "window_end_step": 34974,
+    "ratio": 11014943841.698439,
+    "visible": true
+   },
+   "m5": {
+    "m_y": 5,
+    "k_x": 0,
+    "column": 160,
+    "early_mean_sq": 2.559607368032802e-16,
+    "peak_mean_sq": 3.179327117822271e-07,
+    "window_end_index": 349,
+    "window_end_step": 30363,
+    "ratio": 1242115160.9146044,
+    "visible": true
+   }
+  },
+  "gate": {
+   "target_m_y": 5,
+   "grew": true,
+   "covered": true,
+   "visible": true,
+   "passed": true,
+   "reasons": []
+  },
+  "primary": {
+   "clock": "global peak",
+   "development": {
+    "t_peak": 116.60410795592583,
+    "step_peak": 35322,
+    "W_peak": 0.0001316907037599456,
+    "index_peak": 406,
+    "window": [
+     146.60410795592583,
+     246.60410795592583
+    ],
+    "record_end_t": 287.2022363446449,
+    "W_min_before": 1.9904636328476883e-12,
+    "t_min_before": 2.8720223634464492,
+    "ln_growth": 18.007598984806357,
+    "grew": true,
+    "n_samples_in_window": 348,
+    "covered": true,
+    "passed": true,
+    "reason": null
+   },
+   "summary": {
+    "n_samples_used": 344,
+    "steps": [
+     44457,
+     74298
+    ],
+    "means": {
+     "D": {
+      "total": 0.0009870290666577463
+     },
+     "ge": {
+      "electric": 0.00023523218633700227,
+      "magnetic": -3.7805308626181585e-05,
+      "total": 0.0001974268777108207
+     },
+     "qe": {
+      "electric": 0.0006040134448755385,
+      "magnetic": -0.00025207821294912094,
+      "total": 0.00035193523192641747
+     },
+     "qi": {
+      "total": 0.00012899448580965239
+     },
+     "qe_minus_ge": {
+      "electric": 0.00036878125853853617,
+      "magnetic": -0.00021427290432293937,
+      "total": 0.0001545083542155968
+     }
+    },
+    "moments": {
+     "particle": 0.00012868085740683267,
+     "anchor": 0.0001289944858096524,
+     "storage": -0.00026862653225632284
+    },
+    "S": {
+     "particle": 0.0004806160893332501,
+     "anchor": 0.00048092971773606985
+    },
+    "qe_minus_ge_over_ge": 0.7826105341234822,
+    "bands": {
+     "qe": {
+      "m0": -6.302458964110453e-09,
+      "m1_3": 1.6851605164172746e-06,
+      "m4": 2.626365981276007e-06,
+      "m5": 3.676470644745528e-06,
+      "m6_up": 0.00034395353724294277,
+      "total": 0.00035193523192641747
+     },
+     "qe_electric": {
+      "m0": 3.5911609705859285e-21,
+      "m1_3": 1.2075684555935534e-06,
+      "m4": 3.327082145740146e-06,
+      "m5": 5.313050879630681e-06,
+      "m6_up": 0.0005941657433945742,
+      "total": 0.0006040134448755386
+     },
+     "qe_magnetic": {
+      "m0": -6.302458964114044e-09,
+      "m1_3": 4.775920608237212e-07,
+      "m4": -7.00716164464139e-07,
+      "m5": -1.6365802348851528e-06,
+      "m6_up": -0.00025021220615163134,
+      "total": -0.0002520782129491211
+     },
+     "ge": {
+      "m0": -1.796179220589168e-09,
+      "m1_3": 6.135038288321405e-07,
+      "m4": 9.76541751028706e-07,
+      "m5": 1.2241266260873722e-06,
+      "m6_up": 0.00019461450168409289,
+      "total": 0.00019742687771082048
+     },
+     "qi": {
+      "m0": -4.310535773004772e-22,
+      "m1_3": 5.488019433975588e-07,
+      "m4": 9.675267511573785e-07,
+      "m5": 1.0831768302014804e-06,
+      "m6_up": 0.00012639498028489598,
+      "total": 0.0001289944858096524
+     },
+     "qe_plus_qi": {
+      "m0": -6.302458964110884e-09,
+      "m1_3": 2.2339624598148334e-06,
+      "m4": 3.5938927324333856e-06,
+      "m5": 4.7596474749470084e-06,
+      "m6_up": 0.00047034851752783877,
+      "total": 0.00048092971773606985
+     }
+    },
+    "band_total_minus_series": {
+     "qe": 0.0,
+     "qi": 2.710505431213761e-20,
+     "ge": -2.168404344971009e-19
+    }
+   }
+  },
+  "fixed": {
+   "clock": "fixed",
+   "descriptive": true,
+   "indices": [
+    488,
+    768
+   ],
+   "context": {
+    "W_span_max": 0.0001263508340669041,
+    "w2i_max": {
+     "span": 0.010175616301617656,
+     "record": 0.014235880277379159
+    },
+    "w2e_max": {
+     "span": 0.023687417613904208,
+     "record": 0.03329263353518837
+    },
+    "ky0_fraction": 0.029046525854970813
+   },
+   "original_development": {
+    "passed": false,
+    "reason": "peak within 30 of window"
+   },
+   "summary": {
+    "n_samples_used": 280,
+    "steps": [
+     42456,
+     66729
+    ],
+    "means": {
+     "D": {
+      "total": 0.0010140514559329908
+     },
+     "ge": {
+      "electric": 0.0002422842499218717,
+      "magnetic": -3.9450541530404954e-05,
+      "total": 0.00020283370839146674
+     },
+     "qe": {
+      "electric": 0.0006296365320792845,
+      "magnetic": -0.000265763903284238,
+      "total": 0.0003638726287950466
+     },
+     "qi": {
+      "total": 0.00013088053458778048
+     },
+     "qe_minus_ge": {
+      "electric": 0.0003873522821574129,
+      "magnetic": -0.00022631336175383304,
+      "total": 0.00016103892040357983
+     }
+    },
+    "moments": {
+     "particle": 0.0001325510330080815,
+     "anchor": 0.0001308805345877805,
+     "storage": -0.00019489374210944127
+    },
+    "S": {
+     "particle": 0.0004964236618031281,
+     "anchor": 0.0004947531633828271
+    },
+    "qe_minus_ge_over_ge": 0.7939455511643881,
+    "bands": {
+     "qe": {
+      "m0": -8.175871451818121e-09,
+      "m1_3": 1.5037779864009518e-06,
+      "m4": 2.43416123248886e-06,
+      "m5": 3.6145564807592674e-06,
+      "m6_up": 0.0003563283089668496,
+      "total": 0.00036387262879504685
+     },
+     "qe_electric": {
+      "m0": 7.952286360773997e-21,
+      "m1_3": 1.1574738455588946e-06,
+      "m4": 2.77783757676287e-06,
+      "m5": 4.974000794226102e-06,
+      "m6_up": 0.0006207272198627371,
+      "total": 0.000629636532079285
+     },
+     "qe_magnetic": {
+      "m0": -8.175871451826073e-09,
+      "m1_3": 3.463041408420573e-07,
+      "m4": -3.4367634427401017e-07,
+      "m5": -1.3594443134668346e-06,
+      "m6_up": -0.00026439891089588747,
+      "total": -0.0002657639032842381
+     },
+     "ge": {
+      "m0": -2.2688803618591865e-09,
+      "m1_3": 6.556784390843996e-07,
+      "m4": 8.226013671860373e-07,
+      "m5": 1.0747368909591645e-06,
+      "m6_up": 0.0002002829605745988,
+      "total": 0.00020283370839146655
+     },
+     "qi": {
+      "m0": -7.070822013244271e-22,
+      "m1_3": 6.355398224362983e-07,
+      "m4": 8.566366734184852e-07,
+      "m5": 8.970472448377239e-07,
+      "m6_up": 0.000128491310847088,
+      "total": 0.00013088053458778053
+     },
+     "qe_plus_qi": {
+      "m0": -8.175871451818827e-09,
+      "m1_3": 2.1393178088372504e-06,
+      "m4": 3.2907979059073453e-06,
+      "m5": 4.511603725596991e-06,
+      "m6_up": 0.0004848196198139376,
+      "total": 0.0004947531633828274
+     }
+    },
+    "band_total_minus_series": {
+     "qe": 2.710505431213761e-19,
+     "qi": 5.421010862427522e-20,
+     "ge": -1.8973538018496328e-19
+    }
+   }
+  },
+  "band_checks": {
+   "gi_my_vs_gi": 1.6255465873795765e-09,
+   "qi_my_vs_qi": 1.5192776686520938e-09,
+   "ge_E_my+ge_B_my_vs_ge": 1.6775306322489012e-09,
+   "ge_B_my_vs_geb": 4.952554804203097e-09,
+   "qe_E_my+qe_B_my_vs_qe": 1.1885399896918846e-09,
+   "qe_B_my_vs_qeb": 3.3142174171450525e-09,
+   "anchor_vs_qi": 1.4182163027102241e-09
+  },
+  "series_sha256": "7a7c86c67577d3be34dbfbf53b8d0b1f3ac37db80166a5635a5d4d17b04fb296",
+  "diagnostics_sha256": "71e35888aa299a948963bed851ba595a594f889f546b8386cfa98d5614320304",
+  "start": {
+   "ions_sha256": "e1e2251f347695d04b6759c049677fbb6141a6bd877e62cdd4b9bb4fdbc3ca73",
+   "electrons_sha256": "094262349a753fd69bc0d67e3c9d7e9694cedf8a036125a3798af4b073f02fc8",
+   "weights_sha256": "8c37b4dea77b7a97f8d4ce81ed02881490608f3b62c6c489847668166375c120",
+   "arrays_sha256": "cb2b389fe94e62d35cdf7b8ff2843e00e6aef1b5af6e067534b2531ec3a896b9"
+  },
+  "source_hashes": {
+   "lhd_box2d.py": "fc507e8f2b53569b9e532c859ec1044e6ac42f10b95cf9132a8366b1c85faa2d",
+   "t191_diag.py": "de990cca46c32bb93fb25eed5c6dcac03cc624247eaf1eaf0e836a381aa48833"
+  },
+  "cost": {
+   "wall_seconds": 19162.873736700014,
+   "calls": 2,
+   "devices": [
+    "cuda:0",
+    "cuda:0"
+   ],
+   "wall_seconds_per_1000_steps": 220.26291651379327
+  }
+ },
+ "H_launch_allowed": true,
+ "gate": {
+  "target_m_y": 5,
+  "grew": true,
+  "covered": true,
+  "visible": true,
+  "passed": true,
+  "reasons": []
+ },
+ "definitions": {
+  "D": "(gi + ge)/(2 d), d from each run's own config",
+  "electric": "total - magnetic",
+  "magnetic": "geb, qeb",
+  "S": "qe + T-187 ion particle moment; S_anchor: qe + anchor (orbit centre, = qi)",
+  "bands": "signed |m_y| sums, window means; groups m0, m1_3 (1..3), m4, m5, m6_up (6..ny/2); ion particle moment not band resolved, qe_plus_qi is the band-resolved anchor S",
+  "visibility": "|ni(k_x = 0, +m_y)|^2: max 5-sample mean ending at or before the global W peak over the mean of the first 21 samples, >= 100 and early > 0",
+  "primary": "own global W peak (first on ties) + [30, 130], ln growth >= 6, first 8 x floor(n/8) samples, mean of 8 block means (T-210)",
+  "fixed": "indices 488..767 (steps 42,456 .. 66,729), rectangular means, descriptive"
+ },
+ "caveat": "local screening, one seed, no pooling, no intervals; mixed versus density-only allocation at one total pressure slope; flux moments in a periodic box, no net heating or confinement claim; work and source not integrated; the fixed clock is descriptive"
+}

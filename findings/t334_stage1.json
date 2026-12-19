@@ -1,0 +1,86 @@
+{
+ "gates": {
+  "alpha": {
+   "Delta": 0.15394375421368087,
+   "note": {
+    "Delta": 0.154,
+    "r1": 0.392,
+    "r1sq": 0.154
+   },
+   "r1": 0.392356667094725,
+   "r1sq": 0.15394375421368087,
+   "rho_alpha": 0.07697187710684043
+  },
+  "proton": {
+   "Delta": 0.22247015512293722,
+   "note": 0.222,
+   "rho_p": 0.11123507756146861
+  },
+  "step_vs_ramp": {
+   "note": {
+    "share": 0.24,
+    "x_ramp": 0.147,
+    "x_step": 0.074
+   },
+   "share_inside_step": 0.24392979705144838,
+   "x_ramp": 0.1469169336546725,
+   "x_step": 0.07421774059716624
+  },
+  "swing": {
+   "note": 0.227,
+   "x_ramp": 0.22662910346310292,
+   "x_step_note": 0.154
+  },
+  "throat_share": {
+   "note": 0.0193,
+   "value": 0.01924296927671011
+  }
+ },
+ "regularised": [
+  {
+   "eps": 0.0,
+   "low_field_area_frac": 0.6610072949999999,
+   "note": "eps = 0 has a zero-field plateau, not a regular equilibrium (unique continuation, T-330 \u00a73)",
+   "p_max_rel": 1.0,
+   "psi_end_rel": 0.00014315521580469083,
+   "r_sep": 1.1407388120658721,
+   "sign_changes": 1,
+   "x": 0.14073881206587216
+  },
+  {
+   "eps": 0.01,
+   "low_field_area_frac": 0.6541812750000001,
+   "note": "eps = 0 has a zero-field plateau, not a regular equilibrium (unique continuation, T-330 \u00a73)",
+   "p_max_rel": 0.9999999999991912,
+   "psi_end_rel": 5.337427201872944e-05,
+   "r_sep": 1.1491411500264397,
+   "sign_changes": 1,
+   "x": 0.14914115002643966
+  },
+  {
+   "eps": 0.02,
+   "low_field_area_frac": 0.6475644249999999,
+   "note": "eps = 0 has a zero-field plateau, not a regular equilibrium (unique continuation, T-330 \u00a73)",
+   "p_max_rel": 0.9999999932264017,
+   "psi_end_rel": 4.615856100190936e-05,
+   "r_sep": 1.1576201655014506,
+   "sign_changes": 1,
+   "x": 0.15762016550145072
+  },
+  {
+   "eps": 0.05,
+   "low_field_area_frac": 0.6291322799999999,
+   "note": "eps = 0 has a zero-field plateau, not a regular equilibrium (unique continuation, T-330 \u00a73)",
+   "p_max_rel": 0.999999989840563,
+   "psi_end_rel": -4.856354973518705e-05,
+   "r_sep": 1.1835291140061774,
+   "sign_changes": 1,
+   "x": 0.1835291140061774
+  }
+ ],
+ "sources": {
+  "scripts/t334_shell_equilibrium.py": "47ec714342a014647fb519e32d890731c4968b00fd0827521aaf909b2888a5a9"
+ },
+ "stage": 1,
+ "test": "T-334"
+}

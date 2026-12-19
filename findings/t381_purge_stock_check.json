@@ -1,0 +1,1569 @@
+{
+ "test": "T-381A",
+ "sources": {
+  "scripts/t381_purge_stock_check.py": "b43fadb7fb53e0363009345e7759b151bf39635a1dcda0ee621e27ebdc97a37d",
+  "scripts/t377_pulsed_purge.py": "c3bd2836dc69664fab65e28b14928499b1ab16e52bfa4accd1ed496d996ced1e",
+  "findings/t377_pulsed_purge.json": "605b39dc8c7683d75c80e315c71faeaf162f38fe8a3318b00c666319dd45c78a",
+  "findings/t350_plant_ledger.json": "fd31f702e479be091e5961de93aba98e5be65005904f9c29f47a7761e39f20f1",
+  "findings/t362_helium_debt.json": "0f05937fc903973607f25e348cda2779bc92bed9aab9672acafee37d06b3983e",
+  "logs/t377/units/C3_ramp_m0.npz": "fe6ca6667ac5204b39b453aa571e264d48b927269bc30ee81c840493b8e7ae4a",
+  "logs/t377/units/C3_ramp_m0.json": "0c8dc9a27096096c7c1e7ad0b1399efdf440156e1deb72a8365cc988aabbc127",
+  "logs/t377/units/C3_ramp_m1.npz": "0961357adc3adb88fbb72e9f996c16413c117e919e8e6f51a6829889734e6a45",
+  "logs/t377/units/C3_ramp_m1.json": "214c22e703699c21e1f7996f96114df580104a4fc8ddf620e3d5a86a589b87db",
+  "logs/t377/units/C3_ramp_m2.npz": "de65ff8501876d2f70f6186199919eb1acaa605c6403887640c86a43ca461e0f",
+  "logs/t377/units/C3_ramp_m2.json": "e6180aad44698d10b51b2a02727a1c0357c8544cac2515a5a1c11406532466b1",
+  "logs/t377/units/A2_ramp_m0.npz": "eff25724274829fc932912b40f1d9a1c6358d8462b9b59cae6d2fced5e356f3d",
+  "logs/t377/units/A2_ramp_m0.json": "62be8a88762f508f1f36371dd5857cc9d3ca3520d0eb5f1a068ba04bc1f6ab75"
+ },
+ "limit_MW": 1042.1,
+ "anchor_MW": 50.0,
+ "stress_MW": 20.0,
+ "score": "adverse_MW.fuel at 0.25 ms, zero delay. Electron stock is diagnostic only.",
+ "initial_method": "Fuel wraps at final stock, varied over last two clock times. He from first-step balance.",
+ "rows": {
+  "C3_ramp_m0": {
+   "legacy": {
+    "target": 1028.7177532200374,
+    "reconstructed": 1028.7177532200374,
+    "driver": 1028.7177532200374,
+    "error_MW": 0.0
+   },
+   "opening": {
+    "open_s": 0.129,
+    "fuel": 0.6147423291000929,
+    "mean_fuel_kA": 97.26903993141971,
+    "he_start": 0.04241520183677512,
+    "he_end": 0.012524486186504136,
+    "he_out": 0.030717194258447086,
+    "he_in": 0.0008264786081819294,
+    "particle_error": 5.825201432330118e-15,
+    "effective_per_s": 9.752630605874135,
+    "steady_per_s": 4.52,
+    "ratio": 2.157661638467729,
+    "endpoint_at_steady": 0.024301426797547387
+   },
+   "start_sensitivity": {
+    "D": {
+     "wrap": 1.46701759379887,
+     "low": 1.46701759379887,
+     "high": 1.4670181709822343,
+     "max_MW": 3.534323361186301e-05
+    },
+    "T": {
+     "wrap": 1.4724424478439777,
+     "low": 1.4724424478439777,
+     "high": 1.4724426175114307,
+     "max_MW": 1.0389413137411658e-05
+    },
+    "bound_MW": 4.573264674927467e-05
+   },
+   "fuel_allowed": true,
+   "checks": {
+    "charge": 3.5860203695392556e-13,
+    "telescope_MJ": 4.5324854980322016e-14,
+    "half_bin_MW": 5.668748599418905e-07,
+    "initial_MW": 4.573264674927467e-05
+   },
+   "clean_MW": {
+    "original": 988.2078464619252,
+    "electron_only": 973.0048272366174,
+    "fuel": 1021.9517212505167,
+    "both_diagnostic": 1006.7487020252089
+   },
+   "adverse_MW": {
+    "original": 1028.7129943591613,
+    "electron_only": 1013.5099751338533,
+    "fuel": 1062.4568691477525,
+    "both_diagnostic": 1047.2538499224447
+   },
+   "max_over_timing_MW": {
+    "original": 1029.5755720969482,
+    "electron_only": 1014.3725528716403,
+    "fuel": 1063.3194468855395,
+    "both_diagnostic": 1048.1164276602317
+   },
+   "trials_no_stress": [
+    {
+     "width_ms": 0.25,
+     "delay_ms": 0.0,
+     "discharge": false,
+     "legacy_grid_no_stress_MW": 988.2126522424675,
+     "half_bin_MW": 5.668747462550527e-07,
+     "MW": {
+      "original": 988.2078464619252,
+      "electron_only": 973.0048272366174,
+      "fuel": 1021.9517212505167,
+      "both_diagnostic": 1006.7487020252089
+     },
+     "charge": {
+      "integral": 1.1034458567493228,
+      "adjusted_fuel": 1.020212799661598,
+      "fast": 0.019441675827315028,
+      "thermal": 0.06379138126040883,
+      "plug": 0.0,
+      "he_drift": 0.00013836395031181087,
+      "raw_error": 1.1102230246251565e-15,
+      "birth_error": 3.5638159090467525e-13
+     },
+     "min_y": 1.0257107454249286,
+     "max_j": 108.45985491623446,
+     "electron_stock_open_refill_MJ": -75.90367195239024,
+     "fuel_stock_open_refill_MJ": 121.22660510673485,
+     "fuel_stock_open_MJ": 174.2358714769553,
+     "fuel_open_refill_paid_MW": 33.743874788591526,
+     "fuel_closed_paid_MW": 0.0,
+     "electron_cycle_MJ": 0.3537879163389377,
+     "electron_expected_MJ": 0.3537879163389434,
+     "telescope_MJ": 3.6637359812630166e-14
+    },
+    {
+     "width_ms": 0.25,
+     "delay_ms": 0.0,
+     "discharge": true,
+     "legacy_grid_no_stress_MW": 1008.7177532200374,
+     "half_bin_MW": 5.668748599418905e-07,
+     "MW": {
+      "original": 1008.7129943591611,
+      "electron_only": 993.5099751338533,
+      "fuel": 1042.4568691477525,
+      "both_diagnostic": 1027.2538499224447
+     },
+     "charge": {
+      "integral": 1.1415271661242166,
+      "adjusted_fuel": 1.020212799661598,
+      "fast": 0.019441675827315028,
+      "thermal": 0.06379138126040883,
+      "plug": 0.03808130937489436,
+      "he_drift": 0.00013836395031181087,
+      "raw_error": 4.440892098500626e-16,
+      "birth_error": 3.5704772471945034e-13
+     },
+     "min_y": 1.024471037175897,
+     "max_j": 108.75505886487706,
+     "electron_stock_open_refill_MJ": -75.90367195239024,
+     "fuel_stock_open_refill_MJ": 121.22660510673485,
+     "fuel_stock_open_MJ": 174.2358714769553,
+     "fuel_open_refill_paid_MW": 33.743874788591526,
+     "fuel_closed_paid_MW": 0.0,
+     "electron_cycle_MJ": 0.3537879163389377,
+     "electron_expected_MJ": 0.3537879163389434,
+     "telescope_MJ": 3.6637359812630166e-14
+    },
+    {
+     "width_ms": 0.25,
+     "delay_ms": 0.5,
+     "discharge": false,
+     "legacy_grid_no_stress_MW": 988.2126522424675,
+     "half_bin_MW": 5.668747462550527e-07,
+     "MW": {
+      "original": 988.2078464619252,
+      "electron_only": 973.0048272366174,
+      "fuel": 1021.9517212505167,
+      "both_diagnostic": 1006.7487020252089
+     },
+     "charge": {
+      "integral": 1.1034458567493228,
+      "adjusted_fuel": 1.020212799661598,
+      "fast": 0.019441675827315028,
+      "thermal": 0.06379138126040883,
+      "plug": 0.0,
+      "he_drift": 0.00013836395031181087,
+      "raw_error": 1.1102230246251565e-15,
+      "birth_error": 3.5638159090467525e-13
+     },
+     "min_y": 1.0257107454249286,
+     "max_j": 108.45985491623446,
+     "electron_stock_open_refill_MJ": -75.90367195239024,
+     "fuel_stock_open_refill_MJ": 121.22660510673485,
+     "fuel_stock_open_MJ": 174.2358714769553,
+     "fuel_open_refill_paid_MW": 33.743874788591526,
+     "fuel_closed_paid_MW": 0.0,
+     "electron_cycle_MJ": 0.3537879163389377,
+     "electron_expected_MJ": 0.3537879163389434,
+     "telescope_MJ": 3.6637359812630166e-14
+    },
+    {
+     "width_ms": 0.25,
+     "delay_ms": 0.5,
+     "discharge": true,
+     "legacy_grid_no_stress_MW": 1008.7177532200374,
+     "half_bin_MW": 5.668748599418905e-07,
+     "MW": {
+      "original": 1008.7129943591611,
+      "electron_only": 993.5099751338533,
+      "fuel": 1042.4568691477525,
+      "both_diagnostic": 1027.2538499224447
+     },
+     "charge": {
+      "integral": 1.1415271661242166,
+      "adjusted_fuel": 1.020212799661598,
+      "fast": 0.019441675827315028,
+      "thermal": 0.06379138126040883,
+      "plug": 0.03808130937489436,
+      "he_drift": 0.00013836395031181087,
+      "raw_error": 4.440892098500626e-16,
+      "birth_error": 3.5704772471945034e-13
+     },
+     "min_y": 1.024471037175897,
+     "max_j": 108.75505886487706,
+     "electron_stock_open_refill_MJ": -75.90367195239024,
+     "fuel_stock_open_refill_MJ": 121.22660510673485,
+     "fuel_stock_open_MJ": 174.2358714769553,
+     "fuel_open_refill_paid_MW": 33.743874788591526,
+     "fuel_closed_paid_MW": 0.0,
+     "electron_cycle_MJ": 0.3537879163389377,
+     "electron_expected_MJ": 0.3537879163389434,
+     "telescope_MJ": 3.6637359812630166e-14
+    },
+    {
+     "width_ms": 0.5,
+     "delay_ms": 0.0,
+     "discharge": false,
+     "legacy_grid_no_stress_MW": 989.0832625397419,
+     "half_bin_MW": 5.668748599418905e-07,
+     "MW": {
+      "original": 989.0784567591998,
+      "electron_only": 973.875437533892,
+      "fuel": 1022.8223315477912,
+      "both_diagnostic": 1007.6193123224834
+     },
+     "charge": {
+      "integral": 1.1034458567493228,
+      "adjusted_fuel": 1.020212799661598,
+      "fast": 0.019441675827315028,
+      "thermal": 0.06379138126040883,
+      "plug": 0.0,
+      "he_drift": 0.00013836395031181087,
+      "raw_error": 1.1102230246251565e-15,
+      "birth_error": 3.5638159090467525e-13
+     },
+     "min_y": 1.31819282882736,
+     "max_j": 59.7821392875735,
+     "electron_stock_open_refill_MJ": -75.90367195239024,
+     "fuel_stock_open_refill_MJ": 121.22660510673485,
+     "fuel_stock_open_MJ": 174.2358714769553,
+     "fuel_open_refill_paid_MW": 33.743874788591526,
+     "fuel_closed_paid_MW": 0.0,
+     "electron_cycle_MJ": 0.3537879163389377,
+     "electron_expected_MJ": 0.3537879163389434,
+     "telescope_MJ": 4.5324854980322016e-14
+    },
+    {
+     "width_ms": 0.5,
+     "delay_ms": 0.0,
+     "discharge": true,
+     "legacy_grid_no_stress_MW": 1009.5803309578243,
+     "half_bin_MW": 5.668748599418905e-07,
+     "MW": {
+      "original": 1009.5755720969481,
+      "electron_only": 994.3725528716403,
+      "fuel": 1043.3194468855395,
+      "both_diagnostic": 1028.1164276602317
+     },
+     "charge": {
+      "integral": 1.1415271661242163,
+      "adjusted_fuel": 1.020212799661598,
+      "fast": 0.019441675827315028,
+      "thermal": 0.06379138126040883,
+      "plug": 0.03808130937489436,
+      "he_drift": 0.00013836395031181087,
+      "raw_error": 2.220446049250313e-16,
+      "birth_error": 3.5726976932437537e-13
+     },
+     "min_y": 1.3156103477692669,
+     "max_j": 60.077343236216095,
+     "electron_stock_open_refill_MJ": -75.90367195239024,
+     "fuel_stock_open_refill_MJ": 121.22660510673485,
+     "fuel_stock_open_MJ": 174.2358714769553,
+     "fuel_open_refill_paid_MW": 33.743874788591526,
+     "fuel_closed_paid_MW": 0.0,
+     "electron_cycle_MJ": 0.3537879163389377,
+     "electron_expected_MJ": 0.3537879163389434,
+     "telescope_MJ": 4.5324854980322016e-14
+    },
+    {
+     "width_ms": 0.5,
+     "delay_ms": 0.5,
+     "discharge": false,
+     "legacy_grid_no_stress_MW": 989.0832625397419,
+     "half_bin_MW": 5.668748599418905e-07,
+     "MW": {
+      "original": 989.0784567591998,
+      "electron_only": 973.875437533892,
+      "fuel": 1022.8223315477912,
+      "both_diagnostic": 1007.6193123224834
+     },
+     "charge": {
+      "integral": 1.1034458567493228,
+      "adjusted_fuel": 1.020212799661598,
+      "fast": 0.019441675827315028,
+      "thermal": 0.06379138126040883,
+      "plug": 0.0,
+      "he_drift": 0.00013836395031181087,
+      "raw_error": 1.1102230246251565e-15,
+      "birth_error": 3.5638159090467525e-13
+     },
+     "min_y": 1.31819282882736,
+     "max_j": 59.7821392875735,
+     "electron_stock_open_refill_MJ": -75.90367195239024,
+     "fuel_stock_open_refill_MJ": 121.22660510673485,
+     "fuel_stock_open_MJ": 174.2358714769553,
+     "fuel_open_refill_paid_MW": 33.743874788591526,
+     "fuel_closed_paid_MW": 0.0,
+     "electron_cycle_MJ": 0.3537879163389377,
+     "electron_expected_MJ": 0.3537879163389434,
+     "telescope_MJ": 4.5324854980322016e-14
+    },
+    {
+     "width_ms": 0.5,
+     "delay_ms": 0.5,
+     "discharge": true,
+     "legacy_grid_no_stress_MW": 1009.5803309578243,
+     "half_bin_MW": 5.668748599418905e-07,
+     "MW": {
+      "original": 1009.5755720969481,
+      "electron_only": 994.3725528716403,
+      "fuel": 1043.3194468855395,
+      "both_diagnostic": 1028.1164276602317
+     },
+     "charge": {
+      "integral": 1.1415271661242163,
+      "adjusted_fuel": 1.020212799661598,
+      "fast": 0.019441675827315028,
+      "thermal": 0.06379138126040883,
+      "plug": 0.03808130937489436,
+      "he_drift": 0.00013836395031181087,
+      "raw_error": 2.220446049250313e-16,
+      "birth_error": 3.5726976932437537e-13
+     },
+     "min_y": 1.3156103477692669,
+     "max_j": 60.077343236216095,
+     "electron_stock_open_refill_MJ": -75.90367195239024,
+     "fuel_stock_open_refill_MJ": 121.22660510673485,
+     "fuel_stock_open_MJ": 174.2358714769553,
+     "fuel_open_refill_paid_MW": 33.743874788591526,
+     "fuel_closed_paid_MW": 0.0,
+     "electron_cycle_MJ": 0.3537879163389377,
+     "electron_expected_MJ": 0.3537879163389434,
+     "telescope_MJ": 4.5324854980322016e-14
+    }
+   ]
+  },
+  "C3_ramp_m1": {
+   "legacy": {
+    "target": 1038.7842803171268,
+    "reconstructed": 1038.784280317127,
+    "driver": 1038.7842803171268,
+    "error_MW": 2.2737367544323206e-13
+   },
+   "opening": {
+    "open_s": 0.129,
+    "fuel": 0.6322227165004493,
+    "mean_fuel_kA": 100.03491502993616,
+    "he_start": 0.04181148559217856,
+    "he_end": 0.012091243860616526,
+    "he_out": 0.030546720339759047,
+    "he_in": 0.0008264786081819294,
+    "particle_error": 1.5085155347094314e-14,
+    "effective_per_s": 9.922526717078394,
+    "steady_per_s": 4.52,
+    "ratio": 2.1952492736899103,
+    "endpoint_at_steady": 0.023964446557475122
+   },
+   "start_sensitivity": {
+    "D": {
+     "wrap": 1.46504148998365,
+     "low": 1.46504148998365,
+     "high": 1.4650420774535817,
+     "max_MW": 3.5973121069144865e-05
+    },
+    "T": {
+     "wrap": 1.4707981259921856,
+     "low": 1.4707981259921856,
+     "high": 1.4707982998061795,
+     "max_MW": 1.06433223322831e-05
+    },
+    "bound_MW": 4.661644340142796e-05
+   },
+   "fuel_allowed": true,
+   "checks": {
+    "charge": 2.780886632081092e-12,
+    "telescope_MJ": 2.7103319588661634e-14,
+    "half_bin_MW": 2.6643793944458594e-06,
+    "initial_MW": 4.661644340142796e-05
+   },
+   "clean_MW": {
+    "original": 998.354035162277,
+    "electron_only": 983.2280670934693,
+    "fuel": 1032.8847493881867,
+    "both_diagnostic": 1017.758781319379
+   },
+   "adverse_MW": {
+    "original": 1038.7774960429033,
+    "electron_only": 1023.6515279740958,
+    "fuel": 1073.3082102688131,
+    "both_diagnostic": 1058.1822422000055
+   },
+   "max_over_timing_MW": {
+    "original": 1039.538597090835,
+    "electron_only": 1024.4126290220274,
+    "fuel": 1074.0693113167447,
+    "both_diagnostic": 1058.943343247937
+   },
+   "trials_no_stress": [
+    {
+     "width_ms": 0.25,
+     "delay_ms": 0.0,
+     "discharge": false,
+     "legacy_grid_no_stress_MW": 998.3608862236806,
+     "half_bin_MW": 2.6643792807590216e-06,
+     "MW": {
+      "original": 998.354035162277,
+      "electron_only": 983.2280670934693,
+      "fuel": 1032.8847493881867,
+      "both_diagnostic": 1017.758781319379
+     },
+     "charge": {
+      "integral": 1.1207214097773455,
+      "adjusted_fuel": 1.0374075157330198,
+      "fast": 0.019441675827315028,
+      "thermal": 0.06387221821701052,
+      "plug": 0.0,
+      "he_drift": 9.794547357989958e-05,
+      "raw_error": 0.0,
+      "birth_error": 2.780442542871242e-12
+     },
+     "min_y": 1.0145801610705398,
+     "max_j": 111.14708897980216,
+     "electron_stock_open_refill_MJ": -75.47784499317268,
+     "fuel_stock_open_refill_MJ": 124.42296895859097,
+     "fuel_stock_open_MJ": 178.52627548573872,
+     "fuel_open_refill_paid_MW": 34.53071422590959,
+     "fuel_closed_paid_MW": 0.0,
+     "electron_cycle_MJ": 0.2504404141004386,
+     "electron_expected_MJ": 0.2504404141004479,
+     "telescope_MJ": 1.734723475976807e-14
+    },
+    {
+     "width_ms": 0.25,
+     "delay_ms": 0.0,
+     "discharge": true,
+     "legacy_grid_no_stress_MW": 1018.7842803171268,
+     "half_bin_MW": 2.6643793944458594e-06,
+     "MW": {
+      "original": 1018.7774960429034,
+      "electron_only": 1003.6515279740958,
+      "fuel": 1053.3082102688131,
+      "both_diagnostic": 1038.1822422000055
+     },
+     "charge": {
+      "integral": 1.1588027191522403,
+      "adjusted_fuel": 1.0374075157330198,
+      "fast": 0.019441675827315028,
+      "thermal": 0.06387221821701052,
+      "plug": 0.03808130937489436,
+      "he_drift": 9.794547357989958e-05,
+      "raw_error": 4.440892098500626e-16,
+      "birth_error": 2.780886632081092e-12
+     },
+     "min_y": 1.0133782035374246,
+     "max_j": 111.44229292844476,
+     "electron_stock_open_refill_MJ": -75.47784499317268,
+     "fuel_stock_open_refill_MJ": 124.42296895859097,
+     "fuel_stock_open_MJ": 178.52627548573872,
+     "fuel_open_refill_paid_MW": 34.53071422590959,
+     "fuel_closed_paid_MW": 0.0,
+     "electron_cycle_MJ": 0.2504404141004386,
+     "electron_expected_MJ": 0.2504404141004479,
+     "telescope_MJ": 1.734723475976807e-14
+    },
+    {
+     "width_ms": 0.25,
+     "delay_ms": 0.5,
+     "discharge": false,
+     "legacy_grid_no_stress_MW": 998.3608862236806,
+     "half_bin_MW": 2.6643792807590216e-06,
+     "MW": {
+      "original": 998.354035162277,
+      "electron_only": 983.2280670934693,
+      "fuel": 1032.8847493881867,
+      "both_diagnostic": 1017.758781319379
+     },
+     "charge": {
+      "integral": 1.1207214097773455,
+      "adjusted_fuel": 1.0374075157330198,
+      "fast": 0.019441675827315028,
+      "thermal": 0.06387221821701052,
+      "plug": 0.0,
+      "he_drift": 9.794547357989958e-05,
+      "raw_error": 0.0,
+      "birth_error": 2.780442542871242e-12
+     },
+     "min_y": 1.0145801610705398,
+     "max_j": 111.14708897980216,
+     "electron_stock_open_refill_MJ": -75.47784499317268,
+     "fuel_stock_open_refill_MJ": 124.42296895859097,
+     "fuel_stock_open_MJ": 178.52627548573872,
+     "fuel_open_refill_paid_MW": 34.53071422590959,
+     "fuel_closed_paid_MW": 0.0,
+     "electron_cycle_MJ": 0.2504404141004386,
+     "electron_expected_MJ": 0.2504404141004479,
+     "telescope_MJ": 1.734723475976807e-14
+    },
+    {
+     "width_ms": 0.25,
+     "delay_ms": 0.5,
+     "discharge": true,
+     "legacy_grid_no_stress_MW": 1018.7842803171268,
+     "half_bin_MW": 2.6643793944458594e-06,
+     "MW": {
+      "original": 1018.7774960429034,
+      "electron_only": 1003.6515279740958,
+      "fuel": 1053.3082102688131,
+      "both_diagnostic": 1038.1822422000055
+     },
+     "charge": {
+      "integral": 1.1588027191522403,
+      "adjusted_fuel": 1.0374075157330198,
+      "fast": 0.019441675827315028,
+      "thermal": 0.06387221821701052,
+      "plug": 0.03808130937489436,
+      "he_drift": 9.794547357989958e-05,
+      "raw_error": 4.440892098500626e-16,
+      "birth_error": 2.780886632081092e-12
+     },
+     "min_y": 1.0133782035374246,
+     "max_j": 111.44229292844476,
+     "electron_stock_open_refill_MJ": -75.47784499317268,
+     "fuel_stock_open_refill_MJ": 124.42296895859097,
+     "fuel_stock_open_MJ": 178.52627548573872,
+     "fuel_open_refill_paid_MW": 34.53071422590959,
+     "fuel_closed_paid_MW": 0.0,
+     "electron_cycle_MJ": 0.2504404141004386,
+     "electron_expected_MJ": 0.2504404141004479,
+     "telescope_MJ": 1.734723475976807e-14
+    },
+    {
+     "width_ms": 0.5,
+     "delay_ms": 0.0,
+     "discharge": false,
+     "legacy_grid_no_stress_MW": 999.1283013482313,
+     "half_bin_MW": 2.6643792807590216e-06,
+     "MW": {
+      "original": 999.1214502868278,
+      "electron_only": 983.9954822180201,
+      "fuel": 1033.6521645127375,
+      "both_diagnostic": 1018.5261964439297
+     },
+     "charge": {
+      "integral": 1.1207214097773455,
+      "adjusted_fuel": 1.0374075157330198,
+      "fast": 0.019441675827315028,
+      "thermal": 0.06387221821701052,
+      "plug": 0.0,
+      "he_drift": 9.794547357989958e-05,
+      "raw_error": 0.0,
+      "birth_error": 2.780442542871242e-12
+     },
+     "min_y": 1.2905723570548473,
+     "max_j": 63.032685165271374,
+     "electron_stock_open_refill_MJ": -75.47784499317268,
+     "fuel_stock_open_refill_MJ": 124.42296895859097,
+     "fuel_stock_open_MJ": 178.52627548573872,
+     "fuel_open_refill_paid_MW": 34.53071422590959,
+     "fuel_closed_paid_MW": 0.0,
+     "electron_cycle_MJ": 0.2504404141004386,
+     "electron_expected_MJ": 0.2504404141004479,
+     "telescope_MJ": 1.734723475976807e-14
+    },
+    {
+     "width_ms": 0.5,
+     "delay_ms": 0.0,
+     "discharge": true,
+     "legacy_grid_no_stress_MW": 1019.5453813650583,
+     "half_bin_MW": 2.6643793944458594e-06,
+     "MW": {
+      "original": 1019.538597090835,
+      "electron_only": 1004.4126290220273,
+      "fuel": 1054.0693113167447,
+      "both_diagnostic": 1038.943343247937
+     },
+     "charge": {
+      "integral": 1.15880271915224,
+      "adjusted_fuel": 1.0374075157330198,
+      "fast": 0.019441675827315028,
+      "thermal": 0.06387221821701052,
+      "plug": 0.03808130937489436,
+      "he_drift": 9.794547357989958e-05,
+      "raw_error": 2.220446049250313e-16,
+      "birth_error": 2.780664587476167e-12
+     },
+     "min_y": 1.2881495933319866,
+     "max_j": 63.32788911391397,
+     "electron_stock_open_refill_MJ": -75.47784499317268,
+     "fuel_stock_open_refill_MJ": 124.42296895859097,
+     "fuel_stock_open_MJ": 178.52627548573872,
+     "fuel_open_refill_paid_MW": 34.53071422590959,
+     "fuel_closed_paid_MW": 0.0,
+     "electron_cycle_MJ": 0.2504404141004386,
+     "electron_expected_MJ": 0.2504404141004479,
+     "telescope_MJ": 1.734723475976807e-14
+    },
+    {
+     "width_ms": 0.5,
+     "delay_ms": 0.5,
+     "discharge": false,
+     "legacy_grid_no_stress_MW": 999.1283013482313,
+     "half_bin_MW": 2.6643792807590216e-06,
+     "MW": {
+      "original": 999.1214502868278,
+      "electron_only": 983.9954822180201,
+      "fuel": 1033.6521645127375,
+      "both_diagnostic": 1018.5261964439297
+     },
+     "charge": {
+      "integral": 1.1207214097773455,
+      "adjusted_fuel": 1.0374075157330198,
+      "fast": 0.019441675827315028,
+      "thermal": 0.06387221821701052,
+      "plug": 0.0,
+      "he_drift": 9.794547357989958e-05,
+      "raw_error": 0.0,
+      "birth_error": 2.780442542871242e-12
+     },
+     "min_y": 1.2905723570548473,
+     "max_j": 63.032685165271374,
+     "electron_stock_open_refill_MJ": -75.47784499317268,
+     "fuel_stock_open_refill_MJ": 124.42296895859097,
+     "fuel_stock_open_MJ": 178.52627548573872,
+     "fuel_open_refill_paid_MW": 34.53071422590959,
+     "fuel_closed_paid_MW": 0.0,
+     "electron_cycle_MJ": 0.2504404141004386,
+     "electron_expected_MJ": 0.2504404141004479,
+     "telescope_MJ": 1.734723475976807e-14
+    },
+    {
+     "width_ms": 0.5,
+     "delay_ms": 0.5,
+     "discharge": true,
+     "legacy_grid_no_stress_MW": 1019.5453813650583,
+     "half_bin_MW": 2.6643793944458594e-06,
+     "MW": {
+      "original": 1019.538597090835,
+      "electron_only": 1004.4126290220273,
+      "fuel": 1054.0693113167447,
+      "both_diagnostic": 1038.943343247937
+     },
+     "charge": {
+      "integral": 1.15880271915224,
+      "adjusted_fuel": 1.0374075157330198,
+      "fast": 0.019441675827315028,
+      "thermal": 0.06387221821701052,
+      "plug": 0.03808130937489436,
+      "he_drift": 9.794547357989958e-05,
+      "raw_error": 2.220446049250313e-16,
+      "birth_error": 2.780664587476167e-12
+     },
+     "min_y": 1.2881495933319866,
+     "max_j": 63.32788911391397,
+     "electron_stock_open_refill_MJ": -75.47784499317268,
+     "fuel_stock_open_refill_MJ": 124.42296895859097,
+     "fuel_stock_open_MJ": 178.52627548573872,
+     "fuel_open_refill_paid_MW": 34.53071422590959,
+     "fuel_closed_paid_MW": 0.0,
+     "electron_cycle_MJ": 0.2504404141004386,
+     "electron_expected_MJ": 0.2504404141004479,
+     "telescope_MJ": 1.734723475976807e-14
+    }
+   ]
+  },
+  "C3_ramp_m2": {
+   "legacy": {
+    "target": 1043.2453185212944,
+    "reconstructed": 1043.2453185212944,
+    "driver": 1043.2453185212944,
+    "error_MW": 0.0
+   },
+   "opening": {
+    "open_s": 0.129,
+    "fuel": 0.6410667298579549,
+    "mean_fuel_kA": 101.43427968680714,
+    "he_start": 0.04150229783528832,
+    "he_end": 0.011877330674596355,
+    "he_out": 0.030451445768932717,
+    "he_in": 0.0008264786081819294,
+    "particle_error": 5.882794251732548e-14,
+    "effective_per_s": 10.007589816197875,
+    "steady_per_s": 4.52,
+    "ratio": 2.2140685434066096,
+    "endpoint_at_steady": 0.02379186520741736
+   },
+   "start_sensitivity": {
+    "D": {
+     "wrap": 1.4638488681622412,
+     "low": 1.4638488681622412,
+     "high": 1.4638494593563787,
+     "max_MW": 3.620116899476734e-05
+    },
+    "T": {
+     "wrap": 1.4698008624973233,
+     "low": 1.4698008624973233,
+     "high": 1.4698010377224573,
+     "max_MW": 1.0729732054187304e-05
+    },
+    "bound_MW": 4.6930901048954646e-05
+   },
+   "fuel_allowed": true,
+   "checks": {
+    "charge": 4.290345856361455e-12,
+    "telescope_MJ": 3.4562630535361905e-14,
+    "half_bin_MW": 4.764106051879935e-07,
+    "initial_MW": 4.6930901048954646e-05
+   },
+   "clean_MW": {
+    "original": 1002.8505438996447,
+    "electron_only": 987.7722206407078,
+    "fuel": 1037.8014559474389,
+    "both_diagnostic": 1022.723132688502
+   },
+   "adverse_MW": {
+    "original": 1043.2382576434024,
+    "electron_only": 1028.1599343844655,
+    "fuel": 1078.1891696911966,
+    "both_diagnostic": 1063.1108464322597
+   },
+   "max_over_timing_MW": {
+    "original": 1043.9028370401825,
+    "electron_only": 1028.8245137812457,
+    "fuel": 1078.8537490879767,
+    "both_diagnostic": 1063.77542582904
+   },
+   "trials_no_stress": [
+    {
+     "width_ms": 0.25,
+     "delay_ms": 0.0,
+     "discharge": false,
+     "legacy_grid_no_stress_MW": 1002.8576473897316,
+     "half_bin_MW": 4.764106051879935e-07,
+     "MW": {
+      "original": 1002.8505438996447,
+      "electron_only": 987.7722206407078,
+      "fuel": 1037.8014559474389,
+      "both_diagnostic": 1022.723132688502
+     },
+     "charge": {
+      "integral": 1.128975859196931,
+      "adjusted_fuel": 1.0456236213852994,
+      "fast": 0.019441675827315028,
+      "thermal": 0.06391056198431447,
+      "plug": 0.0,
+      "he_drift": 7.877359068182016e-05,
+      "raw_error": 1.9984014443252818e-15,
+      "birth_error": 4.290345856361455e-12
+     },
+     "min_y": 0.9967736272708697,
+     "max_j": 115.62403050465802,
+     "electron_stock_open_refill_MJ": -75.2407663852281,
+     "fuel_stock_open_refill_MJ": 126.06380116166139,
+     "fuel_stock_open_MJ": 180.81882982407456,
+     "fuel_open_refill_paid_MW": 34.95091204779421,
+     "fuel_closed_paid_MW": 0.0,
+     "electron_cycle_MJ": 0.20141911565150394,
+     "electron_expected_MJ": 0.20141911565153564,
+     "telescope_MJ": 3.169686735304822e-14
+    },
+    {
+     "width_ms": 0.25,
+     "delay_ms": 0.0,
+     "discharge": true,
+     "legacy_grid_no_stress_MW": 1023.2453185212944,
+     "half_bin_MW": 4.764106051879935e-07,
+     "MW": {
+      "original": 1023.2382576434023,
+      "electron_only": 1008.1599343844656,
+      "fuel": 1058.1891696911966,
+      "both_diagnostic": 1043.1108464322597
+     },
+     "charge": {
+      "integral": 1.1670571685718254,
+      "adjusted_fuel": 1.0456236213852994,
+      "fast": 0.019441675827315028,
+      "thermal": 0.06391056198431447,
+      "plug": 0.03808130937489436,
+      "he_drift": 7.877359068182016e-05,
+      "raw_error": 1.9984014443252818e-15,
+      "birth_error": 4.290345856361455e-12
+     },
+     "min_y": 0.9956303323186191,
+     "max_j": 115.91923445330062,
+     "electron_stock_open_refill_MJ": -75.2407663852281,
+     "fuel_stock_open_refill_MJ": 126.06380116166139,
+     "fuel_stock_open_MJ": 180.81882982407456,
+     "fuel_open_refill_paid_MW": 34.95091204779421,
+     "fuel_closed_paid_MW": 0.0,
+     "electron_cycle_MJ": 0.20141911565150394,
+     "electron_expected_MJ": 0.20141911565153564,
+     "telescope_MJ": 3.169686735304822e-14
+    },
+    {
+     "width_ms": 0.25,
+     "delay_ms": 0.5,
+     "discharge": false,
+     "legacy_grid_no_stress_MW": 1002.8576473897316,
+     "half_bin_MW": 4.764106051879935e-07,
+     "MW": {
+      "original": 1002.8505438996447,
+      "electron_only": 987.7722206407078,
+      "fuel": 1037.8014559474389,
+      "both_diagnostic": 1022.723132688502
+     },
+     "charge": {
+      "integral": 1.128975859196931,
+      "adjusted_fuel": 1.0456236213852994,
+      "fast": 0.019441675827315028,
+      "thermal": 0.06391056198431447,
+      "plug": 0.0,
+      "he_drift": 7.877359068182016e-05,
+      "raw_error": 1.9984014443252818e-15,
+      "birth_error": 4.290345856361455e-12
+     },
+     "min_y": 0.9967736272708697,
+     "max_j": 115.62403050465802,
+     "electron_stock_open_refill_MJ": -75.2407663852281,
+     "fuel_stock_open_refill_MJ": 126.06380116166139,
+     "fuel_stock_open_MJ": 180.81882982407456,
+     "fuel_open_refill_paid_MW": 34.95091204779421,
+     "fuel_closed_paid_MW": 0.0,
+     "electron_cycle_MJ": 0.20141911565150394,
+     "electron_expected_MJ": 0.20141911565153564,
+     "telescope_MJ": 3.169686735304822e-14
+    },
+    {
+     "width_ms": 0.25,
+     "delay_ms": 0.5,
+     "discharge": true,
+     "legacy_grid_no_stress_MW": 1023.2453185212944,
+     "half_bin_MW": 4.764106051879935e-07,
+     "MW": {
+      "original": 1023.2382576434023,
+      "electron_only": 1008.1599343844656,
+      "fuel": 1058.1891696911966,
+      "both_diagnostic": 1043.1108464322597
+     },
+     "charge": {
+      "integral": 1.1670571685718254,
+      "adjusted_fuel": 1.0456236213852994,
+      "fast": 0.019441675827315028,
+      "thermal": 0.06391056198431447,
+      "plug": 0.03808130937489436,
+      "he_drift": 7.877359068182016e-05,
+      "raw_error": 1.9984014443252818e-15,
+      "birth_error": 4.290345856361455e-12
+     },
+     "min_y": 0.9956303323186191,
+     "max_j": 115.91923445330062,
+     "electron_stock_open_refill_MJ": -75.2407663852281,
+     "fuel_stock_open_refill_MJ": 126.06380116166139,
+     "fuel_stock_open_MJ": 180.81882982407456,
+     "fuel_open_refill_paid_MW": 34.95091204779421,
+     "fuel_closed_paid_MW": 0.0,
+     "electron_cycle_MJ": 0.20141911565150394,
+     "electron_expected_MJ": 0.20141911565153564,
+     "telescope_MJ": 3.169686735304822e-14
+    },
+    {
+     "width_ms": 0.5,
+     "delay_ms": 0.0,
+     "discharge": false,
+     "legacy_grid_no_stress_MW": 1003.5270948859685,
+     "half_bin_MW": 4.764106051879935e-07,
+     "MW": {
+      "original": 1003.5199989736335,
+      "electron_only": 988.4416757146967,
+      "fuel": 1038.4709110214276,
+      "both_diagnostic": 1023.3925877624908
+     },
+     "charge": {
+      "integral": 1.128975859196931,
+      "adjusted_fuel": 1.0456236213852994,
+      "fast": 0.019441675827315028,
+      "thermal": 0.06391056198431447,
+      "plug": 0.0,
+      "he_drift": 7.877359068182016e-05,
+      "raw_error": 1.9984014443252818e-15,
+      "birth_error": 4.290345856361455e-12
+     },
+     "min_y": 1.2522502228225125,
+     "max_j": 67.90505455915769,
+     "electron_stock_open_refill_MJ": -75.2407663852281,
+     "fuel_stock_open_refill_MJ": 126.06380116166139,
+     "fuel_stock_open_MJ": 180.81882982407456,
+     "fuel_open_refill_paid_MW": 34.95091204779421,
+     "fuel_closed_paid_MW": 0.0,
+     "electron_cycle_MJ": 0.20141911565150394,
+     "electron_expected_MJ": 0.20141911565153564,
+     "telescope_MJ": 3.169686735304822e-14
+    },
+    {
+     "width_ms": 0.5,
+     "delay_ms": 0.0,
+     "discharge": true,
+     "legacy_grid_no_stress_MW": 1023.9098904969717,
+     "half_bin_MW": 4.764106051879935e-07,
+     "MW": {
+      "original": 1023.9028370401824,
+      "electron_only": 1008.8245137812457,
+      "fuel": 1058.8537490879767,
+      "both_diagnostic": 1043.77542582904
+     },
+     "charge": {
+      "integral": 1.1670571685718252,
+      "adjusted_fuel": 1.0456236213852994,
+      "fast": 0.019441675827315028,
+      "thermal": 0.06391056198431447,
+      "plug": 0.03808130937489436,
+      "he_drift": 7.877359068182016e-05,
+      "raw_error": 1.7763568394002505e-15,
+      "birth_error": 4.29012381175653e-12
+     },
+     "min_y": 1.250036467684494,
+     "max_j": 68.20025850780029,
+     "electron_stock_open_refill_MJ": -75.2407663852281,
+     "fuel_stock_open_refill_MJ": 126.06380116166139,
+     "fuel_stock_open_MJ": 180.81882982407456,
+     "fuel_open_refill_paid_MW": 34.95091204779421,
+     "fuel_closed_paid_MW": 0.0,
+     "electron_cycle_MJ": 0.20141911565150394,
+     "electron_expected_MJ": 0.20141911565153564,
+     "telescope_MJ": 3.169686735304822e-14
+    },
+    {
+     "width_ms": 0.5,
+     "delay_ms": 0.5,
+     "discharge": false,
+     "legacy_grid_no_stress_MW": 1003.5270948859685,
+     "half_bin_MW": 4.764106051879935e-07,
+     "MW": {
+      "original": 1003.5199989736335,
+      "electron_only": 988.4416757146967,
+      "fuel": 1038.4709110214276,
+      "both_diagnostic": 1023.3925877624908
+     },
+     "charge": {
+      "integral": 1.128975859196931,
+      "adjusted_fuel": 1.0456236213852994,
+      "fast": 0.019441675827315028,
+      "thermal": 0.06391056198431447,
+      "plug": 0.0,
+      "he_drift": 7.877359068182016e-05,
+      "raw_error": 1.9984014443252818e-15,
+      "birth_error": 4.290345856361455e-12
+     },
+     "min_y": 1.2522502228225125,
+     "max_j": 67.90505455915769,
+     "electron_stock_open_refill_MJ": -75.2407663852281,
+     "fuel_stock_open_refill_MJ": 126.06380116166139,
+     "fuel_stock_open_MJ": 180.81882982407456,
+     "fuel_open_refill_paid_MW": 34.95091204779421,
+     "fuel_closed_paid_MW": 0.0,
+     "electron_cycle_MJ": 0.20141911565150394,
+     "electron_expected_MJ": 0.20141911565153564,
+     "telescope_MJ": 3.169686735304822e-14
+    },
+    {
+     "width_ms": 0.5,
+     "delay_ms": 0.5,
+     "discharge": true,
+     "legacy_grid_no_stress_MW": 1023.9098904969717,
+     "half_bin_MW": 4.764106051879935e-07,
+     "MW": {
+      "original": 1023.9028370401824,
+      "electron_only": 1008.8245137812457,
+      "fuel": 1058.8537490879767,
+      "both_diagnostic": 1043.77542582904
+     },
+     "charge": {
+      "integral": 1.1670571685718252,
+      "adjusted_fuel": 1.0456236213852994,
+      "fast": 0.019441675827315028,
+      "thermal": 0.06391056198431447,
+      "plug": 0.03808130937489436,
+      "he_drift": 7.877359068182016e-05,
+      "raw_error": 1.7763568394002505e-15,
+      "birth_error": 4.29012381175653e-12
+     },
+     "min_y": 1.250036467684494,
+     "max_j": 68.20025850780029,
+     "electron_stock_open_refill_MJ": -75.2407663852281,
+     "fuel_stock_open_refill_MJ": 126.06380116166139,
+     "fuel_stock_open_MJ": 180.81882982407456,
+     "fuel_open_refill_paid_MW": 34.95091204779421,
+     "fuel_closed_paid_MW": 0.0,
+     "electron_cycle_MJ": 0.20141911565150394,
+     "electron_expected_MJ": 0.20141911565153564,
+     "telescope_MJ": 3.169686735304822e-14
+    }
+   ]
+  },
+  "A2_ramp_m0": {
+   "legacy": {
+    "target": 1399.0499351061983,
+    "reconstructed": 1399.0499351061983,
+    "driver": 1399.0499351061983,
+    "error_MW": 0.0
+   },
+   "opening": {
+    "open_s": 0.055,
+    "fuel": 0.3166854794551041,
+    "mean_fuel_kA": 117.52673808306778,
+    "he_start": 0.019932152954940687,
+    "he_end": 0.010970068675298091,
+    "he_out": 0.009314458880029101,
+    "he_in": 0.0003523746003876443,
+    "particle_error": 1.1397133237167623e-15,
+    "effective_per_s": 11.297785277778525,
+    "steady_per_s": 4.8,
+    "ratio": 2.3537052662038596,
+    "endpoint_at_steady": 0.015617063903401446
+   },
+   "start_sensitivity": {
+    "D": {
+     "wrap": 1.4681648596529233,
+     "low": 1.4681648596529233,
+     "high": 1.4687697309810777,
+     "max_MW": 0.12346225931845117
+    },
+    "T": {
+     "wrap": 1.473085915699606,
+     "low": 1.473085915699606,
+     "high": 1.4736014250307097,
+     "max_MW": 0.10522229068456664
+    },
+    "bound_MW": 0.2286845500030178
+   },
+   "fuel_allowed": false,
+   "checks": {
+    "charge": 4.9182879990894435e-14,
+    "telescope_MJ": 4.893379627938376e-15,
+    "half_bin_MW": 1.7175350421894109e-06,
+    "initial_MW": 0.2286845500030178
+   },
+   "clean_MW": {
+    "original": 1345.714041600175,
+    "electron_only": 1330.6655005487517
+   },
+   "adverse_MW": {
+    "original": 1399.034180768786,
+    "electron_only": 1383.9856397173626
+   },
+   "max_over_timing_MW": {
+    "original": 1404.393141065345,
+    "electron_only": 1389.3446000139213
+   },
+   "trials_no_stress": [
+    {
+     "width_ms": 0.25,
+     "delay_ms": 0.0,
+     "discharge": false,
+     "legacy_grid_no_stress_MW": 1345.7298860863677,
+     "half_bin_MW": 1.7175350421894109e-06,
+     "MW": {
+      "original": 1345.714041600175,
+      "electron_only": 1330.6655005487517
+     },
+     "charge": {
+      "integral": 0.46943450836641015,
+      "adjusted_fuel": 0.44438157286984814,
+      "fast": 0.005832502748194509,
+      "thermal": 0.019220432748366965,
+      "plug": 0.0,
+      "he_drift": 1.4224732503009818e-16,
+      "raw_error": 4.996003610813204e-16,
+      "birth_error": 4.9182879990894435e-14
+     },
+     "min_y": 1.0498420643198214,
+     "max_j": 102.90991116581047,
+     "electron_stock_open_refill_MJ": -22.3499708095267,
+     "electron_cycle_MJ": 3.588240815588506e-13,
+     "electron_expected_MJ": 3.6371746118678897e-13,
+     "telescope_MJ": 4.893379627938376e-15
+    },
+    {
+     "width_ms": 0.25,
+     "delay_ms": 0.0,
+     "discharge": true,
+     "legacy_grid_no_stress_MW": 1379.0499351061983,
+     "half_bin_MW": 1.7175348148157354e-06,
+     "MW": {
+      "original": 1379.034180768786,
+      "electron_only": 1363.9856397173626
+     },
+     "charge": {
+      "integral": 0.48847516305385735,
+      "adjusted_fuel": 0.44438157286984814,
+      "fast": 0.005832502748194509,
+      "thermal": 0.019220432748366965,
+      "plug": 0.01904065468744718,
+      "he_drift": 1.4224732503009818e-16,
+      "raw_error": 4.996003610813204e-16,
+      "birth_error": 4.9182879990894435e-14
+     },
+     "min_y": 1.048289259709103,
+     "max_j": 103.25610488740043,
+     "electron_stock_open_refill_MJ": -22.3499708095267,
+     "electron_cycle_MJ": 3.588240815588506e-13,
+     "electron_expected_MJ": 3.6371746118678897e-13,
+     "telescope_MJ": 4.893379627938376e-15
+    },
+    {
+     "width_ms": 0.25,
+     "delay_ms": 0.5,
+     "discharge": false,
+     "legacy_grid_no_stress_MW": 1348.5885088883224,
+     "half_bin_MW": 1.7175350421894109e-06,
+     "MW": {
+      "original": 1348.57266440213,
+      "electron_only": 1333.5241233507065
+     },
+     "charge": {
+      "integral": 0.46943450836641015,
+      "adjusted_fuel": 0.44438157286984814,
+      "fast": 0.005832502748194509,
+      "thermal": 0.019220432748366965,
+      "plug": 0.0,
+      "he_drift": 1.4224732503009818e-16,
+      "raw_error": 4.996003610813204e-16,
+      "birth_error": 4.9182879990894435e-14
+     },
+     "min_y": 1.3482751285987626,
+     "max_j": 56.468973803893476,
+     "electron_stock_open_refill_MJ": -22.3499708095267,
+     "electron_cycle_MJ": 3.588240815588506e-13,
+     "electron_expected_MJ": 3.6371746118678897e-13,
+     "telescope_MJ": 4.893379627938376e-15
+    },
+    {
+     "width_ms": 0.25,
+     "delay_ms": 0.5,
+     "discharge": true,
+     "legacy_grid_no_stress_MW": 1381.875687791098,
+     "half_bin_MW": 1.7175350421894109e-06,
+     "MW": {
+      "original": 1381.8599334536857,
+      "electron_only": 1366.811392402262
+     },
+     "charge": {
+      "integral": 0.48847516305385735,
+      "adjusted_fuel": 0.44438157286984814,
+      "fast": 0.005832502748194509,
+      "thermal": 0.019220432748366965,
+      "plug": 0.01904065468744718,
+      "he_drift": 1.4224732503009818e-16,
+      "raw_error": 4.996003610813204e-16,
+      "birth_error": 4.9182879990894435e-14
+     },
+     "min_y": 1.3450336504505533,
+     "max_j": 56.815167525483425,
+     "electron_stock_open_refill_MJ": -22.3499708095267,
+     "electron_cycle_MJ": 3.588240815588506e-13,
+     "electron_expected_MJ": 3.6371746118678897e-13,
+     "telescope_MJ": 4.893379627938376e-15
+    },
+    {
+     "width_ms": 0.5,
+     "delay_ms": 0.0,
+     "discharge": false,
+     "legacy_grid_no_stress_MW": 1348.5885088883224,
+     "half_bin_MW": 1.7175350421894109e-06,
+     "MW": {
+      "original": 1348.57266440213,
+      "electron_only": 1333.5241233507065
+     },
+     "charge": {
+      "integral": 0.46943450836641015,
+      "adjusted_fuel": 0.44438157286984814,
+      "fast": 0.005832502748194509,
+      "thermal": 0.019220432748366965,
+      "plug": 0.0,
+      "he_drift": 1.4224732503009818e-16,
+      "raw_error": 4.996003610813204e-16,
+      "birth_error": 4.9182879990894435e-14
+     },
+     "min_y": 1.3482751285987626,
+     "max_j": 56.468973803893476,
+     "electron_stock_open_refill_MJ": -22.3499708095267,
+     "electron_cycle_MJ": 3.588240815588506e-13,
+     "electron_expected_MJ": 3.6371746118678897e-13,
+     "telescope_MJ": 4.893379627938376e-15
+    },
+    {
+     "width_ms": 0.5,
+     "delay_ms": 0.0,
+     "discharge": true,
+     "legacy_grid_no_stress_MW": 1381.875687791098,
+     "half_bin_MW": 1.7175350421894109e-06,
+     "MW": {
+      "original": 1381.8599334536857,
+      "electron_only": 1366.811392402262
+     },
+     "charge": {
+      "integral": 0.48847516305385735,
+      "adjusted_fuel": 0.44438157286984814,
+      "fast": 0.005832502748194509,
+      "thermal": 0.019220432748366965,
+      "plug": 0.01904065468744718,
+      "he_drift": 1.4224732503009818e-16,
+      "raw_error": 4.996003610813204e-16,
+      "birth_error": 4.9182879990894435e-14
+     },
+     "min_y": 1.3450336504505533,
+     "max_j": 56.815167525483425,
+     "electron_stock_open_refill_MJ": -22.3499708095267,
+     "electron_cycle_MJ": 3.588240815588506e-13,
+     "electron_expected_MJ": 3.6371746118678897e-13,
+     "telescope_MJ": 4.893379627938376e-15
+    },
+    {
+     "width_ms": 0.5,
+     "delay_ms": 0.5,
+     "discharge": false,
+     "legacy_grid_no_stress_MW": 1351.1626226879591,
+     "half_bin_MW": 1.7175350421894109e-06,
+     "MW": {
+      "original": 1351.1467782017664,
+      "electron_only": 1336.098237150343
+     },
+     "charge": {
+      "integral": 0.46943450836641015,
+      "adjusted_fuel": 0.44438157286984814,
+      "fast": 0.005832502748194509,
+      "thermal": 0.019220432748366965,
+      "plug": 0.0,
+      "he_drift": 1.4224732503009818e-16,
+      "raw_error": 4.996003610813204e-16,
+      "birth_error": 4.9182879990894435e-14
+     },
+     "min_y": 1.6437532353553124,
+     "max_j": 33.24850512293498,
+     "electron_stock_open_refill_MJ": -22.3499708095267,
+     "electron_cycle_MJ": 3.588240815588506e-13,
+     "electron_expected_MJ": 3.6371746118678897e-13,
+     "telescope_MJ": 4.893379627938376e-15
+    },
+    {
+     "width_ms": 0.5,
+     "delay_ms": 0.5,
+     "discharge": true,
+     "legacy_grid_no_stress_MW": 1384.4088954027573,
+     "half_bin_MW": 1.7175350421894109e-06,
+     "MW": {
+      "original": 1384.393141065345,
+      "electron_only": 1369.3446000139213
+     },
+     "charge": {
+      "integral": 0.48847516305385735,
+      "adjusted_fuel": 0.44438157286984814,
+      "fast": 0.005832502748194509,
+      "thermal": 0.019220432748366965,
+      "plug": 0.01904065468744718,
+      "he_drift": 1.4224732503009818e-16,
+      "raw_error": 4.996003610813204e-16,
+      "birth_error": 4.9182879990894435e-14
+     },
+     "min_y": 1.6377103665287496,
+     "max_j": 33.59469884452493,
+     "electron_stock_open_refill_MJ": -22.3499708095267,
+     "electron_cycle_MJ": 3.588240815588506e-13,
+     "electron_expected_MJ": 3.6371746118678897e-13,
+     "telescope_MJ": 4.893379627938376e-15
+    }
+   ]
+  }
+ },
+ "curves": {
+  "adverse_MW": {
+   "original": {
+    "values": [
+     1028.7129943591613,
+     1038.7774960429033,
+     1043.2382576434024
+    ],
+    "diffs": [
+     10.064501683742037,
+     4.460761600499154
+    ],
+    "order": 1.1739137905737065,
+    "richardson_first": 1047.6990192439016,
+    "richardson_observed": 1046.7891707408874,
+    "spread": [
+     1046.7891707408874,
+     1047.6990192439016
+    ],
+    "margin": -1.1382576434025395,
+    "passes": false,
+    "straddles": false
+   },
+   "electron_only": {
+    "values": [
+     1013.5099751338533,
+     1023.6515279740958,
+     1028.1599343844655
+    ],
+    "diffs": [
+     10.141552840242412,
+     4.50840641036973
+    ],
+    "order": 1.1695890915830063,
+    "richardson_first": 1032.6683407948353,
+    "richardson_observed": 1031.7681715595681,
+    "spread": [
+     1031.7681715595681,
+     1032.6683407948353
+    ],
+    "margin": 13.940065615534422,
+    "passes": true,
+    "straddles": false
+   },
+   "fuel": {
+    "values": [
+     1062.4568691477525,
+     1073.3082102688131,
+     1078.1891696911966
+    ],
+    "diffs": [
+     10.851341121060614,
+     4.880959422383512
+    ],
+    "order": 1.1526366937560724,
+    "richardson_first": 1083.0701291135802,
+    "richardson_observed": 1082.1794949476594,
+    "spread": [
+     1082.1794949476594,
+     1083.0701291135802
+    ],
+    "margin": -36.08916969119673,
+    "passes": false,
+    "straddles": false
+   },
+   "both_diagnostic": {
+    "values": [
+     1047.2538499224447,
+     1058.1822422000055,
+     1063.1108464322597
+    ],
+    "diffs": [
+     10.92839227756076,
+     4.928604232254202
+    ],
+    "order": 1.148830133474753,
+    "richardson_first": 1068.0394506645139,
+    "richardson_observed": 1067.1595127342628,
+    "spread": [
+     1067.1595127342628,
+     1068.0394506645139
+    ],
+    "margin": -21.01084643225977,
+    "passes": false,
+    "straddles": false
+   }
+  },
+  "clean_MW": {
+   "original": {
+    "values": [
+     988.2078464619252,
+     998.354035162277,
+     1002.8505438996447
+    ],
+    "diffs": [
+     10.146188700351786,
+     4.496508737367662
+    ],
+    "order": 1.1740607201087048,
+    "richardson_first": 1007.3470526370123,
+    "richardson_observed": 1006.4292582618197,
+    "spread": [
+     1006.4292582618197,
+     1007.3470526370123
+    ],
+    "margin": 39.249456100355246,
+    "passes": true,
+    "straddles": false
+   },
+   "electron_only": {
+    "values": [
+     973.0048272366174,
+     983.2280670934693,
+     987.7722206407078
+    ],
+    "diffs": [
+     10.223239856851933,
+     4.544153547238466
+    ],
+    "order": 1.169768985084969,
+    "richardson_first": 992.3163741879463,
+    "richardson_observed": 991.4082512158947,
+    "spread": [
+     991.4082512158947,
+     992.3163741879463
+    ],
+    "margin": 54.327779359292094,
+    "passes": true,
+    "straddles": false
+   },
+   "fuel": {
+    "values": [
+     1021.9517212505167,
+     1032.8847493881867,
+     1037.8014559474389
+    ],
+    "diffs": [
+     10.933028137670021,
+     4.916706559252134
+    ],
+    "order": 1.1529288824608706,
+    "richardson_first": 1042.718162506691,
+    "richardson_observed": 1041.8195263040022,
+    "spread": [
+     1041.8195263040022,
+     1042.718162506691
+    ],
+    "margin": 4.298544052561056,
+    "passes": false,
+    "straddles": true
+   },
+   "both_diagnostic": {
+    "values": [
+     1006.7487020252089,
+     1017.758781319379,
+     1022.723132688502
+    ],
+    "diffs": [
+     11.010079294170055,
+     4.964351369123051
+    ],
+    "order": 1.1491477232525589,
+    "richardson_first": 1027.6874840576252,
+    "richardson_observed": 1026.7995292484618,
+    "spread": [
+     1026.7995292484618,
+     1027.6874840576252
+    ],
+    "margin": 19.376867311497904,
+    "passes": true,
+    "straddles": false
+   }
+  },
+  "max_over_timing_MW": {
+   "original": {
+    "values": [
+     1029.5755720969482,
+     1039.538597090835,
+     1043.9028370401825
+    ],
+    "diffs": [
+     9.963024993886847,
+     4.364239949347393
+    ],
+    "order": 1.1908534184531046,
+    "richardson_first": 1048.2670769895299,
+    "richardson_observed": 1047.3047519527859,
+    "spread": [
+     1047.3047519527859,
+     1048.2670769895299
+    ],
+    "margin": -1.8028370401825669,
+    "passes": false,
+    "straddles": false
+   },
+   "electron_only": {
+    "values": [
+     1014.3725528716403,
+     1024.4126290220274,
+     1028.8245137812457
+    ],
+    "diffs": [
+     10.040076150387108,
+     4.41188475921831
+    ],
+    "order": 1.1863031990855535,
+    "richardson_first": 1033.236398540464,
+    "richardson_observed": 1032.2829475436733,
+    "spread": [
+     1032.2829475436733,
+     1033.236398540464
+    ],
+    "margin": 13.275486218754168,
+    "passes": true,
+    "straddles": false
+   },
+   "fuel": {
+    "values": [
+     1063.3194468855395,
+     1074.0693113167447,
+     1078.8537490879767
+    ],
+    "diffs": [
+     10.749864431205197,
+     4.784437771231978
+    ],
+    "order": 1.1678971599699544,
+    "richardson_first": 1083.6381868592086,
+    "richardson_observed": 1082.6910009882279,
+    "spread": [
+     1082.6910009882279,
+     1083.6381868592086
+    ],
+    "margin": -36.75374908797676,
+    "passes": false,
+    "straddles": false
+   },
+   "both_diagnostic": {
+    "values": [
+     1048.1164276602317,
+     1058.943343247937,
+     1063.77542582904
+    ],
+    "diffs": [
+     10.826915587705344,
+     4.832082581102895
+    ],
+    "order": 1.163905285221072,
+    "richardson_first": 1068.6075084101428,
+    "richardson_observed": 1067.6702836248921,
+    "spread": [
+     1067.6702836248921,
+     1068.6075084101428
+    ],
+    "margin": -21.675425829040023,
+    "passes": false,
+    "straddles": false
+   }
+  }
+ },
+ "tolerances": {
+  "legacy_MW": 0.001,
+  "charge": 1e-10,
+  "telescope_MJ": 1e-06,
+  "half_bin_MW": 0.05,
+  "initial_MW": 0.1
+ },
+ "maxima": {
+  "legacy_MW": 2.2737367544323206e-13,
+  "charge": 4.290345856361455e-12,
+  "telescope_MJ": 4.5324854980322016e-14,
+  "half_bin_MW": 2.6643793944458594e-06,
+  "initial_MW": 0.2286845500030178
+ },
+ "gates": {
+  "legacy_MW": true,
+  "charge": true,
+  "telescope_MJ": true,
+  "half_bin_MW": true,
+  "initial_MW": false
+ },
+ "held_fuel_stock": [
+  "A2_ramp_m0"
+ ],
+ "c3_miss_direction_survives": "yes",
+ "cpu_s": 0.234375
+}

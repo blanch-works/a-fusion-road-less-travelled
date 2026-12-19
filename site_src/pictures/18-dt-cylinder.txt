@@ -1,0 +1,7 @@
+The shell takes up some of the fuel volume. The calculation sets a target for insulation. Schematic, not to scale.
+A plasma cylinder lies inside a finite shell. Field lines run along its length and heat leaves through its curved surface.
+[report/dossiers/18_dt_cylinder.md:11]
+[report/dossiers/18_dt_cylinder.md:11,13]
+[report/dossiers/18_dt_cylinder.md:49]
+[report/dossiers/18_dt_cylinder.md:4]
+[report/dossiers/18_dt_cylinder.md:17]

@@ -1,0 +1,5 @@
+The radio-frequency coil was meant to steer cooled helium into the pump and leave fuel behind. Collisions alone scattered fuel into it. Schematic, not to scale.
+The proposed helium path goes through a throat into the pump. A second path shows fuel scattered towards the same pump.
+[report/dossiers/30_cold_helium_door.md:4]
+[report/dossiers/30_cold_helium_door.md:21]
+[report/dossiers/30_cold_helium_door.md:11]

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" font-family="DejaVu Sans, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+  <title>Direct collection of escaping fuel</title>
+  <desc>Fuel ions travel through an expanding gap to a biased collector. Current leaves the collector.</desc>
+  <rect id="paper" width="960" height="540" fill="#141c23" />
+  <g id="machine">
+    <path d="M62 177 H204 C376 177 458 94 661 94" fill="none" stroke="#e5ebef" stroke-width="2.5" />
+    <path d="M62 253 H204 C376 253 458 336 661 336" fill="none" stroke="#e5ebef" stroke-width="2.5" />
+    <path d="M130 188 H202 C390 188 442 134 641 134" stroke="#e5ebef" stroke-width="2.5" fill="none" />
+    <polygon points="641.00,134.00 628.00,140.00 628.00,128.00" fill="#e5ebef" />
+    <path d="M130 215 H202 C390 215 442 215 641 215" stroke="#e5ebef" stroke-width="2.5" fill="none" />
+    <polygon points="641.00,215.00 628.00,221.00 628.00,209.00" fill="#e5ebef" />
+    <path d="M130 242 H202 C390 242 442 296 641 296" stroke="#e5ebef" stroke-width="2.5" fill="none" />
+    <polygon points="641.00,296.00 628.00,302.00 628.00,290.00" fill="#e5ebef" />
+    <rect x="660" y="88" width="26" height="253" fill="#e5ebef" />
+    <path d="M687 215 L890 215" stroke="#e5ebef" stroke-width="2.5" fill="none" />
+    <polygon points="890.00,215.00 877.00,221.00 877.00,209.00" fill="#e5ebef" />
+    <text x="165" y="120" text-anchor="middle" fill="#e5ebef" font-size="21" font-weight="bold">
+      <tspan x="165" y="120">Escaping fuel ions</tspan>
+    </text>
+    <polyline points="400.00,326.00 400.00,272.00" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="400" cy="272" r="3" fill="#e5ebef" />
+    <text x="400" y="350" text-anchor="middle" fill="#e5ebef" font-size="21" font-weight="normal">
+      <tspan x="400" y="350">Retarding gap</tspan>
+    </text>
+    <text x="673" y="60" text-anchor="middle" fill="#e5ebef" font-size="21" font-weight="bold">
+      <tspan x="673" y="60">Biased collector</tspan>
+    </text>
+    <text x="799" y="185" text-anchor="middle" fill="#e5ebef" font-size="21" font-weight="normal">
+      <tspan x="799" y="185">Current</tspan>
+    </text>
+  </g>
+  <g id="stop">
+    <circle cx="673" cy="340" r="10" fill="none" stroke="#ffb284" stroke-width="2.6" />
+    <polyline points="673.00,340.00 673.00,424.00 480.00,424.00 480.00,448.00" stroke="#ffb284" fill="none" stroke-width="2.6" opacity="1" />
+    <text x="480" y="479" text-anchor="middle" fill="#ffb284" font-size="22" font-weight="bold">
+      <tspan x="480" y="479">For Case S, collecting fuel requires at least 47.1% or 63.9%</tspan>
+      <tspan x="480" y="507">conversion efficiency depending on how we charge lost steam output.</tspan>
+    </text>
+  </g>
+</svg>

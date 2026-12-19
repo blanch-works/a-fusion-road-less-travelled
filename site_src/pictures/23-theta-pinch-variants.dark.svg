@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" font-family="DejaVu Sans, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+  <title>Theta pinch between moving pistons</title>
+  <desc>Two pistons move apart at the ends of a hot column. Narrow strips on their inner faces show the ice coating.</desc>
+  <rect id="paper" width="960" height="540" fill="#141c23" />
+  <g id="machine">
+    <path d="M239 143 H721 V287 H239Z" fill="#e5ebef" fill-opacity=".11" />
+    <polyline points="239.00,143.00 721.00,143.00" stroke="#e5ebef" fill="none" stroke-width="2.5" opacity="1" />
+    <polyline points="239.00,287.00 721.00,287.00" stroke="#e5ebef" fill="none" stroke-width="2.5" opacity="1" />
+    <rect x="227" y="113" width="12" height="204" fill="#e5ebef" fill-opacity="0.05" stroke="#e5ebef" stroke-width="2.6" />
+    <rect x="169" y="113" width="58" height="204" fill="#e5ebef" fill-opacity="0.28" stroke="#e5ebef" stroke-width="2.6" />
+    <path d="M156 215 L78 215" stroke="#e5ebef" stroke-width="2.5" fill="none" />
+    <polygon points="78.00,215.00 91.00,209.00 91.00,221.00" fill="#e5ebef" />
+    <path d="M480 83 L480 136" stroke="#e5ebef" stroke-width="2.5" fill="none" />
+    <polygon points="480.00,136.00 474.00,123.00 486.00,123.00" fill="#e5ebef" />
+    <polyline points="198.00,92.00 198.00,113.00" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="198" cy="113" r="3" fill="#e5ebef" />
+    <text x="198" y="81" text-anchor="middle" fill="#e5ebef" font-size="21" font-weight="normal">
+      <tspan x="198" y="81">Moving piston</tspan>
+    </text>
+    <rect x="721" y="113" width="12" height="204" fill="#e5ebef" fill-opacity="0.05" stroke="#e5ebef" stroke-width="2.6" />
+    <rect x="733" y="113" width="58" height="204" fill="#e5ebef" fill-opacity="0.28" stroke="#e5ebef" stroke-width="2.6" />
+    <path d="M804 215 L882 215" stroke="#e5ebef" stroke-width="2.5" fill="none" />
+    <polygon points="882.00,215.00 869.00,221.00 869.00,209.00" fill="#e5ebef" />
+    <path d="M480 347 L480 294" stroke="#e5ebef" stroke-width="2.5" fill="none" />
+    <polygon points="480.00,294.00 486.00,307.00 474.00,307.00" fill="#e5ebef" />
+    <polyline points="762.00,92.00 762.00,113.00" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="762" cy="113" r="3" fill="#e5ebef" />
+    <text x="762" y="81" text-anchor="middle" fill="#e5ebef" font-size="21" font-weight="normal">
+      <tspan x="762" y="81">Moving piston</tspan>
+    </text>
+    <text x="480" y="66" text-anchor="middle" fill="#e5ebef" font-size="21" font-weight="normal">
+      <tspan x="480" y="66">Magnetic pressure</tspan>
+    </text>
+    <text x="480" y="222" text-anchor="middle" fill="#e5ebef" font-size="21" font-weight="bold">
+      <tspan x="480" y="222">Hot column</tspan>
+    </text>
+    <polyline points="286.00,350.00 233.00,306.00" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="233" cy="306" r="3" fill="#e5ebef" />
+    <text x="323" y="369" text-anchor="middle" fill="#e5ebef" font-size="21" font-weight="normal">
+      <tspan x="323" y="369">Ice face</tspan>
+    </text>
+  </g>
+  <g id="stop">
+    <circle cx="727" cy="280" r="10" fill="none" stroke="#ffb284" stroke-width="2.6" />
+    <polyline points="727.00,280.00 727.00,424.00 480.00,424.00 480.00,448.00" stroke="#ffb284" fill="none" stroke-width="2.6" opacity="1" />
+    <text x="480" y="479" text-anchor="middle" fill="#ffb284" font-size="22" font-weight="bold">
+      <tspan x="480" y="479">In our calculations, a heavy piston survived the mechanical stroke,</tspan>
+      <tspan x="480" y="507">but a frozen-fuel coating on its face vanished almost at once.</tspan>
+    </text>
+  </g>
+</svg>

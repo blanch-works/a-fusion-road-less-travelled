@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540">
+  <title>Reversed-field pinch</title>
+  <desc>The field runs in opposite directions at the core and near the wall of a plasma ring.</desc>
+  <rect id="paper" width="960" height="540" fill="#141c23" />
+  <g fill="none">
+    <ellipse cx="480" cy="270" rx="260" ry="56" stroke="#89ceff" stroke-width="1.8" />
+    <ellipse cx="480" cy="270" rx="354" ry="150" stroke="#89ceff" stroke-width="1.8" />
+    <ellipse cx="480" cy="270" rx="262" ry="58" stroke="#89ceff" stroke-width="3.2" opacity="0.096" />
+    <ellipse cx="480" cy="270" rx="265" ry="61" stroke="#89ceff" stroke-width="3.2" opacity="0.12" />
+    <ellipse cx="480" cy="270" rx="268" ry="64" stroke="#89ceff" stroke-width="3.2" opacity="0.145" />
+    <ellipse cx="480" cy="270" rx="271" ry="67" stroke="#89ceff" stroke-width="3.2" opacity="0.169" />
+    <ellipse cx="480" cy="270" rx="274" ry="70" stroke="#89ceff" stroke-width="3.2" opacity="0.193" />
+    <ellipse cx="480" cy="270" rx="277" ry="73" stroke="#89ceff" stroke-width="3.2" opacity="0.217" />
+    <ellipse cx="480" cy="270" rx="280" ry="76" stroke="#89ceff" stroke-width="3.2" opacity="0.242" />
+    <ellipse cx="480" cy="270" rx="283" ry="79" stroke="#89ceff" stroke-width="3.2" opacity="0.266" />
+    <ellipse cx="480" cy="270" rx="286" ry="82" stroke="#89ceff" stroke-width="3.2" opacity="0.29" />
+    <ellipse cx="480" cy="270" rx="289" ry="85" stroke="#89ceff" stroke-width="3.2" opacity="0.314" />
+    <ellipse cx="480" cy="270" rx="292" ry="88" stroke="#89ceff" stroke-width="3.2" opacity="0.339" />
+    <ellipse cx="480" cy="270" rx="295" ry="91" stroke="#89ceff" stroke-width="3.2" opacity="0.363" />
+    <ellipse cx="480" cy="270" rx="298" ry="94" stroke="#89ceff" stroke-width="3.2" opacity="0.387" />
+    <ellipse cx="480" cy="270" rx="301" ry="97" stroke="#89ceff" stroke-width="3.2" opacity="0.411" />
+    <ellipse cx="480" cy="270" rx="304" ry="100" stroke="#89ceff" stroke-width="3.2" opacity="0.436" />
+    <ellipse cx="480" cy="270" rx="307" ry="103" stroke="#89ceff" stroke-width="3.2" opacity="0.46" />
+    <ellipse cx="480" cy="270" rx="310" ry="106" stroke="#89ceff" stroke-width="3.2" opacity="0.436" />
+    <ellipse cx="480" cy="270" rx="313" ry="109" stroke="#89ceff" stroke-width="3.2" opacity="0.411" />
+    <ellipse cx="480" cy="270" rx="316" ry="112" stroke="#89ceff" stroke-width="3.2" opacity="0.387" />
+    <ellipse cx="480" cy="270" rx="319" ry="115" stroke="#89ceff" stroke-width="3.2" opacity="0.363" />
+    <ellipse cx="480" cy="270" rx="322" ry="118" stroke="#89ceff" stroke-width="3.2" opacity="0.339" />
+    <ellipse cx="480" cy="270" rx="325" ry="121" stroke="#89ceff" stroke-width="3.2" opacity="0.314" />
+    <ellipse cx="480" cy="270" rx="328" ry="124" stroke="#89ceff" stroke-width="3.2" opacity="0.29" />
+    <ellipse cx="480" cy="270" rx="331" ry="127" stroke="#89ceff" stroke-width="3.2" opacity="0.266" />
+    <ellipse cx="480" cy="270" rx="334" ry="130" stroke="#89ceff" stroke-width="3.2" opacity="0.242" />
+    <ellipse cx="480" cy="270" rx="337" ry="133" stroke="#89ceff" stroke-width="3.2" opacity="0.217" />
+    <ellipse cx="480" cy="270" rx="340" ry="136" stroke="#89ceff" stroke-width="3.2" opacity="0.193" />
+    <ellipse cx="480" cy="270" rx="343" ry="139" stroke="#89ceff" stroke-width="3.2" opacity="0.169" />
+    <ellipse cx="480" cy="270" rx="346" ry="142" stroke="#89ceff" stroke-width="3.2" opacity="0.145" />
+    <ellipse cx="480" cy="270" rx="349" ry="145" stroke="#89ceff" stroke-width="3.2" opacity="0.12" />
+    <ellipse cx="480" cy="270" rx="352" ry="148" stroke="#89ceff" stroke-width="3.2" opacity="0.096" />
+    <ellipse cx="480" cy="270" rx="361" ry="157" stroke="#e5ebef" stroke-width="1.8" />
+    <ellipse cx="480" cy="270" rx="369" ry="165" stroke="#e5ebef" stroke-width="1.8" />
+    <ellipse cx="480" cy="270" rx="307" ry="103" stroke="#b4c4cf" stroke-width="1.8" />
+    <ellipse cx="480" cy="270" rx="340" ry="136" stroke="#b4c4cf" stroke-width="1.8" />
+    <ellipse cx="480" cy="270" rx="279" ry="75" stroke="#b4c4cf" stroke-width="1.8" />
+    <path d="M245 203.7A307 103 0 0 1 715 203.7" stroke="#ffb284" stroke-width="3.5" opacity="1" />
+    <polygon points="715.0,203.7 694.4,204.0 701.1,198.1 700.4,189.2" fill="#ffb284" />
+    <path d="M740 182.4A340 136 0 0 0 220 182.4" stroke="#ffb284" stroke-width="3.5" opacity="1" />
+    <polygon points="220.0,182.4 233.8,167.1 233.6,176.1 240.6,181.6" fill="#ffb284" />
+  </g>
+  <g id="labels" font-family="DejaVu Sans, sans-serif" font-weight="400" text-anchor="middle">
+    <polyline points="277.0,76.0 277.0,161.0" stroke="#b4c4cf" stroke-width="1.6" fill="none" />
+    <circle cx="277" cy="161" r="3" fill="#e5ebef" />
+    <text x="248" y="59" font-size="37" fill="#e5ebef">Edge field</text>
+    <polyline points="669.0,76.0 669.0,189.0" stroke="#b4c4cf" stroke-width="1.6" fill="none" />
+    <circle cx="669" cy="189" r="3" fill="#e5ebef" />
+    <text x="707" y="59" font-size="37" fill="#e5ebef">Core field</text>
+    <polyline points="241.0,469.0 241.0,391.0" stroke="#b4c4cf" stroke-width="1.6" fill="none" />
+    <circle cx="241" cy="391" r="3" fill="#e5ebef" />
+    <text x="237" y="509" font-size="37" fill="#e5ebef">Wall</text>
+    <polyline points="659.0,469.0 659.0,353.0" stroke="#b4c4cf" stroke-width="1.6" fill="none" />
+    <circle cx="659" cy="353" r="3" fill="#e5ebef" />
+    <text x="696" y="509" font-size="37" fill="#e5ebef">Plasma ring</text>
+  </g>
+</svg>

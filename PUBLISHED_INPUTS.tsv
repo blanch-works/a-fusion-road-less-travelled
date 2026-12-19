@@ -1,0 +1,170 @@
+file	field	numeric input	value	source key	locator
+findings/t250_families.json	/dipole_s/A/table6_s	Confinement time (s)	3.5	Simpson2026a	Table 6, A
+findings/t250_families.json	/dipole_s/A/table9_conduction_MW	Conduction magnitude (MW)	136	Simpson2026a	Table 9, A
+findings/t250_families.json	/dipole_s/B/table6_s	Confinement time (s)	5.9	Simpson2026a	Table 6, B
+findings/t250_families.json	/dipole_s/B/table9_conduction_MW	Conduction magnitude (MW)	46.5	Simpson2026a	Table 9, B
+scripts/t259_drift.py	49:0	halo current first (A)	2010	Logan1984	Table 9, conventional currents
+scripts/t259_drift.py	49:1	halo current subtracted (A)	120	Logan1984	Table 9, conventional currents
+scripts/t259_drift.py	49:2	outer current first (A)	30	Logan1984	Table 9, conventional currents
+scripts/t259_drift.py	49:3	outer current subtracted (A)	320	Logan1984	Table 9, conventional currents
+scripts/t259_drift.py	49:4	inner current first (A)	150	Logan1984	Table 9, conventional currents
+scripts/t259_drift.py	49:5	inner current subtracted (A)	1750	Logan1984	Table 9, conventional currents
+findings/t337_ion_leakage.json	/stage0/provenance/table_numbers/0	Size parameter	1.8	Slough1995	Table I, H (0.05 ms)
+findings/t337_ion_leakage.json	/stage0/provenance/table_numbers/1	Stored energy (kJ)	20.8	Slough1995	Table I, H (0.05 ms)
+findings/t337_ion_leakage.json	/stage0/provenance/table_numbers/2	Density (10²¹ m⁻³)	1	Slough1995	Table I, H (0.05 ms)
+findings/t337_ion_leakage.json	/stage0/provenance/table_numbers/3	Total temperature (eV)	800	Slough1995	Table I, H (0.05 ms)
+findings/t337_ion_leakage.json	/stage0/provenance/table_numbers/4	Electron temperature (eV)	253	Slough1995	Table I, H (0.05 ms)
+findings/t337_ion_leakage.json	/stage0/provenance/table_numbers/5	Radius (cm)	18	Slough1995	Table I, H (0.05 ms)
+findings/t337_ion_leakage.json	/stage0/provenance/table_numbers/6	Particle time (ms)	0.21	Slough1995	Table I, H (0.05 ms)
+findings/t337_ion_leakage.json	/stage0/provenance/table_numbers/7	Flux time (ms)	0.15	Slough1995	Table I, H (0.05 ms)
+findings/t337_ion_leakage.json	/stage0/provenance/table_numbers/8	Energy time (ms)	0.1	Slough1995	Table I, H (0.05 ms)
+findings/t337_ion_leakage.json	/stage0/provenance/table_numbers/9	Radiation (MW)	30	Slough1995	Table I, H (0.05 ms)
+findings/t337_ion_leakage.json	/stage0/provenance/table_numbers/10	Size parameter	4.7	Slough1995	Table I, C (0.10 ms)
+findings/t337_ion_leakage.json	/stage0/provenance/table_numbers/11	Stored energy (kJ)	45.1	Slough1995	Table I, C (0.10 ms)
+findings/t337_ion_leakage.json	/stage0/provenance/table_numbers/12	Density (10²¹ m⁻³)	1.25	Slough1995	Table I, C (0.10 ms)
+findings/t337_ion_leakage.json	/stage0/provenance/table_numbers/13	Total temperature (eV)	280	Slough1995	Table I, C (0.10 ms)
+findings/t337_ion_leakage.json	/stage0/provenance/table_numbers/14	Electron temperature (eV)	135	Slough1995	Table I, C (0.10 ms)
+findings/t337_ion_leakage.json	/stage0/provenance/table_numbers/15	Radius (cm)	24.5	Slough1995	Table I, C (0.10 ms)
+findings/t337_ion_leakage.json	/stage0/provenance/table_numbers/16	Particle time (ms)	0.7	Slough1995	Table I, C (0.10 ms)
+findings/t337_ion_leakage.json	/stage0/provenance/table_numbers/17	Flux time (ms)	0.53	Slough1995	Table I, C (0.10 ms)
+findings/t337_ion_leakage.json	/stage0/provenance/table_numbers/18	Energy time (ms)	0.3	Slough1995	Table I, C (0.10 ms)
+findings/t337_ion_leakage.json	/stage0/provenance/table_numbers/19	Radiation (MW)	40	Slough1995	Table I, C (0.10 ms)
+findings/t388_pulse_pinch_dipole.json	/2/controls/anchor/B_kG	B_kG	7.6	Hoffman1993	Table I, 0.7 mTorr deuterium
+findings/t388_pulse_pinch_dipole.json	/2/controls/anchor/radius_cm	radius_cm	14.3	Hoffman1993	Table I, 0.7 mTorr deuterium
+findings/t388_pulse_pinch_dipole.json	/2/controls/anchor/T_sum_eV	T_sum_eV	1500	Hoffman1993	Table I, 0.7 mTorr deuterium
+findings/t388_pulse_pinch_dipole.json	/2/controls/anchor/Te_eV	Te_eV	500	Hoffman1993	Table I, 0.7 mTorr deuterium
+findings/t388_pulse_pinch_dipole.json	/2/controls/anchor/tau_us	tau_us	63	Hoffman1993	Table I, 0.7 mTorr deuterium
+findings/t388_pulse_pinch_dipole.json	/2/controls/anchor/spread_us	spread_us	11	Hoffman1993	Table I, 0.7 mTorr deuterium
+findings/t388_pulse_pinch_dipole.json	/2/coil_m	Coil radius (m)	0.45	Hoffman1993	Fig. 9
+findings/t388_pulse_pinch_dipole.json	/2/exponents_x_radius_rho/fig10/0	Size exponent	0.75	Hoffman1993	Fig. 10, power law expanded
+findings/t388_pulse_pinch_dipole.json	/2/exponents_x_radius_rho/fig10/1	Radius exponent	1.97	Hoffman1993	Fig. 10, power law expanded
+findings/t388_pulse_pinch_dipole.json	/2/exponents_x_radius_rho/fig10/2	Gyroradius exponent	-0.985	Hoffman1993	Fig. 10, power law expanded
+findings/t388_pulse_pinch_dipole.json	/2/exponents_x_radius_rho/table_iii/0	Size exponent	0.43	Hoffman1993	Table III, energy time
+findings/t388_pulse_pinch_dipole.json	/2/exponents_x_radius_rho/table_iii/1	Radius exponent	2.16	Hoffman1993	Table III, energy time
+findings/t388_pulse_pinch_dipole.json	/2/exponents_x_radius_rho/table_iii/2	Gyroradius exponent	-1.48	Hoffman1993	Table III, energy time
+findings/t388_pulse_pinch_dipole.json	/2/controls/table1_W_m3/brems_10/0	brems_10 (W/m³)	12000000000	Nicolas2026	Table 1, Ref. 4 as quoted
+findings/t388_pulse_pinch_dipole.json	/2/controls/table1_W_m3/brems_10/1	brems_10 (W/m³)	12000000000	Nicolas2026	Table 1, Nicolas
+findings/t388_pulse_pinch_dipole.json	/2/controls/table1_W_m3/fusion_10/0	fusion_10 (W/m³)	8000000000	Nicolas2026	Table 1, Ref. 4 as quoted
+findings/t388_pulse_pinch_dipole.json	/2/controls/table1_W_m3/fusion_10/1	fusion_10 (W/m³)	2200000000	Nicolas2026	Table 1, Nicolas
+findings/t388_pulse_pinch_dipole.json	/2/controls/table1_W_m3/fusion_50/0	fusion_50 (W/m³)	140000000000	Nicolas2026	Table 1, Ref. 4 as quoted
+findings/t388_pulse_pinch_dipole.json	/2/controls/table1_W_m3/fusion_50/1	fusion_50 (W/m³)	16000000000	Nicolas2026	Table 1, Nicolas
+findings/t388_pulse_pinch_dipole.json	/2/B_T	B_T	20	Nicolas2026	Eqs. 13–17, two examples, pp. 3–4
+findings/t388_pulse_pinch_dipole.json	/2/Ti_keV	Ti_keV	50	Nicolas2026	Eqs. 13–17, two examples, pp. 3–4
+findings/t388_pulse_pinch_dipole.json	/2/Te_keV	Te_keV	5	Nicolas2026	Eqs. 13–17, two examples, pp. 3–4
+findings/t388_pulse_pinch_dipole.json	/2/large/length_m	large/length_m	10	Nicolas2026	Eqs. 13–17, two examples, pp. 3–4
+findings/t388_pulse_pinch_dipole.json	/2/large/rc_m	large/rc_m	1	Nicolas2026	Eqs. 13–17, two examples, pp. 3–4
+findings/t388_pulse_pinch_dipole.json	/2/large/x	large/x	0.5	Nicolas2026	Eqs. 13–17, two examples, pp. 3–4
+findings/t388_pulse_pinch_dipole.json	/2/small/length_m	small/length_m	2	Nicolas2026	Eqs. 13–17, two examples, pp. 3–4
+findings/t388_pulse_pinch_dipole.json	/2/small/rc_m	small/rc_m	0.25	Nicolas2026	Eqs. 13–17, two examples, pp. 3–4
+findings/t388_pulse_pinch_dipole.json	/2/small/x	small/x	0.3	Nicolas2026	Eqs. 13–17, two examples, pp. 3–4
+findings/t388_pulse_pinch_dipole.json	/7/current_A	current_A	2000000	Shumlak2020	Poster p. 1, sample point
+findings/t388_pulse_pinch_dipole.json	/7/Ti_keV	Ti_keV	32	Shumlak2020	Poster p. 1, sample point
+findings/t388_pulse_pinch_dipole.json	/7/length_m	length_m	0.75	Shumlak2020	Poster p. 1, sample point
+findings/t388_pulse_pinch_dipole.json	/7/radius_m	radius_m	0.00012	Shumlak2020	Poster p. 1, sample point
+findings/t388_pulse_pinch_dipole.json	/7/Q_per_fill	Q_per_fill	29	Shumlak2020	Poster p. 1, sample point
+findings/t388_pulse_pinch_dipole.json	/7/controls/t342/poster_W	controls/t342/poster_W	3100000000000	Shumlak2020	Poster p. 1, sample point
+findings/t388_pulse_pinch_dipole.json	/8/journal/RBC/A	RBC A (MW)	113	Simpson2026b	Table 9
+findings/t388_pulse_pinch_dipole.json	/8/journal/RBC/B	RBC B (MW)	40.2	Simpson2026b	Table 9
+findings/t388_pulse_pinch_dipole.json	/8/journal/RGC/A	RGC A (MW)	20	Simpson2026b	Table 9
+findings/t388_pulse_pinch_dipole.json	/8/journal/RGC/B	RGC B (MW)	7.1	Simpson2026b	Table 9
+findings/t388_pulse_pinch_dipole.json	/8/journal/aux/A	aux A (MW)	44.5	Simpson2026b	Table 9
+findings/t388_pulse_pinch_dipole.json	/8/journal/aux/B	aux B (MW)	15.8	Simpson2026b	Table 9
+findings/t388_pulse_pinch_dipole.json	/8/journal/rad/A	rad A (MW)	-41.5	Simpson2026b	Table 9
+findings/t388_pulse_pinch_dipole.json	/8/journal/rad/B	rad B (MW)	-16.6	Simpson2026b	Table 9
+findings/t388_pulse_pinch_dipole.json	/8/journal/cond/A	cond A (MW)	-136	Simpson2026b	Table 9
+findings/t388_pulse_pinch_dipole.json	/8/journal/cond/B	cond B (MW)	-46.5	Simpson2026b	Table 9
+findings/t388_pulse_pinch_dipole.json	/8/journal/first_wall/A	first_wall A (MW)	733	Simpson2026b	Table 9
+findings/t388_pulse_pinch_dipole.json	/8/journal/first_wall/B	first_wall B (MW)	261	Simpson2026b	Table 9
+findings/t388_pulse_pinch_dipole.json	/8/journal/fw_rad/A	fw_rad A (MW)	33.4	Simpson2026b	Table 9
+findings/t388_pulse_pinch_dipole.json	/8/journal/fw_rad/B	fw_rad B (MW)	13.6	Simpson2026b	Table 9
+findings/t388_pulse_pinch_dipole.json	/8/journal/fw_bb/A	fw_bb A (MW)	90.4	Simpson2026b	Table 9
+findings/t388_pulse_pinch_dipole.json	/8/journal/fw_bb/B	fw_bb B (MW)	30.2	Simpson2026b	Table 9
+findings/t388_pulse_pinch_dipole.json	/8/journal/shield/A	shield A (MW)	7.76	Simpson2026b	Table 9
+findings/t388_pulse_pinch_dipole.json	/8/journal/shield/B	shield B (MW)	2.65	Simpson2026b	Table 9
+findings/t388_pulse_pinch_dipole.json	/8/journal/ns_free/A	ns_free A (MW)	104	Simpson2026b	Table 9
+findings/t388_pulse_pinch_dipole.json	/8/journal/ns_free/B	ns_free B (MW)	34.7	Simpson2026b	Table 9
+findings/t388_pulse_pinch_dipole.json	/8/journal/ns_endo/A	ns_endo A (MW)	-14	Simpson2026b	Table 9
+findings/t388_pulse_pinch_dipole.json	/8/journal/ns_endo/B	ns_endo B (MW)	-4.9	Simpson2026b	Table 9
+findings/t388_pulse_pinch_dipole.json	/8/journal/ns_rad/A	ns_rad A (MW)	8.05	Simpson2026b	Table 9
+findings/t388_pulse_pinch_dipole.json	/8/journal/ns_rad/B	ns_rad B (MW)	2.99	Simpson2026b	Table 9
+findings/t388_pulse_pinch_dipole.json	/8/journal/ns_prompt/A	ns_prompt A (MW)	0.106	Simpson2026b	Table 9
+findings/t388_pulse_pinch_dipole.json	/8/journal/ns_prompt/B	ns_prompt B (MW)	0.058	Simpson2026b	Table 9
+findings/t388_pulse_pinch_dipole.json	/8/journal/ns_bb/A	ns_bb A (MW)	-90.4	Simpson2026b	Table 9
+findings/t388_pulse_pinch_dipole.json	/8/journal/ns_bb/B	ns_bb B (MW)	-30.2	Simpson2026b	Table 9
+findings/t388_pulse_pinch_dipole.json	/8/journal/cm_kW/A	cm_kW A (kW)	18.4	Simpson2026b	Table 9
+findings/t388_pulse_pinch_dipole.json	/8/journal/cm_kW/B	cm_kW B (kW)	12	Simpson2026b	Table 9
+findings/t388_pulse_pinch_dipole.json	/8/journal/P_fus/A	P_fus A (MW)	667	Simpson2026b	Table 9
+findings/t388_pulse_pinch_dipole.json	/8/journal/P_fus/B	P_fus B (MW)	237	Simpson2026b	Table 9
+findings/t388_pulse_pinch_dipole.json	/8/journal/P_th/A	P_th A (MW)	741	Simpson2026b	Table 9
+findings/t388_pulse_pinch_dipole.json	/8/journal/P_th/B	P_th B (MW)	264	Simpson2026b	Table 9
+findings/t388_pulse_pinch_dipole.json	/8/journal/P_el/A	P_el A (MW)	296	Simpson2026b	Table 9
+findings/t388_pulse_pinch_dipole.json	/8/journal/P_el/B	P_el B (MW)	106	Simpson2026b	Table 9
+findings/t388_pulse_pinch_dipole.json	/8/journal/cryo_MW/A	cryo_MW A (MW)	-1.47	Simpson2026b	Table 9
+findings/t388_pulse_pinch_dipole.json	/8/journal/cryo_MW/B	cryo_MW B (MW)	-0.96	Simpson2026b	Table 9
+findings/t388_pulse_pinch_dipole.json	/8/journal/heat_wall/A	heat_wall A (MW)	-63.6	Simpson2026b	Table 9
+findings/t388_pulse_pinch_dipole.json	/8/journal/heat_wall/B	heat_wall B (MW)	-22.6	Simpson2026b	Table 9
+findings/t388_pulse_pinch_dipole.json	/8/journal/net/A	net A (MW)	208	Simpson2026b	Table 9
+findings/t388_pulse_pinch_dipole.json	/8/journal/net/B	net B (MW)	74.4	Simpson2026b	Table 9
+findings/t388_pulse_pinch_dipole.json	/8/journal/U_p/A	U_p A (MJ)	543	Simpson2026b	Table 6
+findings/t388_pulse_pinch_dipole.json	/8/journal/U_p/B	U_p B (MJ)	263	Simpson2026b	Table 6
+findings/t388_pulse_pinch_dipole.json	/8/journal/tau_printed/A	tau_printed A (s)	3.5	Simpson2026b	Table 6
+findings/t388_pulse_pinch_dipole.json	/8/journal/tau_printed/B	tau_printed B (s)	5.9	Simpson2026b	Table 6
+findings/t388_pulse_pinch_dipole.json	/8/journal/P_brem/A	P_brem A (MW)	21.5	Simpson2026b	Table 6
+findings/t388_pulse_pinch_dipole.json	/8/journal/P_brem/B	P_brem B (MW)	9.5	Simpson2026b	Table 6
+findings/t388_pulse_pinch_dipole.json	/8/journal/P_n_DT/A	P_n_DT A (MW)	532	Simpson2026b	Table 6
+findings/t388_pulse_pinch_dipole.json	/8/journal/P_n_DT/B	P_n_DT B (MW)	189	Simpson2026b	Table 6
+findings/t388_pulse_pinch_dipole.json	/8/journal/duty/A	duty A (%)	90.1	Simpson2026b	Table 5
+findings/t388_pulse_pinch_dipole.json	/8/journal/duty/B	duty B (%)	90.2	Simpson2026b	Table 5
+findings/t388_pulse_pinch_dipole.json	/8/journal/net_t5/A	net_t5 A (MW)	208	Simpson2026b	Table 5
+findings/t388_pulse_pinch_dipole.json	/8/journal/net_t5/B	net_t5 B (MW)	74.4	Simpson2026b	Table 5
+findings/t388_pulse_pinch_dipole.json	/8/journal/float_min/A	float_min A (min)	45.5	Simpson2026b	Table 7
+findings/t388_pulse_pinch_dipole.json	/8/journal/float_min/B	float_min B (min)	46.1	Simpson2026b	Table 7
+findings/t388_pulse_pinch_dipole.json	/8/journal/P_ns_t8/A	P_ns_t8 A (MW)	90	Simpson2026b	Table 8
+findings/t388_pulse_pinch_dipole.json	/8/journal/P_ns_t8/B	P_ns_t8 B (MW)	30	Simpson2026b	Table 8
+findings/t388_pulse_pinch_dipole.json	/8/journal/f_b_t8/A	f_b_t8 A (%)	80.6	Simpson2026b	Table 8
+findings/t388_pulse_pinch_dipole.json	/8/journal/f_b_t8/B	f_b_t8 B (%)	81.7	Simpson2026b	Table 8
+findings/t388_pulse_pinch_dipole.json	/8/journal/eta_th/value	eta_th (fraction)	0.4	Simpson2026b	Table 2
+findings/t388_pulse_pinch_dipole.json	/8/journal/eta_aux/value	eta_aux (fraction)	0.7	Simpson2026b	Table 2
+findings/t388_pulse_pinch_dipole.json	/8/journal/eta_cryo/value	eta_cryo (fraction)	0.0125	Simpson2026b	Table 2
+findings/t388_pulse_pinch_dipole.json	/8/journal/t_dock/value	t_dock (min)	5	Simpson2026b	Table 2
+findings/t388_pulse_pinch_dipole.json	/8/journal/P_kappa_kW/value	P_kappa_kW (kW)	3	Simpson2026b	Table 2
+findings/t388_pulse_pinch_dipole.json	/8/journal/P_ohm_kW/value	P_ohm_kW (kW)	1.3	Simpson2026b	Table 2
+findings/t388_pulse_pinch_dipole.json	/8/journal/f_r/value	f_r (fraction)	0.1	Simpson2026b	Table 3
+findings/t388_pulse_pinch_dipole.json	/8/journal/f_gcr/value	f_gcr (fraction)	0.15	Simpson2026b	Text on good-curvature deposition
+findings/t388_pulse_pinch_dipole.json	/8/A/outer_m	outer_m	7.1	Simpson2026b	Table 5, A
+findings/t388_pulse_pinch_dipole.json	/8/A/area_m2	area_m2	320	Simpson2026b	Table 6, A
+findings/t388_pulse_pinch_dipole.json	/8/A/core_kg	core_kg	2560000	Simpson2026b	Table 5, A
+findings/t388_pulse_pinch_dipole.json	/8/A/nuclear_cold_W	nuclear_cold_W	14100	Simpson2026b	Table 8, A
+findings/t388_pulse_pinch_dipole.json	/8/A/eq24_at_table9_volumes/DD_MW	eq24_at_table9_volumes/DD_MW	0.51	Simpson2026b	Table 6, A
+findings/t388_pulse_pinch_dipole.json	/8/A/eq24_at_table9_volumes/f_b	eq24_at_table9_volumes/f_b	0.8	Simpson2026b	Table 2, A
+findings/t388_pulse_pinch_dipole.json	/8/B/outer_m	outer_m	6.1	Simpson2026b	Table 5, B
+findings/t388_pulse_pinch_dipole.json	/8/B/area_m2	area_m2	221	Simpson2026b	Table 6, B
+findings/t388_pulse_pinch_dipole.json	/8/B/core_kg	core_kg	1490000	Simpson2026b	Table 5, B
+findings/t388_pulse_pinch_dipole.json	/8/B/nuclear_cold_W	nuclear_cold_W	7670	Simpson2026b	Table 8, B
+findings/t388_pulse_pinch_dipole.json	/8/B/eq24_at_table9_volumes/DD_MW	eq24_at_table9_volumes/DD_MW	0.18	Simpson2026b	Table 6, B
+findings/t388_pulse_pinch_dipole.json	/8/B/eq24_at_table9_volumes/f_b	eq24_at_table9_volumes/f_b	0.8	Simpson2026b	Table 2, B
+findings/t388_pulse_pinch_dipole.json	/8/solid_fraction	Solid fraction	0.6	Simpson2026b	Table 3
+findings/t388_pulse_pinch_dipole.json	/8/materials_kg_m3_J_kg/neon/0	neon density (kg/m³)	1440	Simpson2026b	Table 3
+findings/t388_pulse_pinch_dipole.json	/8/materials_kg_m3_J_kg/neon/1	neon latent heat (J/kg)	16600	Simpson2026b	Table 3
+findings/t388_pulse_pinch_dipole.json	/8/materials_kg_m3_J_kg/AlCu/0	AlCu density (kg/m³)	5560	Simpson2026b	Table 3
+findings/t388_pulse_pinch_dipole.json	/8/materials_kg_m3_J_kg/AlCu/1	AlCu latent heat (J/kg)	406000	Simpson2026b	Table 3
+findings/t388_pulse_pinch_dipole.json	/9/controls/pacific/inputs/E_store/value	E_store (MJ)	80	Alexander2025	Table 1, p. 15
+findings/t388_pulse_pinch_dipole.json	/9/controls/pacific/inputs/E_target_Be/value	E_target_Be (MJ)	8.3	Alexander2025	Table 1, p. 15
+findings/t388_pulse_pinch_dipole.json	/9/controls/pacific/inputs/E_target_Al/value	E_target_Al (MJ)	8.4	Alexander2025	Table 1, p. 15
+findings/t388_pulse_pinch_dipole.json	/9/controls/pacific/inputs/Y_Be/value	Y_Be (MJ)	109	Alexander2025	Table 1, p. 15
+findings/t388_pulse_pinch_dipole.json	/9/controls/pacific/inputs/Y_Al/value	Y_Al (MJ)	380	Alexander2025	Table 1, p. 15
+findings/t388_pulse_pinch_dipole.json	/9/controls/pacific/inputs/Gf_Be/value	Gf_Be	1.36	Alexander2025	Table 1, p. 15
+findings/t388_pulse_pinch_dipole.json	/9/controls/pacific/inputs/Gf_Al/value	Gf_Al	4.75	Alexander2025	Table 1, p. 15
+findings/t388_pulse_pinch_dipole.json	/9/controls/pacific/inputs/Y_plant/value	Y_plant (MJ)	816	Alexander2025	Text below Table 1, p. 15
+findings/t388_pulse_pinch_dipole.json	/9/controls/pacific/inputs/pulse_fraction/value	pulse_fraction	0.9	Alexander2025	Section 2.3, pp. 7–8
+findings/t388_pulse_pinch_dipole.json	/9/scaling_65_MA/nominal_gain_floor	Approximate lower bound on facility gain	7	Alexander2025	Text below Table 1, p. 15
+findings/t388_pulse_pinch_dipole.json	/2/controls/beta1/0/Ti	Ti (keV)	10	Nicolas2026	Table 1, temperature pair
+findings/t388_pulse_pinch_dipole.json	/2/controls/beta1/0/Te	Te (keV)	1	Nicolas2026	Table 1, temperature pair
+findings/t388_pulse_pinch_dipole.json	/2/controls/beta1/1/Ti	Ti (keV)	50	Nicolas2026	Table 1, temperature pair
+findings/t388_pulse_pinch_dipole.json	/2/controls/beta1/1/Te	Te (keV)	5	Nicolas2026	Table 1, temperature pair
+findings/t139_farengo_benchmark.json	figure readings	Three Fig. 1 levels and four Fig. 2 extrema or bands, plus two horizontal limits for onset and cut-off. This laboratory read the values from the published figure and they carry its reading uncertainty.	7	Farengo1988	Figs. 1–2
+findings/t340_qiu_centring.json	figure readings	Eleven visible marker positions, each measured twice. The hidden blue origin was assumed. This laboratory read the values from the published figure and they carry its reading uncertainty.	11	Qiu2026	Fig. 9
+findings/t340_qiu_centring.md	figure readings	Eleven visible marker positions, each measured twice. The hidden blue origin was assumed. This laboratory read the values from the published figure and they carry its reading uncertainty.	11	Qiu2026	Fig. 9
+findings/t373_linked_mirror_search.json	figure readings	Six survival fractions per curve for two curves. Both starting values were set to unity. This laboratory read the values from the published figure and they carry its reading uncertainty.	12	Qiu2026	Fig. 15
+scripts/pb0d_check.py	figure readings	Five documented fusion power densities at 200, 300, 400, 600 and 700 keV. Three intermediate knots have no separate reading record. Two low-temperature knots use a cross-section ratio. This laboratory read the values from the published figure and they carry its reading uncertainty.	5	Ochs2022	Fig. 3
+scripts/t139_farengo_benchmark.py	figure readings	Three Fig. 1 levels and four Fig. 2 extrema or bands, plus two horizontal limits for onset and cut-off. This laboratory read the values from the published figure and they carry its reading uncertainty.	7	Farengo1988	Figs. 1–2

@@ -1,0 +1,58 @@
+{
+  "test": "T-262",
+  "sources": {
+    "t254_linked_pressure.json": "01ac3ff7683a8664b888a99c65c9f67e43c5ee21cbefad86ef2063ea7544e14a",
+    "t257_linked_budget.json": "615c20c1bbad107c00f570eb474ff79110cf22824db874c2737575e769d4e620",
+    "t259_drift.json": "63bbdc834583b91985579a3691fab1c1c46265a3c317482477b82a0f89dd806a",
+    "t260_slam.json": "2df98785d1a1d45e66f45753fcd4da6d664391a55b2bee2ce38b9221a729742e",
+    "t261_clearance.json": "e5ca85aa297824952cb0161f8bd4b0f3c4bce426207eb9d47428edf45b68f2a5",
+    "t262_size.py": "8c18a6f8af97f398955f9f15e76f0d0cf92ed63a34d6141dfef921e072604e55"
+  },
+  "moments": [
+    0.6661396817033369,
+    0.5327048057974466
+  ],
+  "coarse": [
+    0.6661460202789743,
+    0.5327119815558686
+  ],
+  "build_m": 1.0,
+  "match_cap_W": 516376679.7593876,
+  "rows": [
+    {
+      "limit_W_m2": 3000000.0,
+      "length_scale": 1.080195438568874,
+      "wall_offset_m": 0.24888072606520684,
+      "scaled_plasma_spans_m": [
+        47.30326572629777,
+        22.00434566667096,
+        10.592684998484643
+      ],
+      "volume_m3": 200.7140885975728,
+      "peak_Pa": 2346360.9591914765,
+      "beta_at_25T": 0.019315347904011803,
+      "stored_J": 470575427.9092796,
+      "q10_s": 0.7176781225676846,
+      "parity_s": 0.9113026330479337,
+      "surplus_to_open_1s_W": 45801251.85010803
+    },
+    {
+      "limit_W_m2": 2000000.0,
+      "length_scale": 1.2449659468464254,
+      "wall_offset_m": 0.4393820970804678,
+      "scaled_plasma_spans_m": [
+        54.518796229959676,
+        25.360837548006693,
+        12.208468614028048
+      ],
+      "volume_m3": 307.286342394446,
+      "peak_Pa": 1896322.175395658,
+      "beta_at_25T": 0.015610608594715608,
+      "stored_J": 582253283.0798032,
+      "q10_s": 0.8879988590057519,
+      "parity_s": 1.127574706416083,
+      "surplus_to_open_1s_W": -65876603.320415616
+    }
+  ],
+  "scope": "Optimistic sizes only. Fixed profile on scaled vacuum geometry."
+}

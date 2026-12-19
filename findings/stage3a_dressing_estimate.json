@@ -1,0 +1,1028 @@
+{
+ "metadata": {
+  "description": "Estimate of the dielectric dressing of the second-order ion kick at the beat (2 omega, 2 k_perp): uniform field, Maxwellian, the beat's own axial spectrum",
+  "status": "estimate, not a calculation in the mirror"
+ },
+ "cases": {
+  "P7-L5": {
+   "species": "p",
+   "j": 7,
+   "k_perp": 625.0,
+   "k_rho_t": 4.946515088342643,
+   "rho_c": 0.5699881005012718,
+   "strong_screening_limit": 0.6751135652869521,
+   "bare_heating_k_rho_10_50_90": [
+    3.9455405702390984,
+    4.9541177444567,
+    6.00719097047802
+   ],
+   "bare_heating_Kperp_over_T_10_50_90": [
+    0.6362303033569419,
+    1.0030763066577866,
+    1.4748375987755964
+   ],
+   "benchmark": {
+    "n_velocity_samples": 256,
+    "rank_correlation_with_G2": 0.9338778896772715,
+    "rank_correlation_with_J2": 0.5278682192721446,
+    "bins": [
+     {
+      "k_rho": 2.026795094186755,
+      "measured": 0.008529281702254749,
+      "G2": 0.006637322698881786,
+      "J2": 0.030904820106128404
+     },
+     {
+      "k_rho": 3.016514379839414,
+      "measured": 0.14329250608593785,
+      "G2": 0.13512436576311798,
+      "J2": 0.4962438481874384
+     },
+     {
+      "k_rho": 3.674116685506089,
+      "measured": 0.7164082811346804,
+      "G2": 0.6838383653982396,
+      "J2": 1.7879010051326243
+     },
+     {
+      "k_rho": 4.292048704519258,
+      "measured": 1.7713270632134708,
+      "G2": 1.771964885436034,
+      "J2": 2.726437057673328
+     },
+     {
+      "k_rho": 4.9606510368266195,
+      "measured": 2.7091921552997866,
+      "G2": 2.673684984732897,
+      "J2": 1.3232433426397368
+     },
+     {
+      "k_rho": 5.692540881749675,
+      "measured": 1.9053715907574957,
+      "G2": 2.052831628203406,
+      "J2": 0.2553100012178671
+     },
+     {
+      "k_rho": 6.642987319941295,
+      "measured": 0.5906516360382165,
+      "G2": 0.5046225890019811,
+      "J2": 0.9594213872280115
+     },
+     {
+      "k_rho": 8.656628925193232,
+      "measured": 0.15522748576815767,
+      "G2": 0.1712958587654424,
+      "J2": 0.42053853781486555
+     }
+    ]
+   },
+   "loss_cone_model": [
+    {
+     "mirror_ratio": 2.0,
+     "p_min": 0.25,
+     "bulk_over_filled_total": 0.7368692768327576,
+     "boundary_over_filled_total": 0.386935687184177,
+     "net_over_bulk": 0.47489235967698346,
+     "fit_rms_residual_log": 0.2504110318387778,
+     "model_over_measured_total_variance": 1.0082011811004121
+    },
+    {
+     "mirror_ratio": 2.0,
+     "p_min": 0.0,
+     "bulk_over_filled_total": 0.7743707720764851,
+     "boundary_over_filled_total": 0.386935687184177,
+     "net_over_bulk": 0.5003224538723176,
+     "fit_rms_residual_log": 0.2504110318387778,
+     "model_over_measured_total_variance": 1.0082011811004121
+    }
+   ],
+   "k_par_luminal_cutoff": 22.470756974731717,
+   "share_of_beat_spectrum_above_cutoff": 5.440194239017113e-05,
+   "spectrum_average": {
+    "bare_absorption": 10.44490065985055,
+    "dressed_resonant_species": 7.0537123825342585,
+    "dressed_other_ions": 3.5723867651839363e-09,
+    "dressed_electrons": 3.115702895507566e-05,
+    "one_minus_s_abs": 0.010723390756174065
+   },
+   "resonant_species_factor": 0.6753259425097478,
+   "all_fuel_ions_factor": 0.6753259428517698,
+   "nonlinear_ion_to_electron": 226392.3301633532,
+   "at_k_par": [
+    {
+     "k_par": 2.7559055118110236,
+     "chi_e": [
+      0.11006851719163945,
+      0.0
+     ],
+     "chi_p": [
+      -30.1493266881457,
+      6.780055680878749
+     ],
+     "chi_B11": [
+      -2.1051575530937523,
+      1.054922291526234e-284
+     ],
+     "chi_res": [
+      -31.227909224187872,
+      6.780055680878749
+     ],
+     "eps": [
+      -31.14441572404781,
+      6.780055680878749
+     ],
+     "one_minus_s_abs": 0.002619496535654737,
+     "variance_factor": 0.6751157945803767,
+     "bare_absorption": 6.780055680878749,
+     "dressed_resonant_species": 4.577322678295654,
+     "dressed_other_ions": 3.4448676099155195e-285,
+     "dressed_electrons": 0.0
+    },
+    {
+     "k_par": 5.590551181102362,
+     "chi_e": [
+      -0.059835131077970644,
+      0.0
+     ],
+     "chi_p": [
+      -17.669670126072873,
+      18.436652539855615
+     ],
+     "chi_B11": [
+      -2.105844970993372,
+      3.454473039589775e-69
+     ],
+     "chi_res": [
+      -18.748106123228826,
+      18.436652539855615
+     ],
+     "eps": [
+      -18.835350228144215,
+      18.436652539855615
+     ],
+     "one_minus_s_abs": 0.0033101182886242047,
+     "variance_factor": 0.6751171250296331,
+     "bare_absorption": 18.436652539855615,
+     "dressed_resonant_species": 12.446899857877606,
+     "dressed_other_ions": 1.1170140507202943e-69,
+     "dressed_electrons": 0.0
+    },
+    {
+     "k_par": 11.10236220472441,
+     "chi_e": [
+      -0.7205226324363125,
+      0.0
+     ],
+     "chi_p": [
+      -5.086264901011303,
+      13.976840594206097
+     ],
+     "chi_B11": [
+      -2.1086184455224277,
+      9.032100806607396e-18
+     ],
+     "chi_res": [
+      -6.164131736481027,
+      13.976840594206097
+     ],
+     "eps": [
+      -6.915405978970043,
+      13.976840594206097
+     ],
+     "one_minus_s_abs": 0.04817692922476372,
+     "variance_factor": 0.6758676320656427,
+     "bare_absorption": 13.976840594206097,
+     "dressed_resonant_species": 9.446494156165025,
+     "dressed_other_ions": 2.8158322076315797e-18,
+     "dressed_electrons": 0.0
+    }
+   ],
+   "gate_one_wave": [
+    {
+     "label": "all alpha power of a column 2L long",
+     "P_ch_W_m2": 8599999.999999998,
+     "bare": 11.047751830191839,
+     "dressed": 8.994012295046362,
+     "strong_screening_limit": 8.992523475271849,
+     "merit_bare": 0.5185823810326905,
+     "merit_dressed": 0.4196525050429615,
+     "dressed_two_waves": 11.020771559052186,
+     "dressed_many_waves": 12.917247814547618
+    },
+    {
+     "label": "half of it",
+     "P_ch_W_m2": 4299999.999999999,
+     "bare": 7.673144203172331,
+     "dressed": 6.222583932480555,
+     "strong_screening_limit": 6.221532635068699,
+     "merit_bare": 0.33126904567335985,
+     "merit_dressed": 0.19696329537730647,
+     "dressed_two_waves": 7.654084170397854,
+     "dressed_many_waves": 8.994012295046362
+    },
+    {
+     "label": "a fifth of it",
+     "P_ch_W_m2": 1720000.0,
+     "bare": 4.683639114207296,
+     "dressed": 3.7693388120057065,
+     "strong_screening_limit": 3.76867665509083,
+     "merit_bare": -0.020472954643062768,
+     "merit_dressed": -0.21610148253670766,
+     "dressed_two_waves": 4.671618263481281,
+     "dressed_many_waves": 5.517018180411007
+    },
+    {
+     "label": "a twentieth of it",
+     "P_ch_W_m2": 430000.0,
+     "bare": 2.1277421137898886,
+     "dressed": 1.6781445023057067,
+     "strong_screening_limit": 1.6778200330673236,
+     "merit_bare": -0.8543728315798176,
+     "merit_dressed": -1.1656785117481823,
+     "dressed_two_waves": 2.1218140410397694,
+     "dressed_many_waves": 2.5395109714967554
+    }
+   ],
+   "dressed_and_flattened_full_power": {
+    "heating_kept_estimate": 0.5059152823429877,
+    "ion_to_electron": 6.2620142998851,
+    "merit": 0.20132352258081232
+   },
+   "net_share_needed_for_merit_mark": {
+    "merit": 0.35,
+    "ion_to_electron": 7.923076923076922,
+    "dressed": {
+     "all alpha power of a column 2L long": 0.3959570219411005,
+     "half of it": 0.791914043882201
+    }
+   },
+   "P_for_ratio_20_W_m2": {
+    "bare": 27137373.91751074,
+    "dressed": 40184112.899111725
+   }
+  },
+  "B5-L5": {
+   "species": "B11",
+   "j": 11,
+   "k_perp": 806.0,
+   "k_rho_t": 4.217313265442902,
+   "rho_c": 0.7486119498630996,
+   "strong_screening_limit": 0.439580148522168,
+   "bare_heating_k_rho_10_50_90": [
+    5.701391847124886,
+    6.830926724743187,
+    7.96467628474066
+   ],
+   "bare_heating_Kperp_over_T_10_50_90": [
+    1.8276374846517744,
+    2.6235390296586774,
+    3.5666831845539324
+   ],
+   "benchmark": {
+    "n_velocity_samples": 256,
+    "rank_correlation_with_G2": 0.9925576504921034,
+    "rank_correlation_with_J2": 0.9671950102998396,
+    "bins": [
+     {
+      "k_rho": 1.7280104648204624,
+      "measured": 4.399200502250096e-08,
+      "G2": 2.9566664851943993e-08,
+      "J2": 1.8836970843162855e-07
+     },
+     {
+      "k_rho": 2.5718280207972577,
+      "measured": 6.572402299028445e-06,
+      "G2": 5.310485168404794e-06,
+      "J2": 3.164105059922975e-05
+     },
+     {
+      "k_rho": 3.1324883801702077,
+      "measured": 0.00021401516551321887,
+      "G2": 0.00018002543483795598,
+      "J2": 0.000984595634895261
+     },
+     {
+      "k_rho": 3.6593265388301695,
+      "measured": 0.0030460195663994643,
+      "G2": 0.0026450633318809173,
+      "J2": 0.013104236459569438
+     },
+     {
+      "k_rho": 4.229365330785145,
+      "measured": 0.03759647015175946,
+      "G2": 0.0319401448479714,
+      "J2": 0.1348728353403968
+     },
+     {
+      "k_rho": 4.853361962092528,
+      "measured": 0.21270934067193328,
+      "G2": 0.24315796528865707,
+      "J2": 0.829928018505273
+     },
+     {
+      "k_rho": 5.663696167142227,
+      "measured": 1.8177765670923878,
+      "G2": 1.7354934259550494,
+      "J2": 3.708172572154837
+     },
+     {
+      "k_rho": 7.38049219465057,
+      "measured": 5.928650970957704,
+      "G2": 5.98657803508977,
+      "J2": 3.3129059124847213
+     }
+    ]
+   },
+   "loss_cone_model": [
+    {
+     "mirror_ratio": 5.0,
+     "p_min": 0.25,
+     "bulk_over_filled_total": 0.7098924329946005,
+     "boundary_over_filled_total": 0.00018006753864003,
+     "net_over_bulk": 0.9997463453189936,
+     "fit_rms_residual_log": 0.09686166730057712,
+     "model_over_measured_total_variance": 0.9997075564629677
+    },
+    {
+     "mirror_ratio": 5.0,
+     "p_min": 0.0,
+     "bulk_over_filled_total": 0.9999578897607203,
+     "boundary_over_filled_total": 0.00018006753864003,
+     "net_over_bulk": 0.9998199248783536,
+     "fit_rms_residual_log": 0.09686166730057712,
+     "model_over_measured_total_variance": 0.9997075564629677
+    }
+   ],
+   "k_par_luminal_cutoff": 16.113804761568286,
+   "share_of_beat_spectrum_above_cutoff": 0.001662039023399997,
+   "spectrum_average": {
+    "bare_absorption": 22.409345406619522,
+    "dressed_resonant_species": 10.134019310800264,
+    "dressed_other_ions": 1.1730109803383881,
+    "dressed_electrons": 0.0018369052353444072,
+    "one_minus_s_abs": 0.13909794856218494
+   },
+   "resonant_species_factor": 0.4522229064221914,
+   "all_fuel_ions_factor": 0.5045676295300734,
+   "nonlinear_ion_to_electron": 6155.4782868364255,
+   "at_k_par": [
+    {
+     "k_par": 2.5362318840579707,
+     "chi_e": [
+      0.11059639127409299,
+      0.0
+     ],
+     "chi_p": [
+      -8.763389700808265,
+      0.3246715919286221
+     ],
+     "chi_B11": [
+      -71.07757234386301,
+      11.364802925048714
+     ],
+     "chi_res": [
+      -69.28461761284899,
+      11.364802925048714
+     ],
+     "eps": [
+      -78.73036565339719,
+      11.689474516977336
+     ],
+     "one_minus_s_abs": 0.1187450534169601,
+     "variance_factor": 0.4474822857089446,
+     "bare_absorption": 11.364802925048714,
+     "dressed_resonant_species": 5.085547989532498,
+     "dressed_other_ions": 0.14158189277995978,
+     "dressed_electrons": 0.0
+    },
+    {
+     "k_par": 5.144927536231884,
+     "chi_e": [
+      -0.05766455989660038,
+      0.0
+     ],
+     "chi_p": [
+      -8.371509374139725,
+      5.333283918937149
+     ],
+     "chi_B11": [
+      -47.750625418651076,
+      40.571358333076184
+     ],
+     "chi_res": [
+      -45.957418789073365,
+      40.571358333076184
+     ],
+     "eps": [
+      -55.179799352687404,
+      45.90464225201333
+     ],
+     "one_minus_s_abs": 0.1484228667326372,
+     "variance_factor": 0.45192583210293175,
+     "bare_absorption": 40.571358333076184,
+     "dressed_resonant_species": 18.33524487422167,
+     "dressed_other_ions": 2.1802135117011594,
+     "dressed_electrons": 0.0
+    },
+    {
+     "k_par": 10.217391304347824,
+     "chi_e": [
+      -0.7119880360326754,
+      0.0
+     ],
+     "chi_p": [
+      -2.6479513736374383,
+      6.221586323117148
+     ],
+     "chi_B11": [
+      -17.50494692129216,
+      32.83095276958114
+     ],
+     "chi_res": [
+      -15.710758475311934,
+      32.83095276958114
+     ],
+     "eps": [
+      -19.86488633096227,
+      39.05253909269829
+     ],
+     "one_minus_s_abs": 0.17074169876826162,
+     "variance_factor": 0.45591791584900715,
+     "bare_absorption": 32.83095276958114,
+     "dressed_resonant_species": 14.968219562044622,
+     "dressed_other_ions": 2.4059983733248846,
+     "dressed_electrons": 0.0
+    }
+   ],
+   "gate_one_wave": [
+    {
+     "label": "all alpha power of a column 2L long",
+     "P_ch_W_m2": 8599999.999999998,
+     "bare": 17.30977857822173,
+     "dressed": 11.482350347135815,
+     "strong_screening_limit": 11.313964057216948,
+     "merit_bare": 0.24835256269283476,
+     "merit_dressed": 0.11219595256551111,
+     "dressed_two_waves": 14.04619146355683,
+     "dressed_many_waves": 16.438224218701663
+    },
+    {
+     "label": "half of it",
+     "P_ch_W_m2": 4299999.999999999,
+     "bare": 12.098377137657167,
+     "dressed": 7.980174521833433,
+     "strong_screening_limit": 7.861212434366619,
+     "merit_bare": 0.13231590723954867,
+     "merit_dressed": -0.054643231823267614,
+     "dressed_two_waves": 9.791785221584583,
+     "dressed_many_waves": 11.482350347135815
+    },
+    {
+     "label": "a fifth of it",
+     "P_ch_W_m2": 1720000.0,
+     "bare": 7.477320515126437,
+     "dressed": 4.8772989472690815,
+     "strong_screening_limit": 4.802258891174853,
+     "merit_bare": -0.08991602009993774,
+     "merit_dressed": -0.36858063336751984,
+     "dressed_two_waves": 6.020608654020783,
+     "dressed_many_waves": 7.088193983854284
+    },
+    {
+     "label": "a twentieth of it",
+     "P_ch_W_m2": 430000.0,
+     "bare": 3.5120955435114305,
+     "dressed": 2.2232950615156066,
+     "strong_screening_limit": 2.1862589855151158,
+     "merit_bare": -0.6434855774894058,
+     "merit_dressed": -1.1166897842387131,
+     "dressed_two_waves": 2.78893361208807,
+     "dressed_many_waves": 3.318726487214106
+    }
+   ],
+   "dressed_and_flattened_full_power": {
+    "heating_kept_estimate": 0.7026435726610877,
+    "ion_to_electron": 9.547765845561413,
+    "merit": 0.03373165102568945
+   },
+   "net_share_needed_for_merit_mark": {
+    "merit": 0.35,
+    "ion_to_electron": 27.105263157894726,
+    "dressed": {
+     "all alpha power of a column 2L long": 5.3151328297964096,
+     "half of it": 10.630265659592819
+    }
+   },
+   "P_for_ratio_20_W_m2": {
+    "bare": 11396543.08563847,
+    "dressed": 25201162.797796793
+   }
+  },
+  "P7-L10": {
+   "species": "p",
+   "j": 7,
+   "k_perp": 625.0,
+   "k_rho_t": 4.946515088342643,
+   "rho_c": 0.5700007837540609,
+   "strong_screening_limit": 0.6750991065197562,
+   "bare_heating_k_rho_10_50_90": [
+    3.9455405702390984,
+    4.9541177444567,
+    6.00719097047802
+   ],
+   "bare_heating_Kperp_over_T_10_50_90": [
+    0.6362303033569419,
+    1.0030763066577866,
+    1.4748375987755964
+   ],
+   "benchmark": {
+    "n_velocity_samples": 256,
+    "rank_correlation_with_G2": 0.8319688429846644,
+    "rank_correlation_with_J2": 0.45550540741588463,
+    "bins": [
+     {
+      "k_rho": 2.026795094186755,
+      "measured": 0.005901155479747347,
+      "G2": 0.00663761468102818,
+      "J2": 0.030904820106128404
+     },
+     {
+      "k_rho": 3.016514379839414,
+      "measured": 0.11845143381304082,
+      "G2": 0.13512971333570223,
+      "J2": 0.4962438481874384
+     },
+     {
+      "k_rho": 3.674116685506089,
+      "measured": 0.6853322710908469,
+      "G2": 0.683861292306685,
+      "J2": 1.7879010051326243
+     },
+     {
+      "k_rho": 4.292048704519258,
+      "measured": 1.6064313637959706,
+      "G2": 1.772009104286893,
+      "J2": 2.726437057673328
+     },
+     {
+      "k_rho": 4.9606510368266195,
+      "measured": 2.776721407076159,
+      "G2": 2.673710799891398,
+      "J2": 1.3232433426397368
+     },
+     {
+      "k_rho": 5.692540881749675,
+      "measured": 2.1139698100317945,
+      "G2": 2.052791241319649,
+      "J2": 0.2553100012178671
+     },
+     {
+      "k_rho": 6.642987319941295,
+      "measured": 0.5015410492378418,
+      "G2": 0.5045752108121616,
+      "J2": 0.9594213872280115
+     },
+     {
+      "k_rho": 8.656628925193232,
+      "measured": 0.19165150947460066,
+      "G2": 0.17128502336648355,
+      "J2": 0.42053853781486555
+     }
+    ]
+   },
+   "loss_cone_model": [
+    {
+     "mirror_ratio": 2.0,
+     "p_min": 0.25,
+     "bulk_over_filled_total": 0.5537558625063773,
+     "boundary_over_filled_total": 0.5660330857601329,
+     "net_over_bulk": -0.022170823073885192,
+     "fit_rms_residual_log": 0.534500967346688,
+     "model_over_measured_total_variance": 1.012438034400954
+    },
+    {
+     "mirror_ratio": 2.0,
+     "p_min": 0.0,
+     "bulk_over_filled_total": 0.5547037627936002,
+     "boundary_over_filled_total": 0.5660330857601329,
+     "net_over_bulk": -0.020424096114790916,
+     "fit_rms_residual_log": 0.534500967346688,
+     "model_over_measured_total_variance": 1.012438034400954
+    }
+   ],
+   "k_par_luminal_cutoff": 22.465389114642996,
+   "share_of_beat_spectrum_above_cutoff": 2.1508601316978475e-13,
+   "spectrum_average": {
+    "bare_absorption": 6.956446902138481,
+    "dressed_resonant_species": 4.69635441331686,
+    "dressed_other_ions": 2.9830596870881713e-15,
+    "dressed_electrons": 0.0,
+    "one_minus_s_abs": 0.003578598499136457
+   },
+   "resonant_species_factor": 0.6751082096052734,
+   "all_fuel_ions_factor": 0.6751082096052737,
+   "nonlinear_ion_to_electron": null,
+   "at_k_par": [
+    {
+     "k_par": 1.515151515151515,
+     "chi_e": [
+      0.14811731647226725,
+      0.0
+     ],
+     "chi_p": [
+      -27.208112409972045,
+      0.1423208195585178
+     ],
+     "chi_B11": [
+      -2.110253887561937,
+      0.0
+     ],
+     "chi_res": [
+      -28.283096074409556,
+      0.1423208195585178
+     ],
+     "eps": [
+      -28.170248981061718,
+      0.1423208195585178
+     ],
+     "one_minus_s_abs": 0.004005845076990021,
+     "variance_factor": 0.675104320137718,
+     "bare_absorption": 0.1423208195585178,
+     "dressed_resonant_species": 0.09608140012949601,
+     "dressed_other_ions": 0.0,
+     "dressed_electrons": 0.0
+    },
+    {
+     "k_par": 3.073593073593073,
+     "chi_e": [
+      0.0967364726077382,
+      0.0
+     ],
+     "chi_p": [
+      -30.935235450321866,
+      11.337685540604015
+     ],
+     "chi_B11": [
+      -2.1104668486426217,
+      2.510824263845587e-224
+     ],
+     "chi_res": [
+      -32.01017290487678,
+      11.337685540604015
+     ],
+     "eps": [
+      -31.948965826356748,
+      11.337685540604015
+     ],
+     "one_minus_s_abs": 0.0018054639231392764,
+     "variance_factor": 0.6751001655991915,
+     "bare_absorption": 11.337685540604015,
+     "dressed_resonant_species": 7.65407338597333,
+     "dressed_other_ions": 8.185477732305499e-225,
+     "dressed_electrons": 0.0
+    },
+    {
+     "k_par": 6.103896103896103,
+     "chi_e": [
+      -0.10307344933990933,
+      0.0
+     ],
+     "chi_p": [
+      -15.142006446145498,
+      19.308329167140386
+     ],
+     "chi_B11": [
+      -2.111304097479181,
+      6.500344085717682e-57
+     ],
+     "chi_res": [
+      -16.21676421446931,
+      19.308329167140386
+     ],
+     "eps": [
+      -16.356383992964588,
+      19.308329167140386
+     ],
+     "one_minus_s_abs": 0.005517478566097215,
+     "variance_factor": 0.6751089973378605,
+     "bare_absorption": 19.308329167140386,
+     "dressed_resonant_species": 13.035226744297512,
+     "dressed_other_ions": 2.096967943562077e-57,
+     "dressed_electrons": 0.0
+    }
+   ],
+   "gate_one_wave": [
+    {
+     "label": "all alpha power of a column 2L long",
+     "P_ch_W_m2": 17199999.999999996,
+     "bare": 0.0,
+     "dressed": 0.0,
+     "strong_screening_limit": 0.0,
+     "merit_bare": -4.8,
+     "merit_dressed": -4.8,
+     "dressed_two_waves": 0.0,
+     "dressed_many_waves": 0.0
+    },
+    {
+     "label": "half of it",
+     "P_ch_W_m2": 8599999.999999998,
+     "bare": 0.0,
+     "dressed": 0.0,
+     "strong_screening_limit": 0.0,
+     "merit_bare": -4.8,
+     "merit_dressed": -4.8,
+     "dressed_two_waves": 0.0,
+     "dressed_many_waves": 0.0
+    },
+    {
+     "label": "a fifth of it",
+     "P_ch_W_m2": 3440000.0,
+     "bare": 0.0,
+     "dressed": 0.0,
+     "strong_screening_limit": 0.0,
+     "merit_bare": -4.8,
+     "merit_dressed": -4.8,
+     "dressed_two_waves": 0.0,
+     "dressed_many_waves": 0.0
+    },
+    {
+     "label": "a twentieth of it",
+     "P_ch_W_m2": 860000.0,
+     "bare": 0.0,
+     "dressed": 0.0,
+     "strong_screening_limit": 0.0,
+     "merit_bare": -4.8,
+     "merit_dressed": -4.8,
+     "dressed_two_waves": 0.0,
+     "dressed_many_waves": 0.0
+    }
+   ],
+   "net_share_needed_for_merit_mark": {
+    "merit": 0.35,
+    "ion_to_electron": 7.923076923076922,
+    "dressed": {
+     "all alpha power of a column 2L long": 0.02968186165398361,
+     "half of it": 0.05936372330796722
+    }
+   },
+   "P_for_ratio_20_W_m2": null
+  },
+  "B5-L10": {
+   "species": "B11",
+   "j": 11,
+   "k_perp": 806.0,
+   "k_rho_t": 4.217313265442902,
+   "rho_c": 0.7486306660901897,
+   "strong_screening_limit": 0.43955212578935887,
+   "bare_heating_k_rho_10_50_90": [
+    5.701391847124886,
+    6.830926724743187,
+    7.96467628474066
+   ],
+   "bare_heating_Kperp_over_T_10_50_90": [
+    1.8276374846517744,
+    2.6235390296586774,
+    3.5666831845539324
+   ],
+   "benchmark": {
+    "n_velocity_samples": 256,
+    "rank_correlation_with_G2": 0.9920068951705194,
+    "rank_correlation_with_J2": 0.9659368562600135,
+    "bins": [
+     {
+      "k_rho": 1.7280104648204624,
+      "measured": 4.1512716856921744e-08,
+      "G2": 2.956939240630447e-08,
+      "J2": 1.8836970843162855e-07
+     },
+     {
+      "k_rho": 2.5718280207972577,
+      "measured": 6.074274730081201e-06,
+      "G2": 5.310960242968107e-06,
+      "J2": 3.164105059922975e-05
+     },
+     {
+      "k_rho": 3.1324883801702077,
+      "measured": 0.0002088890228167982,
+      "G2": 0.00018004089884357467,
+      "J2": 0.000984595634895261
+     },
+     {
+      "k_rho": 3.6593265388301695,
+      "measured": 0.002801510094281018,
+      "G2": 0.0026452797377285145,
+      "J2": 0.013104236459569438
+     },
+     {
+      "k_rho": 4.229365330785145,
+      "measured": 0.03510737767034546,
+      "G2": 0.03194254858205187,
+      "J2": 0.1348728353403968
+     },
+     {
+      "k_rho": 4.853361962092528,
+      "measured": 0.21135448348178246,
+      "G2": 0.24317417984071898,
+      "J2": 0.829928018505273
+     },
+     {
+      "k_rho": 5.663696167142227,
+      "measured": 1.785518978261665,
+      "G2": 1.7355774665119137,
+      "J2": 3.708172572154837
+     },
+     {
+      "k_rho": 7.38049219465057,
+      "measured": 5.965002645681662,
+      "G2": 5.986475143899108,
+      "J2": 3.3129059124847213
+     }
+    ]
+   },
+   "loss_cone_model": [
+    {
+     "mirror_ratio": 5.0,
+     "p_min": 0.25,
+     "bulk_over_filled_total": 0.7673268150222688,
+     "boundary_over_filled_total": 0.00020503027165084478,
+     "net_over_bulk": 0.9997327992875567,
+     "fit_rms_residual_log": 0.1582277966878111,
+     "model_over_measured_total_variance": 1.0001346617182698
+    },
+    {
+     "mirror_ratio": 5.0,
+     "p_min": 0.0,
+     "bulk_over_filled_total": 0.9999522667693397,
+     "boundary_over_filled_total": 0.00020503027165084478,
+     "net_over_bulk": 0.9997949599411248,
+     "fit_rms_residual_log": 0.1582277966878111,
+     "model_over_measured_total_variance": 1.0001346617182698
+    }
+   ],
+   "k_par_luminal_cutoff": 16.103963684738964,
+   "share_of_beat_spectrum_above_cutoff": 3.370157919512378e-07,
+   "spectrum_average": {
+    "bare_absorption": 30.47351105058577,
+    "dressed_resonant_species": 13.640716607723778,
+    "dressed_other_ions": 0.7821174264653822,
+    "dressed_electrons": 3.225259767849973e-07,
+    "one_minus_s_abs": 0.10623925044030247
+   },
+   "resonant_species_factor": 0.4476253683102122,
+   "all_fuel_ions_factor": 0.47329085284092726,
+   "nonlinear_ion_to_electron": 44718364.015075065,
+   "at_k_par": [
+    {
+     "k_par": 1.5624999999999998,
+     "chi_e": [
+      0.1440853118512274,
+      0.0
+     ],
+     "chi_p": [
+      -8.453471623467575,
+      0.0014519378977669868
+     ],
+     "chi_B11": [
+      -100.32936177267965,
+      9.80977713155881
+     ],
+     "chi_res": [
+      -98.51292741117778,
+      9.80977713155881
+     ],
+     "eps": [
+      -107.638748084296,
+      9.811229069456578
+     ],
+     "one_minus_s_abs": 0.08443191461756873,
+     "variance_factor": 0.443547417567188,
+     "bare_absorption": 9.80977713155881,
+     "dressed_resonant_species": 4.351101313612568,
+     "dressed_other_ions": 0.0006826912350647036,
+     "dressed_electrons": 0.0
+    },
+    {
+     "k_par": 3.1696428571428568,
+     "chi_e": [
+      0.08014429872357971,
+      0.0
+     ],
+     "chi_p": [
+      -10.550251314458203,
+      2.0658526874291017
+     ],
+     "chi_B11": [
+      -77.58120939258332,
+      56.459910483092756
+     ],
+     "chi_res": [
+      -75.76467415511031,
+      56.459910483092756
+     ],
+     "eps": [
+      -87.05131640831794,
+      58.525763170521856
+     ],
+     "one_minus_s_abs": 0.10938580264858455,
+     "variance_factor": 0.44625802685777116,
+     "bare_absorption": 56.459910483092756,
+     "dressed_resonant_species": 25.195688248751363,
+     "dressed_other_ions": 0.9394425785081385,
+     "dressed_electrons": 0.0
+    },
+    {
+     "k_par": 6.294642857142857,
+     "chi_e": [
+      -0.1685116388965026,
+      0.0
+     ],
+     "chi_p": [
+      -6.584426146719549,
+      7.019426694180263
+     ],
+     "chi_B11": [
+      -29.502760993275167,
+      51.22884217428224
+     ],
+     "chi_res": [
+      -27.685833093800895,
+      51.22884217428224
+     ],
+     "eps": [
+      -35.255698778891215,
+      58.2482688684625
+     ],
+     "one_minus_s_abs": 0.15162282766621818,
+     "variance_factor": 0.45243653203232403,
+     "bare_absorption": 51.22884217428224,
+     "dressed_resonant_species": 23.17779969336352,
+     "dressed_other_ions": 2.8775624571073353,
+     "dressed_electrons": 0.0
+    }
+   ],
+   "gate_one_wave": [
+    {
+     "label": "all alpha power of a column 2L long",
+     "P_ch_W_m2": 17199999.999999996,
+     "bare": 141.49888021803335,
+     "dressed": 94.50480865654534,
+     "strong_screening_limit": 93.64419467717532,
+     "merit_bare": 0.5025260213144874,
+     "merit_dressed": 0.484086585009518,
+     "dressed_two_waves": 115.85580324110104,
+     "dressed_many_waves": 133.85615853295891
+    },
+    {
+     "label": "half of it",
+     "P_ch_W_m2": 8599999.999999998,
+     "bare": 99.90899357919933,
+     "dressed": 66.67947479649864,
+     "strong_screening_limit": 66.07093732032727,
+     "merit_bare": 0.4870810300391229,
+     "merit_dressed": 0.46109867849807457,
+     "dressed_two_waves": 81.77673713718178,
+     "dressed_many_waves": 94.50480865654534
+    },
+    {
+     "label": "a fifth of it",
+     "P_ch_W_m2": 3440000.0,
+     "bare": 63.00540446792759,
+     "dressed": 41.98979564052242,
+     "strong_screening_limit": 41.60493888230665,
+     "merit_bare": 0.45656954526901217,
+     "merit_dressed": 0.4157844758171755,
+     "dressed_two_waves": 51.537818839535966,
+     "dressed_many_waves": 59.587564995984955
+    },
+    {
+     "label": "a twentieth of it",
+     "P_ch_W_m2": 860000.0,
+     "bare": 31.25565460132682,
+     "dressed": 20.749310186294043,
+     "strong_screening_limit": 20.55692212956809,
+     "merit_bare": 0.3744476320198338,
+     "merit_dressed": 0.29447497165380654,
+     "dressed_two_waves": 25.52251231903044,
+     "dressed_many_waves": 29.546902781928775
+    }
+   ],
+   "dressed_and_flattened_full_power": {
+    "heating_kept_estimate": 0.6966208138004936,
+    "ion_to_electron": 78.79511441065529,
+    "merit": 0.4730786096437136
+   },
+   "net_share_needed_for_merit_mark": {
+    "merit": 0.35,
+    "ion_to_electron": 27.105263157894726,
+    "dressed": {
+     "all alpha power of a column 2L long": 0.08440382691510938,
+     "half of it": 0.16880765383021876
+    }
+   },
+   "P_for_ratio_20_W_m2": {
+    "bare": 358272.34203124716,
+    "dressed": 800384.3557475907
+   }
+  }
+ }
+}

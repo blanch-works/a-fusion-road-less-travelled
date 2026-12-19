@@ -1,0 +1,6 @@
+The bends were meant to cancel accumulated current before the next straight. The plan shows the connections schematically. The arcs turn in different planes. Schematic, not to scale.
+Two straight legs are joined by opposing bends. Arrows distinguish a sideways displacement from current along the tube.
+[report/dossiers/09_compensated_bends.md:4]
+[report/dossiers/09_compensated_bends.md:5]
+[report/dossiers/09_compensated_bends.md:13]
+[report/dossiers/09_compensated_bends.md:11]

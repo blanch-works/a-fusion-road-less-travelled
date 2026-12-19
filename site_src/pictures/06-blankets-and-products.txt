@@ -1,0 +1,5 @@
+The blanket could supply different products. Letting helium escape also cost fuel that had to be replaced and heated. Schematic, not to scale.
+Neutrons cross from the plasma into a surrounding blanket. Arrows show possible outputs of heat and tritium.
+[report/dossiers/06_blankets_and_products.md:13]
+[report/dossiers/06_blankets_and_products.md:11–13]
+[report/dossiers/06_blankets_and_products.md:11]

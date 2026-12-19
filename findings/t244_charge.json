@@ -1,0 +1,466 @@
+{
+ "test": "T-244",
+ "sources": {
+  "t243_budget.json": "fed73ab810cbd16d60686209cc3553634f83d308c0910406212f1574ab7c036d",
+  "t243_pump.json": "0333212089d276666adb554b455bec9e3ecb7e567c12061bbf3b3d55b1c43857",
+  "t244_charge.py": "13888f4431f878e58c3365bb16de0bea06fb6ebe2f6e98dbc8d9a91f6af832be"
+ },
+ "rows": [
+  {
+   "keV": 20,
+   "length_m": 30.0,
+   "pump_s": 0.01,
+   "rate": "n_tau",
+   "route": "paired",
+   "electron_x": 7.742116411905854,
+   "ion_W_m3": 3199118.1639396804,
+   "electron_W_m3": 3751504.702262874,
+   "alpha_required": 2.4033956211370877,
+   "full": {
+    "share": 1.9618561948274187,
+    "remaining_W_m3": -3407741.953458596
+   },
+   "partial70": {
+    "share": 2.469648962044451,
+    "remaining_W_m3": -4136205.524699649
+   }
+  },
+  {
+   "keV": 20,
+   "length_m": 30.0,
+   "pump_s": 0.01,
+   "rate": "n_tau",
+   "route": "end",
+   "electron_x": 5.523141866794619,
+   "ion_W_m3": 3199118.1639396804,
+   "electron_W_m3": 11938291.738273786,
+   "alpha_required": 5.774924696529324,
+   "full": {
+    "share": 4.272627354694108,
+    "remaining_W_m3": -11594528.98946951
+   },
+   "partial70": {
+    "share": 5.378523532735928,
+    "remaining_W_m3": -12322992.56071056
+   }
+  },
+  {
+   "keV": 20,
+   "length_m": 30.0,
+   "pump_s": 0.01,
+   "rate": "upper_rate_n_tau",
+   "route": "paired",
+   "electron_x": 7.742116411905854,
+   "ion_W_m3": 3915842.0498007005,
+   "electron_W_m3": 4468228.588123894,
+   "alpha_required": 2.9937262134877534,
+   "full": {
+    "share": 2.366455673902722,
+    "remaining_W_m3": -4841189.725180636
+   },
+   "partial70": {
+    "share": 2.9789720644087136,
+    "remaining_W_m3": -5569653.296421689
+   }
+  },
+  {
+   "keV": 20,
+   "length_m": 30.0,
+   "pump_s": 0.01,
+   "rate": "upper_rate_n_tau",
+   "route": "end",
+   "electron_x": 5.3294862158430085,
+   "ion_W_m3": 3915842.0498007005,
+   "electron_W_m3": 14608203.231883928,
+   "alpha_required": 7.169628088643287,
+   "full": {
+    "share": 5.228526088769315,
+    "remaining_W_m3": -14981164.36894067
+   },
+   "partial70": {
+    "share": 6.581840229776563,
+    "remaining_W_m3": -15709627.940181725
+   }
+  },
+  {
+   "keV": 20,
+   "length_m": 100.0,
+   "pump_s": 0.01,
+   "rate": "n_tau",
+   "route": "paired",
+   "electron_x": 7.742116411905854,
+   "ion_W_m3": 1423363.4328447934,
+   "electron_W_m3": 1975749.9711679881,
+   "alpha_required": 0.9407928490564408,
+   "full": {
+    "share": 0.9594207335013614,
+    "remaining_W_m3": 143767.50873117708
+   },
+   "partial70": {
+    "share": 1.2077503055028955,
+    "remaining_W_m3": -584696.0625098757
+   }
+  },
+  {
+   "keV": 20,
+   "length_m": 100.0,
+   "pump_s": 0.01,
+   "rate": "n_tau",
+   "route": "end",
+   "electron_x": 6.4056722605705,
+   "ion_W_m3": 1423363.4328447934,
+   "electron_W_m3": 4786344.784908861,
+   "alpha_required": 2.0982679478946356,
+   "full": {
+    "share": 1.7527284632731954,
+    "remaining_W_m3": -2666827.3050096957
+   },
+   "partial70": {
+    "share": 2.2063921104315165,
+    "remaining_W_m3": -3395290.8762507485
+   }
+  },
+  {
+   "keV": 20,
+   "length_m": 100.0,
+   "pump_s": 0.01,
+   "rate": "upper_rate_n_tau",
+   "route": "paired",
+   "electron_x": 7.742116411905854,
+   "ion_W_m3": 1638380.5986030996,
+   "electron_W_m3": 2190767.1369262943,
+   "alpha_required": 1.1178920267616406,
+   "full": {
+    "share": 1.0808005772239524,
+    "remaining_W_m3": -286266.82278543524
+   },
+   "partial70": {
+    "share": 1.3605472362121744,
+    "remaining_W_m3": -1014730.3940264881
+   }
+  },
+  {
+   "keV": 20,
+   "length_m": 100.0,
+   "pump_s": 0.01,
+   "rate": "upper_rate_n_tau",
+   "route": "end",
+   "electron_x": 6.234240716173791,
+   "ion_W_m3": 1638380.5986030996,
+   "electron_W_m3": 5712537.840025665,
+   "alpha_required": 2.5682476143853887,
+   "full": {
+    "share": 2.0748420902850735,
+    "remaining_W_m3": -3808037.525884806
+   },
+   "partial70": {
+    "share": 2.6118793152060937,
+    "remaining_W_m3": -4536501.097125859
+   }
+  },
+  {
+   "keV": 20,
+   "length_m": 300.0,
+   "pump_s": 0.01,
+   "rate": "n_tau",
+   "route": "paired",
+   "electron_x": 7.742116411905854,
+   "ion_W_m3": 916004.9382462545,
+   "electron_W_m3": 1468391.476569449,
+   "alpha_required": 0.5229063427476843,
+   "full": {
+    "share": 0.6730106016939165,
+    "remaining_W_m3": 1158484.4979282552
+   },
+   "partial70": {
+    "share": 0.8472078322053082,
+    "remaining_W_m3": 430020.9266872024
+   }
+  },
+  {
+   "keV": 20,
+   "length_m": 300.0,
+   "pump_s": 0.01,
+   "rate": "n_tau",
+   "route": "end",
+   "electron_x": 7.045546153635165,
+   "ion_W_m3": 916004.9382462545,
+   "electron_W_m3": 2478582.9062687526,
+   "alpha_required": 0.9389291074735646,
+   "full": {
+    "share": 0.9581433664068323,
+    "remaining_W_m3": 148293.06822895166
+   },
+   "partial70": {
+    "share": 1.2061423138837997,
+    "remaining_W_m3": -580170.5030121012
+   }
+  },
+  {
+   "keV": 20,
+   "length_m": 300.0,
+   "pump_s": 0.01,
+   "rate": "upper_rate_n_tau",
+   "route": "paired",
+   "electron_x": 7.742116411905854,
+   "ion_W_m3": 987677.3268323565,
+   "electron_W_m3": 1540063.865155551,
+   "alpha_required": 0.581939401982751,
+   "full": {
+    "share": 0.7134705496014467,
+    "remaining_W_m3": 1015139.7207560511
+   },
+   "partial70": {
+    "share": 0.8981401424417345,
+    "remaining_W_m3": 286676.1495149983
+   }
+  },
+  {
+   "keV": 20,
+   "length_m": 300.0,
+   "pump_s": 0.01,
+   "rate": "upper_rate_n_tau",
+   "route": "end",
+   "electron_x": 6.920356577807478,
+   "ion_W_m3": 987677.3268323565,
+   "electron_W_m3": 2818463.1354522174,
+   "alpha_required": 1.1084170409889311,
+   "full": {
+    "share": 1.074306632377525,
+    "remaining_W_m3": -263259.5495406152
+   },
+   "partial70": {
+    "share": 1.3523724453218744,
+    "remaining_W_m3": -991723.120781668
+   }
+  },
+  {
+   "keV": 30,
+   "length_m": 30.0,
+   "pump_s": 0.01,
+   "rate": "n_tau",
+   "route": "paired",
+   "electron_x": 7.7421164119058545,
+   "ion_W_m3": 3688330.18487337,
+   "electron_W_m3": 4139351.9047647608,
+   "alpha_required": 1.623316467618919,
+   "full": {
+    "share": 1.425149450411364,
+    "remaining_W_m3": -2335147.8944499
+   },
+   "partial70": {
+    "share": 1.7917909437214539,
+    "remaining_W_m3": -3459046.274691743
+   }
+  },
+  {
+   "keV": 30,
+   "length_m": 30.0,
+   "pump_s": 0.01,
+   "rate": "n_tau",
+   "route": "end",
+   "electron_x": 5.1964805584570435,
+   "ion_W_m3": 3688330.18487337,
+   "electron_W_m3": 13705463.043550245,
+   "alpha_required": 4.176779834136191,
+   "full": {
+    "share": 3.166806543264047,
+    "remaining_W_m3": -11901259.033235382
+   },
+   "partial70": {
+    "share": 3.9815159617824705,
+    "remaining_W_m3": -13025157.413477227
+   }
+  },
+  {
+   "keV": 30,
+   "length_m": 30.0,
+   "pump_s": 0.01,
+   "rate": "upper_rate_n_tau",
+   "route": "paired",
+   "electron_x": 7.7421164119058545,
+   "ion_W_m3": 4634682.62165304,
+   "electron_W_m3": 5085704.341544431,
+   "alpha_required": 2.1285324836306323,
+   "full": {
+    "share": 1.7697453703088597,
+    "remaining_W_m3": -4227852.768009239
+   },
+   "partial70": {
+    "share": 2.2250394344937536,
+    "remaining_W_m3": -5351751.148251082
+   }
+  },
+  {
+   "keV": 30,
+   "length_m": 30.0,
+   "pump_s": 0.01,
+   "rate": "upper_rate_n_tau",
+   "route": "end",
+   "electron_x": 4.9893531271479326,
+   "ion_W_m3": 4634682.62165304,
+   "electron_W_m3": 17026028.289094016,
+   "alpha_required": 5.3157398390626,
+   "full": {
+    "share": 3.9436642797277544,
+    "remaining_W_m3": -16168176.715558823
+   },
+   "partial70": {
+    "share": 4.958232232734849,
+    "remaining_W_m3": -17292075.095800668
+   }
+  },
+  {
+   "keV": 30,
+   "length_m": 100.0,
+   "pump_s": 0.01,
+   "rate": "n_tau",
+   "route": "paired",
+   "electron_x": 7.7421164119058545,
+   "ion_W_m3": 1485049.7189451759,
+   "electron_W_m3": 1936071.4388365664,
+   "alpha_required": 0.4470817627762507,
+   "full": {
+    "share": 0.6228675209302906,
+    "remaining_W_m3": 2071413.0374064883
+   },
+   "partial70": {
+    "share": 0.7831097172433282,
+    "remaining_W_m3": 947514.6571646454
+   }
+  },
+  {
+   "keV": 30,
+   "length_m": 100.0,
+   "pump_s": 0.01,
+   "rate": "n_tau",
+   "route": "end",
+   "electron_x": 6.113336934456107,
+   "ion_W_m3": 1485049.7189451759,
+   "electron_W_m3": 5284928.022974591,
+   "alpha_required": 1.3409855114632303,
+   "full": {
+    "share": 1.232578169080977,
+    "remaining_W_m3": -1277443.5467315363
+   },
+   "partial70": {
+    "share": 1.5496777549544603,
+    "remaining_W_m3": -2401341.926973379
+   }
+  },
+  {
+   "keV": 30,
+   "length_m": 100.0,
+   "pump_s": 0.01,
+   "rate": "upper_rate_n_tau",
+   "route": "paired",
+   "electron_x": 7.7421164119058545,
+   "ion_W_m3": 1768955.4499790769,
+   "electron_W_m3": 2219977.1698704674,
+   "alpha_required": 0.5986465675797648,
+   "full": {
+    "share": 0.7262462968995393,
+    "remaining_W_m3": 1503601.5753386868
+   },
+   "partial70": {
+    "share": 0.9130842644750181,
+    "remaining_W_m3": 379703.1950968439
+   }
+  },
+  {
+   "keV": 30,
+   "length_m": 100.0,
+   "pump_s": 0.01,
+   "rate": "upper_rate_n_tau",
+   "route": "end",
+   "electron_x": 5.920597371600901,
+   "ion_W_m3": 1768955.4499790769,
+   "electron_W_m3": 6451594.987583691,
+   "alpha_required": 1.7281840485758642,
+   "full": {
+    "share": 1.4966771521904103,
+    "remaining_W_m3": -2728016.2423745375
+   },
+   "partial70": {
+    "share": 1.8817202407758156,
+    "remaining_W_m3": -3851914.6226163805
+   }
+  },
+  {
+   "keV": 30,
+   "length_m": 300.0,
+   "pump_s": 0.01,
+   "rate": "n_tau",
+   "route": "paired",
+   "electron_x": 7.7421164119058545,
+   "ion_W_m3": 855541.0143942633,
+   "electron_W_m3": 1306562.734285654,
+   "alpha_required": 0.11101470424977414,
+   "full": {
+    "share": 0.39364411250712683,
+    "remaining_W_m3": 3330430.4465083135
+   },
+   "partial70": {
+    "share": 0.4949150811067209,
+    "remaining_W_m3": 2206532.0662664706
+   }
+  },
+  {
+   "keV": 30,
+   "length_m": 300.0,
+   "pump_s": 0.01,
+   "rate": "n_tau",
+   "route": "end",
+   "electron_x": 6.82786041516528,
+   "ion_W_m3": 855541.0143942633,
+   "electron_W_m3": 2530653.1981546446,
+   "alpha_required": 0.4377587814871455,
+   "full": {
+    "share": 0.6165085354435125,
+    "remaining_W_m3": 2106339.982639323
+   },
+   "partial70": {
+    "share": 0.7751147854814864,
+    "remaining_W_m3": 982441.60239748
+   }
+  },
+  {
+   "keV": 30,
+   "length_m": 300.0,
+   "pump_s": 0.01,
+   "rate": "upper_rate_n_tau",
+   "route": "paired",
+   "electron_x": 7.7421164119058545,
+   "ion_W_m3": 950176.2580722303,
+   "electron_W_m3": 1401197.977963621,
+   "alpha_required": 0.16153630585094553,
+   "full": {
+    "share": 0.4281037044968764,
+    "remaining_W_m3": 3141159.9591523795
+   },
+   "partial70": {
+    "share": 0.5382399301839509,
+    "remaining_W_m3": 2017261.5789105366
+   }
+  },
+  {
+   "keV": 30,
+   "length_m": 300.0,
+   "pump_s": 0.01,
+   "rate": "upper_rate_n_tau",
+   "route": "end",
+   "electron_x": 6.67380832786289,
+   "ion_W_m3": 950176.2580722303,
+   "electron_W_m3": 2964991.8237351854,
+   "alpha_required": 0.5789567434802971,
+   "full": {
+    "share": 0.7128163326206186,
+    "remaining_W_m3": 1577366.113380815
+   },
+   "partial70": {
+    "share": 0.8961992364784619,
+    "remaining_W_m3": 453467.73313897196
+   }
+  }
+ ]
+}

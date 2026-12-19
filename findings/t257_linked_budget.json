@@ -1,0 +1,117 @@
+{
+  "test": "T-257",
+  "sources": {
+    "t243_budget.json": "fed73ab810cbd16d60686209cc3553634f83d308c0910406212f1574ab7c036d",
+    "t251_short_mirror.json": "b3beb3590ce90c49d10c5b40f23a0ad0fd348f28043a6c1b95611c799766e4c8",
+    "t252_barrier.json": "45239876f4e33d4514cd9d8ca21054da0e023ce129685c5d017b04f4919dfaf0",
+    "t254_linked_pressure.json": "01ac3ff7683a8664b888a99c65c9f67e43c5ee21cbefad86ef2063ea7544e14a",
+    "t257_linked_budget.py": "44ddf327a3ced010876fafa2eb66710a644b8a6490d2cc1d58422e3c25075866"
+  },
+  "stored_thermal_J": 419240390.1562487,
+  "fusion_W": 3000000000.0000014,
+  "bremsstrahlung_W": 21922159.76453028,
+  "deposition": 0.7,
+  "cases": {
+    "Q10": [
+      {
+        "unreturned_W": 40000000.0,
+        "target_margin_W": 0.0,
+        "cap_W": 655691476.5991064,
+        "tau_s": 0.6393866705889403,
+        "deposition_for_1s": 0.3036629408195911,
+        "margin_at_1s_W": 236451086.44285774,
+        "surplus_at_1s_W": 236451086.44285774
+      },
+      {
+        "unreturned_W": 0.0,
+        "target_margin_W": 0.0,
+        "cap_W": 695691476.5991064,
+        "tau_s": 0.6026240140323535,
+        "deposition_for_1s": 0.2366153217719721,
+        "margin_at_1s_W": 276451086.44285774,
+        "surplus_at_1s_W": 276451086.44285774
+      }
+    ],
+    "nominal_paired": [
+      {
+        "unreturned_W": 40000000.0,
+        "target_margin_W": 279768483.56566167,
+        "cap_W": 375922993.03344476,
+        "tau_s": 1.1152294430656178,
+        "deposition_for_1s": 0.7726082085106047,
+        "margin_at_1s_W": 236451086.44285774,
+        "surplus_at_1s_W": -43317397.12280393
+      },
+      {
+        "unreturned_W": 0.0,
+        "target_margin_W": 279768483.56566167,
+        "cap_W": 415922993.03344476,
+        "tau_s": 1.0079759887728477,
+        "deposition_for_1s": 0.7055605894629857,
+        "margin_at_1s_W": 276451086.44285774,
+        "surplus_at_1s_W": -3317397.1228039265
+      }
+    ],
+    "nominal_end": [
+      {
+        "unreturned_W": 40000000.0,
+        "target_margin_W": 35950343.656885505,
+        "cap_W": 619741132.9422209,
+        "tau_s": 0.6764766252740156,
+        "deposition_for_1s": 0.3639225644730373,
+        "margin_at_1s_W": 236451086.44285774,
+        "surplus_at_1s_W": 200500742.78597224
+      },
+      {
+        "unreturned_W": 0.0,
+        "target_margin_W": 35950343.656885505,
+        "cap_W": 659741132.9422209,
+        "tau_s": 0.6354619550346652,
+        "deposition_for_1s": 0.29687494542541826,
+        "margin_at_1s_W": 276451086.44285774,
+        "surplus_at_1s_W": 240500742.78597224
+      }
+    ],
+    "upper_paired": [
+      {
+        "unreturned_W": 40000000.0,
+        "target_margin_W": 235498030.99905017,
+        "cap_W": 420193445.6000563,
+        "tau_s": 0.9977318650402873,
+        "deposition_for_1s": 0.6984024975418083,
+        "margin_at_1s_W": 236451086.44285774,
+        "surplus_at_1s_W": 953055.4438076019
+      },
+      {
+        "unreturned_W": 0.0,
+        "target_margin_W": 235498030.99905017,
+        "cap_W": 460193445.6000563,
+        "tau_s": 0.9110090423160895,
+        "deposition_for_1s": 0.6313548784941893,
+        "margin_at_1s_W": 276451086.44285774,
+        "surplus_at_1s_W": 40953055.4438076
+      }
+    ],
+    "upper_end": [
+      {
+        "unreturned_W": 40000000.0,
+        "target_margin_W": -85485374.40640837,
+        "cap_W": 741176851.0055149,
+        "tau_s": 0.5656415059206015,
+        "deposition_for_1s": 0.1603731703859924,
+        "margin_at_1s_W": 236451086.44285774,
+        "surplus_at_1s_W": 321936460.8492662
+      },
+      {
+        "unreturned_W": 0.0,
+        "target_margin_W": -85485374.40640837,
+        "cap_W": 781176851.0055149,
+        "tau_s": 0.5366779489389771,
+        "deposition_for_1s": 0.09332555133837336,
+        "margin_at_1s_W": 276451086.44285774,
+        "surplus_at_1s_W": 361936460.8492662
+      }
+    ]
+  },
+  "definition": "All nonradiative thermal losses including exhaust, radial and bends. No double charge of lost alpha energy or unreturned auxiliary power."
+}

@@ -1,0 +1,4556 @@
+{
+ "metadata": {
+  "description": "A trace ion with the alphas' charge-to-mass ratio under the three waves with collisions: what is left of its damping, what it carries, where that ends (mirror ratio 5, L = 10 m)",
+  "alpha_electron_slowing_down_time_s": 11.411464921809612,
+  "ln_lambda": 20.0,
+  "P_channelled_W_m2": 10000000.0,
+  "c_e_n3": 7.23e-06,
+  "merit_weights": {
+   "ions": 0.54,
+   "electron_cost": 4.8
+  },
+  "limits": [
+   "quasilinear diffusion in K_perp at fixed K_par with first-order kicks; Gaussian wave envelopes",
+   "classes of K_par keep their Maxwellian numbers: no collisional exchange between them",
+   "no loss through the mirrors: no flux through the loss-cone edge (with it the species would be pumped out, and next to the edge it would feed the waves, as the protons do)",
+   "the species does not change the waves; the amplitudes are those of the states without it",
+   "the electron share depends on how far up the species is allowed to go: see top_of_the_axis"
+  ]
+ },
+ "species": {
+  "O16": {
+   "Z": 8,
+   "mass_u": 15.99491461957,
+   "T_eV": 300000.0,
+   "top_of_the_K_perp_axis_MeV": 64.0,
+   "linear_sink_per_per_cent_W_m2_per_V2m2": {
+    "n3": 1.194336606288026,
+    "n5": 0.79884744308954,
+    "n13": 0.021357216648853726
+   },
+   "the_same_from_the_dispersion_scan": {
+    "n3": 1.8237673438739002,
+    "n5": 0.42950367154882335,
+    "n13": 0.00955890528957604
+   },
+   "this_model_over_the_scan": {
+    "n3": 0.6548733369417132,
+    "n5": 1.8599315815132256,
+    "n13": 2.2342743234566527
+   },
+   "tube_inventory_per_unit_midplane_density_m": 17.742485460753656,
+   "states": {
+    "n3 absent": {
+     "E_V_per_m": [
+      0.0,
+      150000.0,
+      2100000.0
+     ],
+     "saturation": {
+      "n3": 0.004492834602649473,
+      "n5": 0.0009823620339054714,
+      "n13": 0.000981623745754155
+     },
+     "MeV_per_s_per_ion": 38.01744824455112,
+     "shares_taken_from_the_waves": {
+      "n3": 5.050976390271168e-11,
+      "n5": 0.16453737691620843,
+      "n13": 0.8354626230332818
+     },
+     "electron_share_of_what_it_passes_on": 0.2984253433511048,
+     "mean_K_perp_MeV": 16.39767179022031,
+     "share_of_ions_above_ten_T": 0.758989183713145,
+     "energy_residual_over_power": 1.1330497064649674e-16
+    },
+    "three waves, n3 with an ion sink of 10 x its electron damping": {
+     "E_V_per_m": [
+      173000.0,
+      196000.0,
+      387000.0
+     ],
+     "saturation": {
+      "n3": 0.0004827702376516885,
+      "n5": 0.001347435728850436,
+      "n13": 0.01546595555446315
+     },
+     "MeV_per_s_per_ion": 37.819820137467126,
+     "shares_taken_from_the_waves": {
+      "n3": 0.16328681067894274,
+      "n5": 0.38734164060110926,
+      "n13": 0.449371548719948
+     },
+     "electron_share_of_what_it_passes_on": 0.27770463761031944,
+     "mean_K_perp_MeV": 15.193250070046231,
+     "share_of_ions_above_ten_T": 0.7516750387976564,
+     "energy_residual_over_power": 9.2099430633123e-17
+    },
+    "end state with the beat": {
+     "E_V_per_m": [
+      1060000.0,
+      161000.0,
+      0.0
+     ],
+     "saturation": {
+      "n3": 6.546764201941811e-05,
+      "n5": 0.0008972495524794369,
+      "n13": 0.04876709050949677
+     },
+     "MeV_per_s_per_ion": 38.021557126290794,
+     "shares_taken_from_the_waves": {
+      "n3": 0.8268874520072417,
+      "n5": 0.17311254798334766,
+      "n13": 9.410729505799044e-12
+     },
+     "electron_share_of_what_it_passes_on": 0.2848915935682258,
+     "mean_K_perp_MeV": 15.656643339365477,
+     "share_of_ions_above_ten_T": 0.7546418277489966,
+     "energy_residual_over_power": 5.673193225632397e-17
+    },
+    "all three at 1e5 V/m": {
+     "E_V_per_m": [
+      100000.0,
+      100000.0,
+      100000.0
+     ],
+     "saturation": {
+      "n3": 0.0020045185763558353,
+      "n5": 0.0060767239341096195,
+      "n13": 0.13518696771812258
+     },
+     "MeV_per_s_per_ion": 35.68363136438088,
+     "shares_taken_from_the_waves": {
+      "n3": 0.24009267595817205,
+      "n5": 0.4819410368809828,
+      "n13": 0.27796628716084515
+     },
+     "electron_share_of_what_it_passes_on": 0.20502775686760272,
+     "mean_K_perp_MeV": 10.637711515136827,
+     "share_of_ions_above_ten_T": 0.6887778281360377,
+     "energy_residual_over_power": 1.003896930332699e-16
+    },
+    "all three at 3e4 V/m": {
+     "E_V_per_m": [
+      30000.0,
+      30000.0,
+      30000.0
+     ],
+     "saturation": {
+      "n3": 0.019262055802801773,
+      "n5": 0.05650290556531094,
+      "n13": 1.3254659569419294
+     },
+     "MeV_per_s_per_ion": 30.55352896129967,
+     "shares_taken_from_the_waves": {
+      "n3": 0.24250552532984984,
+      "n5": 0.47102651692652514,
+      "n13": 0.2864679577436251
+     },
+     "electron_share_of_what_it_passes_on": 0.10534434312758241,
+     "mean_K_perp_MeV": 4.7909743952751835,
+     "share_of_ions_above_ten_T": 0.4628154639614956,
+     "energy_residual_over_power": 1.15711689101029e-16
+    },
+    "all three at 1e4 V/m": {
+     "E_V_per_m": [
+      10000.0,
+      10000.0,
+      10000.0
+     ],
+     "saturation": {
+      "n3": 0.14444441698614718,
+      "n5": 0.3191139393578006,
+      "n13": 5.76473382033394
+     },
+     "MeV_per_s_per_ion": 19.43433369916716,
+     "shares_taken_from_the_waves": {
+      "n3": 0.31766471352028325,
+      "n5": 0.4646966747082667,
+      "n13": 0.2176386117714501
+     },
+     "electron_share_of_what_it_passes_on": 0.045742579292252,
+     "mean_K_perp_MeV": 1.4859220148114245,
+     "share_of_ions_above_ten_T": 0.14473584022189492,
+     "energy_residual_over_power": 1.564468294366517e-16
+    },
+    "all three at 3e3 V/m": {
+     "E_V_per_m": [
+      3000.0,
+      3000.0,
+      3000.0
+     ],
+     "saturation": {
+      "n3": 0.6067823069739743,
+      "n5": 0.8661956820334149,
+      "n13": 8.080147572829707
+     },
+     "MeV_per_s_per_ion": 5.0738688511596,
+     "shares_taken_from_the_waves": {
+      "n3": 0.46001718043744283,
+      "n5": 0.43482322375230203,
+      "n13": 0.10515959581025505
+     },
+     "electron_share_of_what_it_passes_on": 0.024533811652172093,
+     "mean_K_perp_MeV": 0.4183062877081744,
+     "share_of_ions_above_ten_T": 0.010997395459031707,
+     "energy_residual_over_power": 1.3606373076163177e-16
+    }
+   },
+   "for_an_n3_sink_of_ten_times_its_electron_damping": {
+    "per_cent_of_fuel_ions_linear": 3.9643214493810456e-05,
+    "per_cent_of_fuel_ions_saturated": 0.08211611114770592,
+    "share_of_the_channelled_power_the_species_then_carries": 0.8828210597560292,
+    "worth_of_that_power_on_the_merit_scale_per_unit": -0.9429427648391056
+   },
+   "share_of_the_channelled_power_per_per_cent_at_the_cap": 10.80706628295944
+  },
+  "Ne20": {
+   "Z": 10,
+   "mass_u": 19.9924401762,
+   "T_eV": 300000.0,
+   "top_of_the_K_perp_axis_MeV": 80.0,
+   "linear_sink_per_per_cent_W_m2_per_V2m2": {
+    "n3": 1.8642783027610823,
+    "n5": 0.8025279234293308,
+    "n13": 0.00928764987013604
+   },
+   "the_same_from_the_dispersion_scan": {
+    "n3": 2.726595215504888,
+    "n5": 0.3670756801626275,
+    "n13": 0.0048030970357776925
+   },
+   "this_model_over_the_scan": {
+    "n3": 0.6837385660180846,
+    "n5": 2.186273748982179,
+    "n13": 1.9336794157922383
+   },
+   "tube_inventory_per_unit_midplane_density_m": 17.790619999074526,
+   "states": {
+    "n3 absent": {
+     "E_V_per_m": [
+      0.0,
+      150000.0,
+      2100000.0
+     ],
+     "saturation": {
+      "n3": 0.004998085555155395,
+      "n5": 0.0014619890396780323,
+      "n13": 0.0034695512779508875
+     },
+     "MeV_per_s_per_ion": 57.84949237473423,
+     "shares_taken_from_the_waves": {
+      "n3": 5.7633096567889065e-11,
+      "n5": 0.16142199186736714,
+      "n13": 0.8385780080749997
+     },
+     "electron_share_of_what_it_passes_on": 0.2935728137338427,
+     "mean_K_perp_MeV": 19.59911375624251,
+     "share_of_ions_above_ten_T": 0.7785050253241954,
+     "energy_residual_over_power": 5.553147956767271e-17
+    },
+    "three waves, n3 with an ion sink of 10 x its electron damping": {
+     "E_V_per_m": [
+      173000.0,
+      196000.0,
+      387000.0
+     ],
+     "saturation": {
+      "n3": 0.0004596659267540349,
+      "n5": 0.0020151169906203947,
+      "n13": 0.055111169902359654
+     },
+     "MeV_per_s_per_ion": 57.322337319907035,
+     "shares_taken_from_the_waves": {
+      "n3": 0.16009525088699272,
+      "n5": 0.3833753068207418,
+      "n13": 0.4565294422922656
+     },
+     "electron_share_of_what_it_passes_on": 0.26394590921055994,
+     "mean_K_perp_MeV": 17.47703398993643,
+     "share_of_ions_above_ten_T": 0.7689488423253861,
+     "energy_residual_over_power": 1.4093618751053233e-16
+    },
+    "end state with the beat": {
+     "E_V_per_m": [
+      1060000.0,
+      161000.0,
+      0.0
+     ],
+     "saturation": {
+      "n3": 6.311864629448592e-05,
+      "n5": 0.00141106095781501,
+      "n13": 0.19335925418817182
+     },
+     "MeV_per_s_per_ion": 57.69153358855739,
+     "shares_taken_from_the_waves": {
+      "n3": 0.8200213195067809,
+      "n5": 0.17997868048259275,
+      "n13": 1.0626347149725636e-11
+     },
+     "electron_share_of_what_it_passes_on": 0.272999098600482,
+     "mean_K_perp_MeV": 18.181834963655135,
+     "share_of_ions_above_ten_T": 0.7720699979675633,
+     "energy_residual_over_power": 1.2552583183319153e-16
+    },
+    "all three at 1e5 V/m": {
+     "E_V_per_m": [
+      100000.0,
+      100000.0,
+      100000.0
+     ],
+     "saturation": {
+      "n3": 0.0019411261140852576,
+      "n5": 0.009293953948871562,
+      "n13": 0.4786497501154487
+     },
+     "MeV_per_s_per_ion": 54.50799729648696,
+     "shares_taken_from_the_waves": {
+      "n3": 0.23755345290918675,
+      "n5": 0.48403404586520243,
+      "n13": 0.27841250122561073
+     },
+     "electron_share_of_what_it_passes_on": 0.20139698156004351,
+     "mean_K_perp_MeV": 12.726806570812187,
+     "share_of_ions_above_ten_T": 0.7174221726636697,
+     "energy_residual_over_power": 6.833420334692425e-17
+    },
+    "all three at 3e4 V/m": {
+     "E_V_per_m": [
+      30000.0,
+      30000.0,
+      30000.0
+     ],
+     "saturation": {
+      "n3": 0.019209336806825055,
+      "n5": 0.08659366479176421,
+      "n13": 4.63673412044974
+     },
+     "MeV_per_s_per_ion": 46.88730175090949,
+     "shares_taken_from_the_waves": {
+      "n3": 0.2459616856633049,
+      "n5": 0.47185548540139466,
+      "n13": 0.28218282893530044
+     },
+     "electron_share_of_what_it_passes_on": 0.10470022053959303,
+     "mean_K_perp_MeV": 5.799639469481275,
+     "share_of_ions_above_ten_T": 0.5100253208660066,
+     "energy_residual_over_power": 8.78037261533067e-17
+    },
+    "all three at 1e4 V/m": {
+     "E_V_per_m": [
+      10000.0,
+      10000.0,
+      10000.0
+     ],
+     "saturation": {
+      "n3": 0.14929897476076884,
+      "n5": 0.48024114264569995,
+      "n13": 19.219659759532494
+     },
+     "MeV_per_s_per_ion": 29.685956124166694,
+     "shares_taken_from_the_waves": {
+      "n3": 0.3354853847372483,
+      "n5": 0.45924447685602215,
+      "n13": 0.20527013840672953
+     },
+     "electron_share_of_what_it_passes_on": 0.04463832383497629,
+     "mean_K_perp_MeV": 1.7290936020373553,
+     "share_of_ions_above_ten_T": 0.17497500550659353,
+     "energy_residual_over_power": 8.070061776497437e-17
+    },
+    "all three at 3e3 V/m": {
+     "E_V_per_m": [
+      3000.0,
+      3000.0,
+      3000.0
+     ],
+     "saturation": {
+      "n3": 0.627964456036583,
+      "n5": 1.1767409879512065,
+      "n13": 21.314722904357577
+     },
+     "MeV_per_s_per_ion": 7.384729546683705,
+     "shares_taken_from_the_waves": {
+      "n3": 0.5105176932649436,
+      "n5": 0.4071218536558593,
+      "n13": 0.08236045307919711
+     },
+     "electron_share_of_what_it_passes_on": 0.022822829828313924,
+     "mean_K_perp_MeV": 0.43336984296799336,
+     "share_of_ions_above_ten_T": 0.013140012670316571,
+     "energy_residual_over_power": 1.511960642663362e-16
+    }
+   },
+   "for_an_n3_sink_of_ten_times_its_electron_damping": {
+    "per_cent_of_fuel_ions_linear": 2.6516587276638383e-05,
+    "per_cent_of_fuel_ions_saturated": 0.05768664965856232,
+    "share_of_the_channelled_power_the_species_then_carries": 0.9425419405214476,
+    "worth_of_that_power_on_the_merit_scale_per_unit": -0.8694711551843899
+   },
+   "share_of_the_channelled_power_per_per_cent_at_the_cap": 16.489254821233633
+  },
+  "C12": {
+   "Z": 6,
+   "mass_u": 12.0,
+   "T_eV": 300000.0,
+   "top_of_the_K_perp_axis_MeV": 48.0,
+   "linear_sink_per_per_cent_W_m2_per_V2m2": {
+    "n3": 0.6161798108965462,
+    "n5": 0.627300926547433,
+    "n13": 0.04792492075770858
+   },
+   "the_same_from_the_dispersion_scan": {
+    "n3": 1.0088392336258496,
+    "n5": 0.5931073643503114,
+    "n13": 0.029209586896311306
+   },
+   "this_model_over_the_scan": {
+    "n3": 0.6107809751628575,
+    "n5": 1.0576515556076043,
+    "n13": 1.640725729118775
+   },
+   "tube_inventory_per_unit_midplane_density_m": 17.66021245475753,
+   "states": {
+    "n3 absent": {
+     "E_V_per_m": [
+      0.0,
+      150000.0,
+      2100000.0
+     ],
+     "saturation": {
+      "n3": 0.003938700582286749,
+      "n5": 0.0007409099087960686,
+      "n13": 0.00024957983336689404
+     },
+     "MeV_per_s_per_ion": 22.03344646346744,
+     "shares_taken_from_the_waves": {
+      "n3": 3.942564259321787e-11,
+      "n5": 0.16859441785538154,
+      "n13": 0.8314055821051929
+     },
+     "electron_share_of_what_it_passes_on": 0.29317039010058266,
+     "mean_K_perp_MeV": 12.499113522462757,
+     "share_of_ions_above_ten_T": 0.7257969159783279,
+     "energy_residual_over_power": 1.0150697191267351e-16
+    },
+    "three waves, n3 with an ion sink of 10 x its electron damping": {
+     "E_V_per_m": [
+      173000.0,
+      196000.0,
+      387000.0
+     ],
+     "saturation": {
+      "n3": 0.0005875786204326907,
+      "n5": 0.001019279442542772,
+      "n13": 0.003706584551696395
+     },
+     "MeV_per_s_per_ion": 21.84326519093661,
+     "shares_taken_from_the_waves": {
+      "n3": 0.17756153100368496,
+      "n5": 0.39945287759883075,
+      "n13": 0.4229855913974843
+     },
+     "electron_share_of_what_it_passes_on": 0.27113595070703067,
+     "mean_K_perp_MeV": 11.474068811238068,
+     "share_of_ions_above_ten_T": 0.7122094185453669,
+     "energy_residual_over_power": 1.34674692866344e-16
+    },
+    "end state with the beat": {
+     "E_V_per_m": [
+      1060000.0,
+      161000.0,
+      0.0
+     ],
+     "saturation": {
+      "n3": 7.48171145262081e-05,
+      "n5": 0.0006325307328829577,
+      "n13": 0.013184110341712255
+     },
+     "MeV_per_s_per_ion": 22.193994906815877,
+     "shares_taken_from_the_waves": {
+      "n3": 0.835382649996017,
+      "n5": 0.1646173499940961,
+      "n13": 9.886956830280607e-12
+     },
+     "electron_share_of_what_it_passes_on": 0.2920774688659951,
+     "mean_K_perp_MeV": 12.531400122129412,
+     "share_of_ions_above_ten_T": 0.7259121469708095,
+     "energy_residual_over_power": 9.71294270026655e-17
+    },
+    "all three at 1e5 V/m": {
+     "E_V_per_m": [
+      100000.0,
+      100000.0,
+      100000.0
+     ],
+     "saturation": {
+      "n3": 0.0023292532594854907,
+      "n5": 0.004517516856646647,
+      "n13": 0.032523440440051364
+     },
+     "MeV_per_s_per_ion": 20.61673024132904,
+     "shares_taken_from_the_waves": {
+      "n3": 0.24917540418679582,
+      "n5": 0.48826736522987507,
+      "n13": 0.2625572305833291
+     },
+     "electron_share_of_what_it_passes_on": 0.19958059833536793,
+     "mean_K_perp_MeV": 8.030063914493594,
+     "share_of_ions_above_ten_T": 0.6381807830642738,
+     "energy_residual_over_power": 4.038778987326095e-17
+    },
+    "all three at 3e4 V/m": {
+     "E_V_per_m": [
+      30000.0,
+      30000.0,
+      30000.0
+     ],
+     "saturation": {
+      "n3": 0.02117205667022573,
+      "n5": 0.04131977800504812,
+      "n13": 0.33445797501988167
+     },
+     "MeV_per_s_per_ion": 17.499120072720835,
+     "shares_taken_from_the_waves": {
+      "n3": 0.24015829632559846,
+      "n5": 0.4735457927878076,
+      "n13": 0.2862959108865939
+     },
+     "electron_share_of_what_it_passes_on": 0.09895213654215229,
+     "mean_K_perp_MeV": 3.4961732755484354,
+     "share_of_ions_above_ten_T": 0.38296403195043316,
+     "energy_residual_over_power": 8.501374457218721e-17
+    },
+    "all three at 1e4 V/m": {
+     "E_V_per_m": [
+      10000.0,
+      10000.0,
+      10000.0
+     ],
+     "saturation": {
+      "n3": 0.14773080295833355,
+      "n5": 0.2354757698672068,
+      "n13": 1.5732095935180566
+     },
+     "MeV_per_s_per_ion": 11.123754445471313,
+     "shares_taken_from_the_waves": {
+      "n3": 0.29290576053069023,
+      "n5": 0.4717072342088708,
+      "n13": 0.23538700526043901
+     },
+     "electron_share_of_what_it_passes_on": 0.04381874023801764,
+     "mean_K_perp_MeV": 1.1465393087063336,
+     "share_of_ions_above_ten_T": 0.0953469661403539,
+     "energy_residual_over_power": 1.156065378011482e-16
+    },
+    "all three at 3e3 V/m": {
+     "E_V_per_m": [
+      3000.0,
+      3000.0,
+      3000.0
+     ],
+     "saturation": {
+      "n3": 0.594212481447629,
+      "n5": 0.703126288063483,
+      "n13": 2.7894169320619997
+     },
+     "MeV_per_s_per_ion": 3.007430571205477,
+     "shares_taken_from_the_waves": {
+      "n3": 0.3921903624083993,
+      "n5": 0.46887593081292783,
+      "n13": 0.13893370677867303
+     },
+     "electron_share_of_what_it_passes_on": 0.025144275087643244,
+     "mean_K_perp_MeV": 0.38436890570741544,
+     "share_of_ions_above_ten_T": 0.0043603615543677515,
+     "energy_residual_over_power": 2.57451851028212e-16
+    }
+   },
+   "for_an_n3_sink_of_ten_times_its_electron_damping": {
+    "per_cent_of_fuel_ions_linear": 7.166652286127687e-05,
+    "per_cent_of_fuel_ions_saturated": 0.12196924865731484,
+    "share_of_the_channelled_power_the_species_then_carries": 0.7538314017868982,
+    "worth_of_that_power_on_the_merit_scale_per_unit": -0.9078659767755438
+   },
+   "share_of_the_channelled_power_per_per_cent_at_the_cap": 6.234315147398526
+  },
+  "B10": {
+   "Z": 5,
+   "mass_u": 10.01293695,
+   "T_eV": 300000.0,
+   "top_of_the_K_perp_axis_MeV": 40.0,
+   "linear_sink_per_per_cent_W_m2_per_V2m2": {
+    "n3": 0.18000139355304703,
+    "n5": 0.1795603721290121,
+    "n13": 0.007239404597384993
+   },
+   "the_same_from_the_dispersion_scan": {
+    "n3": 0.24952313547178842,
+    "n5": 0.19836200185608313,
+    "n13": 0.00702064704022404
+   },
+   "this_model_over_the_scan": {
+    "n3": 0.7213815793581928,
+    "n5": 0.905215567744108,
+    "n13": 1.031159173208339
+   },
+   "tube_inventory_per_unit_midplane_density_m": 17.59357575050206,
+   "states": {
+    "n3 absent": {
+     "E_V_per_m": [
+      0.0,
+      150000.0,
+      2100000.0
+     ],
+     "saturation": {
+      "n3": 0.01036390607018142,
+      "n5": 0.002550710660414111,
+      "n13": 0.000990466037744972
+     },
+     "MeV_per_s_per_ion": 14.738865778027192,
+     "shares_taken_from_the_waves": {
+      "n3": 4.534149028810119e-11,
+      "n5": 0.24897964341008613,
+      "n13": 0.7510203565445724
+     },
+     "electron_share_of_what_it_passes_on": 0.2192979989290881,
+     "mean_K_perp_MeV": 7.591221152000269,
+     "share_of_ions_above_ten_T": 0.6241773843580358,
+     "energy_residual_over_power": 1.1560368353685045e-16
+    },
+    "three waves, n3 with an ion sink of 10 x its electron damping": {
+     "E_V_per_m": [
+      173000.0,
+      196000.0,
+      387000.0
+     ],
+     "saturation": {
+      "n3": 0.0019513352916483914,
+      "n5": 0.0028459642070082225,
+      "n13": 0.010909560564163947
+     },
+     "MeV_per_s_per_ion": 14.897243612456824,
+     "shares_taken_from_the_waves": {
+      "n3": 0.2527869045144062,
+      "n5": 0.4692668176037027,
+      "n13": 0.27794627788189097
+     },
+     "electron_share_of_what_it_passes_on": 0.2170379702904331,
+     "mean_K_perp_MeV": 7.593538637998289,
+     "share_of_ions_above_ten_T": 0.6321644258133529,
+     "energy_residual_over_power": 1.1838985040598504e-16
+    },
+    "end state with the beat": {
+     "E_V_per_m": [
+      1060000.0,
+      161000.0,
+      0.0
+     ],
+     "saturation": {
+      "n3": 0.00018191115858400288,
+      "n5": 0.0013633904013321716,
+      "n13": 0.026585269803100622
+     },
+     "MeV_per_s_per_ion": 15.439486654346842,
+     "shares_taken_from_the_waves": {
+      "n3": 0.8536396912766867,
+      "n5": 0.14636030871894967,
+      "n13": 4.363608814982699e-12
+     },
+     "electron_share_of_what_it_passes_on": 0.2652344539076507,
+     "mean_K_perp_MeV": 9.559053671364602,
+     "share_of_ions_above_ten_T": 0.6768068543174619,
+     "energy_residual_over_power": 1.4232379448464809e-16
+    },
+    "all three at 1e5 V/m": {
+     "E_V_per_m": [
+      100000.0,
+      100000.0,
+      100000.0
+     ],
+     "saturation": {
+      "n3": 0.006661358386081861,
+      "n5": 0.011587138596925676,
+      "n13": 0.08813829282401678
+     },
+     "MeV_per_s_per_ion": 13.937953481587094,
+     "shares_taken_from_the_waves": {
+      "n3": 0.3081769658732479,
+      "n5": 0.5315711227264979,
+      "n13": 0.1602519114002542
+     },
+     "electron_share_of_what_it_passes_on": 0.15023257499914697,
+     "mean_K_perp_MeV": 4.986135382307158,
+     "share_of_ions_above_ten_T": 0.5152768326696242,
+     "energy_residual_over_power": 6.491753939935462e-17
+    },
+    "all three at 3e4 V/m": {
+     "E_V_per_m": [
+      30000.0,
+      30000.0,
+      30000.0
+     ],
+     "saturation": {
+      "n3": 0.05190715050087096,
+      "n5": 0.10111857137791061,
+      "n13": 0.888032996594761
+     },
+     "MeV_per_s_per_ion": 10.856871240819853,
+     "shares_taken_from_the_waves": {
+      "n3": 0.27746064833904127,
+      "n5": 0.5359853711633603,
+      "n13": 0.18655398049759844
+     },
+     "electron_share_of_what_it_passes_on": 0.057240612668696886,
+     "mean_K_perp_MeV": 1.6264720964570913,
+     "share_of_ions_above_ten_T": 0.1627708931518868,
+     "energy_residual_over_power": 7.236105151716504e-17
+    },
+    "all three at 1e4 V/m": {
+     "E_V_per_m": [
+      10000.0,
+      10000.0,
+      10000.0
+     ],
+     "saturation": {
+      "n3": 0.3153750255944778,
+      "n5": 0.49542966233747693,
+      "n13": 2.460624137238146
+     },
+     "MeV_per_s_per_ion": 5.825019548609283,
+     "shares_taken_from_the_waves": {
+      "n3": 0.349113222392943,
+      "n5": 0.5438370695176672,
+      "n13": 0.10704970808938967
+     },
+     "electron_share_of_what_it_passes_on": 0.026395008896802883,
+     "mean_K_perp_MeV": 0.5756228257878252,
+     "share_of_ions_above_ten_T": 0.006652538264461128,
+     "energy_residual_over_power": 1.4747186086507674e-16
+    },
+    "all three at 3e3 V/m": {
+     "E_V_per_m": [
+      3000.0,
+      3000.0,
+      3000.0
+     ],
+     "saturation": {
+      "n3": 0.8377954099975049,
+      "n5": 0.9492569710559869,
+      "n13": 1.4532116113636555
+     },
+     "MeV_per_s_per_ion": 1.0656204089776695,
+     "shares_taken_from_the_waves": {
+      "n3": 0.45626204492612754,
+      "n5": 0.5126346576142146,
+      "n13": 0.031103297459657998
+     },
+     "electron_share_of_what_it_passes_on": 0.0183959994973895,
+     "mean_K_perp_MeV": 0.28686529477410505,
+     "share_of_ions_above_ten_T": 5.917407378930286e-05,
+     "energy_residual_over_power": 3.912125449680033e-16
+    }
+   },
+   "for_an_n3_sink_of_ten_times_its_electron_damping": {
+    "per_cent_of_fuel_ions_linear": 0.00028975269112139855,
+    "per_cent_of_fuel_ions_saturated": 0.14848944328610478,
+    "share_of_the_channelled_power_the_species_then_carries": 0.6235424251565316,
+    "worth_of_that_power_on_the_merit_scale_per_unit": -0.6189827613509125
+   },
+   "share_of_the_channelled_power_per_per_cent_at_the_cap": 4.154593840186108
+  },
+  "He4": {
+   "Z": 2,
+   "mass_u": 4.00260325413,
+   "T_eV": 300000.0,
+   "top_of_the_K_perp_axis_MeV": 16.0,
+   "linear_sink_per_per_cent_W_m2_per_V2m2": {
+    "n3": 0.03347961256147595,
+    "n5": 0.06327879645252532,
+    "n13": 0.014688458121778093
+   },
+   "the_same_from_the_dispersion_scan": {
+    "n3": 0.050388053847475515,
+    "n5": 0.08840546292783316,
+    "n13": 0.02478344488940643
+   },
+   "this_model_over_the_scan": {
+    "n3": 0.664435516061379,
+    "n5": 0.7157792556799442,
+    "n13": 0.5926721723845827
+   },
+   "tube_inventory_per_unit_midplane_density_m": 17.439506364677936,
+   "states": {
+    "n3 absent": {
+     "E_V_per_m": [
+      0.0,
+      150000.0,
+      2100000.0
+     ],
+     "saturation": {
+      "n3": 0.00621214814963976,
+      "n5": 0.0009440748063125101,
+      "n13": 0.00010592419511535361
+     },
+     "MeV_per_s_per_ion": 2.928649091752206,
+     "shares_taken_from_the_waves": {
+      "n3": 2.5477484208195745e-11,
+      "n5": 0.16444288553730674,
+      "n13": 0.8355571144372159
+     },
+     "electron_share_of_what_it_passes_on": 0.271810624214475,
+     "mean_K_perp_MeV": 4.727239984725549,
+     "share_of_ions_above_ten_T": 0.5442638797720966,
+     "energy_residual_over_power": 9.321056414709273e-17
+    },
+    "three waves, n3 with an ion sink of 10 x its electron damping": {
+     "E_V_per_m": [
+      173000.0,
+      196000.0,
+      387000.0
+     ],
+     "saturation": {
+      "n3": 0.001543561545548837,
+      "n5": 0.0013538111727733036,
+      "n13": 0.0014915595831322547
+     },
+     "MeV_per_s_per_ion": 2.904247254160629,
+     "shares_taken_from_the_waves": {
+      "n3": 0.19105774344456974,
+      "n5": 0.4060038481176873,
+      "n13": 0.40293840843774303
+     },
+     "electron_share_of_what_it_passes_on": 0.258948110595396,
+     "mean_K_perp_MeV": 4.477763218789267,
+     "share_of_ions_above_ten_T": 0.5256091599894949,
+     "energy_residual_over_power": 6.897526845111471e-17
+    },
+    "end state with the beat": {
+     "E_V_per_m": [
+      1060000.0,
+      161000.0,
+      0.0
+     ],
+     "saturation": {
+      "n3": 0.00018762779227838526,
+      "n5": 0.0007215452627247187,
+      "n13": 0.003605637855782559
+     },
+     "MeV_per_s_per_ion": 2.956200965859684,
+     "shares_taken_from_the_waves": {
+      "n3": 0.8565584802626532,
+      "n5": 0.14344151973095734,
+      "n13": 6.389367488018425e-12
+     },
+     "electron_share_of_what_it_passes_on": 0.27957984766317817,
+     "mean_K_perp_MeV": 4.885745593690555,
+     "share_of_ions_above_ten_T": 0.5521094436322734,
+     "energy_residual_over_power": 8.427079005129942e-17
+    },
+    "all three at 1e5 V/m": {
+     "E_V_per_m": [
+      100000.0,
+      100000.0,
+      100000.0
+     ],
+     "saturation": {
+      "n3": 0.005923901342262396,
+      "n5": 0.005916148095661233,
+      "n13": 0.012424423728647042
+     },
+     "MeV_per_s_per_ion": 2.7037025649229047,
+     "shares_taken_from_the_waves": {
+      "n3": 0.2631667267186772,
+      "n5": 0.4961050233077311,
+      "n13": 0.24072824997359168
+     },
+     "electron_share_of_what_it_passes_on": 0.19081408045035333,
+     "mean_K_perp_MeV": 3.1480586728329434,
+     "share_of_ions_above_ten_T": 0.404833073324267,
+     "energy_residual_over_power": 1.2120680113888264e-16
+    },
+    "all three at 3e4 V/m": {
+     "E_V_per_m": [
+      30000.0,
+      30000.0,
+      30000.0
+     ],
+     "saturation": {
+      "n3": 0.04584087041943768,
+      "n5": 0.051493255898304405,
+      "n13": 0.12085234394907751
+     },
+     "MeV_per_s_per_ion": 2.116037140709783,
+     "shares_taken_from_the_waves": {
+      "n3": 0.23418234649690084,
+      "n5": 0.49655010362674334,
+      "n13": 0.2692675498763559
+     },
+     "electron_share_of_what_it_passes_on": 0.0925256719492611,
+     "mean_K_perp_MeV": 1.3277808754185112,
+     "share_of_ions_above_ten_T": 0.12844617148136536,
+     "energy_residual_over_power": 1.1731330279028028e-16
+    },
+    "all three at 1e4 V/m": {
+     "E_V_per_m": [
+      10000.0,
+      10000.0,
+      10000.0
+     ],
+     "saturation": {
+      "n3": 0.23669332222597603,
+      "n5": 0.2640572629345753,
+      "n13": 0.5227242701529168
+     },
+     "MeV_per_s_per_ion": 1.1568007900774824,
+     "shares_taken_from_the_waves": {
+      "n3": 0.24575904094842607,
+      "n5": 0.517527034564247,
+      "n13": 0.236713924487327
+     },
+     "electron_share_of_what_it_passes_on": 0.04406747529245047,
+     "mean_K_perp_MeV": 0.5177440741965771,
+     "share_of_ions_above_ten_T": 0.006982501734081777,
+     "energy_residual_over_power": 1.0718973520204324e-16
+    },
+    "all three at 3e3 V/m": {
+     "E_V_per_m": [
+      3000.0,
+      3000.0,
+      3000.0
+     ],
+     "saturation": {
+      "n3": 0.716198063393901,
+      "n5": 0.7271928744577433,
+      "n13": 0.9610778468486297
+     },
+     "MeV_per_s_per_ion": 0.2711160631969347,
+     "shares_taken_from_the_waves": {
+      "n3": 0.28556335574943575,
+      "n5": 0.5473062091132292,
+      "n13": 0.16713043513733497
+     },
+     "electron_share_of_what_it_passes_on": 0.028989743994705233,
+     "mean_K_perp_MeV": 0.28545155812478723,
+     "share_of_ions_above_ten_T": 4.341211865128745e-05,
+     "energy_residual_over_power": 4.606070948420869e-16
+    }
+   },
+   "for_an_n3_sink_of_ten_times_its_electron_damping": {
+    "per_cent_of_fuel_ions_linear": 0.001434863910776389,
+    "per_cent_of_fuel_ions_saturated": 0.929579980088323,
+    "share_of_the_channelled_power_the_species_then_carries": 0.7543361674563431,
+    "worth_of_that_power_on_the_merit_scale_per_unit": -0.8427829105794146
+   },
+   "share_of_the_channelled_power_per_per_cent_at_the_cap": 0.8182988098905138
+  },
+  "Li6": {
+   "Z": 3,
+   "mass_u": 6.0151228874,
+   "T_eV": 300000.0,
+   "top_of_the_K_perp_axis_MeV": 24.0,
+   "linear_sink_per_per_cent_W_m2_per_V2m2": {
+    "n3": 0.030190794602656553,
+    "n5": 0.03847972859797617,
+    "n13": 0.0017028133924887928
+   },
+   "the_same_from_the_dispersion_scan": {
+    "n3": 0.029770642685559987,
+    "n5": 0.03268898709017053,
+    "n13": 0.0020262648557295175
+   },
+   "this_model_over_the_scan": {
+    "n3": 1.0141129609304793,
+    "n5": 1.177146556784774,
+    "n13": 0.8403705900903699
+   },
+   "tube_inventory_per_unit_midplane_density_m": 17.482433984036216,
+   "states": {
+    "n3 absent": {
+     "E_V_per_m": [
+      0.0,
+      150000.0,
+      2100000.0
+     ],
+     "saturation": {
+      "n3": 0.025210716441727787,
+      "n5": 0.005565103906262822,
+      "n13": 0.0014285182758220346
+     },
+     "MeV_per_s_per_ion": 5.528686327816007,
+     "shares_taken_from_the_waves": {
+      "n3": 4.9375069315009957e-11,
+      "n5": 0.3117371844827965,
+      "n13": 0.6882628154678284
+     },
+     "electron_share_of_what_it_passes_on": 0.1797906034058768,
+     "mean_K_perp_MeV": 3.9920145725737126,
+     "share_of_ions_above_ten_T": 0.46533179986303863,
+     "energy_residual_over_power": 5.505447019242287e-17
+    },
+    "three waves, n3 with an ion sink of 10 x its electron damping": {
+     "E_V_per_m": [
+      173000.0,
+      196000.0,
+      387000.0
+     ],
+     "saturation": {
+      "n3": 0.005433134836428042,
+      "n5": 0.005182763531066299,
+      "n13": 0.01238770577956492
+     },
+     "MeV_per_s_per_ion": 5.621834104830578,
+     "shares_taken_from_the_waves": {
+      "n3": 0.31319090739127065,
+      "n5": 0.487472673097928,
+      "n13": 0.1993364195108013
+     },
+     "electron_share_of_what_it_passes_on": 0.1805208711218178,
+     "mean_K_perp_MeV": 4.072283759789081,
+     "share_of_ions_above_ten_T": 0.4770462483243815,
+     "energy_residual_over_power": 7.752340743433681e-17
+    },
+    "end state with the beat": {
+     "E_V_per_m": [
+      1060000.0,
+      161000.0,
+      0.0
+     ],
+     "saturation": {
+      "n3": 0.0004189296014545613,
+      "n5": 0.0022011670277514105,
+      "n13": 0.015900932073422414
+     },
+     "MeV_per_s_per_ion": 5.882139357425694,
+     "shares_taken_from_the_waves": {
+      "n3": 0.8664867999589633,
+      "n5": 0.13351320003940392,
+      "n13": 1.6328231156428137e-12
+     },
+     "electron_share_of_what_it_passes_on": 0.2360347236464706,
+     "mean_K_perp_MeV": 5.49029106369218,
+     "share_of_ions_above_ten_T": 0.5595243177343606,
+     "energy_residual_over_power": 9.543651441694909e-17
+    },
+    "all three at 1e5 V/m": {
+     "E_V_per_m": [
+      100000.0,
+      100000.0,
+      100000.0
+     ],
+     "saturation": {
+      "n3": 0.01763707127531745,
+      "n5": 0.019416310967257332,
+      "n13": 0.08700513050547494
+     },
+     "MeV_per_s_per_ion": 5.1077777638956805,
+     "shares_taken_from_the_waves": {
+      "n3": 0.3738857888774659,
+      "n5": 0.5232262083922226,
+      "n13": 0.10288800273031162
+     },
+     "electron_share_of_what_it_passes_on": 0.11894424168891418,
+     "mean_K_perp_MeV": 2.5194478213731575,
+     "share_of_ions_above_ten_T": 0.3099087309618816,
+     "energy_residual_over_power": 1.4068762042794882e-16
+    },
+    "all three at 3e4 V/m": {
+     "E_V_per_m": [
+      30000.0,
+      30000.0,
+      30000.0
+     ],
+     "saturation": {
+      "n3": 0.12256877704414156,
+      "n5": 0.1546197073295188,
+      "n13": 0.6597448828983739
+     },
+     "MeV_per_s_per_ion": 3.468508166107702,
+     "shares_taken_from_the_waves": {
+      "n3": 0.344369057798491,
+      "n5": 0.552229240603703,
+      "n13": 0.10340170159780597
+     },
+     "electron_share_of_what_it_passes_on": 0.04128227653160934,
+     "mean_K_perp_MeV": 0.7588175408416649,
+     "share_of_ions_above_ten_T": 0.02837092003144166,
+     "energy_residual_over_power": 2.109357906487726e-16
+    },
+    "all three at 1e4 V/m": {
+     "E_V_per_m": [
+      10000.0,
+      10000.0,
+      10000.0
+     ],
+     "saturation": {
+      "n3": 0.520816505571486,
+      "n5": 0.6009074590367837,
+      "n13": 1.2166997638319597
+     },
+     "MeV_per_s_per_ion": 1.464534675826805,
+     "shares_taken_from_the_waves": {
+      "n3": 0.3850610243094572,
+      "n5": 0.5647584008658013,
+      "n13": 0.050180574824741496
+     },
+     "electron_share_of_what_it_passes_on": 0.02286754908346526,
+     "mean_K_perp_MeV": 0.3582078869564262,
+     "share_of_ions_above_ten_T": 0.00028797758533892015,
+     "energy_residual_over_power": 1.7533678793730748e-16
+    },
+    "all three at 3e3 V/m": {
+     "E_V_per_m": [
+      3000.0,
+      3000.0,
+      3000.0
+     ],
+     "saturation": {
+      "n3": 0.9222934709696055,
+      "n5": 0.9400444522167833,
+      "n13": 1.05034673757409
+     },
+     "MeV_per_s_per_ion": 0.2120400998575081,
+     "shares_taken_from_the_waves": {
+      "n3": 0.42387531446117205,
+      "n5": 0.5491963774603212,
+      "n13": 0.026928308078506706
+     },
+     "electron_share_of_what_it_passes_on": 0.018917051248630013,
+     "mean_K_perp_MeV": 0.2579727318662441,
+     "share_of_ions_above_ten_T": 1.5241101184406697e-05,
+     "energy_residual_over_power": 1.038256107154488e-15
+    }
+   },
+   "for_an_n3_sink_of_ten_times_its_electron_damping": {
+    "per_cent_of_fuel_ions_linear": 0.0024285669867338314,
+    "per_cent_of_fuel_ions_saturated": 0.4469918490612074,
+    "share_of_the_channelled_power_the_species_then_carries": 0.7038658915121978,
+    "worth_of_that_power_on_the_merit_scale_per_unit": -0.423981451790507
+   },
+   "share_of_the_channelled_power_per_per_cent_at_the_cap": 1.5485821231916974
+  },
+  "D": {
+   "Z": 1,
+   "mass_u": 2.01410177784,
+   "T_eV": 300000.0,
+   "top_of_the_K_perp_axis_MeV": 8.0,
+   "linear_sink_per_per_cent_W_m2_per_V2m2": {
+    "n3": 0.00046589557324883937,
+    "n5": 0.0006564636282358892,
+    "n13": 2.7023408862945262e-05
+   },
+   "the_same_from_the_dispersion_scan": {
+    "n3": 0.000575964688631325,
+    "n5": 0.0009781351924904689,
+    "n13": 6.051065037038005e-05
+   },
+   "this_model_over_the_scan": {
+    "n3": 0.8088960702711744,
+    "n5": 0.6711379298851737,
+    "n13": 0.4465892978762829
+   },
+   "tube_inventory_per_unit_midplane_density_m": 17.289232386177577,
+   "states": {
+    "n3 absent": {
+     "E_V_per_m": [
+      0.0,
+      150000.0,
+      2100000.0
+     ],
+     "saturation": {
+      "n3": 0.20605079805418824,
+      "n5": 0.051079277172257714,
+      "n13": 0.00604205456259207
+     },
+     "MeV_per_s_per_ion": 0.5327096012386406,
+     "shares_taken_from_the_waves": {
+      "n3": 6.495465642433902e-11,
+      "n5": 0.511115431350861,
+      "n13": 0.48888456858418433
+     },
+     "electron_share_of_what_it_passes_on": 0.09242540094761036,
+     "mean_K_perp_MeV": 0.7744792034862144,
+     "share_of_ions_above_ten_T": 0.05252929348016846,
+     "energy_residual_over_power": 1.3924345992307875e-16
+    },
+    "three waves, n3 with an ion sink of 10 x its electron damping": {
+     "E_V_per_m": [
+      173000.0,
+      196000.0,
+      387000.0
+     ],
+     "saturation": {
+      "n3": 0.056586709276516246,
+      "n5": 0.033534694077853096,
+      "n13": 0.034248433758714954
+     },
+     "MeV_per_s_per_ion": 0.6397397515293151,
+     "shares_taken_from_the_waves": {
+      "n3": 0.44455942403462734,
+      "n5": 0.4770736287545263,
+      "n13": 0.07836694721084647
+     },
+     "electron_share_of_what_it_passes_on": 0.10408884221265668,
+     "mean_K_perp_MeV": 0.9711265554241667,
+     "share_of_ions_above_ten_T": 0.07420405662653481,
+     "energy_residual_over_power": 7.697086319684733e-17
+    },
+    "end state with the beat": {
+     "E_V_per_m": [
+      1060000.0,
+      161000.0,
+      0.0
+     ],
+     "saturation": {
+      "n3": 0.003796898301776576,
+      "n5": 0.010555709940997965,
+      "n13": 0.01943768345843423
+     },
+     "MeV_per_s_per_ion": 0.7812410425835926,
+     "shares_taken_from_the_waves": {
+      "n3": 0.9170270740259949,
+      "n5": 0.08297292597376173,
+      "n13": 2.4318292377246635e-13
+     },
+     "electron_share_of_what_it_passes_on": 0.16957452210198679,
+     "mean_K_perp_MeV": 1.7089522398268726,
+     "share_of_ions_above_ten_T": 0.2005758458780161,
+     "energy_residual_over_power": 1.5511558474770177e-16
+    },
+    "all three at 1e5 V/m": {
+     "E_V_per_m": [
+      100000.0,
+      100000.0,
+      100000.0
+     ],
+     "saturation": {
+      "n3": 0.13709905488894325,
+      "n5": 0.10165804950716853,
+      "n13": 0.17590301148964338
+     },
+     "MeV_per_s_per_ion": 0.4882597683336055,
+     "shares_taken_from_the_waves": {
+      "n3": 0.4715307650035331,
+      "n5": 0.4932568083587254,
+      "n13": 0.03521242663774152
+     },
+     "electron_share_of_what_it_passes_on": 0.06565860337870419,
+     "mean_K_perp_MeV": 0.5813950990895217,
+     "share_of_ions_above_ten_T": 0.014509573592843165,
+     "energy_residual_over_power": 1.2174009016818008e-16
+    },
+    "all three at 3e4 V/m": {
+     "E_V_per_m": [
+      30000.0,
+      30000.0,
+      30000.0
+     ],
+     "saturation": {
+      "n3": 0.5132446037839856,
+      "n5": 0.4723700327454204,
+      "n13": 0.6740665906175279
+     },
+     "MeV_per_s_per_ion": 0.18421744694290465,
+     "shares_taken_from_the_waves": {
+      "n3": 0.4210781008723242,
+      "n5": 0.5467343303919594,
+      "n13": 0.03218756873571634
+     },
+     "electron_share_of_what_it_passes_on": 0.030727296808121793,
+     "mean_K_perp_MeV": 0.2943366509008896,
+     "share_of_ions_above_ten_T": 6.941595904019181e-05,
+     "energy_residual_over_power": 1.3611671847805012e-16
+    },
+    "all three at 1e4 V/m": {
+     "E_V_per_m": [
+      10000.0,
+      10000.0,
+      10000.0
+     ],
+     "saturation": {
+      "n3": 0.8864708965465521,
+      "n5": 0.8756825980036195,
+      "n13": 0.9437950328342516
+     },
+     "MeV_per_s_per_ion": 0.03655465508424643,
+     "shares_taken_from_the_waves": {
+      "n3": 0.40723800841696134,
+      "n5": 0.5675266830961161,
+      "n13": 0.025235308486922618
+     },
+     "electron_share_of_what_it_passes_on": 0.024119786024453232,
+     "mean_K_perp_MeV": 0.2491883158001303,
+     "share_of_ions_above_ten_T": 8.131127334480112e-06,
+     "energy_residual_over_power": 9.940233529713153e-16
+    },
+    "all three at 3e3 V/m": {
+     "E_V_per_m": [
+      3000.0,
+      3000.0,
+      3000.0
+     ],
+     "saturation": {
+      "n3": 0.9881992246264475,
+      "n5": 0.9870848301363759,
+      "n13": 0.9945594689799799
+     },
+     "MeV_per_s_per_ion": 0.0036856631340192996,
+     "shares_taken_from_the_waves": {
+      "n3": 0.40522655076569547,
+      "n5": 0.5710361530603321,
+      "n13": 0.02373729617397242
+     },
+     "electron_share_of_what_it_passes_on": 0.023091899730552635,
+     "mean_K_perp_MeV": 0.2423768388136978,
+     "share_of_ions_above_ten_T": 5.962831932449919e-06,
+     "energy_residual_over_power": 9.208631295208627e-15
+    }
+   },
+   "for_an_n3_sink_of_ten_times_its_electron_damping": {
+    "per_cent_of_fuel_ions_linear": 0.1255285287919434,
+    "per_cent_of_fuel_ions_saturated": 2.2183394368903215,
+    "share_of_the_channelled_power_the_species_then_carries": 0.3931130334050281,
+    "worth_of_that_power_on_the_merit_scale_per_unit": -0.015834417415586666
+   },
+   "share_of_the_channelled_power_per_per_cent_at_the_cap": 0.14756271248325567
+  },
+  "Ca40": {
+   "Z": 20,
+   "mass_u": 39.962590863,
+   "T_eV": 300000.0,
+   "top_of_the_K_perp_axis_MeV": 160.0,
+   "linear_sink_per_per_cent_W_m2_per_V2m2": {
+    "n3": 7.158334305084928,
+    "n5": 0.17711758927188498,
+    "n13": 5.9390475853583404e-05
+   },
+   "the_same_from_the_dispersion_scan": null,
+   "this_model_over_the_scan": null,
+   "tube_inventory_per_unit_midplane_density_m": 17.843780041578103,
+   "states": {
+    "n3 absent": {
+     "E_V_per_m": [
+      0.0,
+      150000.0,
+      2100000.0
+     ],
+     "saturation": {
+      "n3": 0.023782210546281244,
+      "n5": 0.02600498859028633,
+      "n13": 2.0265329115678923
+     },
+     "MeV_per_s_per_ion": 216.31179545662104,
+     "shares_taken_from_the_waves": {
+      "n3": 2.8162506683665185e-10,
+      "n5": 0.16941904595965585,
+      "n13": 0.8305809537587191
+     },
+     "electron_share_of_what_it_passes_on": 0.2972748786810355,
+     "mean_K_perp_MeV": 36.90688745219304,
+     "share_of_ions_above_ten_T": 0.8191026590897532,
+     "energy_residual_over_power": 4.686414265629702e-17
+    },
+    "three waves, n3 with an ion sink of 10 x its electron damping": {
+     "E_V_per_m": [
+      173000.0,
+      196000.0,
+      387000.0
+     ],
+     "saturation": {
+      "n3": 0.0005492242317093508,
+      "n5": 0.0355047838837774,
+      "n13": 30.958088779838615
+     },
+     "MeV_per_s_per_ion": 220.7448744836787,
+     "shares_taken_from_the_waves": {
+      "n3": 0.19074385609883823,
+      "n5": 0.3870005979114573,
+      "n13": 0.42225554598970455
+     },
+     "electron_share_of_what_it_passes_on": 0.2726776519197635,
+     "mean_K_perp_MeV": 34.54847513206881,
+     "share_of_ions_above_ten_T": 0.8396064204840072,
+     "energy_residual_over_power": 2.0476234675838267e-18
+    },
+    "end state with the beat": {
+     "E_V_per_m": [
+      1060000.0,
+      161000.0,
+      0.0
+     ],
+     "saturation": {
+      "n3": 6.448656020401112e-05,
+      "n5": 0.0221921215609324,
+      "n13": 55.34846938378901
+     },
+     "MeV_per_s_per_ion": 221.6301000658491,
+     "shares_taken_from_the_waves": {
+      "n3": 0.8374357366420009,
+      "n5": 0.16256426335297872,
+      "n13": 5.020497928151641e-12
+     },
+     "electron_share_of_what_it_passes_on": 0.2776209645627109,
+     "mean_K_perp_MeV": 35.311200145385655,
+     "share_of_ions_above_ten_T": 0.842347839464806,
+     "energy_residual_over_power": 1.1821121457640117e-16
+    },
+    "all three at 1e5 V/m": {
+     "E_V_per_m": [
+      100000.0,
+      100000.0,
+      100000.0
+     ],
+     "saturation": {
+      "n3": 0.002354633615852952,
+      "n5": 0.16341187369208177,
+      "n13": 239.5716192118794
+     },
+     "MeV_per_s_per_ion": 210.82647751004117,
+     "shares_taken_from_the_waves": {
+      "n3": 0.28608657443027674,
+      "n5": 0.4854692262047268,
+      "n13": 0.22844419936499638
+     },
+     "electron_share_of_what_it_passes_on": 0.21847760338697703,
+     "mean_K_perp_MeV": 26.46690851936844,
+     "share_of_ions_above_ten_T": 0.805330698320409,
+     "energy_residual_over_power": 5.4669053887392416e-17
+    },
+    "all three at 3e4 V/m": {
+     "E_V_per_m": [
+      30000.0,
+      30000.0,
+      30000.0
+     ],
+     "saturation": {
+      "n3": 0.026206744014487478,
+      "n5": 1.4386009479532407,
+      "n13": 1817.5562913974663
+     },
+     "MeV_per_s_per_ion": 174.3950991182295,
+     "shares_taken_from_the_waves": {
+      "n3": 0.34643406526111614,
+      "n5": 0.4649987909326434,
+      "n13": 0.18856714380624048
+     },
+     "electron_share_of_what_it_passes_on": 0.10331901295271599,
+     "mean_K_perp_MeV": 10.467273881577373,
+     "share_of_ions_above_ten_T": 0.5991825019781282,
+     "energy_residual_over_power": 1.0072864585964316e-16
+    },
+    "all three at 1e4 V/m": {
+     "E_V_per_m": [
+      10000.0,
+      10000.0,
+      10000.0
+     ],
+     "saturation": {
+      "n3": 0.20747667627133629,
+      "n5": 5.635269710790841,
+      "n13": 2467.2359986567085
+     },
+     "MeV_per_s_per_ion": 93.40112933120619,
+     "shares_taken_from_the_waves": {
+      "n3": 0.5690054746424227,
+      "n5": 0.3778903725106819,
+      "n13": 0.05310415284689542
+     },
+     "electron_share_of_what_it_passes_on": 0.02787913395550453,
+     "mean_K_perp_MeV": 1.7039927138496176,
+     "share_of_ions_above_ten_T": 0.17458180937829332,
+     "energy_residual_over_power": 1.3041969197314188e-16
+    },
+    "all three at 3e3 V/m": {
+     "E_V_per_m": [
+      3000.0,
+      3000.0,
+      3000.0
+     ],
+     "saturation": {
+      "n3": 0.6948645183478387,
+      "n5": 4.7710025242538565,
+      "n13": 78.1866647803417
+     },
+     "MeV_per_s_per_ion": 18.72278741590003,
+     "shares_taken_from_the_waves": {
+      "n3": 0.8556012876298151,
+      "n5": 0.1436431425363128,
+      "n13": 0.0007555698338721217
+     },
+     "electron_share_of_what_it_passes_on": 0.014133967194930791,
+     "mean_K_perp_MeV": 0.3941459115921067,
+     "share_of_ions_above_ten_T": 0.006670003234934056,
+     "energy_residual_over_power": 2.0346829833426983e-16
+    }
+   },
+   "for_an_n3_sink_of_ten_times_its_electron_damping": {
+    "per_cent_of_fuel_ions_linear": 1.0100115043333704e-05,
+    "per_cent_of_fuel_ions_saturated": 0.018389784099472655,
+    "share_of_the_channelled_power_the_species_then_carries": 1.1605517580018097,
+    "worth_of_that_power_on_the_merit_scale_per_unit": -0.9160986612515372
+   },
+   "share_of_the_channelled_power_per_per_cent_at_the_cap": 61.841135733031834
+  }
+ },
+ "top_of_the_axis": {
+  "0.5": {
+   "E_V_per_m": [
+    173000.0,
+    196000.0,
+    387000.0
+   ],
+   "saturation": {
+    "n3": 0.0004169777771406686,
+    "n5": 0.0009587449076994452,
+    "n13": 0.01417873275635337
+   },
+   "MeV_per_s_per_ion": 31.138787096946,
+   "shares_taken_from_the_waves": {
+    "n3": 0.17022339624485444,
+    "n5": 0.3326061067291405,
+    "n13": 0.4971704970260051
+   },
+   "electron_share_of_what_it_passes_on": 0.061724341159923875,
+   "mean_K_perp_MeV": 2.8586673687823994,
+   "share_of_ions_above_ten_T": 0.4154923628947606,
+   "energy_residual_over_power": 1.2616169518121533e-16
+  },
+  "1.0": {
+   "E_V_per_m": [
+    173000.0,
+    196000.0,
+    387000.0
+   ],
+   "saturation": {
+    "n3": 0.0004168452156471597,
+    "n5": 0.001031521243079785,
+    "n13": 0.015841344613442585
+   },
+   "MeV_per_s_per_ion": 33.78748181084885,
+   "shares_taken_from_the_waves": {
+    "n3": 0.15705251682458532,
+    "n5": 0.3302792702139014,
+    "n13": 0.5126682129615132
+   },
+   "electron_share_of_what_it_passes_on": 0.1131240220776436,
+   "mean_K_perp_MeV": 5.568426895051641,
+   "share_of_ions_above_ten_T": 0.5934594753900606,
+   "energy_residual_over_power": 6.835219280556613e-17
+  },
+  "2.0": {
+   "E_V_per_m": [
+    173000.0,
+    196000.0,
+    387000.0
+   ],
+   "saturation": {
+    "n3": 0.0004276364350743556,
+    "n5": 0.0011794313972426787,
+    "n13": 0.016250730506550196
+   },
+   "MeV_per_s_per_ion": 36.046236489166844,
+   "shares_taken_from_the_waves": {
+    "n3": 0.1513258926058331,
+    "n5": 0.35470046445917913,
+    "n13": 0.4939736429349877
+   },
+   "electron_share_of_what_it_passes_on": 0.20286559354395686,
+   "mean_K_perp_MeV": 10.568083625826581,
+   "share_of_ions_above_ten_T": 0.7085101767459435,
+   "energy_residual_over_power": 7.778830174932956e-17
+  },
+  "4.0": {
+   "E_V_per_m": [
+    173000.0,
+    196000.0,
+    387000.0
+   ],
+   "saturation": {
+    "n3": 0.0004827702376516885,
+    "n5": 0.001347435728850436,
+    "n13": 0.01546595555446315
+   },
+   "MeV_per_s_per_ion": 37.819820137467126,
+   "shares_taken_from_the_waves": {
+    "n3": 0.16328681067894274,
+    "n5": 0.38734164060110926,
+    "n13": 0.449371548719948
+   },
+   "electron_share_of_what_it_passes_on": 0.27770463761031944,
+   "mean_K_perp_MeV": 15.193250070046231,
+   "share_of_ions_above_ten_T": 0.7516750387976564,
+   "energy_residual_over_power": 9.2099430633123e-17
+  },
+  "8.0": {
+   "E_V_per_m": [
+    173000.0,
+    196000.0,
+    387000.0
+   ],
+   "saturation": {
+    "n3": 0.00048638040862309246,
+    "n5": 0.0013466664598454357,
+    "n13": 0.01537042376741577
+   },
+   "MeV_per_s_per_ion": 37.90663675354596,
+   "shares_taken_from_the_waves": {
+    "n3": 0.16478893305711592,
+    "n5": 0.387813958993305,
+    "n13": 0.4473971079495791
+   },
+   "electron_share_of_what_it_passes_on": 0.28056777605073197,
+   "mean_K_perp_MeV": 15.39020866600622,
+   "share_of_ions_above_ten_T": 0.7527093197289959,
+   "energy_residual_over_power": 6.285961529081e-17
+  }
+ },
+ "chart_beyond_neon_bare_nuclei": {
+  "Na23": {
+   "Omega_over_Omega_p": 0.48208183659257137,
+   "n3": {
+    "harmonic": 3,
+    "field_offset": 0.04644058686315922,
+    "z_res_m": 2.1550078158363886,
+    "z_res_over_sigma_z": 8.225220671131254
+   },
+   "n5": {
+    "harmonic": 5,
+    "field_offset": 0.04549054069830638,
+    "z_res_m": 2.1328511597930686,
+    "z_res_over_sigma_z": 9.521656963361913
+   },
+   "n13": {
+    "harmonic": 14,
+    "field_offset": -0.02947568785388155,
+    "z_res_m": null,
+    "z_res_over_sigma_z": null
+   }
+  },
+  "Mg24": {
+   "Omega_over_Omega_p": 0.504090681201731,
+   "n3": {
+    "harmonic": 3,
+    "field_offset": 0.0007524812745292042,
+    "z_res_m": 0.27431392136185945,
+    "z_res_over_sigma_z": 1.0469996998544253
+   },
+   "n5": {
+    "harmonic": 5,
+    "field_offset": -0.0001560854121394062,
+    "z_res_m": null,
+    "z_res_over_sigma_z": null
+   },
+   "n13": {
+    "harmonic": 13,
+    "field_offset": -0.00045304053008643486,
+    "z_res_m": null,
+    "z_res_over_sigma_z": null
+   }
+  },
+  "Al27": {
+   "Omega_over_Omega_p": 0.48544511359799597,
+   "n3": {
+    "harmonic": 3,
+    "field_offset": 0.03919060233400318,
+    "z_res_m": 1.9796616461911662,
+    "z_res_over_sigma_z": 7.5559604816456725
+   },
+   "n5": {
+    "harmonic": 5,
+    "field_offset": 0.03824713831063398,
+    "z_res_m": 1.9556875596739367,
+    "z_res_over_sigma_z": 8.730748034258646
+   },
+   "n13": {
+    "harmonic": 13,
+    "field_offset": 0.03793877737857554,
+    "z_res_m": 1.9477879088487928,
+    "z_res_over_sigma_z": 11.593975647909481
+   }
+  },
+  "Si28": {
+   "Omega_over_Omega_p": 0.504192008715176,
+   "n3": {
+    "harmonic": 3,
+    "field_offset": 0.0005513599581483675,
+    "z_res_m": 0.23481055303123996,
+    "z_res_over_sigma_z": 0.8962234848520608
+   },
+   "n5": {
+    "harmonic": 5,
+    "field_offset": -0.00035702413379123943,
+    "z_res_m": null,
+    "z_res_over_sigma_z": null
+   },
+   "n13": {
+    "harmonic": 13,
+    "field_offset": -0.0006539195726416036,
+    "z_res_m": null,
+    "z_res_over_sigma_z": null
+   }
+  },
+  "S32": {
+   "Omega_over_Omega_p": 0.5042166029085631,
+   "n3": {
+    "harmonic": 3,
+    "field_offset": 0.0005025560244846794,
+    "z_res_m": 0.2241776136202452,
+    "z_res_over_sigma_z": 0.8556397466421571
+   },
+   "n5": {
+    "harmonic": 5,
+    "field_offset": -0.0004057837591678881,
+    "z_res_m": null,
+    "z_res_over_sigma_z": null
+   },
+   "n13": {
+    "harmonic": 13,
+    "field_offset": -0.0007026647163375088,
+    "z_res_m": null,
+    "z_res_over_sigma_z": null
+   }
+  },
+  "Ar36": {
+   "Omega_over_Omega_p": 0.5042311157268802,
+   "n3": {
+    "harmonic": 3,
+    "field_offset": 0.0004737594838339909,
+    "z_res_m": 0.21766016719510048,
+    "z_res_over_sigma_z": 0.8307639969278644
+   },
+   "n5": {
+    "harmonic": 5,
+    "field_offset": -0.0004345541559138688,
+    "z_res_m": null,
+    "z_res_over_sigma_z": null
+   },
+   "n13": {
+    "harmonic": 13,
+    "field_offset": -0.0007314265682332177,
+    "z_res_m": null,
+    "z_res_over_sigma_z": null
+   }
+  },
+  "Ar40": {
+   "Omega_over_Omega_p": 0.45381321463381197,
+   "n3": {
+    "harmonic": 3,
+    "field_offset": 0.11162474721469628,
+    "z_res_m": 3.3410289914141167,
+    "z_res_over_sigma_z": 12.752019051198918
+   },
+   "n5": {
+    "harmonic": 6,
+    "field_offset": -0.0744870654793256,
+    "z_res_m": null,
+    "z_res_over_sigma_z": null
+   },
+   "n13": {
+    "harmonic": 14,
+    "field_offset": 0.03097954790645585,
+    "z_res_m": 1.7601007899110734,
+    "z_res_over_sigma_z": 10.47679041613734
+   }
+  },
+  "Ca40": {
+   "Omega_over_Omega_p": 0.5042481306924173,
+   "n3": {
+    "harmonic": 3,
+    "field_offset": 0.00044000025796453457,
+    "z_res_m": 0.20976183112390456,
+    "z_res_over_sigma_z": 0.8006176760454372
+   },
+   "n5": {
+    "harmonic": 5,
+    "field_offset": -0.0004682827323385652,
+    "z_res_m": null,
+    "z_res_over_sigma_z": null
+   },
+   "n13": {
+    "harmonic": 13,
+    "field_offset": -0.0007651451272209231,
+    "z_res_m": null,
+    "z_res_over_sigma_z": null
+   }
+  },
+  "Ca48": {
+   "Omega_over_Omega_p": 0.42021021106351203,
+   "n3": {
+    "harmonic": 4,
+    "field_offset": -0.09961136107943247,
+    "z_res_m": null,
+    "z_res_over_sigma_z": null
+   },
+   "n5": {
+    "harmonic": 6,
+    "field_offset": -0.00047645454165745615,
+    "z_res_m": null,
+    "z_res_over_sigma_z": null
+   },
+   "n13": {
+    "harmonic": 16,
+    "field_offset": -0.025753981646762902,
+    "z_res_m": null,
+    "z_res_over_sigma_z": null
+   }
+  },
+  "Fe56": {
+   "Omega_over_Omega_p": 0.46832748264594126,
+   "n3": {
+    "harmonic": 3,
+    "field_offset": 0.07717359901635912,
+    "z_res_m": 2.7780136611679778,
+    "z_res_over_sigma_z": 10.603105576977013
+   },
+   "n5": {
+    "harmonic": 5,
+    "field_offset": 0.07619565085621183,
+    "z_res_m": 2.7603559708162972,
+    "z_res_over_sigma_z": 12.32301772685847
+   },
+   "n13": {
+    "harmonic": 14,
+    "field_offset": -0.0009722679229197118,
+    "z_res_m": null,
+    "z_res_over_sigma_z": null
+   }
+  },
+  "Ni58": {
+   "Omega_over_Omega_p": 0.4869431931344145,
+   "n3": {
+    "harmonic": 3,
+    "field_offset": 0.03599353500100655,
+    "z_res_m": 1.8971962207691262,
+    "z_res_over_sigma_z": 7.241206949500481
+   },
+   "n5": {
+    "harmonic": 5,
+    "field_offset": 0.0350529735423859,
+    "z_res_m": 1.8722439355593037,
+    "z_res_over_sigma_z": 8.358231855175463
+   },
+   "n13": {
+    "harmonic": 13,
+    "field_offset": 0.0347455612819767,
+    "z_res_m": 1.864016128738609,
+    "z_res_over_sigma_z": 11.095334099634577
+   }
+  },
+  "Kr84": {
+   "Omega_over_Omega_p": 0.4322469527075428,
+   "n3": {
+    "harmonic": 4,
+    "field_offset": -0.1246844017521801,
+    "z_res_m": null,
+    "z_res_over_sigma_z": null
+   },
+   "n5": {
+    "harmonic": 6,
+    "field_offset": -0.02831009595531453,
+    "z_res_m": null,
+    "z_res_over_sigma_z": null
+   },
+   "n13": {
+    "harmonic": 15,
+    "field_offset": 0.010257363137788689,
+    "z_res_m": 1.0127864107396332,
+    "z_res_over_sigma_z": 6.028490540116864
+   }
+  },
+  "Xe132": {
+   "Omega_over_Omega_p": 0.4124596953427609,
+   "n3": {
+    "harmonic": 4,
+    "field_offset": -0.08269218963180691,
+    "z_res_m": null,
+    "z_res_over_sigma_z": null
+   },
+   "n5": {
+    "harmonic": 6,
+    "field_offset": 0.01830555747020246,
+    "z_res_m": 1.3529803202634716,
+    "z_res_over_sigma_z": 6.040090715461926
+   },
+   "n13": {
+    "harmonic": 16,
+    "field_offset": -0.007446958763348666,
+    "z_res_m": null,
+    "z_res_over_sigma_z": null
+   }
+  },
+  "Xe136": {
+   "Omega_over_Omega_p": 0.400308312280262,
+   "n3": {
+    "harmonic": 4,
+    "field_offset": -0.05484725549463587,
+    "z_res_m": null,
+    "z_res_over_sigma_z": null
+   },
+   "n5": {
+    "harmonic": 6,
+    "field_offset": 0.04921628433721992,
+    "z_res_m": 2.218474348222668,
+    "z_res_over_sigma_z": 9.903903340279768
+   },
+   "n13": {
+    "harmonic": 16,
+    "field_offset": 0.022682048913790887,
+    "z_res_m": 1.5060560717911828,
+    "z_res_over_sigma_z": 8.964619474947517
+   }
+  },
+  "W184": {
+   "Omega_over_Omega_p": 0.40529782147332205,
+   "n3": {
+    "harmonic": 4,
+    "field_offset": -0.06648276907922068,
+    "z_res_m": null,
+    "z_res_over_sigma_z": null
+   },
+   "n5": {
+    "harmonic": 6,
+    "field_offset": 0.03629967334439854,
+    "z_res_m": 1.9052473158201417,
+    "z_res_over_sigma_z": 8.505568374197061
+   },
+   "n13": {
+    "harmonic": 16,
+    "field_offset": 0.010092093542000802,
+    "z_res_m": 1.0045941241118626,
+    "z_res_over_sigma_z": 5.979726929237277
+   }
+  },
+  "Pb208": {
+   "Omega_over_Omega_p": 0.39722987210665717,
+   "n3": {
+    "harmonic": 4,
+    "field_offset": -0.047522539044064005,
+    "z_res_m": null,
+    "z_res_over_sigma_z": null
+   },
+   "n5": {
+    "harmonic": 6,
+    "field_offset": 0.0573474692941176,
+    "z_res_m": 2.394733164553362,
+    "z_res_over_sigma_z": 10.690773056041795
+   },
+   "n13": {
+    "harmonic": 16,
+    "field_offset": 0.030607599647184403,
+    "z_res_m": 1.7495027764249018,
+    "z_res_over_sigma_z": 10.413707002529177
+   }
+  },
+  "Th232": {
+   "Omega_over_Omega_p": 0.3907728626496325,
+   "n3": {
+    "harmonic": 4,
+    "field_offset": -0.03178409720013908,
+    "z_res_m": null,
+    "z_res_over_sigma_z": null
+   },
+   "n5": {
+    "harmonic": 6,
+    "field_offset": 0.07481875059625498,
+    "z_res_m": 2.7353016396049448,
+    "z_res_over_sigma_z": 12.211168033950646
+   },
+   "n13": {
+    "harmonic": 17,
+    "field_offset": -0.013988668569082319,
+    "z_res_m": null,
+    "z_res_over_sigma_z": null
+   }
+  },
+  "U238": {
+   "Omega_over_Omega_p": 0.38936685169022767,
+   "n3": {
+    "harmonic": 4,
+    "field_offset": -0.028287851527203145,
+    "z_res_m": null,
+    "z_res_over_sigma_z": null
+   },
+   "n5": {
+    "harmonic": 6,
+    "field_offset": 0.07869994113970269,
+    "z_res_m": 2.8053509787494093,
+    "z_res_over_sigma_z": 12.523888297988433
+   },
+   "n13": {
+    "harmonic": 17,
+    "field_offset": -0.010428163271645752,
+    "z_res_m": null,
+    "z_res_over_sigma_z": null
+   }
+  }
+ },
+ "ions_on_n3_alone": {
+  "Xe136 51+": {
+   "charge": 51,
+   "atomic_mass_u": 135.907214484,
+   "nearest_harmonics": {
+    "Omega_over_Omega_p": 0.3780643825090939,
+    "n3": {
+     "harmonic": 4,
+     "field_offset": 0.0007620857828338767,
+     "z_res_m": 0.27605901232053204,
+     "z_res_over_sigma_z": 1.053660352368443
+    },
+    "n5": {
+     "harmonic": 7,
+     "field_offset": -0.047758561546294764,
+     "z_res_m": null,
+     "z_res_over_sigma_z": null
+    },
+    "n13": {
+     "harmonic": 17,
+     "field_offset": 0.01915570049492077,
+     "z_res_m": 1.3840412022378803,
+     "z_res_over_sigma_z": 8.238340489511192
+    }
+   },
+   "linear_sink_per_per_cent_W_m2_per_V2m2": {
+    "n3": 2.221038941561262,
+    "n5": 7.749427542745369e-10,
+    "n13": 1.4261576697983602e-15
+   },
+   "per_cent_of_fuel_ions_for_a_linear_n3_sink_of_ten_times_its_electron_damping": 3.2552333345932816e-05,
+   "damping_left_at_100_V_per_m_without_and_with_the_two_strong_waves": [
+    1.000462517235366,
+    1.0004623431572015
+   ],
+   "n5_and_n13_V_per_m": [
+    196000.0,
+    387000.0
+   ],
+   "against_the_amplitude_of_n3": [
+    {
+     "E3_V_per_m": 100.0,
+     "damping_left": 1.0004623431572015,
+     "sink_per_per_cent_W_m2_per_V2m2": 2.222065823717771,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.001319712697173882,
+     "MeV_per_s_per_ion": 0.007895401509815672,
+     "electron_share_of_what_it_passes_on": 0.009130557196317234,
+     "mean_K_perp_MeV": 0.24787737377588867,
+     "energy_residual_over_power": 7.458755301040469e-13
+    },
+    {
+     "E3_V_per_m": 150.0,
+     "damping_left": 1.0010410794540892,
+     "sink_per_per_cent_W_m2_per_V2m2": 2.2233512195700533,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.000590852316606675,
+     "MeV_per_s_per_ion": 0.01776199132853629,
+     "electron_share_of_what_it_passes_on": 0.00913013960512312,
+     "mean_K_perp_MeV": 0.24790326813393307,
+     "energy_residual_over_power": 3.511847097430883e-13
+    },
+    {
+     "E3_V_per_m": 220.0,
+     "damping_left": 1.0022423090969275,
+     "sink_per_per_cent_W_m2_per_V2m2": 2.226019197384555,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.000278845259772616,
+     "MeV_per_s_per_ion": 0.03824193734432118,
+     "electron_share_of_what_it_passes_on": 0.00913181963443973,
+     "mean_K_perp_MeV": 0.24795703996574756,
+     "energy_residual_over_power": 1.5959029789996059e-13
+    },
+    {
+     "E3_V_per_m": 320.0,
+     "damping_left": 1.0047558535852563,
+     "sink_per_per_cent_W_m2_per_V2m2": 2.23160187757448,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.00013594619064569852,
+     "MeV_per_s_per_ion": 0.0810998864082659,
+     "electron_share_of_what_it_passes_on": 0.009136436183955413,
+     "mean_K_perp_MeV": 0.24806966915987735,
+     "energy_residual_over_power": 7.101016410388412e-14
+    },
+    {
+     "E3_V_per_m": 460.0,
+     "damping_left": 1.0098760300947915,
+     "sink_per_per_cent_W_m2_per_V2m2": 2.242973988989825,
+     "taken_from_n5_and_n13_over_taken_from_n3": 6.992587995644455e-05,
+     "MeV_per_s_per_ion": 0.16842819810040865,
+     "electron_share_of_what_it_passes_on": 0.009146400626365982,
+     "mean_K_perp_MeV": 0.24829959553455486,
+     "energy_residual_over_power": 3.4232626082567884e-14
+    },
+    {
+     "E3_V_per_m": 680.0,
+     "damping_left": 1.0218207672921369,
+     "sink_per_per_cent_W_m2_per_V2m2": 2.2695037154518443,
+     "taken_from_n5_and_n13_over_taken_from_n3": 3.655477027202568e-05,
+     "MeV_per_s_per_ion": 0.37239953773025924,
+     "electron_share_of_what_it_passes_on": 0.009170315263761724,
+     "mean_K_perp_MeV": 0.24883891631943622,
+     "energy_residual_over_power": 1.5630139404218852e-14
+    },
+    {
+     "E3_V_per_m": 1000.0,
+     "damping_left": 1.0482315062131877,
+     "sink_per_per_cent_W_m2_per_V2m2": 2.328162995070906,
+     "taken_from_n5_and_n13_over_taken_from_n3": 2.205313098932307e-05,
+     "MeV_per_s_per_ion": 0.826166334663331,
+     "electron_share_of_what_it_passes_on": 0.009225139317307717,
+     "mean_K_perp_MeV": 0.2500504863613802,
+     "energy_residual_over_power": 6.950264068697159e-15
+    },
+    {
+     "E3_V_per_m": 1470.0,
+     "damping_left": 1.108080296253136,
+     "sink_per_per_cent_W_m2_per_V2m2": 2.4610894883549546,
+     "taken_from_n5_and_n13_over_taken_from_n3": 1.791366089869721e-05,
+     "MeV_per_s_per_ion": 1.8871846229610674,
+     "electron_share_of_what_it_passes_on": 0.009356177012985687,
+     "mean_K_perp_MeV": 0.2529474219521669,
+     "energy_residual_over_power": 3.195098184229487e-15
+    },
+    {
+     "E3_V_per_m": 2150.0,
+     "damping_left": 1.238467735718407,
+     "sink_per_per_cent_W_m2_per_V2m2": 2.7506850688977833,
+     "taken_from_n5_and_n13_over_taken_from_n3": 2.6797060912934952e-05,
+     "MeV_per_s_per_ion": 4.512050606793462,
+     "electron_share_of_what_it_passes_on": 0.009654904306242525,
+     "mean_K_perp_MeV": 0.2604558009188549,
+     "energy_residual_over_power": 1.36965280739826e-15
+    },
+    {
+     "E3_V_per_m": 3160.0,
+     "damping_left": 1.4884688353218682,
+     "sink_per_per_cent_W_m2_per_V2m2": 3.3059472465502067,
+     "taken_from_n5_and_n13_over_taken_from_n3": 6.283122153875054e-05,
+     "MeV_per_s_per_ion": 11.714989543842147,
+     "electron_share_of_what_it_passes_on": 0.010219949872559045,
+     "mean_K_perp_MeV": 0.28263878259478215,
+     "energy_residual_over_power": 6.159895637740505e-16
+    },
+    {
+     "E3_V_per_m": 4640.0,
+     "damping_left": 1.8118484234301606,
+     "sink_per_per_cent_W_m2_per_V2m2": 4.024185904644765,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.0001271258622847202,
+     "MeV_per_s_per_ion": 30.74777806324396,
+     "electron_share_of_what_it_passes_on": 0.010947747577298498,
+     "mean_K_perp_MeV": 0.34603557590338135,
+     "energy_residual_over_power": 2.4329943141030293e-16
+    },
+    {
+     "E3_V_per_m": 6810.0,
+     "damping_left": 2.00273412431637,
+     "sink_per_per_cent_W_m2_per_V2m2": 4.448150479700251,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.0002016512796854923,
+     "MeV_per_s_per_ion": 73.21596593843566,
+     "electron_share_of_what_it_passes_on": 0.011643900362272084,
+     "mean_K_perp_MeV": 0.49703370005549025,
+     "energy_residual_over_power": 1.8895183407735534e-16
+    },
+    {
+     "E3_V_per_m": 10000.0,
+     "damping_left": 1.8788050540285335,
+     "sink_per_per_cent_W_m2_per_V2m2": 4.172899188599484,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.0003001701655672554,
+     "MeV_per_s_per_ion": 148.11968168265145,
+     "electron_share_of_what_it_passes_on": 0.012296541075420027,
+     "mean_K_perp_MeV": 0.7806050035043076,
+     "energy_residual_over_power": 1.11310410372627e-16
+    },
+    {
+     "E3_V_per_m": 14680.0,
+     "damping_left": 1.481283246995764,
+     "sink_per_per_cent_W_m2_per_V2m2": 3.2899877750599007,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.0004586286580532092,
+     "MeV_per_s_per_ion": 251.7039691676452,
+     "electron_share_of_what_it_passes_on": 0.013048989176994165,
+     "mean_K_perp_MeV": 1.2089638534333762,
+     "energy_residual_over_power": 1.6701451638314086e-16
+    },
+    {
+     "E3_V_per_m": 21540.0,
+     "damping_left": 1.0029228990494539,
+     "sink_per_per_cent_W_m2_per_V2m2": 2.2275308141723515,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.0006926400712023239,
+     "MeV_per_s_per_ion": 366.9951784143659,
+     "electron_share_of_what_it_passes_on": 0.014088034180128526,
+     "mean_K_perp_MeV": 1.762189293725221,
+     "energy_residual_over_power": 8.885062689772101e-17
+    },
+    {
+     "E3_V_per_m": 31620.0,
+     "damping_left": 0.6058837786096207,
+     "sink_per_per_cent_W_m2_per_V2m2": 1.34569146635225,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.0010139969598187712,
+     "MeV_per_s_per_ion": 477.918579247522,
+     "electron_share_of_what_it_passes_on": 0.01561984178111145,
+     "mean_K_perp_MeV": 2.4380602697034868,
+     "energy_residual_over_power": 1.3621331424830454e-16
+    },
+    {
+     "E3_V_per_m": 46420.0,
+     "damping_left": 0.3407008814314291,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.7567099250834504,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.0014102440974043395,
+     "MeV_per_s_per_ion": 579.4237156047167,
+     "electron_share_of_what_it_passes_on": 0.01786216456344761,
+     "mean_K_perp_MeV": 3.2911719131506074,
+     "energy_residual_over_power": 1.917390044699887e-16
+    },
+    {
+     "E3_V_per_m": 68130.0,
+     "damping_left": 0.18349189374891905,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.40754264147717073,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.0017720516193396678,
+     "MeV_per_s_per_ion": 672.4550811557929,
+     "electron_share_of_what_it_passes_on": 0.021029730967709742,
+     "mean_K_perp_MeV": 4.415701329303912,
+     "energy_residual_over_power": 2.31872203067258e-16
+    },
+    {
+     "E3_V_per_m": 100000.0,
+     "damping_left": 0.09591611397834532,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.21303342426913344,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.0019887931072999675,
+     "MeV_per_s_per_ion": 757.4520526131015,
+     "electron_share_of_what_it_passes_on": 0.025333928383092976,
+     "mean_K_perp_MeV": 5.915131779436217,
+     "energy_residual_over_power": 1.3523850018405745e-16
+    },
+    {
+     "E3_V_per_m": 146780.0,
+     "damping_left": 0.04902830286261885,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.10889376989653596,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.002057772840142384,
+     "MeV_per_s_per_ion": 834.2075107519153,
+     "electron_share_of_what_it_passes_on": 0.030980320584531137,
+     "mean_K_perp_MeV": 7.893787233778565,
+     "energy_residual_over_power": 1.4435330028975003e-16
+    },
+    {
+     "E3_V_per_m": 215440.0,
+     "damping_left": 0.024632218460986812,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.05470911641889593,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.0020259273331486366,
+     "MeV_per_s_per_ion": 902.892145597627,
+     "electron_share_of_what_it_passes_on": 0.03815556531038648,
+     "mean_K_perp_MeV": 10.454134388357256,
+     "energy_residual_over_power": 1.6451698030489016e-16
+    },
+    {
+     "E3_V_per_m": 316230.0,
+     "damping_left": 0.012204736730821552,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.027107195550657756,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.0019341935438784276,
+     "MeV_per_s_per_ion": 963.7723391228114,
+     "electron_share_of_what_it_passes_on": 0.04689380398015709,
+     "mean_K_perp_MeV": 13.651478453367481,
+     "energy_residual_over_power": 1.3847673984755448e-16
+    },
+    {
+     "E3_V_per_m": 464160.0,
+     "damping_left": 0.005978036490377496,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.013277451839202635,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.0018009504530069626,
+     "MeV_per_s_per_ion": 1016.8950459716854,
+     "electron_share_of_what_it_passes_on": 0.056822174121201885,
+     "mean_K_perp_MeV": 17.396811843583812,
+     "energy_residual_over_power": 9.00744604816025e-17
+    },
+    {
+     "E3_V_per_m": 681290.0,
+     "damping_left": 0.002899202066758855,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.0064392406897263105,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.0016317955383811681,
+     "MeV_per_s_per_ion": 1062.3101332865954,
+     "electron_share_of_what_it_passes_on": 0.06715549498914748,
+     "mean_K_perp_MeV": 21.42918023761252,
+     "energy_residual_over_power": 1.5544568750080647e-16
+    },
+    {
+     "E3_V_per_m": 1000000.0,
+     "damping_left": 0.0013938931528453542,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.0030958909728451356,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.001433572811464852,
+     "MeV_per_s_per_ion": 1100.1511048597079,
+     "electron_share_of_what_it_passes_on": 0.0769644500152039,
+     "mean_K_perp_MeV": 25.39215985977148,
+     "energy_residual_over_power": 9.59227626394057e-17
+    },
+    {
+     "E3_V_per_m": 1467800.0,
+     "damping_left": 0.0006650596214294632,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.0014771233176548285,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.001218142842999594,
+     "MeV_per_s_per_ion": 1130.6384898193041,
+     "electron_share_of_what_it_passes_on": 0.08547058854621566,
+     "mean_K_perp_MeV": 28.946102651868905,
+     "energy_residual_over_power": 1.478126544656827e-16
+    },
+    {
+     "E3_V_per_m": 2154430.0,
+     "damping_left": 0.0003151739835516704,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.0007000136908352487,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.0010021215304769793,
+     "MeV_per_s_per_ion": 1154.1196682257635,
+     "electron_share_of_what_it_passes_on": 0.09224552143061385,
+     "mean_K_perp_MeV": 31.86332004069144,
+     "energy_residual_over_power": 1.3513795181466132e-16
+    },
+    {
+     "E3_V_per_m": 3162280.0,
+     "damping_left": 0.00014849498823619174,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.0003298131514992633,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.0008067903357185885,
+     "MeV_per_s_per_ion": 1171.2871800960327,
+     "electron_share_of_what_it_passes_on": 0.09728535860083569,
+     "mean_K_perp_MeV": 34.084760756397955,
+     "energy_residual_over_power": 1.3007440115191055e-16
+    }
+   ]
+  },
+  "Gd160 60+": {
+   "charge": 60,
+   "atomic_mass_u": 159.9270541,
+   "nearest_harmonics": {
+    "Omega_over_Omega_p": 0.3779787568186228,
+    "n3": {
+     "harmonic": 4,
+     "field_offset": 0.0009887941442077164,
+     "z_res_m": 0.31445097300019864,
+     "z_res_over_sigma_z": 1.2001945534358727
+    },
+    "n5": {
+     "harmonic": 7,
+     "field_offset": -0.047542844844782106,
+     "z_res_m": null,
+     "z_res_over_sigma_z": null
+    },
+    "n13": {
+     "harmonic": 17,
+     "field_offset": 0.019386575667078576,
+     "z_res_m": 1.3923568388555636,
+     "z_res_over_sigma_z": 8.28783832652121
+    }
+   },
+   "linear_sink_per_per_cent_W_m2_per_V2m2": {
+    "n3": 1.5863591200484999,
+    "n5": 3.6399681117700986e-10,
+    "n13": 1.779965283932295e-16
+   },
+   "per_cent_of_fuel_ions_for_a_linear_n3_sink_of_ten_times_its_electron_damping": 4.557606098535214e-05,
+   "damping_left_at_100_V_per_m_without_and_with_the_two_strong_waves": [
+    1.0003806058958928,
+    1.0003810478539719
+   ],
+   "n5_and_n13_V_per_m": [
+    196000.0,
+    387000.0
+   ],
+   "against_the_amplitude_of_n3": [
+    {
+     "E3_V_per_m": 100.0,
+     "damping_left": 1.0003810478539719,
+     "sink_per_per_cent_W_m2_per_V2m2": 1.5869635987868231,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.0008700532627343002,
+     "MeV_per_s_per_ion": 0.0056342548747357465,
+     "electron_share_of_what_it_passes_on": 0.008922988578343116,
+     "mean_K_perp_MeV": 0.2478794245017865,
+     "energy_residual_over_power": 1.204238447490521e-12
+    },
+    {
+     "E3_V_per_m": 150.0,
+     "damping_left": 1.0008584400394318,
+     "sink_per_per_cent_W_m2_per_V2m2": 1.5877209142340674,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.0003910345394863495,
+     "MeV_per_s_per_ion": 0.012677052926704306,
+     "electron_share_of_what_it_passes_on": 0.008923022876778292,
+     "mean_K_perp_MeV": 0.24789474414759166,
+     "energy_residual_over_power": 5.331810955745323e-13
+    },
+    {
+     "E3_V_per_m": 220.0,
+     "damping_left": 1.001853356319759,
+     "sink_per_per_cent_W_m2_per_V2m2": 1.589299208749049,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.00018620246419945695,
+     "MeV_per_s_per_ion": 0.02729126816756679,
+     "electron_share_of_what_it_passes_on": 0.008924559542184502,
+     "mean_K_perp_MeV": 0.24792654504169886,
+     "energy_residual_over_power": 2.4841613020102326e-13
+    },
+    {
+     "E3_V_per_m": 320.0,
+     "damping_left": 1.0039524649904212,
+     "sink_per_per_cent_W_m2_per_V2m2": 1.5926291489327271,
+     "taken_from_n5_and_n13_over_taken_from_n3": 9.290567032522941e-05,
+     "MeV_per_s_per_ion": 0.05785578521415586,
+     "electron_share_of_what_it_passes_on": 0.008928465435823929,
+     "mean_K_perp_MeV": 0.24799310647630451,
+     "energy_residual_over_power": 1.148353816484964e-13
+    },
+    {
+     "E3_V_per_m": 460.0,
+     "damping_left": 1.0082970839038905,
+     "sink_per_per_cent_W_m2_per_V2m2": 1.5995212747692442,
+     "taken_from_n5_and_n13_over_taken_from_n3": 5.108410751122305e-05,
+     "MeV_per_s_per_ion": 0.12006590483334859,
+     "electron_share_of_what_it_passes_on": 0.008937001315184984,
+     "mean_K_perp_MeV": 0.24812881118483435,
+     "energy_residual_over_power": 5.812218156580349e-14
+    },
+    {
+     "E3_V_per_m": 680.0,
+     "damping_left": 1.0187413480129073,
+     "sink_per_per_cent_W_m2_per_V2m2": 1.6160896283907782,
+     "taken_from_n5_and_n13_over_taken_from_n3": 3.4318915941844485e-05,
+     "MeV_per_s_per_ion": 0.2650879591766208,
+     "electron_share_of_what_it_passes_on": 0.008958542254778401,
+     "mean_K_perp_MeV": 0.24844643902133345,
+     "energy_residual_over_power": 2.544279804089193e-14
+    },
+    {
+     "E3_V_per_m": 1000.0,
+     "damping_left": 1.0428235738938867,
+     "sink_per_per_cent_W_m2_per_V2m2": 1.6542926870481378,
+     "taken_from_n5_and_n13_over_taken_from_n3": 4.3427726951237524e-05,
+     "MeV_per_s_per_ion": 0.5868445002106393,
+     "electron_share_of_what_it_passes_on": 0.009011782056443828,
+     "mean_K_perp_MeV": 0.24915823994033817,
+     "energy_residual_over_power": 1.1425897510282827e-14
+    },
+    {
+     "E3_V_per_m": 1470.0,
+     "damping_left": 1.0984302318498058,
+     "sink_per_per_cent_W_m2_per_V2m2": 1.7425048160319276,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.00010814579800266268,
+     "MeV_per_s_per_ion": 1.3358184885472195,
+     "electron_share_of_what_it_passes_on": 0.009143565822393111,
+     "mean_K_perp_MeV": 0.2508544742081105,
+     "energy_residual_over_power": 5.038795893311444e-15
+    },
+    {
+     "E3_V_per_m": 2150.0,
+     "damping_left": 1.2136879765901039,
+     "sink_per_per_cent_W_m2_per_V2m2": 1.9253449905569215,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.0002932454411835979,
+     "MeV_per_s_per_ion": 3.1579455989590923,
+     "electron_share_of_what_it_passes_on": 0.009418793664285538,
+     "mean_K_perp_MeV": 0.25516565203602354,
+     "energy_residual_over_power": 2.0731920252300177e-15
+    },
+    {
+     "E3_V_per_m": 3160.0,
+     "damping_left": 1.424779492723477,
+     "sink_per_per_cent_W_m2_per_V2m2": 2.260211942339963,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.0005973389410226147,
+     "MeV_per_s_per_ion": 8.010774431263236,
+     "electron_share_of_what_it_passes_on": 0.009876635431110094,
+     "mean_K_perp_MeV": 0.26736469528729884,
+     "energy_residual_over_power": 8.97665514399043e-16
+    },
+    {
+     "E3_V_per_m": 4640.0,
+     "damping_left": 1.7540685712661295,
+     "sink_per_per_cent_W_m2_per_V2m2": 2.7825826752184666,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.0008111397729064369,
+     "MeV_per_s_per_ion": 21.268065911314075,
+     "electron_share_of_what_it_passes_on": 0.010490995889640062,
+     "mean_K_perp_MeV": 0.30307993466918237,
+     "energy_residual_over_power": 3.373715581688213e-16
+    },
+    {
+     "E3_V_per_m": 6810.0,
+     "damping_left": 2.1473970282098227,
+     "sink_per_per_cent_W_m2_per_V2m2": 3.406542860065698,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.0007909755415567555,
+     "MeV_per_s_per_ion": 56.08455659856506,
+     "electron_share_of_what_it_passes_on": 0.011194963028545786,
+     "mean_K_perp_MeV": 0.40372045456696803,
+     "energy_residual_over_power": 1.828618987950845e-16
+    },
+    {
+     "E3_V_per_m": 10000.0,
+     "damping_left": 2.353758273041428,
+     "sink_per_per_cent_W_m2_per_V2m2": 3.7339059028288766,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.0006812374917338461,
+     "MeV_per_s_per_ion": 132.54121732716146,
+     "electron_share_of_what_it_passes_on": 0.01186981220487289,
+     "mean_K_perp_MeV": 0.6390748319162779,
+     "energy_residual_over_power": 1.4257839000722575e-16
+    },
+    {
+     "E3_V_per_m": 14680.0,
+     "damping_left": 2.128315944705748,
+     "sink_per_per_cent_W_m2_per_V2m2": 3.376273409228602,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.00065009642297664,
+     "MeV_per_s_per_ion": 258.2639505639579,
+     "electron_share_of_what_it_passes_on": 0.012505140472666654,
+     "mean_K_perp_MeV": 1.0516446169535651,
+     "energy_residual_over_power": 1.8479206934884203e-16
+    },
+    {
+     "E3_V_per_m": 21540.0,
+     "damping_left": 1.5798432360130688,
+     "sink_per_per_cent_W_m2_per_V2m2": 2.506198725696266,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.0007428062545249092,
+     "MeV_per_s_per_ion": 412.7824349339276,
+     "electron_share_of_what_it_passes_on": 0.013270571993822727,
+     "mean_K_perp_MeV": 1.6123341418946606,
+     "energy_residual_over_power": 1.444284076189908e-16
+    },
+    {
+     "E3_V_per_m": 31620.0,
+     "damping_left": 1.0070675215469325,
+     "sink_per_per_cent_W_m2_per_V2m2": 1.5975707473106155,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.0009173848279958797,
+     "MeV_per_s_per_ion": 567.1186013893575,
+     "electron_share_of_what_it_passes_on": 0.014402753456114215,
+     "mean_K_perp_MeV": 2.2853213594308373,
+     "energy_residual_over_power": 9.337549437299606e-17
+    },
+    {
+     "E3_V_per_m": 46420.0,
+     "damping_left": 0.5829794775874003,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.9248148110718826,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.00110130086056885,
+     "MeV_per_s_per_ion": 707.6767104709843,
+     "electron_share_of_what_it_passes_on": 0.01609770998366419,
+     "mean_K_perp_MeV": 3.0949923141915345,
+     "energy_residual_over_power": 1.042828831730539e-16
+    },
+    {
+     "E3_V_per_m": 68130.0,
+     "damping_left": 0.3190830183621347,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.5061802562313753,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.001261949241196508,
+     "MeV_per_s_per_ion": 834.4907367471278,
+     "electron_share_of_what_it_passes_on": 0.018513096653914856,
+     "mean_K_perp_MeV": 4.117076124566502,
+     "energy_residual_over_power": 1.2859149666545008e-16
+    },
+    {
+     "E3_V_per_m": 100000.0,
+     "damping_left": 0.1686844517735576,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.26759411848136444,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.0014134648835870958,
+     "MeV_per_s_per_ion": 950.564999470979,
+     "electron_share_of_what_it_passes_on": 0.021835000153224662,
+     "mean_K_perp_MeV": 5.456549217631499,
+     "energy_residual_over_power": 1.4328737945195223e-16
+    },
+    {
+     "E3_V_per_m": 146780.0,
+     "damping_left": 0.08716962397538901,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.13828232798455672,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.001563865794498852,
+     "MeV_per_s_per_ion": 1058.451409706933,
+     "electron_share_of_what_it_passes_on": 0.026292202083086587,
+     "mean_K_perp_MeV": 7.24400859793933,
+     "energy_residual_over_power": 1.3680170392952802e-16
+    },
+    {
+     "E3_V_per_m": 215440.0,
+     "damping_left": 0.04431324215406423,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.07029671583001743,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.0016772368169820316,
+     "MeV_per_s_per_ion": 1159.3307362022533,
+     "electron_share_of_what_it_passes_on": 0.03207128491521394,
+     "mean_K_perp_MeV": 9.608825361682717,
+     "energy_residual_over_power": 1.7341107535269204e-16
+    },
+    {
+     "E3_V_per_m": 316230.0,
+     "damping_left": 0.022201329384873434,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.035219281346894726,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.0016978001494506534,
+     "MeV_per_s_per_ion": 1251.4548187608611,
+     "electron_share_of_what_it_passes_on": 0.039146002349133575,
+     "mean_K_perp_MeV": 12.59555439597599,
+     "energy_residual_over_power": 1.729580803450569e-16
+    },
+    {
+     "E3_V_per_m": 464160.0,
+     "damping_left": 0.010968954180440891,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.017400700501536526,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.0016275183669556038,
+     "MeV_per_s_per_ion": 1331.9877525181168,
+     "electron_share_of_what_it_passes_on": 0.04714830854210082,
+     "mean_K_perp_MeV": 16.088792192007116,
+     "energy_residual_over_power": 9.527693760682268e-17
+    },
+    {
+     "E3_V_per_m": 681290.0,
+     "damping_left": 0.005349398658175601,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.008486067348172073,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.001510238292502183,
+     "MeV_per_s_per_ion": 1399.322203282197,
+     "electron_share_of_what_it_passes_on": 0.0553857127626603,
+     "mean_K_perp_MeV": 19.8058194766715,
+     "energy_residual_over_power": 1.522822566424485e-16
+    },
+    {
+     "E3_V_per_m": 1000000.0,
+     "damping_left": 0.002579573282665251,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.0040921296027894676,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.001359998034281533,
+     "MeV_per_s_per_ion": 1453.5549256865131,
+     "electron_share_of_what_it_passes_on": 0.06311812019892617,
+     "mean_K_perp_MeV": 23.40517503268137,
+     "energy_residual_over_power": 1.1918289546523843e-16
+    },
+    {
+     "E3_V_per_m": 1467800.0,
+     "damping_left": 0.0012327583011045111,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.001955597373772636,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.0011764589550389225,
+     "MeV_per_s_per_ion": 1496.2896445762415,
+     "electron_share_of_what_it_passes_on": 0.06987538410975332,
+     "mean_K_perp_MeV": 26.640139980022546,
+     "energy_residual_over_power": 1.3418597678252862e-16
+    },
+    {
+     "E3_V_per_m": 2154430.0,
+     "damping_left": 0.0005850795940080645,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.0009281463499089667,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.0009787432169504938,
+     "MeV_per_s_per_ion": 1529.6706034544727,
+     "electron_share_of_what_it_passes_on": 0.0755080064070417,
+     "mean_K_perp_MeV": 29.404070736325995,
+     "energy_residual_over_power": 9.106500356963194e-17
+    },
+    {
+     "E3_V_per_m": 3162280.0,
+     "damping_left": 0.000276241173881725,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.0004382177055201779,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.0007936893700177533,
+     "MeV_per_s_per_ion": 1555.7039355166135,
+     "electron_share_of_what_it_passes_on": 0.0801022375436381,
+     "mean_K_perp_MeV": 31.70379272609573,
+     "energy_residual_over_power": 1.3532077086763373e-16
+    }
+   ]
+  },
+  "Yb176 66+": {
+   "charge": 66,
+   "atomic_mass_u": 175.9425717,
+   "nearest_harmonics": {
+    "Omega_over_Omega_p": 0.37792973913131156,
+    "n3": {
+     "harmonic": 4,
+     "field_offset": 0.0011186229209168008,
+     "z_res_m": 0.33445820679373395,
+     "z_res_over_sigma_z": 1.2765580411974577
+    },
+    "n5": {
+     "harmonic": 7,
+     "field_offset": -0.04741931064735139,
+     "z_res_m": null,
+     "z_res_over_sigma_z": null
+    },
+    "n13": {
+     "harmonic": 17,
+     "field_offset": 0.019518790645794315,
+     "z_res_m": 1.3970966554177386,
+     "z_res_over_sigma_z": 8.316051520343683
+    }
+   },
+   "linear_sink_per_per_cent_W_m2_per_V2m2": {
+    "n3": 1.214868285708605,
+    "n5": 2.446853112321371e-10,
+    "n13": 5.107236100732125e-17
+   },
+   "per_cent_of_fuel_ions_for_a_linear_n3_sink_of_ten_times_its_electron_damping": 5.9512624414118313e-05,
+   "damping_left_at_100_V_per_m_without_and_with_the_two_strong_waves": [
+    1.0001777863256203,
+    1.0001777974965655
+   ],
+   "n5_and_n13_V_per_m": [
+    196000.0,
+    387000.0
+   ],
+   "against_the_amplitude_of_n3": [
+    {
+     "E3_V_per_m": 100.0,
+     "damping_left": 1.0001777974965655,
+     "sink_per_per_cent_W_m2_per_V2m2": 1.215084286248461,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.0007638441240273812,
+     "MeV_per_s_per_ion": 0.004312593352877615,
+     "electron_share_of_what_it_passes_on": 0.008811293886390372,
+     "mean_K_perp_MeV": 0.24788095305303323,
+     "energy_residual_over_power": 1.8599340594291785e-12
+    },
+    {
+     "E3_V_per_m": 150.0,
+     "damping_left": 1.0004001527520205,
+     "sink_per_per_cent_W_m2_per_V2m2": 1.2153544185964738,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.00034334359879141177,
+     "MeV_per_s_per_ion": 0.009701414198377906,
+     "electron_share_of_what_it_passes_on": 0.008811017831405808,
+     "mean_K_perp_MeV": 0.24789145440475258,
+     "energy_residual_over_power": 8.49544778353787e-13
+    },
+    {
+     "E3_V_per_m": 220.0,
+     "damping_left": 1.0008613158575212,
+     "sink_per_per_cent_W_m2_per_V2m2": 1.2159146710278856,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.000163376442108637,
+     "MeV_per_s_per_ion": 0.020874683812075284,
+     "electron_share_of_what_it_passes_on": 0.008811623491447268,
+     "mean_K_perp_MeV": 0.24791323190247133,
+     "energy_residual_over_power": 3.881726973772117e-13
+    },
+    {
+     "E3_V_per_m": 320.0,
+     "damping_left": 1.0018247817683914,
+     "sink_per_per_cent_W_m2_per_V2m2": 1.217085155207363,
+     "taken_from_n5_and_n13_over_taken_from_n3": 8.103187563055478e-05,
+     "MeV_per_s_per_ion": 0.04420349516162152,
+     "electron_share_of_what_it_passes_on": 0.008813390308252803,
+     "mean_K_perp_MeV": 0.2479587180665242,
+     "energy_residual_over_power": 1.82595063797228e-13
+    },
+    {
+     "E3_V_per_m": 460.0,
+     "damping_left": 1.003781594513483,
+     "sink_per_per_cent_W_m2_per_V2m2": 1.219462424952445,
+     "taken_from_n5_and_n13_over_taken_from_n3": 4.3152262691009525e-05,
+     "MeV_per_s_per_ion": 0.0915173265459778,
+     "electron_share_of_what_it_passes_on": 0.0088172042255314,
+     "mean_K_perp_MeV": 0.24805103920102314,
+     "energy_residual_over_power": 9.218301235141732e-14
+    },
+    {
+     "E3_V_per_m": 680.0,
+     "damping_left": 1.008321658670415,
+     "sink_per_per_cent_W_m2_per_V2m2": 1.2249780049117842,
+     "taken_from_n5_and_n13_over_taken_from_n3": 2.440081394444245e-05,
+     "MeV_per_s_per_ion": 0.20088948769240328,
+     "electron_share_of_what_it_passes_on": 0.008826189832698835,
+     "mean_K_perp_MeV": 0.24826480936650117,
+     "energy_residual_over_power": 3.8847373725330774e-14
+    },
+    {
+     "E3_V_per_m": 1000.0,
+     "damping_left": 1.0182843605081564,
+     "sink_per_per_cent_W_m2_per_V2m2": 1.2370813754144272,
+     "taken_from_n5_and_n13_over_taken_from_n3": 1.7152159223915836e-05,
+     "MeV_per_s_per_ion": 0.4387389742617036,
+     "electron_share_of_what_it_passes_on": 0.008846005804681702,
+     "mean_K_perp_MeV": 0.24873143482249974,
+     "energy_residual_over_power": 1.8259485671764864e-14
+    },
+    {
+     "E3_V_per_m": 1470.0,
+     "damping_left": 1.040865966644604,
+     "sink_per_per_cent_W_m2_per_V2m2": 1.2645150525499602,
+     "taken_from_n5_and_n13_over_taken_from_n3": 1.7100280528387936e-05,
+     "MeV_per_s_per_ion": 0.9690955458460769,
+     "electron_share_of_what_it_passes_on": 0.00889090259909766,
+     "mean_K_perp_MeV": 0.24978064776168793,
+     "energy_residual_over_power": 8.314672782818866e-15
+    },
+    {
+     "E3_V_per_m": 2150.0,
+     "damping_left": 1.0925819379091313,
+     "sink_per_per_cent_W_m2_per_V2m2": 1.3273431459038518,
+     "taken_from_n5_and_n13_over_taken_from_n3": 2.6001386385100893e-05,
+     "MeV_per_s_per_ion": 2.1760652892932937,
+     "electron_share_of_what_it_passes_on": 0.008993116219332695,
+     "mean_K_perp_MeV": 0.2522130030427817,
+     "energy_residual_over_power": 3.800036358851475e-15
+    },
+    {
+     "E3_V_per_m": 3160.0,
+     "damping_left": 1.2143324869772247,
+     "sink_per_per_cent_W_m2_per_V2m2": 1.475254026734288,
+     "taken_from_n5_and_n13_over_taken_from_n3": 5.274465197147243e-05,
+     "MeV_per_s_per_ion": 5.224736326668874,
+     "electron_share_of_what_it_passes_on": 0.009231479717610007,
+     "mean_K_perp_MeV": 0.25860373530853453,
+     "energy_residual_over_power": 1.5395263390592572e-15
+    },
+    {
+     "E3_V_per_m": 4640.0,
+     "damping_left": 1.4768792775238755,
+     "sink_per_per_cent_W_m2_per_V2m2": 1.794213796083994,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.000102443375671372,
+     "MeV_per_s_per_ion": 13.701090631873472,
+     "electron_share_of_what_it_passes_on": 0.00972884568497528,
+     "mean_K_perp_MeV": 0.2776781173684283,
+     "energy_residual_over_power": 6.693797849047203e-16
+    },
+    {
+     "E3_V_per_m": 6810.0,
+     "damping_left": 1.9290632865007962,
+     "sink_per_per_cent_W_m2_per_V2m2": 2.34355780789463,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.0001533856770419822,
+     "MeV_per_s_per_ion": 38.551120182234975,
+     "electron_share_of_what_it_passes_on": 0.010513233503580636,
+     "mean_K_perp_MeV": 0.3389867275173666,
+     "energy_residual_over_power": 2.677203613400605e-16
+    },
+    {
+     "E3_V_per_m": 10000.0,
+     "damping_left": 2.4046055127654897,
+     "sink_per_per_cent_W_m2_per_V2m2": 2.9212789770988716,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.00019767394253713841,
+     "MeV_per_s_per_ion": 103.62376593981006,
+     "electron_share_of_what_it_passes_on": 0.0113658215023261,
+     "mean_K_perp_MeV": 0.513645811420644,
+     "energy_residual_over_power": 1.833357114830533e-16
+    },
+    {
+     "E3_V_per_m": 14680.0,
+     "damping_left": 2.5015188035067935,
+     "sink_per_per_cent_W_m2_per_V2m2": 3.039015860484139,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.00028128294336415545,
+     "MeV_per_s_per_ion": 232.33129773486087,
+     "electron_share_of_what_it_passes_on": 0.012111155521274109,
+     "mean_K_perp_MeV": 0.884160466265598,
+     "energy_residual_over_power": 1.5182279001281764e-16
+    },
+    {
+     "E3_V_per_m": 21540.0,
+     "damping_left": 2.0771801912921743,
+     "sink_per_per_cent_W_m2_per_V2m2": 2.523500338102996,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.0004448375693702466,
+     "MeV_per_s_per_ion": 415.42096547552154,
+     "electron_share_of_what_it_passes_on": 0.012850332795194293,
+     "mean_K_perp_MeV": 1.4567907613402455,
+     "energy_residual_over_power": 1.6200514782689987e-16
+    },
+    {
+     "E3_V_per_m": 31620.0,
+     "damping_left": 1.425910664862105,
+     "sink_per_per_cent_W_m2_per_V2m2": 1.7322936449946427,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.0006683425506689931,
+     "MeV_per_s_per_ion": 614.6613449232548,
+     "electron_share_of_what_it_passes_on": 0.013829342870920257,
+     "mean_K_perp_MeV": 2.175988179171452,
+     "energy_residual_over_power": 1.658729595469937e-16
+    },
+    {
+     "E3_V_per_m": 46420.0,
+     "damping_left": 0.860953304198238,
+     "sink_per_per_cent_W_m2_per_V2m2": 1.0459448647464726,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.0008965085745248627,
+     "MeV_per_s_per_ion": 800.034538750959,
+     "electron_share_of_what_it_passes_on": 0.015277449387011442,
+     "mean_K_perp_MeV": 3.025568370750856,
+     "energy_residual_over_power": 1.9405630816192753e-16
+    },
+    {
+     "E3_V_per_m": 68130.0,
+     "damping_left": 0.4813097597282383,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.5847279626958655,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.001105186828056097,
+     "MeV_per_s_per_ion": 963.631194448993,
+     "electron_share_of_what_it_passes_on": 0.01737152284034806,
+     "mean_K_perp_MeV": 4.059830648651384,
+     "energy_residual_over_power": 1.6107253792069162e-16
+    },
+    {
+     "E3_V_per_m": 100000.0,
+     "damping_left": 0.2568452234218555,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.31203311627095326,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.0012949761431395922,
+     "MeV_per_s_per_ion": 1108.0598624114687,
+     "electron_share_of_what_it_passes_on": 0.020258930582956095,
+     "mean_K_perp_MeV": 5.369494520094186,
+     "energy_residual_over_power": 7.692653736209015e-17
+    },
+    {
+     "E3_V_per_m": 146780.0,
+     "damping_left": 0.1331088885086008,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.1617097671950217,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.001445450204192978,
+     "MeV_per_s_per_ion": 1237.3649628847825,
+     "electron_share_of_what_it_passes_on": 0.024104080008281858,
+     "mean_K_perp_MeV": 7.064151495509323,
+     "energy_residual_over_power": 1.2342398207990686e-16
+    },
+    {
+     "E3_V_per_m": 215440.0,
+     "damping_left": 0.0676630453116028,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.08220168786353056,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.0015283728906318947,
+     "MeV_per_s_per_ion": 1355.180584948212,
+     "electron_share_of_what_it_passes_on": 0.029117053767137167,
+     "mean_K_perp_MeV": 9.278591638977035,
+     "energy_residual_over_power": 9.779576158669704e-17
+    },
+    {
+     "E3_V_per_m": 316230.0,
+     "damping_left": 0.03391440270636444,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.04120153227671225,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.001540708366247016,
+     "MeV_per_s_per_ion": 1463.4861204377232,
+     "electron_share_of_what_it_passes_on": 0.03541859599400188,
+     "mean_K_perp_MeV": 12.124594466611446,
+     "energy_residual_over_power": 1.0351653365268729e-16
+    },
+    {
+     "E3_V_per_m": 464160.0,
+     "damping_left": 0.016797074579437896,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.020406233199241303,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.001496697346223345,
+     "MeV_per_s_per_ion": 1561.5226488774713,
+     "electron_share_of_what_it_passes_on": 0.04276583541561763,
+     "mean_K_perp_MeV": 15.56186476956931,
+     "energy_residual_over_power": 1.3890823886396523e-16
+    },
+    {
+     "E3_V_per_m": 681290.0,
+     "damping_left": 0.008222782743685528,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.009989597975575536,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.0014138633306286234,
+     "MeV_per_s_per_ion": 1646.7441787080422,
+     "electron_share_of_what_it_passes_on": 0.05047372379823887,
+     "mean_K_perp_MeV": 19.318621272789922,
+     "energy_residual_over_power": 1.2189955610944826e-16
+    },
+    {
+     "E3_V_per_m": 1000000.0,
+     "damping_left": 0.0039803699862857485,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.004835625261724951,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.0013005069968892167,
+     "MeV_per_s_per_ion": 1717.1869201255472,
+     "electron_share_of_what_it_passes_on": 0.05774050842498797,
+     "mean_K_perp_MeV": 23.003943482930882,
+     "energy_residual_over_power": 6.181784287848593e-17
+    },
+    {
+     "E3_V_per_m": 1467800.0,
+     "damping_left": 0.0019079017729865938,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.0023178493562486316,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.001153151450093417,
+     "MeV_per_s_per_ion": 1773.0459465110728,
+     "electron_share_of_what_it_passes_on": 0.06402487050536163,
+     "mean_K_perp_MeV": 26.30421713052729,
+     "energy_residual_over_power": 1.157666358307849e-16
+    },
+    {
+     "E3_V_per_m": 2154430.0,
+     "damping_left": 0.0009071863832983582,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.0011021119662958658,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.0009775067257644637,
+     "MeV_per_s_per_ion": 1815.9977665760541,
+     "electron_share_of_what_it_passes_on": 0.06912753331599457,
+     "mean_K_perp_MeV": 29.06215910332114,
+     "energy_residual_over_power": 8.875004239396306e-17
+    },
+    {
+     "E3_V_per_m": 3162280.0,
+     "damping_left": 0.00042860254870483264,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.000520695643595379,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.0007963430959666433,
+     "MeV_per_s_per_ion": 1848.1226712710652,
+     "electron_share_of_what_it_passes_on": 0.07310324539216606,
+     "mean_K_perp_MeV": 31.256299712125955,
+     "energy_residual_over_power": 1.3273376486234567e-16
+    }
+   ]
+  },
+  "W184 69+": {
+   "charge": 69,
+   "atomic_mass_u": 183.95093092,
+   "nearest_harmonics": {
+    "Omega_over_Omega_p": 0.3779071973030723,
+    "n3": {
+     "harmonic": 4,
+     "field_offset": 0.001178338756460784,
+     "z_res_m": 0.3432693922360081,
+     "z_res_over_sigma_z": 1.3101885199847638
+    },
+    "n5": {
+     "harmonic": 7,
+     "field_offset": -0.04736249005637927,
+     "z_res_m": null,
+     "z_res_over_sigma_z": null
+    },
+    "n13": {
+     "harmonic": 17,
+     "field_offset": 0.01957960403497938,
+     "z_res_m": 1.399271383076899,
+     "z_res_over_sigma_z": 8.328996327838684
+    }
+   },
+   "linear_sink_per_per_cent_W_m2_per_V2m2": {
+    "n3": 0.9506462128729958,
+    "n5": 1.8354659455700255e-10,
+    "n13": 2.834954976932495e-17
+   },
+   "per_cent_of_fuel_ions_for_a_linear_n3_sink_of_ten_times_its_electron_damping": 7.605352971585352e-05,
+   "damping_left_at_100_V_per_m_without_and_with_the_two_strong_waves": [
+    1.0001347612273943,
+    1.0001348474188094
+   ],
+   "n5_and_n13_V_per_m": [
+    196000.0,
+    387000.0
+   ],
+   "against_the_amplitude_of_n3": [
+    {
+     "E3_V_per_m": 100.0,
+     "damping_left": 1.0001348474188094,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.9507744050610026,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.0007271772594015539,
+     "MeV_per_s_per_ion": 0.003375215753597749,
+     "electron_share_of_what_it_passes_on": 0.008714633123872334,
+     "mean_K_perp_MeV": 0.24788106707492688,
+     "energy_residual_over_power": 2.397996849418764e-12
+    },
+    {
+     "E3_V_per_m": 150.0,
+     "damping_left": 1.0003034303209137,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.9509346677584433,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.00032396228038151815,
+     "MeV_per_s_per_ion": 0.0075924551310472205,
+     "electron_share_of_what_it_passes_on": 0.008714265182552524,
+     "mean_K_perp_MeV": 0.24788879821375925,
+     "energy_residual_over_power": 1.10316357512547e-12
+    },
+    {
+     "E3_V_per_m": 220.0,
+     "damping_left": 1.0006531978907642,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.9512671729741075,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.0001513495739974209,
+     "MeV_per_s_per_ion": 0.016335106119014665,
+     "electron_share_of_what_it_passes_on": 0.00871459339530551,
+     "mean_K_perp_MeV": 0.24790482738722006,
+     "energy_residual_over_power": 5.074428758589547e-13
+    },
+    {
+     "E3_V_per_m": 320.0,
+     "damping_left": 1.0013844559862437,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.9519623407132077,
+     "taken_from_n5_and_n13_over_taken_from_n3": 7.227967264360017e-05,
+     "MeV_per_s_per_ion": 0.034582746206390444,
+     "electron_share_of_what_it_passes_on": 0.008715744268309619,
+     "mean_K_perp_MeV": 0.2479382919294911,
+     "energy_residual_over_power": 2.3154676868932194e-13
+    },
+    {
+     "E3_V_per_m": 460.0,
+     "damping_left": 1.0028715441758107,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.9533760354688278,
+     "taken_from_n5_and_n13_over_taken_from_n3": 3.57205868152004e-05,
+     "MeV_per_s_per_ion": 0.07156551000425615,
+     "electron_share_of_what_it_passes_on": 0.008718294036005634,
+     "mean_K_perp_MeV": 0.24800615043672344,
+     "energy_residual_over_power": 1.1568551238433645e-13
+    },
+    {
+     "E3_V_per_m": 680.0,
+     "damping_left": 1.0063291711830074,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.9566630154887467,
+     "taken_from_n5_and_n13_over_taken_from_n3": 1.7164837577441367e-05,
+     "MeV_per_s_per_ion": 0.1569251771518271,
+     "electron_share_of_what_it_passes_on": 0.008724358220184405,
+     "mean_K_perp_MeV": 0.24816295767104138,
+     "energy_residual_over_power": 5.361570369153173e-14
+    },
+    {
+     "E3_V_per_m": 1000.0,
+     "damping_left": 1.0139393100582021,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.9638975651898881,
+     "taken_from_n5_and_n13_over_taken_from_n3": 8.859491863624912e-06,
+     "MeV_per_s_per_ion": 0.34193463557837206,
+     "electron_share_of_what_it_passes_on": 0.008737895255356098,
+     "mean_K_perp_MeV": 0.248503727001663,
+     "energy_residual_over_power": 2.464490914456853e-14
+    },
+    {
+     "E3_V_per_m": 1470.0,
+     "damping_left": 1.0312929334378844,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.9803947215354073,
+     "taken_from_n5_and_n13_over_taken_from_n3": 5.453658630120208e-06,
+     "MeV_per_s_per_ion": 0.7515300757792704,
+     "electron_share_of_what_it_passes_on": 0.008769531045475409,
+     "mean_K_perp_MeV": 0.2492628223458561,
+     "energy_residual_over_power": 1.0776875646956493e-14
+    },
+    {
+     "E3_V_per_m": 2150.0,
+     "damping_left": 1.0720871652456871,
+     "sink_per_per_cent_W_m2_per_V2m2": 1.0191756035105581,
+     "taken_from_n5_and_n13_over_taken_from_n3": 6.370207632291931e-06,
+     "MeV_per_s_per_ion": 1.6712332544870256,
+     "electron_share_of_what_it_passes_on": 0.008847797275597634,
+     "mean_K_perp_MeV": 0.2509931412289694,
+     "energy_residual_over_power": 5.237413729161097e-15
+    },
+    {
+     "E3_V_per_m": 3160.0,
+     "damping_left": 1.1764075146072852,
+     "sink_per_per_cent_W_m2_per_V2m2": 1.1183473485567492,
+     "taken_from_n5_and_n13_over_taken_from_n3": 2.280920263913572e-05,
+     "MeV_per_s_per_ion": 3.961586532587957,
+     "electron_share_of_what_it_passes_on": 0.009062333207252665,
+     "mean_K_perp_MeV": 0.2554706174111866,
+     "energy_residual_over_power": 2.0909085267607712e-15
+    },
+    {
+     "E3_V_per_m": 4640.0,
+     "damping_left": 1.435546916375522,
+     "sink_per_per_cent_W_m2_per_V2m2": 1.364697239453897,
+     "taken_from_n5_and_n13_over_taken_from_n3": 8.903774989279072e-05,
+     "MeV_per_s_per_ion": 10.423637609610012,
+     "electron_share_of_what_it_passes_on": 0.00958544056515075,
+     "mean_K_perp_MeV": 0.269148561111166,
+     "energy_residual_over_power": 8.733156629098355e-16
+    },
+    {
+     "E3_V_per_m": 6810.0,
+     "damping_left": 1.9601702176221663,
+     "sink_per_per_cent_W_m2_per_V2m2": 1.8634283939689482,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.00020384819587625217,
+     "MeV_per_s_per_ion": 30.66223563870288,
+     "electron_share_of_what_it_passes_on": 0.010452741287447801,
+     "mean_K_perp_MeV": 0.31663336319407576,
+     "energy_residual_over_power": 2.765123139248227e-16
+    },
+    {
+     "E3_V_per_m": 10000.0,
+     "damping_left": 2.63457485383383,
+     "sink_per_per_cent_W_m2_per_V2m2": 2.504548607327557,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.0003243386552156416,
+     "MeV_per_s_per_ion": 88.87480554818859,
+     "electron_share_of_what_it_passes_on": 0.011379009850001532,
+     "mean_K_perp_MeV": 0.4659934737809297,
+     "energy_residual_over_power": 1.8312772739210152e-16
+    },
+    {
+     "E3_V_per_m": 14680.0,
+     "damping_left": 2.9476975564974577,
+     "sink_per_per_cent_W_m2_per_V2m2": 2.8022175187792917,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.0004738382082512116,
+     "MeV_per_s_per_ion": 214.32264223137182,
+     "electron_share_of_what_it_passes_on": 0.012158832306698578,
+     "mean_K_perp_MeV": 0.8114917874226908,
+     "energy_residual_over_power": 1.2170826244496682e-16
+    },
+    {
+     "E3_V_per_m": 21540.0,
+     "damping_left": 2.568581165619359,
+     "sink_per_per_cent_W_m2_per_V2m2": 2.441811957552949,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.0006667610697144834,
+     "MeV_per_s_per_ion": 402.1623883289777,
+     "electron_share_of_what_it_passes_on": 0.012868772519170103,
+     "mean_K_perp_MeV": 1.3690161647602932,
+     "energy_residual_over_power": 1.46543414195896e-16
+    },
+    {
+     "E3_V_per_m": 31620.0,
+     "damping_left": 1.8077274110109747,
+     "sink_per_per_cent_W_m2_per_V2m2": 1.7185092171842886,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.0008622051676485764,
+     "MeV_per_s_per_ion": 610.0399120148033,
+     "electron_share_of_what_it_passes_on": 0.013750131585124913,
+     "mean_K_perp_MeV": 2.0677520146324504,
+     "energy_residual_over_power": 1.6217582660674555e-16
+    },
+    {
+     "E3_V_per_m": 46420.0,
+     "damping_left": 1.1085414195590948,
+     "sink_per_per_cent_W_m2_per_V2m2": 1.0538307023167082,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.001019057578345015,
+     "MeV_per_s_per_ion": 806.3652955587906,
+     "electron_share_of_what_it_passes_on": 0.015051404059458023,
+     "mean_K_perp_MeV": 2.8858442267922175,
+     "energy_residual_over_power": 1.405651100185711e-16
+    },
+    {
+     "E3_V_per_m": 68130.0,
+     "damping_left": 0.6289649573084433,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.597923154695097,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.0011499959608512575,
+     "MeV_per_s_per_ion": 985.6657430788589,
+     "electron_share_of_what_it_passes_on": 0.016953485938313792,
+     "mean_K_perp_MeV": 3.887128691686408,
+     "energy_residual_over_power": 1.2532052485101877e-16
+    },
+    {
+     "E3_V_per_m": 100000.0,
+     "damping_left": 0.3402598304924106,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.32346671925041764,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.0012923752618322244,
+     "MeV_per_s_per_ion": 1148.9440382256334,
+     "electron_share_of_what_it_passes_on": 0.019611278811646694,
+     "mean_K_perp_MeV": 5.164483038784423,
+     "energy_residual_over_power": 1.1032085604683487e-16
+    },
+    {
+     "E3_V_per_m": 146780.0,
+     "damping_left": 0.17805362758841145,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.1692660067552221,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.0014398001069318527,
+     "MeV_per_s_per_ion": 1295.4979379527504,
+     "electron_share_of_what_it_passes_on": 0.02317061625347582,
+     "mean_K_perp_MeV": 6.808954941885141,
+     "energy_residual_over_power": 1.0930513790073403e-16
+    },
+    {
+     "E3_V_per_m": 215440.0,
+     "damping_left": 0.0909294288852403,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.08644171720845809,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.00153764486510052,
+     "MeV_per_s_per_ion": 1425.449078384755,
+     "electron_share_of_what_it_passes_on": 0.027757411947488517,
+     "mean_K_perp_MeV": 8.908482760248706,
+     "energy_residual_over_power": 8.775063352577052e-17
+    },
+    {
+     "E3_V_per_m": 316230.0,
+     "damping_left": 0.04559804085600538,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.04334760485418965,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.0015386404396322173,
+     "MeV_per_s_per_ion": 1540.094303703754,
+     "electron_share_of_what_it_passes_on": 0.033426599093321796,
+     "mean_K_perp_MeV": 11.528699341139449,
+     "energy_residual_over_power": 1.6980330528870324e-16
+    },
+    {
+     "E3_V_per_m": 464160.0,
+     "damping_left": 0.022552234988275178,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.02143919678342567,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.0014433064820829598,
+     "MeV_per_s_per_ion": 1640.8869638496863,
+     "electron_share_of_what_it_passes_on": 0.04001843298769464,
+     "mean_K_perp_MeV": 14.648401993947799,
+     "energy_residual_over_power": 1.1866136879567247e-16
+    },
+    {
+     "E3_V_per_m": 681290.0,
+     "damping_left": 0.01103012567691022,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.01048574720226789,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.0012895135469931395,
+     "MeV_per_s_per_ion": 1728.7470141646563,
+     "electron_share_of_what_it_passes_on": 0.047014628432869084,
+     "mean_K_perp_MeV": 18.079968021396397,
+     "energy_residual_over_power": 1.0045641876211762e-16
+    },
+    {
+     "E3_V_per_m": 1000000.0,
+     "damping_left": 0.005342794070444117,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.005079106949227998,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.0011221980684506948,
+     "MeV_per_s_per_ion": 1803.7768634932117,
+     "electron_share_of_what_it_passes_on": 0.05369045114085495,
+     "mean_K_perp_MeV": 21.500583460184007,
+     "energy_residual_over_power": 1.58434210340886e-16
+    },
+    {
+     "E3_V_per_m": 1467800.0,
+     "damping_left": 0.0025666365885890683,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.0024399633527634633,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.0009715460113129174,
+     "MeV_per_s_per_ion": 1866.5823958474903,
+     "electron_share_of_what_it_passes_on": 0.059599214149924966,
+     "mean_K_perp_MeV": 24.66341898873108,
+     "energy_residual_over_power": 1.1776599299190067e-16
+    },
+    {
+     "E3_V_per_m": 2154430.0,
+     "damping_left": 0.0012251580082076666,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.0011646918206736408,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.0008445785494382113,
+     "MeV_per_s_per_ion": 1919.3350997307093,
+     "electron_share_of_what_it_passes_on": 0.06478311708449484,
+     "mean_K_perp_MeV": 27.538703535315214,
+     "energy_residual_over_power": 1.6013655615588222e-16
+    },
+    {
+     "E3_V_per_m": 3162280.0,
+     "damping_left": 0.000582052120946827,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.000553325644472796,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.0007334508978787688,
+     "MeV_per_s_per_ion": 1964.3018301731925,
+     "electron_share_of_what_it_passes_on": 0.06941045786547231,
+     "mean_K_perp_MeV": 30.174255131389657,
+     "energy_residual_over_power": 1.2632240209209562e-16
+    }
+   ]
+  },
+  "Os192 72+": {
+   "charge": 72,
+   "atomic_mass_u": 191.9614807,
+   "nearest_harmonics": {
+    "Omega_over_Omega_p": 0.3778822231995738,
+    "n3": {
+     "harmonic": 4,
+     "field_offset": 0.0012445062814658847,
+     "z_res_m": 0.3527756059403604,
+     "z_res_over_sigma_z": 1.346471778398322
+    },
+    "n5": {
+     "harmonic": 7,
+     "field_offset": -0.047299530577712856,
+     "z_res_m": null,
+     "z_res_over_sigma_z": null
+    },
+    "n13": {
+     "harmonic": 17,
+     "field_offset": 0.019646987693147988,
+     "z_res_m": 1.4016771273423845,
+     "z_res_over_sigma_z": 8.34331623418086
+    }
+   },
+   "linear_sink_per_per_cent_W_m2_per_V2m2": {
+    "n3": 0.8319968020223759,
+    "n5": 1.5472110145070734e-10,
+    "n13": 1.6030412233407435e-17
+   },
+   "per_cent_of_fuel_ions_for_a_linear_n3_sink_of_ten_times_its_electron_damping": 8.689937247866434e-05,
+   "damping_left_at_100_V_per_m_without_and_with_the_two_strong_waves": [
+    1.0001599811159365,
+    1.0001601922069479
+   ],
+   "n5_and_n13_V_per_m": [
+    196000.0,
+    387000.0
+   ],
+   "against_the_amplitude_of_n3": [
+    {
+     "E3_V_per_m": 100.0,
+     "damping_left": 1.0001601922069479,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.8321300814262654,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.0007027061108578284,
+     "MeV_per_s_per_ion": 0.002951810190757657,
+     "electron_share_of_what_it_passes_on": 0.008711445505109053,
+     "mean_K_perp_MeV": 0.24788219361687738,
+     "energy_residual_over_power": 2.803472011092771e-12
+    },
+    {
+     "E3_V_per_m": 150.0,
+     "damping_left": 1.0003603223637882,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.8322965890767449,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.00031416457583633046,
+     "MeV_per_s_per_ion": 0.006640322664488568,
+     "electron_share_of_what_it_passes_on": 0.008711182938559396,
+     "mean_K_perp_MeV": 0.24788866886439326,
+     "energy_residual_over_power": 1.2004512880994569e-12
+    },
+    {
+     "E3_V_per_m": 220.0,
+     "damping_left": 1.0007755388012125,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.832642047824829,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.00014785213909399744,
+     "MeV_per_s_per_ion": 0.014287624851651892,
+     "electron_share_of_what_it_passes_on": 0.008711636571758618,
+     "mean_K_perp_MeV": 0.2479020957828639,
+     "energy_residual_over_power": 5.639652113087732e-13
+    },
+    {
+     "E3_V_per_m": 320.0,
+     "damping_left": 1.0016436190695546,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.8333642878319883,
+     "taken_from_n5_and_n13_over_taken_from_n3": 7.170763453961089e-05,
+     "MeV_per_s_per_ion": 0.030252280253657608,
+     "electron_share_of_what_it_passes_on": 0.008713012056996075,
+     "mean_K_perp_MeV": 0.24793013457661842,
+     "energy_residual_over_power": 2.6412318703793235e-13
+    },
+    {
+     "E3_V_per_m": 460.0,
+     "damping_left": 1.0034089481111617,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.8348330359491226,
+     "taken_from_n5_and_n13_over_taken_from_n3": 3.6584166485078884e-05,
+     "MeV_per_s_per_ion": 0.0626214774016421,
+     "electron_share_of_what_it_passes_on": 0.008716010218000345,
+     "mean_K_perp_MeV": 0.24798702030171407,
+     "energy_residual_over_power": 1.2473427814032065e-13
+    },
+    {
+     "E3_V_per_m": 680.0,
+     "damping_left": 1.0075141000239742,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.8382485092123987,
+     "taken_from_n5_and_n13_over_taken_from_n3": 1.897155980713489e-05,
+     "MeV_per_s_per_ion": 0.13740134559207645,
+     "electron_share_of_what_it_passes_on": 0.008723155157730242,
+     "mean_K_perp_MeV": 0.24811862402769072,
+     "energy_residual_over_power": 6.255739843956102e-14
+    },
+    {
+     "E3_V_per_m": 1000.0,
+     "damping_left": 1.0165587582536237,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.8457736359348524,
+     "taken_from_n5_and_n13_over_taken_from_n3": 1.1664279225567046e-05,
+     "MeV_per_s_per_ion": 0.2998136078912199,
+     "electron_share_of_what_it_passes_on": 0.008739306951451581,
+     "mean_K_perp_MeV": 0.2484053761980636,
+     "energy_residual_over_power": 2.6069753877834318e-14
+    },
+    {
+     "E3_V_per_m": 1470.0,
+     "damping_left": 1.03727951047222,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.8630132355162226,
+     "taken_from_n5_and_n13_over_taken_from_n3": 1.0590335705988414e-05,
+     "MeV_per_s_per_ion": 0.6610721427987539,
+     "electron_share_of_what_it_passes_on": 0.008778218917697977,
+     "mean_K_perp_MeV": 0.249048140796276,
+     "energy_residual_over_power": 1.2363745163154068e-14
+    },
+    {
+     "E3_V_per_m": 2150.0,
+     "damping_left": 1.0864355301861242,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.9039108867183397,
+     "taken_from_n5_and_n13_over_taken_from_n3": 2.1017929447106125e-05,
+     "MeV_per_s_per_ion": 1.4811662115189392,
+     "electron_share_of_what_it_passes_on": 0.008879707626175194,
+     "mean_K_perp_MeV": 0.25053623556958726,
+     "energy_residual_over_power": 5.647655805380173e-15
+    },
+    {
+     "E3_V_per_m": 3160.0,
+     "damping_left": 1.2099014678724427,
+     "sink_per_per_cent_W_m2_per_V2m2": 1.0066341520320508,
+     "taken_from_n5_and_n13_over_taken_from_n3": 7.983139585026961e-05,
+     "MeV_per_s_per_ion": 3.56346605667293,
+     "electron_share_of_what_it_passes_on": 0.00915758904785853,
+     "mean_K_perp_MeV": 0.2545025801356571,
+     "energy_residual_over_power": 2.4667349933069444e-15
+    },
+    {
+     "E3_V_per_m": 4640.0,
+     "damping_left": 1.4886419600027878,
+     "sink_per_per_cent_W_m2_per_V2m2": 1.2385453500786412,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.00024207032523403956,
+     "MeV_per_s_per_ion": 9.454642739656062,
+     "electron_share_of_what_it_passes_on": 0.009736295748595188,
+     "mean_K_perp_MeV": 0.2666933036694056,
+     "energy_residual_over_power": 8.681805988554112e-16
+    },
+    {
+     "E3_V_per_m": 6810.0,
+     "damping_left": 1.9959777821242812,
+     "sink_per_per_cent_W_m2_per_V2m2": 1.6606471316351166,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.00042205444820538095,
+     "MeV_per_s_per_ion": 27.31158925117846,
+     "electron_share_of_what_it_passes_on": 0.010534698547409512,
+     "mean_K_perp_MeV": 0.3070822500423952,
+     "energy_residual_over_power": 4.945854368249914e-16
+    },
+    {
+     "E3_V_per_m": 10000.0,
+     "damping_left": 2.654318093360434,
+     "sink_per_per_cent_W_m2_per_V2m2": 2.208384165226011,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.0004901916770379594,
+     "MeV_per_s_per_ion": 78.32124661616113,
+     "electron_share_of_what_it_passes_on": 0.011355014244418324,
+     "mean_K_perp_MeV": 0.43170836425725173,
+     "energy_residual_over_power": 1.3750270164286343e-16
+    },
+    {
+     "E3_V_per_m": 14680.0,
+     "damping_left": 3.0480361089110297,
+     "sink_per_per_cent_W_m2_per_V2m2": 2.535956295062703,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.0005191662814923245,
+     "MeV_per_s_per_ion": 193.8257262221337,
+     "electron_share_of_what_it_passes_on": 0.012081861530453005,
+     "mean_K_perp_MeV": 0.7331630732101653,
+     "energy_residual_over_power": 1.9354291443359642e-16
+    },
+    {
+     "E3_V_per_m": 21540.0,
+     "damping_left": 2.766897092804695,
+     "sink_per_per_cent_W_m2_per_V2m2": 2.3020495327385153,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.000608760727957141,
+     "MeV_per_s_per_ion": 378.84581534325525,
+     "electron_share_of_what_it_passes_on": 0.01274466578314745,
+     "mean_K_perp_MeV": 1.2499860908417701,
+     "energy_residual_over_power": 1.4552378842828603e-16
+    },
+    {
+     "E3_V_per_m": 31620.0,
+     "damping_left": 2.0072988618251517,
+     "sink_per_per_cent_W_m2_per_V2m2": 1.6700662337416812,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.0007556790558161738,
+     "MeV_per_s_per_ion": 592.3489478332423,
+     "electron_share_of_what_it_passes_on": 0.013536420543871228,
+     "mean_K_perp_MeV": 1.9144679263035278,
+     "energy_residual_over_power": 1.213572850630284e-16
+    },
+    {
+     "E3_V_per_m": 46420.0,
+     "damping_left": 1.2477517613055846,
+     "sink_per_per_cent_W_m2_per_V2m2": 1.0381254751240334,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.0009089329677924709,
+     "MeV_per_s_per_ion": 793.6825238177153,
+     "electron_share_of_what_it_passes_on": 0.014718677609711364,
+     "mean_K_perp_MeV": 2.6801549592954164,
+     "energy_residual_over_power": 1.1104761782523508e-16
+    },
+    {
+     "E3_V_per_m": 68130.0,
+     "damping_left": 0.7098757554104027,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.5906143583346734,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.0010369390622349695,
+     "MeV_per_s_per_ion": 972.7987723068843,
+     "electron_share_of_what_it_passes_on": 0.01649914423010276,
+     "mean_K_perp_MeV": 3.5962584138765545,
+     "energy_residual_over_power": 1.02951513574454e-16
+    },
+    {
+     "E3_V_per_m": 100000.0,
+     "damping_left": 0.3842458833209057,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.31969134611325656,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.001147596978971442,
+     "MeV_per_s_per_ion": 1134.543419316546,
+     "electron_share_of_what_it_passes_on": 0.019038877988956513,
+     "mean_K_perp_MeV": 4.763027719864514,
+     "energy_residual_over_power": 1.2253867035504143e-16
+    },
+    {
+     "E3_V_per_m": 146780.0,
+     "damping_left": 0.20197864906954976,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.16804559010266515,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.0012675933044851405,
+     "MeV_per_s_per_ion": 1285.000150467217,
+     "electron_share_of_what_it_passes_on": 0.022490885793025467,
+     "mean_K_perp_MeV": 6.299960579914883,
+     "energy_residual_over_power": 2.0462936268011432e-16
+    },
+    {
+     "E3_V_per_m": 215440.0,
+     "damping_left": 0.10426731963696054,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.08675007649339604,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.0014089300854610337,
+     "MeV_per_s_per_ion": 1429.3090339442776,
+     "electron_share_of_what_it_passes_on": 0.026982092685248395,
+     "mean_K_perp_MeV": 8.336298219218955,
+     "energy_residual_over_power": 1.327698707975612e-16
+    },
+    {
+     "E3_V_per_m": 316230.0,
+     "damping_left": 0.05318293890766892,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.04424803509333193,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.0015329474638100696,
+     "MeV_per_s_per_ion": 1570.9324052013308,
+     "electron_share_of_what_it_passes_on": 0.03258852219932121,
+     "mean_K_perp_MeV": 10.997934883686705,
+     "energy_residual_over_power": 1.0212489990731158e-16
+    },
+    {
+     "E3_V_per_m": 464160.0,
+     "damping_left": 0.02684944391739457,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.022338651475351416,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.0015626244842846045,
+     "MeV_per_s_per_ion": 1708.6873977735154,
+     "electron_share_of_what_it_passes_on": 0.039189843716650005,
+     "mean_K_perp_MeV": 14.32120641767226,
+     "energy_residual_over_power": 7.885448059489803e-17
+    },
+    {
+     "E3_V_per_m": 681290.0,
+     "damping_left": 0.013395140853654518,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.011144714352879838,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.0014582873284006736,
+     "MeV_per_s_per_ion": 1836.3606026307866,
+     "electron_share_of_what_it_passes_on": 0.04633684467615045,
+     "mean_K_perp_MeV": 18.140320836664923,
+     "energy_residual_over_power": 1.189214048151085e-16
+    },
+    {
+     "E3_V_per_m": 1000000.0,
+     "damping_left": 0.006594787456635796,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.0054868420739382605,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.0012513378837810066,
+     "MeV_per_s_per_ion": 1947.4113693290224,
+     "electron_share_of_what_it_passes_on": 0.05340768899416972,
+     "mean_K_perp_MeV": 22.123413248589504,
+     "energy_residual_over_power": 1.1864154151325475e-16
+    },
+    {
+     "E3_V_per_m": 1467800.0,
+     "damping_left": 0.0032044782501438706,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.0026661156562699595,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.0010046680163154512,
+     "MeV_per_s_per_ion": 2038.1727282941833,
+     "electron_share_of_what_it_passes_on": 0.05980588638265047,
+     "mean_K_perp_MeV": 25.88829135010405,
+     "energy_residual_over_power": 1.9733524165225106e-16
+    },
+    {
+     "E3_V_per_m": 2154430.0,
+     "damping_left": 0.001538791964486649,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.0012802699934306215,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.000771674036703791,
+     "MeV_per_s_per_ion": 2108.111020707289,
+     "electron_share_of_what_it_passes_on": 0.06511220011599944,
+     "mean_K_perp_MeV": 29.12174941713151,
+     "energy_residual_over_power": 1.3752261139217378e-16
+    },
+    {
+     "E3_V_per_m": 3162280.0,
+     "damping_left": 0.0007318361852654261,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.0006088853657450895,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.0005803418431798778,
+     "MeV_per_s_per_ion": 2159.6345986700394,
+     "electron_share_of_what_it_passes_on": 0.06924497129360946,
+     "mean_K_perp_MeV": 31.70466928801058,
+     "energy_residual_over_power": 1.1428153846393224e-16
+    }
+   ]
+  },
+  "Pb208 78+": {
+   "charge": 78,
+   "atomic_mass_u": 207.9766525,
+   "nearest_harmonics": {
+    "Omega_over_Omega_p": 0.37784881770564344,
+    "n3": {
+     "harmonic": 4,
+     "field_offset": 0.0013330259901698227,
+     "z_res_m": 0.3651062845487356,
+     "z_res_over_sigma_z": 1.3935354372089146
+    },
+    "n5": {
+     "harmonic": 7,
+     "field_offset": -0.047215302631885336,
+     "z_res_m": null,
+     "z_res_over_sigma_z": null
+    },
+    "n13": {
+     "harmonic": 17,
+     "field_offset": 0.019737134359387065,
+     "z_res_m": 1.404889118734538,
+     "z_res_over_sigma_z": 8.362435230562726
+    }
+   },
+   "linear_sink_per_per_cent_W_m2_per_V2m2": {
+    "n3": 0.7516072047005503,
+    "n5": 1.0341262731374368e-10,
+    "n13": 5.39340924328367e-18
+   },
+   "per_cent_of_fuel_ions_for_a_linear_n3_sink_of_ten_times_its_electron_damping": 9.61938623629948e-05,
+   "damping_left_at_100_V_per_m_without_and_with_the_two_strong_waves": [
+    1.0002333418833655,
+    1.0002334880703356
+   ],
+   "n5_and_n13_V_per_m": [
+    196000.0,
+    387000.0
+   ],
+   "against_the_amplitude_of_n3": [
+    {
+     "E3_V_per_m": 100.0,
+     "damping_left": 1.0002334880703356,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.7517826960164262,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.0005200436102789142,
+     "MeV_per_s_per_ion": 0.002666307625153176,
+     "electron_share_of_what_it_passes_on": 0.00864307876500847,
+     "mean_K_perp_MeV": 0.24788507446391855,
+     "energy_residual_over_power": 3.5296610943833862e-12
+    },
+    {
+     "E3_V_per_m": 150.0,
+     "damping_left": 1.0005256713791153,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.7520023030963983,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.0002325276150456175,
+     "MeV_per_s_per_ion": 0.005999220140469478,
+     "electron_share_of_what_it_passes_on": 0.008643136613041662,
+     "mean_K_perp_MeV": 0.24789045300232612,
+     "energy_residual_over_power": 1.5120515956002103e-12
+    },
+    {
+     "E3_V_per_m": 220.0,
+     "damping_left": 1.0011328500749623,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.7524586629787375,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.00010949119327848986,
+     "MeV_per_s_per_ion": 0.012911232241911486,
+     "electron_share_of_what_it_passes_on": 0.008643936627173205,
+     "mean_K_perp_MeV": 0.24790160964027433,
+     "energy_residual_over_power": 7.092179253593036e-13
+    },
+    {
+     "E3_V_per_m": 320.0,
+     "damping_left": 1.0024062922965618,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.7534157913272616,
+     "taken_from_n5_and_n13_over_taken_from_n3": 5.323160257002008e-05,
+     "MeV_per_s_per_ion": 0.027349533874340023,
+     "electron_share_of_what_it_passes_on": 0.008645912127654549,
+     "mean_K_perp_MeV": 0.24792492440200836,
+     "energy_residual_over_power": 3.3150926355687005e-13
+    },
+    {
+     "E3_V_per_m": 460.0,
+     "damping_left": 1.0050109877971378,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.7553734992315456,
+     "taken_from_n5_and_n13_over_taken_from_n3": 2.7440857676658225e-05,
+     "MeV_per_s_per_ion": 0.05666063809606345,
+     "electron_share_of_what_it_passes_on": 0.00865011773065949,
+     "mean_K_perp_MeV": 0.2479722977995198,
+     "energy_residual_over_power": 1.6817438691373982e-13
+    },
+    {
+     "E3_V_per_m": 680.0,
+     "damping_left": 1.0111280593705414,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.7599711342977847,
+     "taken_from_n5_and_n13_over_taken_from_n3": 1.4970056348784673e-05,
+     "MeV_per_s_per_ion": 0.12457002735556938,
+     "electron_share_of_what_it_passes_on": 0.00866024154336561,
+     "mean_K_perp_MeV": 0.24808227931204563,
+     "energy_residual_over_power": 7.325074846442273e-14
+    },
+    {
+     "E3_V_per_m": 1000.0,
+     "damping_left": 1.0247575250332546,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.7702151388860987,
+     "taken_from_n5_and_n13_over_taken_from_n3": 1.1228472752127325e-05,
+     "MeV_per_s_per_ion": 0.27302917898126533,
+     "electron_share_of_what_it_passes_on": 0.008683574306657116,
+     "mean_K_perp_MeV": 0.24832386115975644,
+     "energy_residual_over_power": 3.2127361283219366e-14
+    },
+    {
+     "E3_V_per_m": 1470.0,
+     "damping_left": 1.0558511734215619,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.7935853490351761,
+     "taken_from_n5_and_n13_over_taken_from_n3": 1.5960162282526843e-05,
+     "MeV_per_s_per_ion": 0.6078933302004982,
+     "electron_share_of_what_it_passes_on": 0.00873957846883895,
+     "mean_K_perp_MeV": 0.24887486374683013,
+     "energy_residual_over_power": 1.5166633209744307e-14
+    },
+    {
+     "E3_V_per_m": 2150.0,
+     "damping_left": 1.1257640530658815,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.8461323730772091,
+     "taken_from_n5_and_n13_over_taken_from_n3": 4.1571627876165515e-05,
+     "MeV_per_s_per_ion": 1.3865177105949362,
+     "electron_share_of_what_it_passes_on": 0.00887389498743051,
+     "mean_K_perp_MeV": 0.2501888143512418,
+     "energy_residual_over_power": 6.453210872742736e-15
+    },
+    {
+     "E3_V_per_m": 3160.0,
+     "damping_left": 1.2817501161516878,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.9633726219253758,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.00013582704914694247,
+     "MeV_per_s_per_ion": 3.4105120334464183,
+     "electron_share_of_what_it_passes_on": 0.009185324533075584,
+     "mean_K_perp_MeV": 0.2537846876111677,
+     "energy_residual_over_power": 2.6972668290741348e-15
+    },
+    {
+     "E3_V_per_m": 4640.0,
+     "damping_left": 1.5842751017414376,
+     "sink_per_per_cent_W_m2_per_V2m2": 1.1907525806965618,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.00036703505118135363,
+     "MeV_per_s_per_ion": 9.090944379938497,
+     "electron_share_of_what_it_passes_on": 0.009739854224761934,
+     "mean_K_perp_MeV": 0.2646697797869514,
+     "energy_residual_over_power": 1.089412493558094e-15
+    },
+    {
+     "E3_V_per_m": 6810.0,
+     "damping_left": 2.0608443255411215,
+     "sink_per_per_cent_W_m2_per_V2m2": 1.5489454428429532,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.000667655180847164,
+     "MeV_per_s_per_ion": 25.480758009381855,
+     "electron_share_of_what_it_passes_on": 0.010435770896249821,
+     "mean_K_perp_MeV": 0.2985581196587135,
+     "energy_residual_over_power": 4.160283451794528e-16
+    },
+    {
+     "E3_V_per_m": 10000.0,
+     "damping_left": 2.6595213913389415,
+     "sink_per_per_cent_W_m2_per_V2m2": 1.99891543878558,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.000820049021621062,
+     "MeV_per_s_per_ion": 70.91572630648075,
+     "electron_share_of_what_it_passes_on": 0.01114961808586155,
+     "mean_K_perp_MeV": 0.3990370327920795,
+     "energy_residual_over_power": 1.4939164888009452e-16
+    },
+    {
+     "E3_V_per_m": 14680.0,
+     "damping_left": 3.124435869797382,
+     "sink_per_per_cent_W_m2_per_V2m2": 2.348348510364543,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.0007785295791197755,
+     "MeV_per_s_per_ion": 179.533201862488,
+     "electron_share_of_what_it_passes_on": 0.011815552419332699,
+     "mean_K_perp_MeV": 0.6541236966288572,
+     "energy_residual_over_power": 1.7655721265311685e-16
+    },
+    {
+     "E3_V_per_m": 21540.0,
+     "damping_left": 3.0354501435766132,
+     "sink_per_per_cent_W_m2_per_V2m2": 2.2814661974215023,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.000710610657842504,
+     "MeV_per_s_per_ion": 375.4966590720226,
+     "electron_share_of_what_it_passes_on": 0.012404108646861834,
+     "mean_K_perp_MeV": 1.1409743622064976,
+     "energy_residual_over_power": 1.8409190574451248e-16
+    },
+    {
+     "E3_V_per_m": 31620.0,
+     "damping_left": 2.3748207995144694,
+     "sink_per_per_cent_W_m2_per_V2m2": 1.7849324227877963,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.0007480650511553378,
+     "MeV_per_s_per_ion": 633.0855555710517,
+     "electron_share_of_what_it_passes_on": 0.01305130949708373,
+     "mean_K_perp_MeV": 1.834288599909558,
+     "energy_residual_over_power": 1.645607119174745e-16
+    },
+    {
+     "E3_V_per_m": 46420.0,
+     "damping_left": 1.5692967247091207,
+     "sink_per_per_cent_W_m2_per_V2m2": 1.1794947246043512,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.0009328925286008085,
+     "MeV_per_s_per_ion": 901.7857583928842,
+     "electron_share_of_what_it_passes_on": 0.014022048822279004,
+     "mean_K_perp_MeV": 2.6796921792555364,
+     "energy_residual_over_power": 1.6533426778816365e-16
+    },
+    {
+     "E3_V_per_m": 68130.0,
+     "damping_left": 0.9305401313093721,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.6994006669551202,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.0012276861953870637,
+     "MeV_per_s_per_ion": 1152.1998289450466,
+     "electron_share_of_what_it_passes_on": 0.015539554099040113,
+     "mean_K_perp_MeV": 3.697659311866123,
+     "energy_residual_over_power": 8.623972929987155e-17
+    },
+    {
+     "E3_V_per_m": 100000.0,
+     "damping_left": 0.5161445282013408,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.3879379460628941,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.0015461693475131279,
+     "MeV_per_s_per_ion": 1377.289930789155,
+     "electron_share_of_what_it_passes_on": 0.017771749817129187,
+     "mean_K_perp_MeV": 4.972759193007459,
+     "energy_residual_over_power": 8.552794123159556e-17
+    },
+    {
+     "E3_V_per_m": 146780.0,
+     "damping_left": 0.27453602710480557,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.20634325592183742,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.0018133298356359177,
+     "MeV_per_s_per_ion": 1578.7122826613136,
+     "electron_share_of_what_it_passes_on": 0.020885990630126985,
+     "mean_K_perp_MeV": 6.623690795702379,
+     "energy_residual_over_power": 9.152203805690671e-17
+    },
+    {
+     "E3_V_per_m": 215440.0,
+     "damping_left": 0.14194011953592078,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.1066832164792554,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.001978518631133134,
+     "MeV_per_s_per_ion": 1758.7306361390936,
+     "electron_share_of_what_it_passes_on": 0.025015909602162784,
+     "mean_K_perp_MeV": 8.767588907845152,
+     "energy_residual_over_power": 8.647040316411295e-17
+    },
+    {
+     "E3_V_per_m": 316230.0,
+     "damping_left": 0.07183425099433793,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.05399114059161206,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.002007054549280097,
+     "MeV_per_s_per_ion": 1917.748066807214,
+     "electron_share_of_what_it_passes_on": 0.03014826345456466,
+     "mean_K_perp_MeV": 11.45664782024079,
+     "energy_residual_over_power": 8.873138141480313e-17
+    },
+    {
+     "E3_V_per_m": 464160.0,
+     "damping_left": 0.03573369528030055,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.026857702823247943,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.0018928162006387628,
+     "MeV_per_s_per_ion": 2055.0277264110523,
+     "electron_share_of_what_it_passes_on": 0.03600949042057185,
+     "mean_K_perp_MeV": 14.605538675431433,
+     "energy_residual_over_power": 1.7167138342426282e-16
+    },
+    {
+     "E3_V_per_m": 681290.0,
+     "damping_left": 0.017521116168892004,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.013168997146934534,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.0016676057956601608,
+     "MeV_per_s_per_ion": 2170.363600834898,
+     "electron_share_of_what_it_passes_on": 0.04210148685844042,
+     "mean_K_perp_MeV": 17.985123665958376,
+     "energy_residual_over_power": 1.168012564379142e-16
+    },
+    {
+     "E3_V_per_m": 1000000.0,
+     "damping_left": 0.008489592936708324,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.00638083921620488,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.001395463520108618,
+     "MeV_per_s_per_ion": 2265.038337562224,
+     "electron_share_of_what_it_passes_on": 0.04788608079226409,
+     "mean_K_perp_MeV": 21.30729272979676,
+     "energy_residual_over_power": 9.37224525283183e-17
+    },
+    {
+     "E3_V_per_m": 1467800.0,
+     "damping_left": 0.00407475010151382,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.003062611533652086,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.001137252121838987,
+     "MeV_per_s_per_ion": 2341.5931460711718,
+     "electron_share_of_what_it_passes_on": 0.052963871429546304,
+     "mean_K_perp_MeV": 24.330028601360695,
+     "energy_residual_over_power": 7.455988969481814e-17
+    },
+    {
+     "E3_V_per_m": 2154430.0,
+     "damping_left": 0.0019412904005515234,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.0014590878514705423,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.0009203980908077433,
+     "MeV_per_s_per_ion": 2402.912150001305,
+     "electron_share_of_what_it_passes_on": 0.05715853043518453,
+     "mean_K_perp_MeV": 26.918475907926677,
+     "energy_residual_over_power": 6.002640053846375e-17
+    },
+    {
+     "E3_V_per_m": 3162280.0,
+     "damping_left": 0.0009196574887139989,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.0006912211943742566,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.0007436556818428145,
+     "MeV_per_s_per_ion": 2452.068907235112,
+     "electron_share_of_what_it_passes_on": 0.06053671725651057,
+     "mean_K_perp_MeV": 29.072267067396947,
+     "energy_residual_over_power": 1.110778396926701e-16
+    }
+   ]
+  },
+  "Th232 87+": {
+   "charge": 87,
+   "atomic_mass_u": 232.0380558,
+   "nearest_harmonics": {
+    "Omega_over_Omega_p": 0.3777444208228414,
+    "n3": {
+     "harmonic": 4,
+     "field_offset": 0.0016097634899121527,
+     "z_res_m": 0.40121858006729355,
+     "z_res_over_sigma_z": 1.531368626211044
+    },
+    "n5": {
+     "harmonic": 7,
+     "field_offset": -0.04695198238966947,
+     "z_res_m": null,
+     "z_res_over_sigma_z": null
+    },
+    "n13": {
+     "harmonic": 17,
+     "field_offset": 0.02001895818585875,
+     "z_res_m": 1.4148836766977966,
+     "z_res_over_sigma_z": 8.421926647010693
+    }
+   },
+   "linear_sink_per_per_cent_W_m2_per_V2m2": {
+    "n3": 0.3811775796444759,
+    "n5": 6.345269345155933e-11,
+    "n13": 1.1907762476599835e-18
+   },
+   "per_cent_of_fuel_ions_for_a_linear_n3_sink_of_ten_times_its_electron_damping": 0.0001896753740538312,
+   "damping_left_at_100_V_per_m_without_and_with_the_two_strong_waves": [
+    1.000120104275591,
+    1.0001201503199726
+   ],
+   "n5_and_n13_V_per_m": [
+    196000.0,
+    387000.0
+   ],
+   "against_the_amplitude_of_n3": [
+    {
+     "E3_V_per_m": 100.0,
+     "damping_left": 1.0001201503199726,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.3812233782526366,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.0006271733344944242,
+     "MeV_per_s_per_ion": 0.0013518986619517961,
+     "electron_share_of_what_it_passes_on": 0.008513203551355613,
+     "mean_K_perp_MeV": 0.24788734132005433,
+     "energy_residual_over_power": 7.678319456130637e-12
+    },
+    {
+     "E3_V_per_m": 150.0,
+     "damping_left": 1.0002702525732596,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.3812805938662437,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.00027964311368597046,
+     "MeV_per_s_per_ion": 0.003041171907697215,
+     "electron_share_of_what_it_passes_on": 0.008512965481533146,
+     "mean_K_perp_MeV": 0.24788973273828604,
+     "energy_residual_over_power": 3.448558996333715e-12
+    },
+    {
+     "E3_V_per_m": 220.0,
+     "damping_left": 1.0005811704984244,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.3813991088084261,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.0001308808466427128,
+     "MeV_per_s_per_ion": 0.006542958907443007,
+     "electron_share_of_what_it_passes_on": 0.008513271533034895,
+     "mean_K_perp_MeV": 0.2478946905907882,
+     "energy_residual_over_power": 1.6123983124849859e-12
+    },
+    {
+     "E3_V_per_m": 320.0,
+     "damping_left": 1.00122900646099,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.38164604935264346,
+     "taken_from_n5_and_n13_over_taken_from_n3": 6.276185062405906e-05,
+     "MeV_per_s_per_ion": 0.013850973682269802,
+     "electron_share_of_what_it_passes_on": 0.008514249296086065,
+     "mean_K_perp_MeV": 0.2479050397169412,
+     "energy_residual_over_power": 8.177376457464688e-13
+    },
+    {
+     "E3_V_per_m": 460.0,
+     "damping_left": 1.0025373824036277,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.3821447729277232,
+     "taken_from_n5_and_n13_over_taken_from_n3": 3.131856601175743e-05,
+     "MeV_per_s_per_ion": 0.028658239531535547,
+     "electron_share_of_what_it_passes_on": 0.008516378881194924,
+     "mean_K_perp_MeV": 0.24792601868751596,
+     "energy_residual_over_power": 3.631019034163927e-13
+    },
+    {
+     "E3_V_per_m": 680.0,
+     "damping_left": 1.0055341327294747,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.38328706696372833,
+     "taken_from_n5_and_n13_over_taken_from_n3": 1.5487225894747006e-05,
+     "MeV_per_s_per_ion": 0.06281177073134467,
+     "electron_share_of_what_it_passes_on": 0.008521364285836575,
+     "mean_K_perp_MeV": 0.24797445789087133,
+     "energy_residual_over_power": 1.8006293064693274e-13
+    },
+    {
+     "E3_V_per_m": 1000.0,
+     "damping_left": 1.0119271099103566,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.3857239265322593,
+     "taken_from_n5_and_n13_over_taken_from_n3": 8.699124237137023e-06,
+     "MeV_per_s_per_ion": 0.1367013102243127,
+     "electron_share_of_what_it_passes_on": 0.008532152645605631,
+     "mean_K_perp_MeV": 0.24807949259544804,
+     "energy_residual_over_power": 7.730621468268559e-14
+    },
+    {
+     "E3_V_per_m": 1470.0,
+     "damping_left": 1.0256828102717312,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.3909672911023227,
+     "taken_from_n5_and_n13_over_taken_from_n3": 6.5773046139883e-06,
+     "MeV_per_s_per_ion": 0.29941273699366133,
+     "electron_share_of_what_it_passes_on": 0.008555814497917131,
+     "mean_K_perp_MeV": 0.24831192637373833,
+     "energy_residual_over_power": 3.405560012155715e-14
+    },
+    {
+     "E3_V_per_m": 2150.0,
+     "damping_left": 1.055274514890305,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.40224698544638493,
+     "taken_from_n5_and_n13_over_taken_from_n3": 8.393966311839006e-06,
+     "MeV_per_s_per_ion": 0.658970060499278,
+     "electron_share_of_what_it_passes_on": 0.008608498129302752,
+     "mean_K_perp_MeV": 0.24883109755148722,
+     "energy_residual_over_power": 1.6996715570463973e-14
+    },
+    {
+     "E3_V_per_m": 3160.0,
+     "damping_left": 1.1243755259564716,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.4285867415955724,
+     "taken_from_n5_and_n13_over_taken_from_n3": 1.8286983788199082e-05,
+     "MeV_per_s_per_ion": 1.5167470506326046,
+     "electron_share_of_what_it_passes_on": 0.008740439842290046,
+     "mean_K_perp_MeV": 0.25010163923914563,
+     "energy_residual_over_power": 7.331272442860695e-15
+    },
+    {
+     "E3_V_per_m": 4640.0,
+     "damping_left": 1.2934002358077892,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.49301517139680745,
+     "taken_from_n5_and_n13_over_taken_from_n3": 5.595592770458809e-05,
+     "MeV_per_s_per_ion": 3.7619486719988617,
+     "electron_share_of_what_it_passes_on": 0.00908633235189419,
+     "mean_K_perp_MeV": 0.2536327069315553,
+     "energy_residual_over_power": 2.924419686589178e-15
+    },
+    {
+     "E3_V_per_m": 6810.0,
+     "damping_left": 1.675211939383439,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.6385532324457078,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.00016545980335118607,
+     "MeV_per_s_per_ion": 10.496765714059759,
+     "electron_share_of_what_it_passes_on": 0.009795230353534417,
+     "mean_K_perp_MeV": 0.265318815352648,
+     "energy_residual_over_power": 1.1486531154663184e-15
+    },
+    {
+     "E3_V_per_m": 10000.0,
+     "damping_left": 2.339716959264833,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.8918476475857019,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.0003297740402401261,
+     "MeV_per_s_per_ion": 31.617402402025316,
+     "electron_share_of_what_it_passes_on": 0.01069080814679323,
+     "mean_K_perp_MeV": 0.30559967504683366,
+     "energy_residual_over_power": 4.033975929641737e-16
+    },
+    {
+     "E3_V_per_m": 14680.0,
+     "damping_left": 3.1359155440705284,
+     "sink_per_per_cent_W_m2_per_V2m2": 1.1953406970582938,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.0004404429560556621,
+     "MeV_per_s_per_ion": 91.33292721707365,
+     "electron_share_of_what_it_passes_on": 0.01148326269587444,
+     "mean_K_perp_MeV": 0.4276262997421287,
+     "energy_residual_over_power": 2.9919421807185924e-16
+    },
+    {
+     "E3_V_per_m": 21540.0,
+     "damping_left": 3.619224897323363,
+     "sink_per_per_cent_W_m2_per_V2m2": 1.3795673865507463,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.0004868114607862723,
+     "MeV_per_s_per_ion": 226.95408547817635,
+     "electron_share_of_what_it_passes_on": 0.012137869371927257,
+     "mean_K_perp_MeV": 0.7208949125818862,
+     "energy_residual_over_power": 1.6494722421320979e-16
+    },
+    {
+     "E3_V_per_m": 31620.0,
+     "damping_left": 3.359720806933559,
+     "sink_per_per_cent_W_m2_per_V2m2": 1.2806502454681195,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.0005549466542602043,
+     "MeV_per_s_per_ion": 454.0331175076347,
+     "electron_share_of_what_it_passes_on": 0.012733584889387545,
+     "mean_K_perp_MeV": 1.2421644011626436,
+     "energy_residual_over_power": 6.530233645182509e-17
+    },
+    {
+     "E3_V_per_m": 46420.0,
+     "damping_left": 2.5419875524088913,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.9689486627136066,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.0006906248897761655,
+     "MeV_per_s_per_ion": 740.4627080863677,
+     "electron_share_of_what_it_passes_on": 0.01342345894489293,
+     "mean_K_perp_MeV": 1.960191320099428,
+     "energy_residual_over_power": 1.5858286746571185e-16
+    },
+    {
+     "E3_V_per_m": 68130.0,
+     "damping_left": 1.6700170554311153,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.6365730591542271,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.0008839769334235399,
+     "MeV_per_s_per_ion": 1048.0960621430042,
+     "electron_share_of_what_it_passes_on": 0.014420166531959738,
+     "mean_K_perp_MeV": 2.856453145005251,
+     "energy_residual_over_power": 1.1460048143380268e-16
+    },
+    {
+     "E3_V_per_m": 100000.0,
+     "damping_left": 1.0004023785442624,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.38133095732407873,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.001115321150026495,
+     "MeV_per_s_per_ion": 1352.9398589340503,
+     "electron_share_of_what_it_passes_on": 0.015926521129725205,
+     "mean_K_perp_MeV": 3.9740208638124344,
+     "energy_residual_over_power": 1.4732578079594598e-16
+    },
+    {
+     "E3_V_per_m": 146780.0,
+     "damping_left": 0.5624608007211589,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.21439744666378524,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.001349469814446455,
+     "MeV_per_s_per_ion": 1639.197820296083,
+     "electron_share_of_what_it_passes_on": 0.01813683705656914,
+     "mean_K_perp_MeV": 5.398202614566753,
+     "energy_residual_over_power": 1.993257451032236e-16
+    },
+    {
+     "E3_V_per_m": 215440.0,
+     "damping_left": 0.3026705171304193,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.11537121514951512,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.0015269640288153867,
+     "MeV_per_s_per_ion": 1900.6629719022847,
+     "electron_share_of_what_it_passes_on": 0.021203682849060226,
+     "mean_K_perp_MeV": 7.240652784193372,
+     "energy_residual_over_power": 1.5467319068160666e-16
+    },
+    {
+     "E3_V_per_m": 316230.0,
+     "damping_left": 0.15788303628354672,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.06018147363748331,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.0016076776206441791,
+     "MeV_per_s_per_ion": 2136.2836614623634,
+     "electron_share_of_what_it_passes_on": 0.025197507308134706,
+     "mean_K_perp_MeV": 9.600277415615126,
+     "energy_residual_over_power": 1.5806866558324406e-16
+    },
+    {
+     "E3_V_per_m": 464160.0,
+     "damping_left": 0.08041421131583819,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.030652094438390627,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.0015928079451773957,
+     "MeV_per_s_per_ion": 2344.115978967891,
+     "electron_share_of_what_it_passes_on": 0.030022687708075414,
+     "mean_K_perp_MeV": 12.487676593080142,
+     "energy_residual_over_power": 8.163820749634017e-17
+    },
+    {
+     "E3_V_per_m": 681290.0,
+     "damping_left": 0.04015453649227683,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.015306009031871865,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.0015066660688125438,
+     "MeV_per_s_per_ion": 2521.5765584185024,
+     "electron_share_of_what_it_passes_on": 0.03531084017751172,
+     "mean_K_perp_MeV": 15.744022467241365,
+     "energy_residual_over_power": 1.9036336911892787e-16
+    },
+    {
+     "E3_V_per_m": 1000000.0,
+     "damping_left": 0.019740854662579774,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.007524771200395525,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.0013740573468627607,
+     "MeV_per_s_per_ion": 2670.4346542917588,
+     "electron_share_of_what_it_passes_on": 0.040646700187107386,
+     "mean_K_perp_MeV": 19.146316818726056,
+     "energy_residual_over_power": 8.086131728987543e-17
+    },
+    {
+     "E3_V_per_m": 1467800.0,
+     "damping_left": 0.00959836383789937,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.0036586810962775445,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.0012095157699428655,
+     "MeV_per_s_per_ion": 2796.8914536770617,
+     "electron_share_of_what_it_passes_on": 0.04584440138850394,
+     "mean_K_perp_MeV": 22.576946749166463,
+     "energy_residual_over_power": 1.6904430413916712e-16
+    },
+    {
+     "E3_V_per_m": 2154430.0,
+     "damping_left": 0.004627498668750077,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.0017638987423621887,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.0010253747934736576,
+     "MeV_per_s_per_ion": 2904.529775345155,
+     "electron_share_of_what_it_passes_on": 0.050763020021855884,
+     "mean_K_perp_MeV": 25.92639145239195,
+     "energy_residual_over_power": 1.4435074677356578e-16
+    },
+    {
+     "E3_V_per_m": 3162280.0,
+     "damping_left": 0.0022133064860081373,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.0008436628093480018,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.0008383073880070482,
+     "MeV_per_s_per_ion": 2992.442315068674,
+     "electron_share_of_what_it_passes_on": 0.05515744541123852,
+     "mean_K_perp_MeV": 28.994282217645345,
+     "energy_residual_over_power": 1.2090992975061143e-16
+    }
+   ]
+  },
+  "U238 89+": {
+   "charge": 89,
+   "atomic_mass_u": 238.0507884,
+   "nearest_harmonics": {
+    "Omega_over_Omega_p": 0.3766675019220425,
+    "n3": {
+     "harmonic": 4,
+     "field_offset": 0.004473436304855971,
+     "z_res_m": 0.6688375217387232,
+     "z_res_over_sigma_z": 2.552814968468409
+    },
+    "n5": {
+     "harmonic": 7,
+     "field_offset": -0.04422715102435071,
+     "z_res_m": null,
+     "z_res_over_sigma_z": null
+    },
+    "n13": {
+     "harmonic": 17,
+     "field_offset": 0.022935264184221316,
+     "z_res_m": 1.5144393082663075,
+     "z_res_over_sigma_z": 9.014519692061354
+    }
+   },
+   "linear_sink_per_per_cent_W_m2_per_V2m2": {
+    "n3": 0.030164848361288434,
+    "n5": 6.429804103834498e-11,
+    "n13": 6.8172589747731295e-19
+   },
+   "per_cent_of_fuel_ions_for_a_linear_n3_sink_of_ten_times_its_electron_damping": 0.002396829552532577,
+   "damping_left_at_100_V_per_m_without_and_with_the_two_strong_waves": [
+    1.000005389797868,
+    1.000005412754811
+   ],
+   "n5_and_n13_V_per_m": [
+    196000.0,
+    387000.0
+   ],
+   "against_the_amplitude_of_n3": [
+    {
+     "E3_V_per_m": 100.0,
+     "damping_left": 1.000005412754811,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.030165011636216526,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.008024175735016908,
+     "MeV_per_s_per_ion": 0.00010767782438302887,
+     "electron_share_of_what_it_passes_on": 0.00860290048937251,
+     "mean_K_perp_MeV": 0.24788659411486794,
+     "energy_residual_over_power": 1.0457036386521315e-10
+    },
+    {
+     "E3_V_per_m": 150.0,
+     "damping_left": 1.0000121503065913,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.030165214873444302,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.003566478402525961,
+     "MeV_per_s_per_ion": 0.0002412053379249467,
+     "electron_share_of_what_it_passes_on": 0.00859752788074782,
+     "mean_K_perp_MeV": 0.2478867835787432,
+     "energy_residual_over_power": 4.9702738569274284e-11
+    },
+    {
+     "E3_V_per_m": 220.0,
+     "damping_left": 1.0000261115877747,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.03016563601337413,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.0016581418986244155,
+     "MeV_per_s_per_ion": 0.0005178800728884435,
+     "electron_share_of_what_it_passes_on": 0.008595233090751898,
+     "mean_K_perp_MeV": 0.24788717615794845,
+     "energy_residual_over_power": 2.103331599219934e-11
+    },
+    {
+     "E3_V_per_m": 320.0,
+     "damping_left": 1.0000552247150527,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.030166514206443795,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.000783900286466896,
+     "MeV_per_s_per_ion": 0.0010947557207153557,
+     "electron_share_of_what_it_passes_on": 0.008594219600598661,
+     "mean_K_perp_MeV": 0.24788799470648779,
+     "energy_residual_over_power": 1.0753419209894837e-11
+    },
+    {
+     "E3_V_per_m": 460.0,
+     "damping_left": 1.0001141172439596,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.030168290690647883,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.0003795200943527947,
+     "MeV_per_s_per_ion": 0.0022614291531993583,
+     "electron_share_of_what_it_passes_on": 0.008593831656107059,
+     "mean_K_perp_MeV": 0.2478896501738279,
+     "energy_residual_over_power": 4.934431837918135e-12
+    },
+    {
+     "E3_V_per_m": 680.0,
+     "damping_left": 1.000249474304663,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.03017237371585863,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.0001738476585541257,
+     "MeV_per_s_per_ion": 0.004941452500294793,
+     "electron_share_of_what_it_passes_on": 0.008593823209846859,
+     "mean_K_perp_MeV": 0.24789345320532258,
+     "energy_residual_over_power": 2.4523015730130557e-12
+    },
+    {
+     "E3_V_per_m": 1000.0,
+     "damping_left": 1.000540084876261,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.03018113993968307,
+     "taken_from_n5_and_n13_over_taken_from_n3": 8.056098743819714e-05,
+     "MeV_per_s_per_ion": 0.01068864004115323,
+     "electron_share_of_what_it_passes_on": 0.008594230267797797,
+     "mean_K_perp_MeV": 0.2479016094576219,
+     "energy_residual_over_power": 1.019765699004333e-12
+    },
+    {
+     "E3_V_per_m": 1470.0,
+     "damping_left": 1.001169856904976,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.030200136917431442,
+     "taken_from_n5_and_n13_over_taken_from_n3": 3.7456749179487675e-05,
+     "MeV_per_s_per_ion": 0.023110624180966117,
+     "electron_share_of_what_it_passes_on": 0.008595306031426045,
+     "mean_K_perp_MeV": 0.24791924225431405,
+     "energy_residual_over_power": 4.914433451939461e-13
+    },
+    {
+     "E3_V_per_m": 2150.0,
+     "damping_left": 1.0025157279824881,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.030240734914398437,
+     "taken_from_n5_and_n13_over_taken_from_n3": 1.768800816253812e-05,
+     "MeV_per_s_per_ion": 0.04950268661898109,
+     "electron_share_of_what_it_passes_on": 0.008597690577297756,
+     "mean_K_perp_MeV": 0.24795672293479315,
+     "energy_residual_over_power": 2.335733837951665e-13
+    },
+    {
+     "E3_V_per_m": 3160.0,
+     "damping_left": 1.0055006811179201,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.0303307755730943,
+     "taken_from_n5_and_n13_over_taken_from_n3": 8.376651685886372e-06,
+     "MeV_per_s_per_ion": 0.10725391296906196,
+     "electron_share_of_what_it_passes_on": 0.008603009816599698,
+     "mean_K_perp_MeV": 0.24803882292366555,
+     "energy_residual_over_power": 1.0591358854149887e-13
+    },
+    {
+     "E3_V_per_m": 4640.0,
+     "damping_left": 1.012189534539042,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.030532543822253323,
+     "taken_from_n5_and_n13_over_taken_from_n3": 4.095806224868834e-06,
+     "MeV_per_s_per_ion": 0.23278369411970534,
+     "electron_share_of_what_it_passes_on": 0.008614915670852315,
+     "mean_K_perp_MeV": 0.24821769174253278,
+     "energy_residual_over_power": 4.8774141466731734e-14
+    },
+    {
+     "E3_V_per_m": 6810.0,
+     "damping_left": 1.0278396761273974,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.031004627970098758,
+     "taken_from_n5_and_n13_over_taken_from_n3": 2.1754185936888648e-06,
+     "MeV_per_s_per_ion": 0.5091825597492838,
+     "electron_share_of_what_it_passes_on": 0.008642796297485194,
+     "mean_K_perp_MeV": 0.2486136790919152,
+     "energy_residual_over_power": 2.1817314031602433e-14
+    },
+    {
+     "E3_V_per_m": 10000.0,
+     "damping_left": 1.0668258856621862,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.03218064106889708,
+     "taken_from_n5_and_n13_over_taken_from_n3": 1.5188864324495143e-06,
+     "MeV_per_s_per_ion": 1.1395861907777163,
+     "electron_share_of_what_it_passes_on": 0.008713290944656202,
+     "mean_K_perp_MeV": 0.2495291397519827,
+     "energy_residual_over_power": 1.0262947365210257e-14
+    },
+    {
+     "E3_V_per_m": 14680.0,
+     "damping_left": 1.1680291828020564,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.03523342318078368,
+     "taken_from_n5_and_n13_over_taken_from_n3": 2.3656765573902883e-06,
+     "MeV_per_s_per_ion": 2.688808085962415,
+     "electron_share_of_what_it_passes_on": 0.008901810742918615,
+     "mean_K_perp_MeV": 0.25185664062457924,
+     "energy_residual_over_power": 4.3228523449446874e-15
+    },
+    {
+     "E3_V_per_m": 21540.0,
+     "damping_left": 1.4232406581791968,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.04293183863559582,
+     "taken_from_n5_and_n13_over_taken_from_n3": 7.710861533973616e-06,
+     "MeV_per_s_per_ion": 7.05384742970435,
+     "electron_share_of_what_it_passes_on": 0.009363740472020982,
+     "mean_K_perp_MeV": 0.25889847785387726,
+     "energy_residual_over_power": 1.5727417159116312e-15
+    },
+    {
+     "E3_V_per_m": 31620.0,
+     "damping_left": 1.9682167161913546,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.059370958786065284,
+     "taken_from_n5_and_n13_over_taken_from_n3": 2.2023893343233012e-05,
+     "MeV_per_s_per_ion": 21.021281368468614,
+     "electron_share_of_what_it_passes_on": 0.010162259451569396,
+     "mean_K_perp_MeV": 0.2837251557185361,
+     "energy_residual_over_power": 5.377019032414105e-16
+    },
+    {
+     "E3_V_per_m": 46420.0,
+     "damping_left": 2.7944017989991385,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.08429270652732061,
+     "taken_from_n5_and_n13_over_taken_from_n3": 4.328375676404471e-05,
+     "MeV_per_s_per_ion": 64.32368186084469,
+     "electron_share_of_what_it_passes_on": 0.011032752988079167,
+     "mean_K_perp_MeV": 0.36747321887889334,
+     "energy_residual_over_power": 2.565884438731947e-16
+    },
+    {
+     "E3_V_per_m": 68130.0,
+     "damping_left": 3.509675923571123,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.10586884203178785,
+     "taken_from_n5_and_n13_over_taken_from_n3": 6.836686844568432e-05,
+     "MeV_per_s_per_ion": 174.0309368040022,
+     "electron_share_of_what_it_passes_on": 0.011737416657159596,
+     "mean_K_perp_MeV": 0.592855596809838,
+     "energy_residual_over_power": 1.477342749928966e-16
+    },
+    {
+     "E3_V_per_m": 100000.0,
+     "damping_left": 3.561967934059336,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.10744622259867172,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.00010440155502655214,
+     "MeV_per_s_per_ion": 380.52948862224486,
+     "electron_share_of_what_it_passes_on": 0.012278619175230054,
+     "mean_K_perp_MeV": 1.037791879516234,
+     "energy_residual_over_power": 1.3689987694780201e-16
+    },
+    {
+     "E3_V_per_m": 146780.0,
+     "damping_left": 2.8782722118017334,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.08682264481150956,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.0001676309459641021,
+     "MeV_per_s_per_ion": 662.5084165970793,
+     "electron_share_of_what_it_passes_on": 0.012767554510496524,
+     "mean_K_perp_MeV": 1.6789425791856416,
+     "energy_residual_over_power": 1.0912795575553675e-16
+    },
+    {
+     "E3_V_per_m": 215440.0,
+     "damping_left": 1.938839584613707,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.058484802066735925,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.00027485970302673505,
+     "MeV_per_s_per_ion": 961.5389598532968,
+     "electron_share_of_what_it_passes_on": 0.01336551742421084,
+     "mean_K_perp_MeV": 2.423859647719077,
+     "energy_residual_over_power": 8.997999069551359e-17
+    },
+    {
+     "E3_V_per_m": 316230.0,
+     "damping_left": 1.1648150540393591,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.03513646947404326,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.0004350876369269086,
+     "MeV_per_s_per_ion": 1244.815534281459,
+     "electron_share_of_what_it_passes_on": 0.014246398444238799,
+     "mean_K_perp_MeV": 3.2534518217493105,
+     "energy_residual_over_power": 8.181384003701852e-17
+    },
+    {
+     "E3_V_per_m": 464160.0,
+     "damping_left": 0.656730571190926,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.019810178094196624,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.0006449893197157577,
+     "MeV_per_s_per_ion": 1512.36164496031,
+     "electron_share_of_what_it_passes_on": 0.015540227191786493,
+     "mean_K_perp_MeV": 4.23544208540504,
+     "energy_residual_over_power": 2.040358144620311e-16
+    },
+    {
+     "E3_V_per_m": 681290.0,
+     "damping_left": 0.3552952367170702,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.010717426939058501,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.0008869157560976942,
+     "MeV_per_s_per_ion": 1763.1586786400308,
+     "electron_share_of_what_it_passes_on": 0.017307915340574964,
+     "mean_K_perp_MeV": 5.431508651440981,
+     "energy_residual_over_power": 1.6411303152582503e-16
+    },
+    {
+     "E3_V_per_m": 1000000.0,
+     "damping_left": 0.18590185720982075,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.005607701332816138,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.001121726441478914,
+     "MeV_per_s_per_ion": 1988.0329968461342,
+     "electron_share_of_what_it_passes_on": 0.019562377172629132,
+     "mean_K_perp_MeV": 6.8613737019407,
+     "energy_residual_over_power": 1.6267329162365263e-16
+    },
+    {
+     "E3_V_per_m": 1467800.0,
+     "damping_left": 0.09479573119851999,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.0028594988569008144,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.0013025958534184502,
+     "MeV_per_s_per_ion": 2184.443734643314,
+     "electron_share_of_what_it_passes_on": 0.022370048525616172,
+     "mean_K_perp_MeV": 8.56631893072759,
+     "energy_residual_over_power": 1.1948311876522995e-16
+    },
+    {
+     "E3_V_per_m": 2154430.0,
+     "damping_left": 0.04752096968057629,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.001433462844395969,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.0014014314178172357,
+     "MeV_per_s_per_ion": 2359.452567044551,
+     "electron_share_of_what_it_passes_on": 0.025924187878888304,
+     "mean_K_perp_MeV": 10.669889820677188,
+     "energy_residual_over_power": 1.258382997068495e-16
+    },
+    {
+     "E3_V_per_m": 3162280.0,
+     "damping_left": 0.023562352759044305,
+     "sink_per_per_cent_W_m2_per_V2m2": 0.0007107547980117577,
+     "taken_from_n5_and_n13_over_taken_from_n3": 0.0014089641258118017,
+     "MeV_per_s_per_ion": 2520.482836156456,
+     "electron_share_of_what_it_passes_on": 0.030311811378325264,
+     "mean_K_perp_MeV": 13.275408310495434,
+     "energy_residual_over_power": 1.1410023478902002e-16
+    }
+   ]
+  }
+ }
+}

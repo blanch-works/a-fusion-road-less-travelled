@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "opentrap"
+version = "1.0.0"
+description = "Open-Trap Moonshot Lab — Stage 1 electrostatic kinetic dispersion, mirror pitch-mode & alpha-channeling verification suite"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=1.26",
+    "scipy>=1.12",
+    "matplotlib>=3.8",
+]
+
+[project.optional-dependencies]
+dev = [
+    "mpmath>=1.3",
+    "pytest>=8.0",
+]
+console = [
+    "psutil>=5.9",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+"opentrap.console" = ["static/*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+markers = [
+    "gpu: requires Warp (including its CPU backend) or a CUDA device",
+    "external: requires an input absent from the public export",
+]

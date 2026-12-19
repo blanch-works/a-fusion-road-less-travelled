@@ -1,0 +1,181 @@
+:root {
+  color-scheme: light dark;
+  --paper: #ffffff;
+  --panel: #f3f6f8;
+  --ink: #303841;
+  --muted: #52606c;
+  --blue: #176497;
+  --orange: #aa430a;
+  --green: #146f60;
+  --rule: #c8d3d9;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #141c23;
+    --panel: #202b34;
+    --ink: #e5ebef;
+    --muted: #b4c4cf;
+    --blue: #89ceff;
+    --orange: #ffb284;
+    --green: #7dddc4;
+    --rule: #495a66;
+  }
+}
+* { box-sizing: border-box }
+body {
+  margin: 0;
+  font: 1.0625rem/1.72 system-ui, "DejaVu Sans", sans-serif;
+  color: var(--ink);
+  background: var(--paper);
+  overflow-wrap: anywhere;
+}
+header { border-top: .3rem solid var(--blue); border-bottom: 1px solid var(--rule) }
+header nav, main, footer {
+  margin: auto;
+  width: min(100% - 2.4rem, 55rem);
+}
+header nav, .jump {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .4rem 1.3rem;
+  align-items: baseline;
+  font-size: .94rem;
+}
+header nav, .wide { width: min(100% - 2.4rem, 82rem) }
+main { padding-block: 2.8rem }
+header nav { padding: 1.15rem 0; font-weight: 650 }
+header a:first-child { margin-right: auto }
+header a { text-decoration: none }
+a { color: var(--blue); text-underline-offset: .2em }
+a:hover, a[aria-current] { text-decoration: underline; text-decoration-thickness: 2px }
+:focus-visible { outline: 3px solid var(--orange); outline-offset: 4px }
+:target { scroll-margin-top: 1.5rem }
+.skip {
+  position: absolute;
+  transform: translateY(-160%);
+  background: var(--paper);
+  padding: .7rem;
+  left: 1rem;
+}
+.skip:focus { transform: none }
+.jump { margin: 1.7rem 0 2.8rem; gap: .55rem 1.4rem; font-size: 1em }
+.jump a { font-weight: 600 }
+h1, h2, h3, h4, h5, h6 {
+  max-width: 42rem;
+  margin: 1.8em 0 .65em;
+  line-height: 1.24;
+  text-wrap: balance;
+}
+h1 { margin-top: 0; font-size: clamp(2rem, 5.5vw, 3.1rem); letter-spacing: -.035em }
+h2 { font-size: 1.62rem; letter-spacing: -.018em }
+h3 { font-size: 1.33rem }
+h4, h5, h6 { font-size: 1.12rem }
+p, ul, ol, dl, blockquote { max-width: 70ch; margin: 1em 0 }
+p + p { margin-top: 1.2em }
+ul, ol { padding-left: 1.6rem }
+li { margin-block: .35em }
+sup { font-size: .73em; line-height: 0; padding-left: .12em }
+blockquote { border-left: .24rem solid var(--green); padding-left: 1.2rem }
+.preview { color: var(--muted); font-size: .9rem; margin: 0 0 2rem }
+.scroll { overflow-x: auto; margin: 1.7rem 0; border: 1px solid var(--rule) }
+table { border-collapse: collapse; font-size: .93rem; line-height: 1.5; width: 100% }
+th, td { text-align: left; vertical-align: top; padding: .7rem; min-width: 8.5rem }
+th { border-bottom: 2px solid var(--blue) }
+tr:nth-child(even), thead { background: var(--panel) }
+figure { margin: 2.3rem 0; max-width: 100% }
+img { display: block; width: 100%; height: auto }
+figcaption { margin-top: .8rem; max-width: 75ch; font-size: .95rem; color: var(--muted) }
+figcaption strong { display: block; color: var(--ink) }
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(17rem, 100%), 1fr));
+  gap: 1.2rem;
+  margin-block: 1.4rem 3.5rem;
+}
+.cards article {
+  position: relative;
+  border: 1px solid var(--rule);
+  border-radius: .65rem;
+  padding: 1rem;
+  line-height: 1.5;
+}
+.cards article:hover, .cards article:focus-within { border-color: var(--blue); background: var(--panel) }
+.cards a::after { content: ""; position: absolute; inset: 0 }
+.cards figure { margin: 0 0 1.2rem }
+.cards img { aspect-ratio: 16/9; object-fit: contain }
+.cards h2, .cards h3 { margin: 0; font-size: 1.24em }
+.cards p { margin: .7rem 0 0 }
+.gloss { color: var(--muted) }
+.strip { display: flex; flex-wrap: wrap; gap: .6rem 1.25rem }
+.intro { display: flex; flex-direction: column }
+.intro p { margin: .25rem 0 }
+.intro figure { margin: 1.5rem 0 0 }
+.aka { color: var(--muted) }
+.aka span, .scope { font-weight: 650 }
+.detail { display: flow-root; max-width: 76ch }
+.detail table { float: right; width: 40%; margin: 0 0 1rem 1.5rem; line-height: 1.45 }
+.detail th, .detail td { min-width: 0; padding: .6rem }
+.detail td { width: 40%; font-variant-numeric: tabular-nums }
+.detail th, tbody th { border-bottom: 1px solid var(--rule) }
+.detail p { max-width: none }
+.detail p:first-child { margin-top: 0 }
+.read { margin-block: 2rem; font-weight: 700 }
+.placeholder {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: var(--panel);
+  border: 1px solid var(--rule);
+  padding: 1rem;
+}
+.placeholder figcaption { max-width: 48ch; margin: 0; text-align: center; font-size: 1em; line-height: 1.45 }
+.cards .placeholder { padding: .75rem }
+.industry { margin-block: 1rem; color: var(--muted) }
+.industry strong { color: var(--ink); margin-right: .35rem }
+.industry span + span::before { content: " · " }
+.problems { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(22rem, 100%), 1fr)); gap: 1rem 2rem }
+.problems article { border-top: 1px solid var(--rule); padding-block: 1rem }
+.problems h3 { margin: 0 }
+.problems p { line-height: 1.55; margin: .6rem 0 0 }
+section { margin: 2rem 0; border-top: 1px solid var(--rule) }
+.notes, .tests li { font-size: .96rem; line-height: 1.55 }
+.tests li { margin-block: 1rem }
+.tests li strong { color: var(--green) }
+.notes li:target { outline: 2px solid var(--green) }
+@media (max-width: 48rem) {
+  .detail table { float: none; width: 100%; margin: 0 0 1.5rem }
+}
+@media (max-width: 38rem) {
+  .intro figure { margin-top: .75rem }
+  .intro + h2 { margin-top: 1rem }
+  h1 { margin-bottom: .45rem }
+  header nav { padding-block: .65rem }
+  main { padding-block: 1.6rem }
+  header nav { gap: .45rem .9rem }
+  header a:first-child { flex-basis: 100% }
+}
+@media print {
+  :root {
+    color-scheme: light;
+    --paper: white;
+    --panel: white;
+    --ink: black;
+    --muted: black;
+    --blue: black;
+    --green: black;
+    --orange: black;
+    --rule: gray;
+  }
+  body { font-size: 10pt }
+  header, .jump, .skip, footer { display: none }
+  h1, h2, h3, h4, h5, h6, dt { break-after: avoid }
+  tr, article, figure { break-inside: avoid }
+  img { max-height: 80vh; object-fit: contain }
+  .scroll { overflow: visible }
+  table { table-layout: fixed; font-size: 8pt }
+  .detail table { float: none; width: 100%; margin: 0 0 1rem }
+  th, td { min-width: 0; padding: .25em }
+  .cards { grid-template-columns: 1fr 1fr }
+  .cards article { break-inside: avoid }
+}

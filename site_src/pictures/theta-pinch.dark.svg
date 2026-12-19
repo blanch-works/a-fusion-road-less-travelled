@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540">
+  <title>Theta pinch</title>
+  <desc>The magnetic field presses in from the sides. Moving pistons cap the ends of the hot column.</desc>
+  <rect id="paper" width="960" height="540" fill="#141c23" />
+  <g fill="none">
+    <path d="M197 191.0 H763 L763 349.0 H197Z" fill="#89ceff" opacity="0.022" />
+    <path d="M197 195.0 H763 L763 345.0 H197Z" fill="#89ceff" opacity="0.022" />
+    <path d="M197 198.9 H763 L763 341.1 H197Z" fill="#89ceff" opacity="0.022" />
+    <path d="M197 202.9 H763 L763 337.1 H197Z" fill="#89ceff" opacity="0.022" />
+    <path d="M197 206.9 H763 L763 333.1 H197Z" fill="#89ceff" opacity="0.022" />
+    <path d="M197 210.9 H763 L763 329.1 H197Z" fill="#89ceff" opacity="0.022" />
+    <path d="M197 214.8 H763 L763 325.2 H197Z" fill="#89ceff" opacity="0.022" />
+    <path d="M197 218.8 H763 L763 321.2 H197Z" fill="#89ceff" opacity="0.022" />
+    <path d="M197 222.8 H763 L763 317.2 H197Z" fill="#89ceff" opacity="0.022" />
+    <path d="M197 226.7 H763 L763 313.3 H197Z" fill="#89ceff" opacity="0.022" />
+    <path d="M197 230.7 H763 L763 309.3 H197Z" fill="#89ceff" opacity="0.022" />
+    <path d="M197 234.7 H763 L763 305.3 H197Z" fill="#89ceff" opacity="0.022" />
+    <path d="M197 238.6 H763 L763 301.4 H197Z" fill="#89ceff" opacity="0.022" />
+    <path d="M197 242.6 H763 L763 297.4 H197Z" fill="#89ceff" opacity="0.022" />
+    <path d="M197 246.6 H763 L763 293.4 H197Z" fill="#89ceff" opacity="0.022" />
+    <path d="M197 250.6 H763 L763 289.4 H197Z" fill="#89ceff" opacity="0.022" />
+    <path d="M197 254.5 H763 L763 285.5 H197Z" fill="#89ceff" opacity="0.022" />
+    <path d="M197 258.5 H763 L763 281.5 H197Z" fill="#89ceff" opacity="0.022" />
+    <path d="M197 262.5 H763 L763 277.5 H197Z" fill="#89ceff" opacity="0.022" />
+    <path d="M197 266.4 H763 L763 273.6 H197Z" fill="#89ceff" opacity="0.022" />
+    <path d="M197 371.1 H763" stroke="#b4c4cf" stroke-width="1.8" opacity="0.8" />
+    <path d="M197 349 H763" stroke="#89ceff" stroke-width="1.6" opacity="0.78" />
+    <path d="M197 313.5 H763" stroke="#b4c4cf" stroke-width="1.4" opacity="0.5" />
+    <path d="M197 168.9 H763" stroke="#b4c4cf" stroke-width="1.8" opacity="0.8" />
+    <path d="M197 191 H763" stroke="#89ceff" stroke-width="1.6" opacity="0.78" />
+    <path d="M197 226.5 H763" stroke="#b4c4cf" stroke-width="1.4" opacity="0.5" />
+    <path d="M280 150 a11 120 0 0 1 0 240" stroke="#b4c4cf" stroke-width="1.4" opacity="0.36" />
+    <g transform="translate(280.0 129.0) rotate(0.00)">
+      <rect x="-19.5" y="-21.0" width="39" height="42" fill="#202b34" stroke="#e5ebef" stroke-width="2.4" />
+      <path d="M-18.5,-16.0 -14.5,-20.0 M-18.5,-8.0 -6.5,-20.0 M-18.5,0.0 1.5,-20.0 M-18.5,8.0 9.5,-20.0 M-18.5,16.0 17.5,-20.0 M-14.5,20.0 18.5,-13.0 M-6.5,20.0 18.5,-5.0 M1.5,20.0 18.5,3.0 M9.5,20.0 18.5,11.0 M17.5,20.0 18.5,19.0" stroke="#b4c4cf" stroke-width="1.3" opacity="0.55" />
+    </g>
+    <g transform="translate(280.0 411.0) rotate(0.00)">
+      <rect x="-19.5" y="-21.0" width="39" height="42" fill="#202b34" stroke="#e5ebef" stroke-width="2.4" />
+      <path d="M-18.5,-16.0 -14.5,-20.0 M-18.5,-8.0 -6.5,-20.0 M-18.5,0.0 1.5,-20.0 M-18.5,8.0 9.5,-20.0 M-18.5,16.0 17.5,-20.0 M-14.5,20.0 18.5,-13.0 M-6.5,20.0 18.5,-5.0 M1.5,20.0 18.5,3.0 M9.5,20.0 18.5,11.0 M17.5,20.0 18.5,19.0" stroke="#b4c4cf" stroke-width="1.3" opacity="0.55" />
+    </g>
+    <path d="M377 150 a11 120 0 0 1 0 240" stroke="#b4c4cf" stroke-width="1.4" opacity="0.36" />
+    <g transform="translate(377.0 129.0) rotate(0.00)">
+      <rect x="-19.5" y="-21.0" width="39" height="42" fill="#202b34" stroke="#e5ebef" stroke-width="2.4" />
+      <path d="M-18.5,-16.0 -14.5,-20.0 M-18.5,-8.0 -6.5,-20.0 M-18.5,0.0 1.5,-20.0 M-18.5,8.0 9.5,-20.0 M-18.5,16.0 17.5,-20.0 M-14.5,20.0 18.5,-13.0 M-6.5,20.0 18.5,-5.0 M1.5,20.0 18.5,3.0 M9.5,20.0 18.5,11.0 M17.5,20.0 18.5,19.0" stroke="#b4c4cf" stroke-width="1.3" opacity="0.55" />
+    </g>
+    <g transform="translate(377.0 411.0) rotate(0.00)">
+      <rect x="-19.5" y="-21.0" width="39" height="42" fill="#202b34" stroke="#e5ebef" stroke-width="2.4" />
+      <path d="M-18.5,-16.0 -14.5,-20.0 M-18.5,-8.0 -6.5,-20.0 M-18.5,0.0 1.5,-20.0 M-18.5,8.0 9.5,-20.0 M-18.5,16.0 17.5,-20.0 M-14.5,20.0 18.5,-13.0 M-6.5,20.0 18.5,-5.0 M1.5,20.0 18.5,3.0 M9.5,20.0 18.5,11.0 M17.5,20.0 18.5,19.0" stroke="#b4c4cf" stroke-width="1.3" opacity="0.55" />
+    </g>
+    <path d="M583 150 a11 120 0 0 1 0 240" stroke="#b4c4cf" stroke-width="1.4" opacity="0.36" />
+    <g transform="translate(583.0 129.0) rotate(0.00)">
+      <rect x="-19.5" y="-21.0" width="39" height="42" fill="#202b34" stroke="#e5ebef" stroke-width="2.4" />
+      <path d="M-18.5,-16.0 -14.5,-20.0 M-18.5,-8.0 -6.5,-20.0 M-18.5,0.0 1.5,-20.0 M-18.5,8.0 9.5,-20.0 M-18.5,16.0 17.5,-20.0 M-14.5,20.0 18.5,-13.0 M-6.5,20.0 18.5,-5.0 M1.5,20.0 18.5,3.0 M9.5,20.0 18.5,11.0 M17.5,20.0 18.5,19.0" stroke="#b4c4cf" stroke-width="1.3" opacity="0.55" />
+    </g>
+    <g transform="translate(583.0 411.0) rotate(0.00)">
+      <rect x="-19.5" y="-21.0" width="39" height="42" fill="#202b34" stroke="#e5ebef" stroke-width="2.4" />
+      <path d="M-18.5,-16.0 -14.5,-20.0 M-18.5,-8.0 -6.5,-20.0 M-18.5,0.0 1.5,-20.0 M-18.5,8.0 9.5,-20.0 M-18.5,16.0 17.5,-20.0 M-14.5,20.0 18.5,-13.0 M-6.5,20.0 18.5,-5.0 M1.5,20.0 18.5,3.0 M9.5,20.0 18.5,11.0 M17.5,20.0 18.5,19.0" stroke="#b4c4cf" stroke-width="1.3" opacity="0.55" />
+    </g>
+    <path d="M680 150 a11 120 0 0 1 0 240" stroke="#b4c4cf" stroke-width="1.4" opacity="0.36" />
+    <g transform="translate(680.0 129.0) rotate(0.00)">
+      <rect x="-19.5" y="-21.0" width="39" height="42" fill="#202b34" stroke="#e5ebef" stroke-width="2.4" />
+      <path d="M-18.5,-16.0 -14.5,-20.0 M-18.5,-8.0 -6.5,-20.0 M-18.5,0.0 1.5,-20.0 M-18.5,8.0 9.5,-20.0 M-18.5,16.0 17.5,-20.0 M-14.5,20.0 18.5,-13.0 M-6.5,20.0 18.5,-5.0 M1.5,20.0 18.5,3.0 M9.5,20.0 18.5,11.0 M17.5,20.0 18.5,19.0" stroke="#b4c4cf" stroke-width="1.3" opacity="0.55" />
+    </g>
+    <g transform="translate(680.0 411.0) rotate(0.00)">
+      <rect x="-19.5" y="-21.0" width="39" height="42" fill="#202b34" stroke="#e5ebef" stroke-width="2.4" />
+      <path d="M-18.5,-16.0 -14.5,-20.0 M-18.5,-8.0 -6.5,-20.0 M-18.5,0.0 1.5,-20.0 M-18.5,8.0 9.5,-20.0 M-18.5,16.0 17.5,-20.0 M-14.5,20.0 18.5,-13.0 M-6.5,20.0 18.5,-5.0 M1.5,20.0 18.5,3.0 M9.5,20.0 18.5,11.0 M17.5,20.0 18.5,19.0" stroke="#b4c4cf" stroke-width="1.3" opacity="0.55" />
+    </g>
+    <g transform="translate(142.0 270.0) rotate(0.00)">
+      <rect x="-39.0" y="-117.0" width="78" height="234" fill="#202b34" stroke="#e5ebef" stroke-width="2.4" />
+      <path d="M-38.0,-112.0 -34.0,-116.0 M-38.0,-104.0 -26.0,-116.0 M-38.0,-96.0 -18.0,-116.0 M-38.0,-88.0 -10.0,-116.0 M-38.0,-80.0 -2.0,-116.0 M-38.0,-72.0 6.0,-116.0 M-38.0,-64.0 14.0,-116.0 M-38.0,-56.0 22.0,-116.0 M-38.0,-48.0 30.0,-116.0 M-38.0,-40.0 38.0,-116.0 M-38.0,-32.0 38.0,-108.0 M-38.0,-24.0 38.0,-100.0 M-38.0,-16.0 38.0,-92.0 M-38.0,-8.0 38.0,-84.0 M-38.0,0.0 38.0,-76.0 M-38.0,8.0 38.0,-68.0 M-38.0,16.0 38.0,-60.0 M-38.0,24.0 38.0,-52.0 M-38.0,32.0 38.0,-44.0 M-38.0,40.0 38.0,-36.0 M-38.0,48.0 38.0,-28.0 M-38.0,56.0 38.0,-20.0 M-38.0,64.0 38.0,-12.0 M-38.0,72.0 38.0,-4.0 M-38.0,80.0 38.0,4.0 M-38.0,88.0 38.0,12.0 M-38.0,96.0 38.0,20.0 M-38.0,104.0 38.0,28.0 M-38.0,112.0 38.0,36.0 M-34.0,116.0 38.0,44.0 M-26.0,116.0 38.0,52.0 M-18.0,116.0 38.0,60.0 M-10.0,116.0 38.0,68.0 M-2.0,116.0 38.0,76.0 M6.0,116.0 38.0,84.0 M14.0,116.0 38.0,92.0 M22.0,116.0 38.0,100.0 M30.0,116.0 38.0,108.0" stroke="#b4c4cf" stroke-width="1.3" opacity="0.55" />
+    </g>
+    <path d="M189 154V386" stroke="#7dddc4" stroke-width="14" opacity="0.6" />
+    <g transform="translate(818.0 270.0) rotate(0.00)">
+      <rect x="-39.0" y="-117.0" width="78" height="234" fill="#202b34" stroke="#e5ebef" stroke-width="2.4" />
+      <path d="M-38.0,-112.0 -34.0,-116.0 M-38.0,-104.0 -26.0,-116.0 M-38.0,-96.0 -18.0,-116.0 M-38.0,-88.0 -10.0,-116.0 M-38.0,-80.0 -2.0,-116.0 M-38.0,-72.0 6.0,-116.0 M-38.0,-64.0 14.0,-116.0 M-38.0,-56.0 22.0,-116.0 M-38.0,-48.0 30.0,-116.0 M-38.0,-40.0 38.0,-116.0 M-38.0,-32.0 38.0,-108.0 M-38.0,-24.0 38.0,-100.0 M-38.0,-16.0 38.0,-92.0 M-38.0,-8.0 38.0,-84.0 M-38.0,0.0 38.0,-76.0 M-38.0,8.0 38.0,-68.0 M-38.0,16.0 38.0,-60.0 M-38.0,24.0 38.0,-52.0 M-38.0,32.0 38.0,-44.0 M-38.0,40.0 38.0,-36.0 M-38.0,48.0 38.0,-28.0 M-38.0,56.0 38.0,-20.0 M-38.0,64.0 38.0,-12.0 M-38.0,72.0 38.0,-4.0 M-38.0,80.0 38.0,4.0 M-38.0,88.0 38.0,12.0 M-38.0,96.0 38.0,20.0 M-38.0,104.0 38.0,28.0 M-38.0,112.0 38.0,36.0 M-34.0,116.0 38.0,44.0 M-26.0,116.0 38.0,52.0 M-18.0,116.0 38.0,60.0 M-10.0,116.0 38.0,68.0 M-2.0,116.0 38.0,76.0 M6.0,116.0 38.0,84.0 M14.0,116.0 38.0,92.0 M22.0,116.0 38.0,100.0 M30.0,116.0 38.0,108.0" stroke="#b4c4cf" stroke-width="1.3" opacity="0.55" />
+    </g>
+    <path d="M771 154V386" stroke="#7dddc4" stroke-width="14" opacity="0.6" />
+    <path d="M480 117V205" stroke="#ffb284" stroke-width="3.5" opacity="1" />
+    <polygon points="480.0,205.0 472.0,186.0 480.0,190.0 488.0,186.0" fill="#ffb284" />
+    <path d="M480 423V335" stroke="#ffb284" stroke-width="3.5" opacity="1" />
+    <polygon points="480.0,335.0 488.0,354.0 480.0,350.0 472.0,354.0" fill="#ffb284" />
+  </g>
+  <g id="labels" font-family="DejaVu Sans, sans-serif" font-weight="400" text-anchor="middle">
+    <polyline points="140.0,73.0 140.0,153.0" stroke="#b4c4cf" stroke-width="1.6" fill="none" />
+    <circle cx="140" cy="153" r="3" fill="#e5ebef" />
+    <text x="196" y="56" font-size="37" fill="#e5ebef">Moving piston</text>
+    <polyline points="680.0,73.0 680.0,110.0" stroke="#b4c4cf" stroke-width="1.6" fill="none" />
+    <circle cx="680" cy="110" r="3" fill="#e5ebef" />
+    <text x="724" y="56" font-size="37" fill="#e5ebef">Ring magnets</text>
+    <polyline points="189.0,470.0 189.0,382.0" stroke="#b4c4cf" stroke-width="1.6" fill="none" />
+    <circle cx="189" cy="382" r="3" fill="#e5ebef" />
+    <text x="185" y="510" font-size="37" fill="#e5ebef">Frozen face</text>
+    <polyline points="531.0,470.0 531.0,324.0" stroke="#b4c4cf" stroke-width="1.6" fill="none" />
+    <circle cx="531" cy="324" r="3" fill="#e5ebef" />
+    <text x="649" y="510" font-size="37" fill="#e5ebef">Hot plasma</text>
+  </g>
+</svg>

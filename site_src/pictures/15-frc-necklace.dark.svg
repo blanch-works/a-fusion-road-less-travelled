@@ -1,0 +1,245 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" font-family="DejaVu Sans, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+  <title>Neighbouring plasma rings in a solenoid</title>
+  <desc>Small closed plasmas share a long solenoid. An arrow shows the proposed transfer of helium energy between neighbouring rings.</desc>
+  <rect id="paper" width="960" height="540" fill="#141c23" />
+  <g id="machine">
+    <circle cx="83" cy="104" r="10" stroke="#e5ebef" fill="none" stroke-width="2.6" />
+    <polyline points="73.00,104.10 83.10,94.00" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="75.93,111.07 90.07,96.93" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="82.90,114.00 93.00,103.90" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="116" cy="104" r="10" stroke="#e5ebef" fill="none" stroke-width="2.6" />
+    <polyline points="106.00,104.10 116.10,94.00" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="108.93,111.07 123.07,96.93" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="115.90,114.00 126.00,103.90" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="149" cy="104" r="10" stroke="#e5ebef" fill="none" stroke-width="2.6" />
+    <polyline points="139.00,104.10 149.10,94.00" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="141.93,111.07 156.07,96.93" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="148.90,114.00 159.00,103.90" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="182" cy="104" r="10" stroke="#e5ebef" fill="none" stroke-width="2.6" />
+    <polyline points="172.00,104.10 182.10,94.00" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="174.93,111.07 189.07,96.93" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="181.90,114.00 192.00,103.90" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="215" cy="104" r="10" stroke="#e5ebef" fill="none" stroke-width="2.6" />
+    <polyline points="205.00,104.10 215.10,94.00" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="207.93,111.07 222.07,96.93" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="214.90,114.00 225.00,103.90" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="248" cy="104" r="10" stroke="#e5ebef" fill="none" stroke-width="2.6" />
+    <polyline points="238.00,104.10 248.10,94.00" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="240.93,111.07 255.07,96.93" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="247.90,114.00 258.00,103.90" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="281" cy="104" r="10" stroke="#e5ebef" fill="none" stroke-width="2.6" />
+    <polyline points="271.00,104.10 281.10,94.00" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="273.93,111.07 288.07,96.93" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="280.90,114.00 291.00,103.90" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="314" cy="104" r="10" stroke="#e5ebef" fill="none" stroke-width="2.6" />
+    <polyline points="304.00,104.10 314.10,94.00" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="306.93,111.07 321.07,96.93" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="313.90,114.00 324.00,103.90" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="347" cy="104" r="10" stroke="#e5ebef" fill="none" stroke-width="2.6" />
+    <polyline points="337.00,104.10 347.10,94.00" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="339.93,111.07 354.07,96.93" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="346.90,114.00 357.00,103.90" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="380" cy="104" r="10" stroke="#e5ebef" fill="none" stroke-width="2.6" />
+    <polyline points="370.00,104.10 380.10,94.00" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="372.93,111.07 387.07,96.93" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="379.90,114.00 390.00,103.90" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="413" cy="104" r="10" stroke="#e5ebef" fill="none" stroke-width="2.6" />
+    <polyline points="403.00,104.10 413.10,94.00" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="405.93,111.07 420.07,96.93" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="412.90,114.00 423.00,103.90" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="446" cy="104" r="10" stroke="#e5ebef" fill="none" stroke-width="2.6" />
+    <polyline points="436.00,104.10 446.10,94.00" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="438.93,111.07 453.07,96.93" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="445.90,114.00 456.00,103.90" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="479" cy="104" r="10" stroke="#e5ebef" fill="none" stroke-width="2.6" />
+    <polyline points="469.00,104.10 479.10,94.00" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="471.93,111.07 486.07,96.93" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="478.90,114.00 489.00,103.90" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="512" cy="104" r="10" stroke="#e5ebef" fill="none" stroke-width="2.6" />
+    <polyline points="502.00,104.10 512.10,94.00" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="504.93,111.07 519.07,96.93" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="511.90,114.00 522.00,103.90" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="545" cy="104" r="10" stroke="#e5ebef" fill="none" stroke-width="2.6" />
+    <polyline points="535.00,104.10 545.10,94.00" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="537.93,111.07 552.07,96.93" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="544.90,114.00 555.00,103.90" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="578" cy="104" r="10" stroke="#e5ebef" fill="none" stroke-width="2.6" />
+    <polyline points="568.00,104.10 578.10,94.00" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="570.93,111.07 585.07,96.93" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="577.90,114.00 588.00,103.90" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="611" cy="104" r="10" stroke="#e5ebef" fill="none" stroke-width="2.6" />
+    <polyline points="601.00,104.10 611.10,94.00" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="603.93,111.07 618.07,96.93" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="610.90,114.00 621.00,103.90" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="644" cy="104" r="10" stroke="#e5ebef" fill="none" stroke-width="2.6" />
+    <polyline points="634.00,104.10 644.10,94.00" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="636.93,111.07 651.07,96.93" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="643.90,114.00 654.00,103.90" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="677" cy="104" r="10" stroke="#e5ebef" fill="none" stroke-width="2.6" />
+    <polyline points="667.00,104.10 677.10,94.00" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="669.93,111.07 684.07,96.93" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="676.90,114.00 687.00,103.90" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="710" cy="104" r="10" stroke="#e5ebef" fill="none" stroke-width="2.6" />
+    <polyline points="700.00,104.10 710.10,94.00" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="702.93,111.07 717.07,96.93" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="709.90,114.00 720.00,103.90" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="743" cy="104" r="10" stroke="#e5ebef" fill="none" stroke-width="2.6" />
+    <polyline points="733.00,104.10 743.10,94.00" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="735.93,111.07 750.07,96.93" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="742.90,114.00 753.00,103.90" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="776" cy="104" r="10" stroke="#e5ebef" fill="none" stroke-width="2.6" />
+    <polyline points="766.00,104.10 776.10,94.00" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="768.93,111.07 783.07,96.93" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="775.90,114.00 786.00,103.90" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="809" cy="104" r="10" stroke="#e5ebef" fill="none" stroke-width="2.6" />
+    <polyline points="799.00,104.10 809.10,94.00" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="801.93,111.07 816.07,96.93" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="808.90,114.00 819.00,103.90" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="842" cy="104" r="10" stroke="#e5ebef" fill="none" stroke-width="2.6" />
+    <polyline points="832.00,104.10 842.10,94.00" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="834.93,111.07 849.07,96.93" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="841.90,114.00 852.00,103.90" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="875" cy="104" r="10" stroke="#e5ebef" fill="none" stroke-width="2.6" />
+    <polyline points="865.00,104.10 875.10,94.00" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="867.93,111.07 882.07,96.93" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="874.90,114.00 885.00,103.90" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="83" cy="340" r="10" stroke="#e5ebef" fill="none" stroke-width="2.6" />
+    <polyline points="73.00,340.10 83.10,330.00" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="75.93,347.07 90.07,332.93" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="82.90,350.00 93.00,339.90" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="116" cy="340" r="10" stroke="#e5ebef" fill="none" stroke-width="2.6" />
+    <polyline points="106.00,340.10 116.10,330.00" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="108.93,347.07 123.07,332.93" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="115.90,350.00 126.00,339.90" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="149" cy="340" r="10" stroke="#e5ebef" fill="none" stroke-width="2.6" />
+    <polyline points="139.00,340.10 149.10,330.00" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="141.93,347.07 156.07,332.93" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="148.90,350.00 159.00,339.90" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="182" cy="340" r="10" stroke="#e5ebef" fill="none" stroke-width="2.6" />
+    <polyline points="172.00,340.10 182.10,330.00" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="174.93,347.07 189.07,332.93" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="181.90,350.00 192.00,339.90" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="215" cy="340" r="10" stroke="#e5ebef" fill="none" stroke-width="2.6" />
+    <polyline points="205.00,340.10 215.10,330.00" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="207.93,347.07 222.07,332.93" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="214.90,350.00 225.00,339.90" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="248" cy="340" r="10" stroke="#e5ebef" fill="none" stroke-width="2.6" />
+    <polyline points="238.00,340.10 248.10,330.00" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="240.93,347.07 255.07,332.93" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="247.90,350.00 258.00,339.90" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="281" cy="340" r="10" stroke="#e5ebef" fill="none" stroke-width="2.6" />
+    <polyline points="271.00,340.10 281.10,330.00" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="273.93,347.07 288.07,332.93" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="280.90,350.00 291.00,339.90" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="314" cy="340" r="10" stroke="#e5ebef" fill="none" stroke-width="2.6" />
+    <polyline points="304.00,340.10 314.10,330.00" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="306.93,347.07 321.07,332.93" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="313.90,350.00 324.00,339.90" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="347" cy="340" r="10" stroke="#e5ebef" fill="none" stroke-width="2.6" />
+    <polyline points="337.00,340.10 347.10,330.00" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="339.93,347.07 354.07,332.93" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="346.90,350.00 357.00,339.90" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="380" cy="340" r="10" stroke="#e5ebef" fill="none" stroke-width="2.6" />
+    <polyline points="370.00,340.10 380.10,330.00" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="372.93,347.07 387.07,332.93" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="379.90,350.00 390.00,339.90" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="413" cy="340" r="10" stroke="#e5ebef" fill="none" stroke-width="2.6" />
+    <polyline points="403.00,340.10 413.10,330.00" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="405.93,347.07 420.07,332.93" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="412.90,350.00 423.00,339.90" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="446" cy="340" r="10" stroke="#e5ebef" fill="none" stroke-width="2.6" />
+    <polyline points="436.00,340.10 446.10,330.00" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="438.93,347.07 453.07,332.93" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="445.90,350.00 456.00,339.90" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="479" cy="340" r="10" stroke="#e5ebef" fill="none" stroke-width="2.6" />
+    <polyline points="469.00,340.10 479.10,330.00" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="471.93,347.07 486.07,332.93" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="478.90,350.00 489.00,339.90" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="512" cy="340" r="10" stroke="#e5ebef" fill="none" stroke-width="2.6" />
+    <polyline points="502.00,340.10 512.10,330.00" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="504.93,347.07 519.07,332.93" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="511.90,350.00 522.00,339.90" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="545" cy="340" r="10" stroke="#e5ebef" fill="none" stroke-width="2.6" />
+    <polyline points="535.00,340.10 545.10,330.00" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="537.93,347.07 552.07,332.93" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="544.90,350.00 555.00,339.90" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="578" cy="340" r="10" stroke="#e5ebef" fill="none" stroke-width="2.6" />
+    <polyline points="568.00,340.10 578.10,330.00" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="570.93,347.07 585.07,332.93" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="577.90,350.00 588.00,339.90" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="611" cy="340" r="10" stroke="#e5ebef" fill="none" stroke-width="2.6" />
+    <polyline points="601.00,340.10 611.10,330.00" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="603.93,347.07 618.07,332.93" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="610.90,350.00 621.00,339.90" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="644" cy="340" r="10" stroke="#e5ebef" fill="none" stroke-width="2.6" />
+    <polyline points="634.00,340.10 644.10,330.00" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="636.93,347.07 651.07,332.93" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="643.90,350.00 654.00,339.90" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="677" cy="340" r="10" stroke="#e5ebef" fill="none" stroke-width="2.6" />
+    <polyline points="667.00,340.10 677.10,330.00" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="669.93,347.07 684.07,332.93" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="676.90,350.00 687.00,339.90" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="710" cy="340" r="10" stroke="#e5ebef" fill="none" stroke-width="2.6" />
+    <polyline points="700.00,340.10 710.10,330.00" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="702.93,347.07 717.07,332.93" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="709.90,350.00 720.00,339.90" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="743" cy="340" r="10" stroke="#e5ebef" fill="none" stroke-width="2.6" />
+    <polyline points="733.00,340.10 743.10,330.00" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="735.93,347.07 750.07,332.93" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="742.90,350.00 753.00,339.90" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="776" cy="340" r="10" stroke="#e5ebef" fill="none" stroke-width="2.6" />
+    <polyline points="766.00,340.10 776.10,330.00" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="768.93,347.07 783.07,332.93" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="775.90,350.00 786.00,339.90" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="809" cy="340" r="10" stroke="#e5ebef" fill="none" stroke-width="2.6" />
+    <polyline points="799.00,340.10 809.10,330.00" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="801.93,347.07 816.07,332.93" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="808.90,350.00 819.00,339.90" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="842" cy="340" r="10" stroke="#e5ebef" fill="none" stroke-width="2.6" />
+    <polyline points="832.00,340.10 842.10,330.00" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="834.93,347.07 849.07,332.93" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="841.90,350.00 852.00,339.90" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="875" cy="340" r="10" stroke="#e5ebef" fill="none" stroke-width="2.6" />
+    <polyline points="865.00,340.10 875.10,330.00" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="867.93,347.07 882.07,332.93" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="874.90,350.00 885.00,339.90" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <ellipse cx="144" cy="222" rx="70" ry="79" fill="#e5ebef" fill-opacity="0.11" stroke="#e5ebef" stroke-width="2.6" />
+    <ellipse cx="144" cy="185" rx="46" ry="22" fill="#e5ebef" fill-opacity="0" stroke="#e5ebef" stroke-width="1.4400000000000002" />
+    <ellipse cx="144" cy="259" rx="46" ry="22" fill="#e5ebef" fill-opacity="0" stroke="#e5ebef" stroke-width="1.4400000000000002" />
+    <ellipse cx="312" cy="222" rx="70" ry="79" fill="#e5ebef" fill-opacity="0.11" stroke="#e5ebef" stroke-width="2.6" />
+    <ellipse cx="312" cy="185" rx="46" ry="22" fill="#e5ebef" fill-opacity="0" stroke="#e5ebef" stroke-width="1.4400000000000002" />
+    <ellipse cx="312" cy="259" rx="46" ry="22" fill="#e5ebef" fill-opacity="0" stroke="#e5ebef" stroke-width="1.4400000000000002" />
+    <ellipse cx="480" cy="222" rx="70" ry="79" fill="#e5ebef" fill-opacity="0.11" stroke="#e5ebef" stroke-width="2.6" />
+    <ellipse cx="480" cy="185" rx="46" ry="22" fill="#e5ebef" fill-opacity="0" stroke="#e5ebef" stroke-width="1.4400000000000002" />
+    <ellipse cx="480" cy="259" rx="46" ry="22" fill="#e5ebef" fill-opacity="0" stroke="#e5ebef" stroke-width="1.4400000000000002" />
+    <ellipse cx="648" cy="222" rx="70" ry="79" fill="#e5ebef" fill-opacity="0.11" stroke="#e5ebef" stroke-width="2.6" />
+    <ellipse cx="648" cy="185" rx="46" ry="22" fill="#e5ebef" fill-opacity="0" stroke="#e5ebef" stroke-width="1.4400000000000002" />
+    <ellipse cx="648" cy="259" rx="46" ry="22" fill="#e5ebef" fill-opacity="0" stroke="#e5ebef" stroke-width="1.4400000000000002" />
+    <ellipse cx="816" cy="222" rx="70" ry="79" fill="#e5ebef" fill-opacity="0.11" stroke="#e5ebef" stroke-width="2.6" />
+    <ellipse cx="816" cy="185" rx="46" ry="22" fill="#e5ebef" fill-opacity="0" stroke="#e5ebef" stroke-width="1.4400000000000002" />
+    <ellipse cx="816" cy="259" rx="46" ry="22" fill="#e5ebef" fill-opacity="0" stroke="#e5ebef" stroke-width="1.4400000000000002" />
+    <path d="M322 204 Q396 127 465 201" stroke="#e5ebef" stroke-width="2.5" fill="none" />
+    <polygon points="465.00,201.00 451.71,195.78 460.35,187.50" fill="#e5ebef" />
+    <text x="480" y="61" text-anchor="middle" fill="#e5ebef" font-size="21" font-weight="bold">
+      <tspan x="480" y="61">Common solenoid</tspan>
+    </text>
+    <polyline points="264.00,374.00 264.00,317.00 159.00,289.00" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="159" cy="289" r="3" fill="#e5ebef" />
+    <text x="260" y="398" text-anchor="middle" fill="#e5ebef" font-size="21" font-weight="normal">
+      <tspan x="260" y="398">Small plasma rings</tspan>
+    </text>
+    <polyline points="660.00,374.00 660.00,318.00 450.00,186.00" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="450" cy="186" r="3" fill="#e5ebef" />
+    <text x="672" y="398" text-anchor="middle" fill="#e5ebef" font-size="21" font-weight="normal">
+      <tspan x="672" y="398">Possible heat transfer</tspan>
+    </text>
+  </g>
+  <g id="stop">
+    <circle cx="480" cy="301" r="10" fill="none" stroke="#ffb284" stroke-width="2.6" />
+    <polyline points="480.00,301.00 480.00,424.00 480.00,448.00" stroke="#ffb284" fill="none" stroke-width="2.6" opacity="1" />
+    <text x="480" y="479" text-anchor="middle" fill="#ffb284" font-size="22" font-weight="bold">
+      <tspan x="480" y="479">Even when we credited the chain with every joule of helium energy,</tspan>
+      <tspan x="480" y="507">each small ring still needed 0.20 s of heat confinement.</tspan>
+    </text>
+  </g>
+</svg>

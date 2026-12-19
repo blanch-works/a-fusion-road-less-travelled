@@ -1,0 +1,42 @@
+{
+ "test": "T-352",
+ "spec": "notes/council18_kill_round.md rows P · 01 (line 91), P · 12 (93), P · 17 (94), P · 10 (95), P · 21 (96); verdict rows 01, 10, 12, 17, 21; chair brief",
+ "driver": "scripts/t352_pulse_batch.py",
+ "block_checkpoints": "logs/t352/<block>.json (desk, p01c1, p01h1, p12, p17, p10, p21)",
+ "compute": {"cpu_s_final_blocks": 87, "cpu_min_all_runs_approx": 2.7, "gpu_min": 0},
+ "verdicts": [
+  {"proposal": "C1 (seat C rank 1, isobaric wall-confined cylinder)", "row": "P · 01", "mark": "first bound: burn >= 10% at <= 300 MPa, <= 5 ms, peak Bosch-Hale <sigma v>/T", "verdict": "DEAD at the bound", "deciding": "max burn 5.03% (x/(1+x)); 5.16% first-order; 7.36% even with G 1.5", "binds": "peak <sigma v>/T = 2.263e-23 m3/s/keV at 25.67 keV; 10% needs 4.75e-23 (second order)"},
+  {"proposal": "H1 (chair section 1, single polarised dense fill)", "row": "P · 01", "mark": "Q_driver > 10, peak < 10 GJ, L < 200 m with wall gate", "verdict": "FAIL", "deciding": "0 of 192 rows pass with the wall gate; best Q among rows clearing the melt gate 0.63; 6 rows pass without it (all polarised, L 200 m) at wall/melt 11.5-36.4", "binds": "wall heat load (end and side) against melt"},
+  {"proposal": "A8 (seat A section 8, double-ended inertial theta pinch)", "row": "P · 12", "mark": "Q_driver >= 10 and max travel <= 0.05 L per side", "verdict": "OPEN", "deciding": "ref Q 16.2 at 90% field recovery, 8.97 at none (travel 0.0495 L); heavy piston (sigma 841 kg/m2) Q 14.6 / 8.37, travel 0.0027 L, piston survives ablation; field recovery needed for Q 10: 21% (ref), 35% (heavy)", "binds": "magnetic-field recovery; ablated piston D (543 kg/m2 per side, about 460 times the column fuel) held between piston and column, unmodelled (missing input)"},
+  {"proposal": "B8 (seat B section 8, liquid-jet hard-core pinch)", "row": "P · 17", "mark": "Y/stored >= 2, jet surface below boiling at stated pressure, I <= 10 MA", "verdict": "OPEN (reading of I)", "deciding": "I_total <= 10 MA: best 1.92 (burn-weighted drift current), bracket 1.54-3.41; I_jet = 10 MA (total 15-18.7 MA): 16 rows pass, best below boiling 9.84", "binds": "drift loss to the electrodes at the enclosed current; seat's flat annulus needs 24.6 MA; Y/(stored + jet + field) <= 0.60 in every passing row"},
+  {"proposal": "A6 (seat A section 6, RFP with scheduled ash dumps)", "row": "P · 10", "mark": "Q_cycle >= 10 at <= 90% field recovery, ash <= 5%, tau_E,required <= 0.25 s", "verdict": "OPEN (beta normalisation)", "deciding": "beta 0.15 on <B^2>: tau_req 0.192 s, ash 4.99%, Q bound 13.5 (pass); beta on edge poloidal field: Q bound 5.48 (mu a 3.2) and 9.96 (mu a 2.55) (fail)", "binds": "field energy per unit plasma energy (W_B/W 25.6 at mu a 3.2, 9.6 at 2.55 on the edge reading)"},
+  {"proposal": "C6 (seat C rank 6, pulsed spheromak in a liquid flux conserver)", "row": "P · 10", "mark": "first W_mag/Y <= 0.04 at 0.4 gun efficiency; then Q_cycle >= 10, beta <= 0.08, chi 2 m2/s, tilt > 10 s", "verdict": "DEAD", "deciding": "named pulse W/Y 0.176 at 25% burn (fails); revived bound passes (0.031 at 6.2 keV, 30 s flat burn); full model Q_cycle max 1.85 (10 keV), ignition ratio 0.33-0.62", "binds": "conduction at chi 2 m2/s (tau_E 0.096 s); 10 s tilt needs 1.36 m Li or 6.8 m PbLi wall"},
+  {"proposal": "D4 (seat D section 4, polarised fill in a magnetised liner)", "row": "P · 21", "mark": "blast G >= 1.40, G < 1.25 hard stop; actual trajectory required for a positive result", "verdict": "UNRESOLVED (surrogate; literal rule at hard stop)", "deciding": "literal R142 G 1.00 in all 48 rows; regime-switched rule G 1.236-1.498 (40 of 48 rows >= 1.40, median 1.465); no published trajectory obtained", "binds": "preheat and compression are collisional (Omega tau_i about 0.03), outside R142; the answer rests on the collisional depolarisation rule and on a trajectory"}
+ ],
+ "not_covered": ["P · 21 C8 trapping (+15 points at L/r 15): not in the brief", "P · 21 H1 time history: H1 failed its gate"],
+ "desk_not_reproduced": [
+  {"claim": "C1 at 12 keV, 5 ms burns about 2.3%", "ours": "2.22% (-3.4%)"},
+  {"claim": "10% needs max <sigma v>/T >= 4.50e-23", "ours": "4.75e-23 with second-order depletion (+5.5%); 4.50e-23 is the first-order figure (reproduces to 0.03%)"},
+  {"claim": "D4 stagnation rho_D about 3 um", "ours": "2.89 um (-3.7%)"},
+  {"claim": "C6 U_mag 0.50 GJ (seat)", "ours": "0.962 GJ for the Taylor state at 12 T edge"},
+  {"claim": "A6 seat tau_E about 0.23 s", "ours": "0.192 s required on the <B^2> reading"}
+ ],
+ "desk_reproduced": "49 of 52 hand numbers within 3%",
+ "gates": {
+  "H1": {"t240_t345_pair_rate": 1.1e-15, "rtol_tightening": 1.5e-10, "energy_closure": 6.3e-15, "particle_closure": 1.2e-15},
+  "A8": {"adiabatic_stop_vs_analytic": 6.2e-7, "KE_out_over_in": 1.0007, "t240_fixed_volume_Q_fill": 4.8e-6, "step_halving_Q": 7.7e-4, "step_halving_wall": 9.4e-4, "mesh_doubling_Q": 6.3e-4, "mesh_doubling_wall": 5.7e-4, "closure_max": 8.9e-10},
+  "B8": {"nt_halving": 5.5e-4, "closure_max": 2.9e-14, "drift_weight_mean": 2.0},
+  "A6_C6": {"taylor_B2_quadrature": 8.3e-12, "bfm_identity_mua3.2": {"F": -1.96, "B2_over_Btheta2": 5.77}},
+  "D4": {"npts_halving": 8e-6, "small_delta_k": 12.34}
+ },
+ "forecast": [
+  {"item": "None of P · 01, P · 12, P · 17 meets its mark", "p": 0.85, "score": "OPEN: P · 01 fails; P · 12 and P · 17 open, each with a passing reading"},
+  {"item": "A6 Q_cycle >= 10 at <= 90% recovery", "p": 0.12, "score": "OPEN: passes on the <B^2> reading, fails on the edge reading"},
+  {"item": "C6 fails its first inequality", "p": 0.90, "score": "MISS: the named pulse fails it but the revived bound passes (0.031); C6 then dies on Q_cycle 1.85"},
+  {"item": "P · 21 G >= 1.40", "p": 0.25, "score": "HIT (not reached: literal rule 1.00; surrogate cannot pass)"},
+  {"item": "P · 21 G < 1.25 hard stop", "p": 0.50, "score": "HIT under the literal R142 rule (1.00), which is outside its validity in preheat; regime-switched surrogate 1.24-1.50"},
+  {"item": "A real published trajectory is obtained", "p": 0.60, "score": "MISS"}
+ ],
+ "still_wanted_suggestion": "Slutz et al., Phys. Plasmas 17, 056303 (2010), 10.1063/1.3333505; alternative Sefkow et al., Phys. Plasmas 21, 072711 (2014), 10.1063/1.4890298",
+ "paper_filed": "papers/Slutz_2009_SAND2009-5351C_MagLIF_Preheated_Magnetized_Liner_OSTI1142276.pdf (no tabulated trajectory)"
+}

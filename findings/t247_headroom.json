@@ -1,0 +1,115 @@
+{
+ "test": "T-247",
+ "sources": {
+  "t243_budget.json": "fed73ab810cbd16d60686209cc3553634f83d308c0910406212f1574ab7c036d",
+  "t244_charge.json": "95f7459ea997f7edb8833dc6c4ca6ba56fc8619fd5dbc6d1ae2aed4c56c95f98",
+  "t246_field.json": "cc0f60fcabb67f31cf80c40d709f6fe46a2835b417cfbb81dba7ad2dcdea9c43",
+  "t247_headroom.py": "e13b5b712794ea09371da59f4fb440b8659ca0e3a22141ac47c8af2f43f7acd8"
+ },
+ "rows": [
+  {
+   "fusion_GW": 1,
+   "deposit_case": "70pct",
+   "alpha_fraction": 0.7,
+   "a_over_LT": 1,
+   "throat_radius_m": 0.1061339254093872,
+   "barrier_radius_m": 0.4332899360860148,
+   "before_radial_W": 24071102.148804516,
+   "ion_radial_W": 2648298.254381257,
+   "max_chi_over_classical": 9.089271613943815,
+   "max_unreturned_W": 21422803.894423258,
+   "min_deposition_at_40MW": 0.7934167575594715
+  },
+  {
+   "fusion_GW": 1,
+   "deposit_case": "70pct",
+   "alpha_fraction": 0.7,
+   "a_over_LT": 10,
+   "throat_radius_m": 0.1061339254093872,
+   "barrier_radius_m": 0.4332899360860148,
+   "before_radial_W": 24071102.148804516,
+   "ion_radial_W": 26482982.543812573,
+   "max_chi_over_classical": 0.9089271613943813,
+   "max_unreturned_W": -2411880.3950080574,
+   "min_deposition_at_40MW": 0.9132711699863261
+  },
+  {
+   "fusion_GW": 1,
+   "deposit_case": "edge",
+   "alpha_fraction": 0.591887691885729,
+   "a_over_LT": 1,
+   "throat_radius_m": 0.1061339254093872,
+   "barrier_radius_m": 0.4332899360860148,
+   "before_radial_W": 2571495.421534717,
+   "ion_radial_W": 2648298.254381257,
+   "max_chi_over_classical": 0.9709991755197965,
+   "max_unreturned_W": -76802.83284654003,
+   "min_deposition_at_40MW": 0.7934167575594715
+  },
+  {
+   "fusion_GW": 1,
+   "deposit_case": "edge",
+   "alpha_fraction": 0.591887691885729,
+   "a_over_LT": 10,
+   "throat_radius_m": 0.1061339254093872,
+   "barrier_radius_m": 0.4332899360860148,
+   "before_radial_W": 2571495.421534717,
+   "ion_radial_W": 26482982.543812573,
+   "max_chi_over_classical": 0.09709991755197965,
+   "max_unreturned_W": -23911487.122277856,
+   "min_deposition_at_40MW": 0.9132711699863261
+  },
+  {
+   "fusion_GW": 3,
+   "deposit_case": "70pct",
+   "alpha_fraction": 0.7,
+   "a_over_LT": 1,
+   "throat_radius_m": 0.18382935121578406,
+   "barrier_radius_m": 0.7504801837092491,
+   "before_radial_W": 72213306.44641364,
+   "ion_radial_W": 2648298.254381257,
+   "max_chi_over_classical": 27.267814841831477,
+   "max_unreturned_W": 69565008.19203238,
+   "min_deposition_at_40MW": 0.6504434148400219
+  },
+  {
+   "fusion_GW": 3,
+   "deposit_case": "70pct",
+   "alpha_fraction": 0.7,
+   "a_over_LT": 10,
+   "throat_radius_m": 0.18382935121578406,
+   "barrier_radius_m": 0.7504801837092491,
+   "before_radial_W": 72213306.44641364,
+   "ion_radial_W": 26482982.543812573,
+   "max_chi_over_classical": 2.7267814841831477,
+   "max_unreturned_W": 45730323.90260106,
+   "min_deposition_at_40MW": 0.6903948856489734
+  },
+  {
+   "fusion_GW": 3,
+   "deposit_case": "edge",
+   "alpha_fraction": 0.7145275568858668,
+   "a_over_LT": 1,
+   "throat_radius_m": 0.18382935121578406,
+   "barrier_radius_m": 0.7504801837092491,
+   "before_radial_W": 80880314.81582284,
+   "ion_radial_W": 2648298.254381257,
+   "max_chi_over_classical": 30.54048564281501,
+   "max_unreturned_W": 78232016.56144159,
+   "min_deposition_at_40MW": 0.6504434148400219
+  },
+  {
+   "fusion_GW": 3,
+   "deposit_case": "edge",
+   "alpha_fraction": 0.7145275568858668,
+   "a_over_LT": 10,
+   "throat_radius_m": 0.18382935121578406,
+   "barrier_radius_m": 0.7504801837092491,
+   "before_radial_W": 80880314.81582284,
+   "ion_radial_W": 26482982.543812573,
+   "max_chi_over_classical": 3.054048564281501,
+   "max_unreturned_W": 54397332.27201027,
+   "min_deposition_at_40MW": 0.6903948856489734
+  }
+ ]
+}

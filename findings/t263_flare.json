@@ -1,0 +1,39 @@
+{
+  "test": "T-263",
+  "sources": {
+    "t252_barrier.json": "45239876f4e33d4514cd9d8ca21054da0e023ce129685c5d017b04f4919dfaf0",
+    "check_stage3a_door.py": "42769a7d71efd94a9062c50b16b7ebc5306d44e2b9b7757dd8ee387675d08928",
+    "t263_flare.py": "3bc9f46fc6543b07032c45eb7b86b14846754abd8e86cc57c4be8a69d481995c"
+  },
+  "z_m": [
+    0.5,
+    7.5
+  ],
+  "plug_centre_m": 8.5,
+  "used_density_fraction": 0.03488333495958415,
+  "jensen_density_at_Bb": 0.009772050238058399,
+  "speed_only_quadrature": 0.010511933864095581,
+  "weighted_width_m": 6.3785129680707175,
+  "max_weighted_width_m": 5.354557248957885,
+  "latest_end_from_lo_m": 6.4758455988115955,
+  "equivalent_length_floor_m": 1.7868460466956768,
+  "flat_m": 1.5,
+  "exceeds": true,
+  "checks": [
+    {
+      "intervals": 128,
+      "max_relative_error": 3.339772902677396e-11,
+      "integral_m": 6.378364017554182
+    },
+    {
+      "intervals": 256,
+      "max_relative_error": 3.339772902677396e-11,
+      "integral_m": 6.37847573129603
+    },
+    {
+      "intervals": 512,
+      "max_relative_error": 3.878497523146507e-11,
+      "integral_m": 6.378503658930443
+    }
+  ]
+}

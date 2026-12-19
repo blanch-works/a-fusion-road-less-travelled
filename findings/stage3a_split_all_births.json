@@ -1,0 +1,339 @@
+{
+ "metadata": {
+  "description": "Energy given to the second wave by every alpha followed, next to the split rule read as a function of where the alpha is now; units of the birth energy of all alphas in the run",
+  "limits": [
+   "first-order kick variances, independent phases from pass to pass",
+   "alphas with pitch below 0.2 are not in the runs"
+  ]
+ },
+ "members": {
+  "E:long a6_w2": {
+   "all": {
+    "number_share": 1.0,
+    "given_to_both": 0.15830801889492577,
+    "given_to_both_se": 0.027620907810751535,
+    "to_second_wave_run": 0.0440059485477385,
+    "to_second_wave_run_se": 0.01667444488601247,
+    "to_second_wave_rule": 0.034840492919554114,
+    "run_minus_rule": 0.009165455628184395,
+    "run_minus_rule_se": 0.01386151266963392,
+    "to_first_wave_run": 0.11430207034718728,
+    "to_first_wave_run_se": 0.022521144692968478,
+    "to_first_wave_rule": 0.12346752597537167
+   },
+   "ejected": {
+    "number_share": 0.5744109161961377,
+    "given_to_both": 0.2658027731863972,
+    "given_to_both_se": 0.026049138491841383,
+    "to_second_wave_run": 0.061725276265650914,
+    "to_second_wave_run_se": 0.010396417450500902,
+    "to_second_wave_rule": 0.05924980143585311,
+    "run_minus_rule": 0.0024754748297978026,
+    "run_minus_rule_se": 0.008129526420528619,
+    "to_first_wave_run": 0.20407749692074628,
+    "to_first_wave_run_se": 0.02116420562375516,
+    "to_first_wave_rule": 0.2065529717505441
+   },
+   "confined": {
+    "number_share": 0.4255890838038624,
+    "given_to_both": -0.10749475429147141,
+    "given_to_both_se": 0.013854026646217538,
+    "to_second_wave_run": -0.0177193277179124,
+    "to_second_wave_run_se": 0.011917740052499144,
+    "to_second_wave_rule": -0.024409308516298998,
+    "run_minus_rule": 0.0066899807983865954,
+    "run_minus_rule_se": 0.01058664658670047,
+    "to_first_wave_run": -0.08977542657355901,
+    "to_first_wave_run_se": 0.013047301678712441,
+    "to_first_wave_rule": -0.08308544577517242
+   }
+  },
+  "E:long a6_w6": {
+   "all": {
+    "number_share": 1.0,
+    "given_to_both": 0.3172580229578184,
+    "given_to_both_se": 0.04763215022579093,
+    "to_second_wave_run": 0.17307527254687483,
+    "to_second_wave_run_se": 0.03926539487024227,
+    "to_second_wave_rule": 0.15866230332625347,
+    "run_minus_rule": 0.014412969220621361,
+    "run_minus_rule_se": 0.022322954042520795,
+    "to_first_wave_run": 0.1441827504109436,
+    "to_first_wave_run_se": 0.024993367810805998,
+    "to_first_wave_rule": 0.15859571963156496
+   },
+   "ejected": {
+    "number_share": 0.7598393846517544,
+    "given_to_both": 0.42463037535092224,
+    "given_to_both_se": 0.04561885735189798,
+    "to_second_wave_run": 0.21973820985913967,
+    "to_second_wave_run_se": 0.035533228040786645,
+    "to_second_wave_rule": 0.21553313379382708,
+    "run_minus_rule": 0.00420507606531258,
+    "run_minus_rule_se": 0.0183890646192005,
+    "to_first_wave_run": 0.2048921654917826,
+    "to_first_wave_run_se": 0.022233533883627435,
+    "to_first_wave_rule": 0.20909724155709516
+   },
+   "confined": {
+    "number_share": 0.24016061534824568,
+    "given_to_both": -0.10737235239310373,
+    "given_to_both_se": 0.019205083637451367,
+    "to_second_wave_run": -0.046662937312264834,
+    "to_second_wave_run_se": 0.025499073737077542,
+    "to_second_wave_rule": -0.05687083046757362,
+    "run_minus_rule": 0.010207893155308788,
+    "run_minus_rule_se": 0.019627560435140155,
+    "to_first_wave_run": -0.0607094150808389,
+    "to_first_wave_run_se": 0.01773105419519922,
+    "to_first_wave_rule": -0.05050152192553011
+   }
+  },
+  "E:short a6_w20": {
+   "all": {
+    "number_share": 1.0,
+    "given_to_both": 0.1041416770204335,
+    "given_to_both_se": 0.03365876575812022,
+    "to_second_wave_run": 0.04662419767513571,
+    "to_second_wave_run_se": 0.031435584942409195,
+    "to_second_wave_rule": 0.07402063907278524,
+    "run_minus_rule": -0.02739644139764952,
+    "run_minus_rule_se": 0.01844626564327008,
+    "to_first_wave_run": 0.057517479345297794,
+    "to_first_wave_run_se": 0.020380191174469056,
+    "to_first_wave_rule": 0.030121037947648272
+   },
+   "ejected": {
+    "number_share": 0.5842062613166789,
+    "given_to_both": 0.3024577720054439,
+    "given_to_both_se": 0.030865522262243858,
+    "to_second_wave_run": 0.23090463980107795,
+    "to_second_wave_run_se": 0.02575464254450717,
+    "to_second_wave_rule": 0.23821783243796665,
+    "run_minus_rule": -0.007313192636888711,
+    "run_minus_rule_se": 0.008696095553900154,
+    "to_first_wave_run": 0.07155313220436593,
+    "to_first_wave_run_se": 0.010869317218332796,
+    "to_first_wave_rule": 0.06423993956747723
+   },
+   "confined": {
+    "number_share": 0.41579373868332115,
+    "given_to_both": -0.19831609498501043,
+    "given_to_both_se": 0.022632935051128015,
+    "to_second_wave_run": -0.1842804421259422,
+    "to_second_wave_run_se": 0.02449610452340389,
+    "to_second_wave_rule": -0.16419719336518146,
+    "run_minus_rule": -0.02008324876076074,
+    "run_minus_rule_se": 0.015164826425180565,
+    "to_first_wave_run": -0.01403565285906824,
+    "to_first_wave_run_se": 0.01559150918038233,
+    "to_first_wave_rule": -0.03411890161982898
+   }
+  },
+  "F:n3 n3a4.4_n13a19": {
+   "all": {
+    "number_share": 1.0,
+    "given_to_both": 0.08103680973361016,
+    "given_to_both_se": 0.016474592980674316,
+    "to_second_wave_run": 0.05439830509221671,
+    "to_second_wave_run_se": 0.016045981886809717,
+    "to_second_wave_rule": 0.06525093151866852,
+    "run_minus_rule": -0.010852626426451814,
+    "run_minus_rule_se": 0.0069444792520646816,
+    "to_first_wave_run": 0.026638504641393456,
+    "to_first_wave_run_se": 0.00741489415208108,
+    "to_first_wave_rule": 0.015785878214941644
+   },
+   "ejected": {
+    "number_share": 0.36410659356109853,
+    "given_to_both": 0.10615654832164459,
+    "given_to_both_se": 0.008446027769244413,
+    "to_second_wave_run": 0.08268270211956966,
+    "to_second_wave_run_se": 0.007399464448932961,
+    "to_second_wave_rule": 0.08754389499509543,
+    "run_minus_rule": -0.004861192875525782,
+    "run_minus_rule_se": 0.0017115129891118104,
+    "to_first_wave_run": 0.02347384620207494,
+    "to_first_wave_run_se": 0.0022439754330053113,
+    "to_first_wave_rule": 0.018612653326549156
+   },
+   "confined": {
+    "number_share": 0.6358934064389015,
+    "given_to_both": -0.025119738588034433,
+    "given_to_both_se": 0.013290194727769126,
+    "to_second_wave_run": -0.028284397027352932,
+    "to_second_wave_run_se": 0.0142854151011336,
+    "to_second_wave_rule": -0.02229296347642691,
+    "run_minus_rule": -0.005991433550926022,
+    "run_minus_rule_se": 0.006701221325340963,
+    "to_first_wave_run": 0.003164658439318501,
+    "to_first_wave_run_se": 0.006867850447515048,
+    "to_first_wave_rule": -0.0028267751116075202
+   }
+  },
+  "F:n3 n3a9_n13a19": {
+   "all": {
+    "number_share": 1.0,
+    "given_to_both": 0.09991537153972337,
+    "given_to_both_se": 0.018338735072367593,
+    "to_second_wave_run": 0.06623832360240607,
+    "to_second_wave_run_se": 0.015194124735186106,
+    "to_second_wave_rule": 0.07286116076479568,
+    "run_minus_rule": -0.00662283716238961,
+    "run_minus_rule_se": 0.010458113564707057,
+    "to_first_wave_run": 0.0336770479373173,
+    "to_first_wave_run_se": 0.012018373664260939,
+    "to_first_wave_rule": 0.02705421077492769
+   },
+   "ejected": {
+    "number_share": 0.42108136610002184,
+    "given_to_both": 0.13632450835222745,
+    "given_to_both_se": 0.009621989411134239,
+    "to_second_wave_run": 0.09999498516054718,
+    "to_second_wave_run_se": 0.008266087840956185,
+    "to_second_wave_rule": 0.10147706225980532,
+    "run_minus_rule": -0.0014820770992581393,
+    "run_minus_rule_se": 0.0033913616360941655,
+    "to_first_wave_run": 0.03632952319168026,
+    "to_first_wave_run_se": 0.004082018498886179,
+    "to_first_wave_rule": 0.034847446092422116
+   },
+   "confined": {
+    "number_share": 0.5789186338999781,
+    "given_to_both": -0.03640913681250407,
+    "given_to_both_se": 0.013932009770895282,
+    "to_second_wave_run": -0.033756661558141096,
+    "to_second_wave_run_se": 0.011391950977057332,
+    "to_second_wave_rule": -0.02861590149500964,
+    "run_minus_rule": -0.005140760063131458,
+    "run_minus_rule_se": 0.010283647038273782,
+    "to_first_wave_run": -0.002652475254362972,
+    "to_first_wave_run_se": 0.011731587389374545,
+    "to_first_wave_rule": -0.007793235317494429
+   }
+  },
+  "F:n3 n3a9_n13a19_half": {
+   "all": {
+    "number_share": 1.0,
+    "given_to_both": 0.08972565505333648,
+    "given_to_both_se": 0.024761436095142825,
+    "to_second_wave_run": 0.0706393520635665,
+    "to_second_wave_run_se": 0.022452495183287034,
+    "to_second_wave_rule": 0.06383689104009092,
+    "run_minus_rule": 0.006802461023475579,
+    "run_minus_rule_se": 0.011277237495802507,
+    "to_first_wave_run": 0.01908630298976998,
+    "to_first_wave_run_se": 0.01234306094243568,
+    "to_first_wave_rule": 0.02588876401324556
+   },
+   "ejected": {
+    "number_share": 0.4242600310444641,
+    "given_to_both": 0.13730338614198068,
+    "given_to_both_se": 0.013981193864996962,
+    "to_second_wave_run": 0.09960968883101289,
+    "to_second_wave_run_se": 0.012296212603162448,
+    "to_second_wave_rule": 0.10129346757310134,
+    "run_minus_rule": -0.0016837787420884514,
+    "run_minus_rule_se": 0.005000460654675402,
+    "to_first_wave_run": 0.03769369731096778,
+    "to_first_wave_run_se": 0.005863037695951935,
+    "to_first_wave_rule": 0.03600991856887933
+   },
+   "confined": {
+    "number_share": 0.5757399689555358,
+    "given_to_both": -0.047577731088644194,
+    "given_to_both_se": 0.01715658937277368,
+    "to_second_wave_run": -0.02897033676744638,
+    "to_second_wave_run_se": 0.016757786025762833,
+    "to_second_wave_rule": -0.037456576533010426,
+    "run_minus_rule": 0.008486239765564044,
+    "run_minus_rule_se": 0.009930328770107157,
+    "to_first_wave_run": -0.01860739432119781,
+    "to_first_wave_run_se": 0.010368728741911266,
+    "to_first_wave_rule": -0.010121154555633768
+   }
+  },
+  "F:n5 n5a1.5_n13a19": {
+   "all": {
+    "number_share": 1.0,
+    "given_to_both": 0.017770891165943208,
+    "given_to_both_se": 0.01191703519197534,
+    "to_second_wave_run": 0.012949762728705105,
+    "to_second_wave_run_se": 0.011105300000217252,
+    "to_second_wave_rule": 0.014457448736256399,
+    "run_minus_rule": -0.0015076860075512945,
+    "run_minus_rule_se": 0.004120541207932486,
+    "to_first_wave_run": 0.0048211284372381025,
+    "to_first_wave_run_se": 0.00438638659279376,
+    "to_first_wave_rule": 0.003313442429686808
+   },
+   "ejected": {
+    "number_share": 0.1858823616200998,
+    "given_to_both": 0.03630812570454116,
+    "given_to_both_se": 0.003350024704765361,
+    "to_second_wave_run": 0.0327248225094668,
+    "to_second_wave_run_se": 0.0031867302515558183,
+    "to_second_wave_rule": 0.03275557159724852,
+    "run_minus_rule": -3.074908778171315e-05,
+    "run_minus_rule_se": 0.00045583391011466473,
+    "to_first_wave_run": 0.0035833031950743568,
+    "to_first_wave_run_se": 0.0005078731182874691,
+    "to_first_wave_rule": 0.0035525541072926434
+   },
+   "confined": {
+    "number_share": 0.8141176383799001,
+    "given_to_both": -0.018537234538597954,
+    "given_to_both_se": 0.011632362863726545,
+    "to_second_wave_run": -0.0197750597807617,
+    "to_second_wave_run_se": 0.010801500566792585,
+    "to_second_wave_rule": -0.018298122860992118,
+    "run_minus_rule": -0.0014769369197695813,
+    "run_minus_rule_se": 0.004121348818395637,
+    "to_first_wave_run": 0.001237825242163746,
+    "to_first_wave_run_se": 0.004390880181063167,
+    "to_first_wave_rule": -0.0002391116776058354
+   }
+  },
+  "F:n5 n5a6_n13a19": {
+   "all": {
+    "number_share": 1.0,
+    "given_to_both": 0.019071276468391445,
+    "given_to_both_se": 0.019487403571722735,
+    "to_second_wave_run": 0.005419187245760909,
+    "to_second_wave_run_se": 0.022096620233383484,
+    "to_second_wave_rule": 0.0068595184387115985,
+    "run_minus_rule": -0.0014403311929506901,
+    "run_minus_rule_se": 0.012206883739774233,
+    "to_first_wave_run": 0.013652089222630536,
+    "to_first_wave_run_se": 0.0116968577469748,
+    "to_first_wave_rule": 0.012211758029679845
+   },
+   "ejected": {
+    "number_share": 0.37608325839965967,
+    "given_to_both": 0.13461484862565556,
+    "given_to_both_se": 0.011152167868245206,
+    "to_second_wave_run": 0.09391103327311885,
+    "to_second_wave_run_se": 0.00922911677394581,
+    "to_second_wave_rule": 0.09673754754233736,
+    "run_minus_rule": -0.002826514269218515,
+    "run_minus_rule_se": 0.0029272682065483065,
+    "to_first_wave_run": 0.04070381535253672,
+    "to_first_wave_run_se": 0.0038175684666167027,
+    "to_first_wave_rule": 0.03787730108331821
+   },
+   "confined": {
+    "number_share": 0.6239167416003404,
+    "given_to_both": -0.11554357215726412,
+    "given_to_both_se": 0.018855103813268402,
+    "to_second_wave_run": -0.08849184602735793,
+    "to_second_wave_run_se": 0.020813471484253648,
+    "to_second_wave_rule": -0.08987802910362577,
+    "run_minus_rule": 0.0013861830762678367,
+    "run_minus_rule_se": 0.011787824058145577,
+    "to_first_wave_run": -0.02705172612990618,
+    "to_first_wave_run_se": 0.011628648630687318,
+    "to_first_wave_rule": -0.025665543053638346
+   }
+  }
+ }
+}

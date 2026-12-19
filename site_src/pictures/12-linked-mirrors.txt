@@ -1,0 +1,11 @@
+Plotted from the lab's coil file in plan view, with vertical height (z) projected away. We confirmed a vacuum well in one coil set with separate code. This test covers one of our coil sets at one size. Of the 854 that left by 600 circuits, 612 crossed the edge in a straight. The exit locations alone cannot tell us where the drift accumulated.
+The thick line follows the closed magnetic axis through two parallel bottles and their bends. Fine lines show the coils.
+[report/dossiers/12_linked_mirrors.md:4,11,13]
+[report/dossiers/12_linked_mirrors.md:72]
+[report/dossiers/12_linked_mirrors.md:13]
+[report/dossiers/12_linked_mirrors.md:17,25]
+[report/dossiers/12_linked_mirrors.md:11]
+[report/dossiers/12_linked_mirrors.md:6]
+[report/dossiers/12_linked_mirrors.md:17]
+[report/dossiers/12_linked_mirrors.md:39]
+[report/dossiers/12_linked_mirrors.md:58]

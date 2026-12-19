@@ -1,0 +1,7 @@
+The proposed wave would steer tritium towards the outlet. The pump test measured fuel lifetime and left tritium selection open. Schematic, not to scale.
+A fuel path doubles back at an electric barrier. A dashed tritium path passes through towards the outlet.
+[report/dossiers/31_d3he_selective_plug.md:4]
+[report/dossiers/31_d3he_selective_plug.md:13]
+[report/dossiers/31_d3he_selective_plug.md:27]
+[report/dossiers/31_d3he_selective_plug.md:11,19]
+[report/dossiers/31_d3he_selective_plug.md:11]

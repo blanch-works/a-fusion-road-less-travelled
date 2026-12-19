@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" font-family="DejaVu Sans, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+  <title>Plasma centre post and EXTRAP pinch</title>
+  <desc>On the left a current flows through the centre of a ring. On the right an end view shows a narrow pinch held by external rods.</desc>
+  <rect id="paper" width="960" height="540" fill="#141c23" />
+  <g id="machine">
+    <polyline points="480.00,52.00 480.00,392.00" stroke="#e5ebef" fill="none" stroke-width="0.9" opacity="0.4" />
+    <text x="248" y="53" text-anchor="middle" fill="#e5ebef" font-size="21" font-weight="bold">
+      <tspan x="248" y="53">Plasma centre post</tspan>
+    </text>
+    <text x="714" y="53" text-anchor="middle" fill="#e5ebef" font-size="21" font-weight="bold">
+      <tspan x="714" y="53">EXTRAP pinch</tspan>
+    </text>
+    <ellipse cx="155" cy="224" rx="64" ry="95" fill="#e5ebef" fill-opacity="0.11" stroke="#e5ebef" stroke-width="2.6" />
+    <ellipse cx="155" cy="224" rx="36" ry="62" fill="#e5ebef" fill-opacity="0" stroke="#e5ebef" stroke-width="1.53" />
+    <ellipse cx="341" cy="224" rx="64" ry="95" fill="#e5ebef" fill-opacity="0.11" stroke="#e5ebef" stroke-width="2.6" />
+    <ellipse cx="341" cy="224" rx="36" ry="62" fill="#e5ebef" fill-opacity="0" stroke="#e5ebef" stroke-width="1.53" />
+    <rect x="232" y="104" width="32" height="240" fill="#e5ebef" fill-opacity="0.22" />
+    <path d="M248 346 L248 90" stroke="#e5ebef" stroke-width="2.5" fill="none" />
+    <polygon points="248.00,90.00 254.00,103.00 242.00,103.00" fill="#e5ebef" />
+    <text x="248" y="389" text-anchor="middle" fill="#e5ebef" font-size="21" font-weight="normal">
+      <tspan x="248" y="389">Axial current</tspan>
+    </text>
+    <ellipse cx="714" cy="222" rx="57" ry="57" fill="#e5ebef" fill-opacity="0.18" stroke="#e5ebef" stroke-width="2.6" />
+    <circle cx="714" cy="109" r="18" stroke="#e5ebef" fill="none" stroke-width="2.6" />
+    <polyline points="696.10,107.10 712.10,91.10" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="697.32,115.78 720.78,92.32" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="701.27,121.73 726.73,96.27" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="707.22,125.68 730.68,102.22" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="715.90,126.90 731.90,110.90" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="714" cy="335" r="18" stroke="#e5ebef" fill="none" stroke-width="2.6" />
+    <polyline points="696.10,333.10 712.10,317.10" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="697.32,341.78 720.78,318.32" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="701.27,347.73 726.73,322.27" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="707.22,351.68 730.68,328.22" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="715.90,352.90 731.90,336.90" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="601" cy="222" r="18" stroke="#e5ebef" fill="none" stroke-width="2.6" />
+    <polyline points="583.10,220.10 599.10,204.10" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="584.32,228.78 607.78,205.32" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="588.27,234.73 613.73,209.27" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="594.22,238.68 617.68,215.22" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="602.90,239.90 618.90,223.90" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="827" cy="222" r="18" stroke="#e5ebef" fill="none" stroke-width="2.6" />
+    <polyline points="809.10,220.10 825.10,204.10" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="810.32,228.78 833.78,205.32" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="814.27,234.73 839.73,209.27" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="820.22,238.68 843.68,215.22" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="828.90,239.90 844.90,223.90" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <text x="714" y="230" text-anchor="middle" fill="#e5ebef" font-size="21" font-weight="normal">
+      <tspan x="714" y="230">Fuel</tspan>
+    </text>
+    <polyline points="834.00,339.00 827.00,240.00" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="827" cy="240" r="3" fill="#e5ebef" />
+    <text x="834" y="363" text-anchor="middle" fill="#e5ebef" font-size="21" font-weight="normal">
+      <tspan x="834" y="363">External rods</tspan>
+    </text>
+  </g>
+  <g id="stop">
+    <circle cx="714" cy="335" r="10" fill="none" stroke="#ffb284" stroke-width="2.6" />
+    <polyline points="714.00,335.00 714.00,424.00 480.00,424.00 480.00,448.00" stroke="#ffb284" fill="none" stroke-width="2.6" opacity="1" />
+    <text x="480" y="479" text-anchor="middle" fill="#ffb284" font-size="22" font-weight="bold">
+      <tspan x="480" y="479">In our scan, the straight pinch did not meet</tspan>
+      <tspan x="480" y="507">the rod-loading and length limits together.</tspan>
+    </text>
+  </g>
+</svg>

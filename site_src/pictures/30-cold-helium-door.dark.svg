@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" font-family="DejaVu Sans, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+  <title>A proposed outlet for cooled helium</title>
+  <desc>The proposed helium path goes through a throat into the pump. A second path shows fuel scattered towards the same pump.</desc>
+  <rect id="paper" width="960" height="540" fill="#141c23" />
+  <g id="machine">
+    <path d="M75 80 C325 80 325 156 425 156 S600 79 845 79" fill="none" stroke="#e5ebef" stroke-width="2.6" />
+    <circle cx="547" cy="106" r="18" stroke="#e5ebef" fill="none" stroke-width="2.6" />
+    <polyline points="529.10,104.10 545.10,88.10" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="530.32,112.78 553.78,89.32" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="534.27,118.73 559.73,93.27" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="540.22,122.68 563.68,99.22" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="548.90,123.90 564.90,107.90" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <path d="M75 350 C325 350 325 274 425 274 S600 351 845 351" fill="none" stroke="#e5ebef" stroke-width="2.6" />
+    <circle cx="547" cy="324" r="18" stroke="#e5ebef" fill="none" stroke-width="2.6" />
+    <polyline points="529.10,322.10 545.10,306.10" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="530.32,330.78 553.78,307.32" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="534.27,336.73 559.73,311.27" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="540.22,340.68 563.68,317.22" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="548.90,341.90 564.90,325.90" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <text x="228" y="47" text-anchor="middle" fill="#e5ebef" font-size="21" font-weight="bold">
+      <tspan x="228" y="47">Tandem mirror</tspan>
+    </text>
+    <polyline points="425.00,128.00 425.00,156.00" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="425" cy="156" r="3" fill="#e5ebef" />
+    <text x="425" y="117" text-anchor="middle" fill="#e5ebef" font-size="21" font-weight="normal">
+      <tspan x="425" y="117">Throat</tspan>
+    </text>
+    <polyline points="601.00,65.00 551.00,88.00" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="551" cy="88" r="3" fill="#e5ebef" />
+    <text x="611" y="54" text-anchor="middle" fill="#e5ebef" font-size="21" font-weight="normal">
+      <tspan x="611" y="54">Radio-frequency coil</tspan>
+    </text>
+    <text x="760" y="145" text-anchor="middle" fill="#e5ebef" font-size="21" font-weight="normal">
+      <tspan x="760" y="145">Pumped barrier</tspan>
+    </text>
+    <text x="180" y="168" text-anchor="middle" fill="#e5ebef" font-size="21" font-weight="normal">
+      <tspan x="180" y="168">Cooled helium</tspan>
+    </text>
+    <path d="M107 191 L724 191" stroke="#e5ebef" stroke-width="2.5" fill="none" />
+    <polygon points="724.00,191.00 711.00,197.00 711.00,185.00" fill="#e5ebef" />
+    <text x="784" y="209" text-anchor="middle" fill="#e5ebef" font-size="21" font-weight="bold">
+      <tspan x="784" y="209">Pump</tspan>
+    </text>
+    <text x="161" y="279" text-anchor="middle" fill="#e5ebef" font-size="21" font-weight="normal">
+      <tspan x="161" y="279">Fuel</tspan>
+    </text>
+    <path d="M109 234 H267 Q340 234 340 260 Q340 299 242 299" stroke="#e5ebef" stroke-width="2.5" fill="none" />
+    <polygon points="242.00,299.00 255.00,293.00 255.00,305.00" fill="#e5ebef" />
+    <polyline points="267.00,234.00 543.00,234.00 694.00,217.00" stroke="#e5ebef" fill="none" stroke-width="2.5" opacity="1" stroke-dasharray="8 7" />
+    <path d="M694 217 L725 214" stroke="#e5ebef" stroke-width="2.5" fill="none" />
+    <polygon points="725.00,214.00 712.64,221.22 711.48,209.28" fill="#e5ebef" />
+    <polyline points="622.00,254.00 610.00,227.00" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="610" cy="227" r="3" fill="#e5ebef" />
+    <text x="622" y="280" text-anchor="middle" fill="#e5ebef" font-size="21" font-weight="normal">
+      <tspan x="622" y="280">Scattered fuel</tspan>
+    </text>
+  </g>
+  <g id="stop">
+    <circle cx="739" cy="204" r="10" fill="none" stroke="#ffb284" stroke-width="2.6" />
+    <polyline points="739.00,204.00 739.00,424.00 480.00,424.00 480.00,448.00" stroke="#ffb284" fill="none" stroke-width="2.6" opacity="1" />
+    <text x="480" y="479" text-anchor="middle" fill="#ffb284" font-size="22" font-weight="bold">
+      <tspan x="480" y="479">We closed this route because we had neither a selective helium</tspan>
+      <tspan x="480" y="507">outlet nor a demonstrated receiver for the wave power.</tspan>
+    </text>
+  </g>
+</svg>

@@ -1,0 +1,9 @@
+Proposals include magnetic pinches, liquid sleeves that squeeze fuel and a magnetic shell. The calculated power for the plasma centre post exceeded its allowance. We closed that design. We closed the liquid cycle because the fuel expanded too soon to repay the stroke. The spheromak failed its heated cycle test. The reversed-field pinch narrowly missed within model uncertainty. Its feasibility remains open. Spin alignment during laser preheating and sideways radiation from vapour remain open questions.
+[report/dossiers/22_liners_and_maglif.md:11]
+[report/dossiers/23_theta_pinch_variants.md:11]
+[report/dossiers/25_spherical_nulls_and_rings.md:11]
+[report/dossiers/21_centre_post_and_extrap.md:11]
+[report/dossiers/21_centre_post_and_extrap.md:7]
+[report/dossiers/22_liners_and_maglif.md:6]
+[report/dossiers/24_rfp_and_spheromak.md:6]
+[report/dossiers/24_rfp_and_spheromak.md:11]

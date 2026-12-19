@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540">
+  <title>Tormac</title>
+  <desc>The open magnetic skin around a closed core leads out through two cusps.</desc>
+  <rect id="paper" width="960" height="540" fill="#ffffff" />
+  <g fill="none">
+    <ellipse cx="480" cy="270" rx="250.0" ry="123.0" fill="#176497" opacity="0.022" />
+    <ellipse cx="480" cy="270" rx="241.11" ry="118.63" fill="#176497" opacity="0.022" />
+    <ellipse cx="480" cy="270" rx="232.22" ry="114.25" fill="#176497" opacity="0.022" />
+    <ellipse cx="480" cy="270" rx="223.33" ry="109.88" fill="#176497" opacity="0.022" />
+    <ellipse cx="480" cy="270" rx="214.44" ry="105.51" fill="#176497" opacity="0.022" />
+    <ellipse cx="480" cy="270" rx="205.56" ry="101.13" fill="#176497" opacity="0.022" />
+    <ellipse cx="480" cy="270" rx="196.67" ry="96.76" fill="#176497" opacity="0.022" />
+    <ellipse cx="480" cy="270" rx="187.78" ry="92.39" fill="#176497" opacity="0.022" />
+    <ellipse cx="480" cy="270" rx="178.89" ry="88.01" fill="#176497" opacity="0.022" />
+    <ellipse cx="480" cy="270" rx="170.0" ry="83.64" fill="#176497" opacity="0.022" />
+    <ellipse cx="480" cy="270" rx="161.11" ry="79.27" fill="#176497" opacity="0.022" />
+    <ellipse cx="480" cy="270" rx="152.22" ry="74.89" fill="#176497" opacity="0.022" />
+    <ellipse cx="480" cy="270" rx="143.33" ry="70.52" fill="#176497" opacity="0.022" />
+    <ellipse cx="480" cy="270" rx="134.44" ry="66.15" fill="#176497" opacity="0.022" />
+    <ellipse cx="480" cy="270" rx="125.56" ry="61.77" fill="#176497" opacity="0.022" />
+    <ellipse cx="480" cy="270" rx="116.67" ry="57.4" fill="#176497" opacity="0.022" />
+    <ellipse cx="480" cy="270" rx="107.78" ry="53.03" fill="#176497" opacity="0.022" />
+    <ellipse cx="480" cy="270" rx="98.89" ry="48.65" fill="#176497" opacity="0.022" />
+    <ellipse cx="480" cy="270" rx="90.0" ry="44.28" fill="#176497" opacity="0.022" />
+    <ellipse cx="480" cy="270" rx="81.11" ry="39.91" fill="#176497" opacity="0.022" />
+    <ellipse cx="480" cy="270" rx="72.22" ry="35.53" fill="#176497" opacity="0.022" />
+    <ellipse cx="480" cy="270" rx="63.33" ry="31.16" fill="#176497" opacity="0.022" />
+    <ellipse cx="480" cy="270" rx="54.44" ry="26.79" fill="#176497" opacity="0.022" />
+    <ellipse cx="480" cy="270" rx="45.56" ry="22.41" fill="#176497" opacity="0.022" />
+    <ellipse cx="480" cy="270" rx="36.67" ry="18.04" fill="#176497" opacity="0.022" />
+    <ellipse cx="480" cy="270" rx="27.78" ry="13.67" fill="#176497" opacity="0.022" />
+    <ellipse cx="480" cy="270" rx="18.89" ry="9.29" fill="#176497" opacity="0.022" />
+    <ellipse cx="480" cy="270" rx="10.0" ry="4.92" fill="#176497" opacity="0.022" />
+    <ellipse cx="480" cy="270" rx="130" ry="63.699999999999996" stroke="#176497" stroke-width="1.8" />
+    <ellipse cx="480" cy="270" rx="194" ry="95.06" stroke="#176497" stroke-width="1.8" />
+    <ellipse cx="480" cy="270" rx="250" ry="122.5" stroke="#176497" stroke-width="1.8" />
+    <path d="M50 176 Q149 254 201 254 C273 254 235 132 480 132 S687 254 759 254 Q811 254 910 176" stroke="#52606c" stroke-width="1.8" opacity="1" />
+    <path d="M50 152 Q149 240 201 240 C273 240 235 118 480 118 S687 240 759 240 Q811 240 910 152" stroke="#52606c" stroke-width="1.8" opacity="1" />
+    <path d="M480 118 C725 118 687 240 759 240 Q811 240 910 152" stroke="#aa430a" stroke-width="3.5" opacity="1" />
+    <polygon points="910.0,152.0 901.2,170.7 898.9,162.0 890.5,158.8" fill="#aa430a" />
+    <path d="M50 128 Q149 226 201 226 C273 226 235 104 480 104 S687 226 759 226 Q811 226 910 128" stroke="#52606c" stroke-width="1.8" opacity="1" />
+    <path d="M50 364 Q149 286 201 286 C273 286 235 408 480 408 S687 286 759 286 Q811 286 910 364" stroke="#52606c" stroke-width="1.8" opacity="1" />
+    <path d="M50 388 Q149 300 201 300 C273 300 235 422 480 422 S687 300 759 300 Q811 300 910 388" stroke="#52606c" stroke-width="1.8" opacity="1" />
+    <path d="M50 412 Q149 314 201 314 C273 314 235 436 480 436 S687 314 759 314 Q811 314 910 412" stroke="#52606c" stroke-width="1.8" opacity="1" />
+  </g>
+</svg>

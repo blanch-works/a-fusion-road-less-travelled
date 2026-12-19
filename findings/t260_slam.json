@@ -1,0 +1,95 @@
+{
+  "test": "T-260",
+  "archive": "https://zenodo.org/records/23158823/files/SLAM-A-post-process-final_zenodo.zip?download=1",
+  "sources": {
+    "t254_linked_pressure.json": "01ac3ff7683a8664b888a99c65c9f67e43c5ee21cbefad86ef2063ea7544e14a",
+    "t260_slam.py": "5b255ffcf93174414e1fd5c42e8ba537f97d0b41a9d179349650cabe40e30f41",
+    "t260_archive.py": "dd9e3fa9508d389934947202bc77b124e5674c3b9f62d6b183e7ad9bbfdcc83d",
+    "surface_2_SLAM_1p0_128_0p65_clean1em4_axis_x1m0p01.nc": "3b77eb23162d1d82dfa22a14f310912547808afa9a03be782301e8630d6bc0cd",
+    "magnetic_well_gvec_best.npz": "bcbec2e86dfd7742c604239277afc815143ccb48d403559fff0228909283a240",
+    "magnetic_well_desc_original.npz": "51607518403c5522e5a91de075c0fe471287f5f88e7efc867105a7ea60dc9bab",
+    "effective_ripple_gvec_SLAM_BEST_rho0p8_mnf3.npz": "845783d943e68909fe3d5ecad21b13914738176c4b1a52a9fb52568c8f62fa84",
+    "effective_ripple_desc_original.npz": "b5089ab44f91d1fda747a64da70f82b79c7f503aa94c6ca5d9e8775fe65dab6f",
+    "axis_B_data.npz": "5258a53372864b2adf3e96d6392cd4446aada3eb961fd865d2ab7a2988c6e642",
+    "axis_B_metrics.json": "e105f743d01632e772bea1371d34088467945dc0458bc3dcc612e6c9c045fc55"
+  },
+  "geometry": [
+    {
+      "factor": 1,
+      "fourier": {
+        "volume": 0.1424844955855205,
+        "area": 4.826043271451559,
+        "area_slope": 69.69600369383443,
+        "gauss_integral": -0.0308340956925029,
+        "focal": 0.20055881719706828
+      },
+      "triangles": {
+        "area": 4.818394005241921,
+        "volume": 0.1419798494731919
+      }
+    },
+    {
+      "factor": 2,
+      "fourier": {
+        "volume": 0.1424844955855205,
+        "area": 4.826041000205927,
+        "area_slope": 69.78055904882727,
+        "gauss_integral": 1.960991973206801e-05,
+        "focal": 0.09269583551824676
+      },
+      "triangles": {
+        "area": 4.824117124037161,
+        "volume": 0.1423581096478677
+      }
+    },
+    {
+      "factor": 4,
+      "fourier": {
+        "volume": 0.1424844955855206,
+        "area": 4.826041040735062,
+        "area_slope": 69.78016578098376,
+        "gauss_integral": -2.5822259063756293e-07,
+        "focal": 0.09176204851395287
+      },
+      "triangles": {
+        "area": 4.825559213448063,
+        "volume": 0.1424528850283344
+      }
+    }
+  ],
+  "archived_volume_m3": 0.14248452971330647,
+  "scale": 10.377699169295637,
+  "plasma_area_m2": 519.7484048228465,
+  "scaled_sampled_spans_m": [
+    43.791395554279305,
+    20.370707819155406,
+    9.806267107106699
+  ],
+  "plasma_proxy_W_m2": 4624177.9072477985,
+  "focus_m": 0.9522789346361146,
+  "walls": [
+    {
+      "limit_W_m2": 3000000.0,
+      "required_area_m2": 801.136363636364,
+      "formal_offset_m": 0.3885728342416598,
+      "past_sampled_focus": false
+    },
+    {
+      "limit_W_m2": 2000000.0,
+      "required_area_m2": 1201.704545454546,
+      "formal_offset_m": 0.9417234181274201,
+      "past_sampled_focus": false
+    }
+  ],
+  "min_axis_T": 3.600152069187895,
+  "max_axis_T": 5.151038311565284,
+  "mirror_ratio": 1.4307835370763187,
+  "pressure_Pa": 2632644.8506484954,
+  "beta_at_25T": 0.021672049647255987,
+  "well_edge": -0.006811564532248958,
+  "precursor_well_edge": 0.007402966477909347,
+  "ripple_08": 0.0708279240105062,
+  "precursor_ripple_08": 0.004793545385790363,
+  "ripple_ratio": 14.775686534743853,
+  "scope": "Vacuum geometry. Offset assumes a smooth parallel torus before any fold or contact."
+}

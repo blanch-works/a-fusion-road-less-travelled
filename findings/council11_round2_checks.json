@@ -1,0 +1,186 @@
+{
+ "metadata": {
+  "script": "scripts/check_council11_round2.py",
+  "status": "PRELIMINARY: chair's verification arithmetic for Council 11 Round 2; slowing-down without the thermal-ion energy terms (E >> T_i only), one Coulomb logarithm, cold electrons in the drag formula; vacuum-dipole drift formula"
+ },
+ "a_triton_burn": [
+  {
+   "n_D": 2e+20,
+   "n_He3": 0.0,
+   "T_e_keV": 30,
+   "T_i_keV": 41,
+   "lnLambda": 17.0,
+   "tau_s_s": 2.875,
+   "E_crit_keV": 835.3,
+   "burn_up": 0.0974,
+   "time_to_1.5Ti_s": 0.783,
+   "early": {
+    "600": {
+     "share_of_burn_above": 0.297,
+     "time_s": 0.348
+    },
+    "400": {
+     "share_of_burn_above": 0.533,
+     "time_s": 0.529
+    },
+    "250": {
+     "share_of_burn_above": 0.756,
+     "time_s": 0.657
+    },
+    "150": {
+     "share_of_burn_above": 0.904,
+     "time_s": 0.732
+    }
+   }
+  },
+  {
+   "n_D": 2e+20,
+   "n_He3": 3e+19,
+   "T_e_keV": 30,
+   "T_i_keV": 41,
+   "lnLambda": 17.0,
+   "tau_s_s": 2.211,
+   "E_crit_keV": 877.9,
+   "burn_up": 0.0719,
+   "time_to_1.5Ti_s": 0.573,
+   "early": {
+    "600": {
+     "share_of_burn_above": 0.301,
+     "time_s": 0.257
+    },
+    "400": {
+     "share_of_burn_above": 0.538,
+     "time_s": 0.389
+    },
+    "250": {
+     "share_of_burn_above": 0.76,
+     "time_s": 0.483
+    },
+    "150": {
+     "share_of_burn_above": 0.905,
+     "time_s": 0.536
+    }
+   }
+  },
+  {
+   "n_D": 1e+20,
+   "n_He3": 1e+20,
+   "T_e_keV": 60,
+   "T_i_keV": 60,
+   "lnLambda": 17.0,
+   "tau_s_s": 5.421,
+   "E_crit_keV": 1911.1,
+   "burn_up": 0.0331,
+   "time_to_1.5Ti_s": 0.562,
+   "early": {
+    "600": {
+     "share_of_burn_above": 0.374,
+     "time_s": 0.288
+    },
+    "400": {
+     "share_of_burn_above": 0.62,
+     "time_s": 0.415
+    },
+    "250": {
+     "share_of_burn_above": 0.819,
+     "time_s": 0.496
+    },
+    "150": {
+     "share_of_burn_above": 0.941,
+     "time_s": 0.541
+    }
+   }
+  }
+ ],
+ "b_loss_cone_share": {
+  "2": 0.2929,
+  "3": 0.1835,
+  "5": 0.1056,
+  "10": 0.0513,
+  "20": 0.0253
+ },
+ "c_pB11_helium_dilution": {
+  "sv_300keV_m3s": 3.6271532037847464e-22,
+  "alpha_source_m3s": 1.3873861004476657e+18,
+  "n_e": 1.6e+20,
+  "time_to_He_over_ne_s": {
+   "0.01": 1.153,
+   "0.03": 3.46,
+   "0.05": 5.766,
+   "0.1": 11.532
+  }
+ },
+ "d_dipole_drift": {
+  "R_p_m": 10.3,
+  "B_T": 2.1,
+  "f_drift_kHz": {
+   "T 1 MeV": 2.143,
+   "alpha 3.6 MeV": 3.858,
+   "p 3 MeV": 6.429,
+   "p 14.7 MeV": 31.504,
+   "D thermal 3/2*41 keV": 0.132
+  },
+  "ExB_speed_m_s_at_2.2kV_m1": 101.7,
+  "nonresonant_excursion_mm": 7.55,
+  "W_perp_ratio_at_2Rp_conserved_mu": 0.125
+ },
+ "e_rotation_A_minus_Z": {
+  "p": 0,
+  "D": 1,
+  "T": 2,
+  "He3": 1,
+  "He4": 2
+ },
+ "f_driven_plant_net_0.2": [
+  {
+   "f_rad": 0.41,
+   "eta_out": 0.4,
+   "eta_heat": 0.7,
+   "ntau_over_ignition": 0.752
+  },
+  {
+   "f_rad": 0.41,
+   "eta_out": 0.6,
+   "eta_heat": 0.8,
+   "ntau_over_ignition": 0.489
+  },
+  {
+   "f_rad": 0.41,
+   "eta_out": 0.8,
+   "eta_heat": 0.9,
+   "ntau_over_ignition": 0.234
+  },
+  {
+   "f_rad": 0.41,
+   "products_exported_eta_dc": 0.8,
+   "ntau_over_ignition": 1.994
+  },
+  {
+   "f_rad": 0.55,
+   "eta_out": 0.4,
+   "eta_heat": 0.7,
+   "ntau_over_ignition": 0.698
+  },
+  {
+   "f_rad": 0.55,
+   "eta_out": 0.6,
+   "eta_heat": 0.8,
+   "ntau_over_ignition": 0.422
+  },
+  {
+   "f_rad": 0.55,
+   "eta_out": 0.8,
+   "eta_heat": 0.9,
+   "ntau_over_ignition": 0.189
+  },
+  {
+   "f_rad": 0.55,
+   "products_exported_eta_dc": 0.8,
+   "ntau_over_ignition": 2.887
+  }
+ ],
+ "g_MeV_per_DD": {
+  "T_stored_to_He3": 22.0,
+  "T_discarded": 12.83
+ }
+}

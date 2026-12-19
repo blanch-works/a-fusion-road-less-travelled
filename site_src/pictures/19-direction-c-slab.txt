@@ -1,0 +1,5 @@
+Changing how density and temperature shared the pressure drop changed the energy flow. The study credited no assured saving. Schematic, not to scale.
+Pressure falls across a slab perpendicular to the magnetic field. Waves carry energy out across the patch.
+[report/dossiers/19_direction_c_slab.md:11]
+[report/dossiers/19_direction_c_slab.md:13]
+[report/dossiers/19_direction_c_slab.md:4]

@@ -1,0 +1,47 @@
+{
+  "test": "T-228",
+  "status": "PRELIMINARY",
+  "rows": {
+    "flat": {
+      "into_ions_W_m2": 0.0,
+      "cgs_W_m2": 0.0,
+      "into_ions_W": 0.0,
+      "fraction_of_side_demand": 0.0,
+      "edge_Ti_over_Te": 1.0,
+      "n_at_b": 8.059167542650384e+20,
+      "relaxation_at_b_s": 0.04102844186867924
+    },
+    "electron": {
+      "into_ions_W_m2": -422848.4802048706,
+      "cgs_W_m2": -427687.5547447318,
+      "into_ions_W": -23433287.857440583,
+      "fraction_of_side_demand": -0.12133537476868539,
+      "edge_Ti_over_Te": 2.6273650847118333,
+      "n_at_b": 8.059167542650384e+20,
+      "relaxation_at_b_s": 0.04102844186867924
+    },
+    "ion": {
+      "into_ions_W_m2": 225202.35793499704,
+      "cgs_W_m2": 227700.8529134206,
+      "into_ions_W": 12480195.452300858,
+      "fraction_of_side_demand": 0.06462128582227727,
+      "edge_Ti_over_Te": 0.38060945767256366,
+      "n_at_b": 8.059167542650384e+20,
+      "relaxation_at_b_s": 0.04102844186867924
+    },
+    "both": {
+      "into_ions_W_m2": 0.0,
+      "cgs_W_m2": 0.0,
+      "into_ions_W": 0.0,
+      "fraction_of_side_demand": 0.0,
+      "edge_Ti_over_Te": 1.0,
+      "n_at_b": 8.059167542650384e+20,
+      "relaxation_at_b_s": 0.04102844186867924
+    }
+  },
+  "forecasts": {
+    "below_tenth": true,
+    "symmetric_zero": true
+  },
+  "scope": "Local Maxwellian relaxation at fixed profiles. Equal and opposite internal power. Electron time at fixed ion temperature. No profile or confinement prediction."
+}

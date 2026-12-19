@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" font-family="DejaVu Sans, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+  <title>Elongated Hill plasma and shaped windings</title>
+  <desc>A long plasma narrows towards both tips. Shaped windings follow its surface.</desc>
+  <rect id="paper" width="960" height="540" fill="#141c23" />
+  <g id="machine">
+    <ellipse cx="480" cy="234" rx="394" ry="58.24347826086956" fill="#e5ebef" fill-opacity="0.11" stroke="#e5ebef" stroke-width="2.6" />
+    <polyline points="74.00,234.00 74.08,232.62 74.31,231.24 74.70,229.86 75.25,228.49 75.96,227.11 76.81,225.74 77.83,224.38 79.00,223.01 80.32,221.65 81.80,220.30 83.43,218.95 85.22,217.60 87.15,216.26 89.24,214.93 91.48,213.61 93.87,212.29 96.41,210.99 99.09,209.69 101.93,208.40 104.90,207.12 108.03,205.85 111.29,204.59 114.70,203.35 118.25,202.11 121.94,200.89 125.77,199.68 129.73,198.48 133.83,197.30 138.06,196.13 142.42,194.97 146.92,193.84 151.54,192.71 156.29,191.60 161.16,190.51 166.16,189.44 171.28,188.38 176.51,187.34 181.87,186.32 187.33,185.32 192.91,184.33 198.61,183.36 204.41,182.42 210.31,181.49 216.32,180.59 222.44,179.70 228.65,178.84 234.96,177.99 241.36,177.17 247.85,176.37 254.44,175.59 261.11,174.84 267.87,174.11 274.70,173.40 281.62,172.71 288.61,172.05 295.68,171.41 302.82,170.80 310.02,170.21 317.30,169.64 324.63,169.10 332.02,168.59 339.48,168.10 346.98,167.63 354.54,167.19 362.14,166.78 369.80,166.39 377.49,166.03 385.22,165.70 392.99,165.39 400.79,165.11 408.63,164.85 416.49,164.62 424.37,164.42 432.28,164.24 440.21,164.09 448.15,163.97 456.10,163.88 464.06,163.81 472.03,163.77 480.00,163.76 487.97,163.77 495.94,163.81 503.90,163.88 511.85,163.97 519.79,164.09 527.72,164.24 535.63,164.42 543.51,164.62 551.37,164.85 559.21,165.11 567.01,165.39 574.78,165.70 582.51,166.03 590.20,166.39 597.86,166.78 605.46,167.19 613.02,167.63 620.52,168.10 627.98,168.59 635.37,169.10 642.70,169.64 649.98,170.21 657.18,170.80 664.32,171.41 671.39,172.05 678.38,172.71 685.30,173.40 692.13,174.11 698.89,174.84 705.56,175.59 712.15,176.37 718.64,177.17 725.04,177.99 731.35,178.84 737.56,179.70 743.68,180.59 749.69,181.49 755.59,182.42 761.39,183.36 767.09,184.33 772.67,185.32 778.13,186.32 783.49,187.34 788.72,188.38 793.84,189.44 798.84,190.51 803.71,191.60 808.46,192.71 813.08,193.84 817.58,194.97 821.94,196.13 826.17,197.30 830.27,198.48 834.23,199.68 838.06,200.89 841.75,202.11 845.30,203.35 848.71,204.59 851.97,205.85 855.10,207.12 858.07,208.40 860.91,209.69 863.59,210.99 866.13,212.29 868.52,213.61 870.76,214.93 872.85,216.26 874.78,217.60 876.57,218.95 878.20,220.30 879.68,221.65 881.00,223.01 882.17,224.38 883.19,225.74 884.04,227.11 884.75,228.49 885.30,229.86 885.69,231.24 885.92,232.62 886.00,234.00" stroke="#e5ebef" fill="none" stroke-width="1.35" opacity="1" />
+    <circle cx="86.18" cy="216.92346514433478" r="5" stroke="#e5ebef" fill="none" stroke-width="2.6" />
+    <polyline points="82.64,220.46 89.72,213.39" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="118.99833333333333" cy="201.85774494508962" r="5" stroke="#e5ebef" fill="none" stroke-width="2.6" />
+    <polyline points="115.46,205.39 122.53,198.32" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="151.81666666666666" cy="192.6459024981413" r="5" stroke="#e5ebef" fill="none" stroke-width="2.6" />
+    <polyline points="148.28,196.18 155.35,189.11" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="184.635" cy="185.80541002133415" r="5" stroke="#e5ebef" fill="none" stroke-width="2.6" />
+    <polyline points="181.10,189.34 188.17,182.27" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="217.45333333333332" cy="180.42019103178546" r="5" stroke="#e5ebef" fill="none" stroke-width="2.6" />
+    <polyline points="213.92,183.96 220.99,176.88" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="250.27166666666665" cy="176.0828725007087" r="5" stroke="#e5ebef" fill="none" stroke-width="2.6" />
+    <polyline points="246.74,179.62 253.81,172.55" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="283.09000000000003" cy="172.57108425742706" r="5" stroke="#e5ebef" fill="none" stroke-width="2.6" />
+    <polyline points="279.55,176.11 286.63,169.04" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="315.9083333333333" cy="169.74931888542153" r="5" stroke="#e5ebef" fill="none" stroke-width="2.6" />
+    <polyline points="312.37,173.28 319.44,166.21" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="348.7266666666667" cy="167.52964073433535" r="5" stroke="#e5ebef" fill="none" stroke-width="2.6" />
+    <polyline points="345.19,171.07 352.26,163.99" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="381.54499999999996" cy="165.853190823297" r="5" stroke="#e5ebef" fill="none" stroke-width="2.6" />
+    <polyline points="378.01,169.39 385.08,162.32" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="414.3633333333333" cy="164.6805449829157" r="5" stroke="#e5ebef" fill="none" stroke-width="2.6" />
+    <polyline points="410.83,168.22 417.90,161.15" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="447.1816666666666" cy="163.98638425559403" r="5" stroke="#e5ebef" fill="none" stroke-width="2.6" />
+    <polyline points="443.65,167.52 450.72,160.45" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="480.0" cy="163.75652173913045" r="5" stroke="#e5ebef" fill="none" stroke-width="2.6" />
+    <polyline points="476.46,167.29 483.54,160.22" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="512.8183333333334" cy="163.98638425559403" r="5" stroke="#e5ebef" fill="none" stroke-width="2.6" />
+    <polyline points="509.28,167.52 516.35,160.45" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="545.6366666666667" cy="164.6805449829157" r="5" stroke="#e5ebef" fill="none" stroke-width="2.6" />
+    <polyline points="542.10,168.22 549.17,161.15" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="578.4549999999999" cy="165.85319082329698" r="5" stroke="#e5ebef" fill="none" stroke-width="2.6" />
+    <polyline points="574.92,169.39 581.99,162.32" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="611.2733333333333" cy="167.52964073433535" r="5" stroke="#e5ebef" fill="none" stroke-width="2.6" />
+    <polyline points="607.74,171.07 614.81,163.99" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="644.0916666666666" cy="169.74931888542153" r="5" stroke="#e5ebef" fill="none" stroke-width="2.6" />
+    <polyline points="640.56,173.28 647.63,166.21" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="676.91" cy="172.57108425742706" r="5" stroke="#e5ebef" fill="none" stroke-width="2.6" />
+    <polyline points="673.37,176.11 680.45,169.04" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="709.7283333333332" cy="176.08287250070867" r="5" stroke="#e5ebef" fill="none" stroke-width="2.6" />
+    <polyline points="706.19,179.62 713.26,172.55" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="742.5466666666666" cy="180.42019103178546" r="5" stroke="#e5ebef" fill="none" stroke-width="2.6" />
+    <polyline points="739.01,183.96 746.08,176.88" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="775.365" cy="185.80541002133413" r="5" stroke="#e5ebef" fill="none" stroke-width="2.6" />
+    <polyline points="771.83,189.34 778.90,182.27" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="808.1833333333332" cy="192.64590249814128" r="5" stroke="#e5ebef" fill="none" stroke-width="2.6" />
+    <polyline points="804.65,196.18 811.72,189.11" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="841.0016666666666" cy="201.85774494508956" r="5" stroke="#e5ebef" fill="none" stroke-width="2.6" />
+    <polyline points="837.47,205.39 844.54,198.32" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="873.8199999999999" cy="216.92346514433478" r="5" stroke="#e5ebef" fill="none" stroke-width="2.6" />
+    <polyline points="870.28,220.46 877.36,213.39" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <polyline points="74.00,234.00 74.08,235.38 74.31,236.76 74.70,238.14 75.25,239.51 75.96,240.89 76.81,242.26 77.83,243.62 79.00,244.99 80.32,246.35 81.80,247.70 83.43,249.05 85.22,250.40 87.15,251.74 89.24,253.07 91.48,254.39 93.87,255.71 96.41,257.01 99.09,258.31 101.93,259.60 104.90,260.88 108.03,262.15 111.29,263.41 114.70,264.65 118.25,265.89 121.94,267.11 125.77,268.32 129.73,269.52 133.83,270.70 138.06,271.87 142.42,273.03 146.92,274.16 151.54,275.29 156.29,276.40 161.16,277.49 166.16,278.56 171.28,279.62 176.51,280.66 181.87,281.68 187.33,282.68 192.91,283.67 198.61,284.64 204.41,285.58 210.31,286.51 216.32,287.41 222.44,288.30 228.65,289.16 234.96,290.01 241.36,290.83 247.85,291.63 254.44,292.41 261.11,293.16 267.87,293.89 274.70,294.60 281.62,295.29 288.61,295.95 295.68,296.59 302.82,297.20 310.02,297.79 317.30,298.36 324.63,298.90 332.02,299.41 339.48,299.90 346.98,300.37 354.54,300.81 362.14,301.22 369.80,301.61 377.49,301.97 385.22,302.30 392.99,302.61 400.79,302.89 408.63,303.15 416.49,303.38 424.37,303.58 432.28,303.76 440.21,303.91 448.15,304.03 456.10,304.12 464.06,304.19 472.03,304.23 480.00,304.24 487.97,304.23 495.94,304.19 503.90,304.12 511.85,304.03 519.79,303.91 527.72,303.76 535.63,303.58 543.51,303.38 551.37,303.15 559.21,302.89 567.01,302.61 574.78,302.30 582.51,301.97 590.20,301.61 597.86,301.22 605.46,300.81 613.02,300.37 620.52,299.90 627.98,299.41 635.37,298.90 642.70,298.36 649.98,297.79 657.18,297.20 664.32,296.59 671.39,295.95 678.38,295.29 685.30,294.60 692.13,293.89 698.89,293.16 705.56,292.41 712.15,291.63 718.64,290.83 725.04,290.01 731.35,289.16 737.56,288.30 743.68,287.41 749.69,286.51 755.59,285.58 761.39,284.64 767.09,283.67 772.67,282.68 778.13,281.68 783.49,280.66 788.72,279.62 793.84,278.56 798.84,277.49 803.71,276.40 808.46,275.29 813.08,274.16 817.58,273.03 821.94,271.87 826.17,270.70 830.27,269.52 834.23,268.32 838.06,267.11 841.75,265.89 845.30,264.65 848.71,263.41 851.97,262.15 855.10,260.88 858.07,259.60 860.91,258.31 863.59,257.01 866.13,255.71 868.52,254.39 870.76,253.07 872.85,251.74 874.78,250.40 876.57,249.05 878.20,247.70 879.68,246.35 881.00,244.99 882.17,243.62 883.19,242.26 884.04,240.89 884.75,239.51 885.30,238.14 885.69,236.76 885.92,235.38 886.00,234.00" stroke="#e5ebef" fill="none" stroke-width="1.35" opacity="1" />
+    <circle cx="86.18" cy="251.07653485566522" r="5" stroke="#e5ebef" fill="none" stroke-width="2.6" />
+    <polyline points="82.64,254.61 89.72,247.54" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="118.99833333333333" cy="266.1422550549104" r="5" stroke="#e5ebef" fill="none" stroke-width="2.6" />
+    <polyline points="115.46,269.68 122.53,262.61" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="151.81666666666666" cy="275.3540975018587" r="5" stroke="#e5ebef" fill="none" stroke-width="2.6" />
+    <polyline points="148.28,278.89 155.35,271.82" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="184.635" cy="282.1945899786658" r="5" stroke="#e5ebef" fill="none" stroke-width="2.6" />
+    <polyline points="181.10,285.73 188.17,278.66" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="217.45333333333332" cy="287.57980896821454" r="5" stroke="#e5ebef" fill="none" stroke-width="2.6" />
+    <polyline points="213.92,291.12 220.99,284.04" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="250.27166666666665" cy="291.91712749929127" r="5" stroke="#e5ebef" fill="none" stroke-width="2.6" />
+    <polyline points="246.74,295.45 253.81,288.38" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="283.09000000000003" cy="295.42891574257294" r="5" stroke="#e5ebef" fill="none" stroke-width="2.6" />
+    <polyline points="279.55,298.96 286.63,291.89" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="315.9083333333333" cy="298.25068111457847" r="5" stroke="#e5ebef" fill="none" stroke-width="2.6" />
+    <polyline points="312.37,301.79 319.44,294.72" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="348.7266666666667" cy="300.4703592656647" r="5" stroke="#e5ebef" fill="none" stroke-width="2.6" />
+    <polyline points="345.19,304.01 352.26,296.93" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="381.54499999999996" cy="302.14680917670296" r="5" stroke="#e5ebef" fill="none" stroke-width="2.6" />
+    <polyline points="378.01,305.68 385.08,298.61" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="414.3633333333333" cy="303.3194550170843" r="5" stroke="#e5ebef" fill="none" stroke-width="2.6" />
+    <polyline points="410.83,306.85 417.90,299.78" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="447.1816666666666" cy="304.01361574440597" r="5" stroke="#e5ebef" fill="none" stroke-width="2.6" />
+    <polyline points="443.65,307.55 450.72,300.48" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="480.0" cy="304.24347826086955" r="5" stroke="#e5ebef" fill="none" stroke-width="2.6" />
+    <polyline points="476.46,307.78 483.54,300.71" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="512.8183333333334" cy="304.01361574440597" r="5" stroke="#e5ebef" fill="none" stroke-width="2.6" />
+    <polyline points="509.28,307.55 516.35,300.48" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="545.6366666666667" cy="303.3194550170843" r="5" stroke="#e5ebef" fill="none" stroke-width="2.6" />
+    <polyline points="542.10,306.85 549.17,299.78" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="578.4549999999999" cy="302.146809176703" r="5" stroke="#e5ebef" fill="none" stroke-width="2.6" />
+    <polyline points="574.92,305.68 581.99,298.61" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="611.2733333333333" cy="300.4703592656647" r="5" stroke="#e5ebef" fill="none" stroke-width="2.6" />
+    <polyline points="607.74,304.01 614.81,296.93" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="644.0916666666666" cy="298.25068111457847" r="5" stroke="#e5ebef" fill="none" stroke-width="2.6" />
+    <polyline points="640.56,301.79 647.63,294.72" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="676.91" cy="295.42891574257294" r="5" stroke="#e5ebef" fill="none" stroke-width="2.6" />
+    <polyline points="673.37,298.96 680.45,291.89" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="709.7283333333332" cy="291.9171274992913" r="5" stroke="#e5ebef" fill="none" stroke-width="2.6" />
+    <polyline points="706.19,295.45 713.26,288.38" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="742.5466666666666" cy="287.57980896821454" r="5" stroke="#e5ebef" fill="none" stroke-width="2.6" />
+    <polyline points="739.01,291.12 746.08,284.04" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="775.365" cy="282.1945899786659" r="5" stroke="#e5ebef" fill="none" stroke-width="2.6" />
+    <polyline points="771.83,285.73 778.90,278.66" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="808.1833333333332" cy="275.35409750185875" r="5" stroke="#e5ebef" fill="none" stroke-width="2.6" />
+    <polyline points="804.65,278.89 811.72,271.82" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="841.0016666666666" cy="266.14225505491044" r="5" stroke="#e5ebef" fill="none" stroke-width="2.6" />
+    <polyline points="837.47,269.68 844.54,262.61" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="873.8199999999999" cy="251.07653485566522" r="5" stroke="#e5ebef" fill="none" stroke-width="2.6" />
+    <polyline points="870.28,254.61 877.36,247.54" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <text x="480" y="55" text-anchor="middle" fill="#e5ebef" font-size="21" font-weight="bold">
+      <tspan x="480" y="55">Candidate lengths 39.4–43.9 m</tspan>
+    </text>
+    <polyline points="267.00,133.00 277.00,173.00" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="277" cy="173" r="3" fill="#e5ebef" />
+    <text x="267" y="121" text-anchor="middle" fill="#e5ebef" font-size="21" font-weight="normal">
+      <tspan x="267" y="121">Shaped windings</tspan>
+    </text>
+    <text x="480" y="242" text-anchor="middle" fill="#e5ebef" font-size="21" font-weight="bold">
+      <tspan x="480" y="242">Hill plasma</tspan>
+    </text>
+    <polyline points="739.00,328.00 874.00,234.00" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="874" cy="234" r="3" fill="#e5ebef" />
+    <text x="739" y="358" text-anchor="middle" fill="#e5ebef" font-size="21" font-weight="normal">
+      <tspan x="739" y="358">Tip</tspan>
+    </text>
+  </g>
+  <g id="stop">
+    <circle cx="480" cy="292" r="10" fill="none" stroke="#ffb284" stroke-width="2.6" />
+    <polyline points="480.00,292.00 480.00,424.00 480.00,448.00" stroke="#ffb284" fill="none" stroke-width="2.6" opacity="1" />
+    <text x="480" y="479" text-anchor="middle" fill="#ffb284" font-size="22" font-weight="bold">
+      <tspan x="480" y="479">At elongation 23, even a favourable unchecked extrapolation</tspan>
+      <tspan x="480" y="507">of heat confinement fell short.</tspan>
+    </text>
+  </g>
+</svg>

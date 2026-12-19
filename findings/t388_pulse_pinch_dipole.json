@@ -1,0 +1,1864 @@
+{
+  "2": {
+    "controls": {
+      "t386_factor": 109.92183738088444,
+      "t386_total": [
+        28.096079243005057,
+        69.40948645121927
+      ],
+      "t386_allocated": [
+        38.26862105347354,
+        101.21854377543106
+      ],
+      "anchor": {
+        "B_kG": 7.6,
+        "radius_cm": 14.3,
+        "T_sum_eV": 1500.0,
+        "Te_eV": 500.0,
+        "mass_u": 2.0,
+        "tau_us": 63.0,
+        "spread_us": 11.0
+      },
+      "bh_relative_errors": {
+        "10 DHe3": 3.446294602849065e-05,
+        "10 DDp": 4.657674557684288e-05,
+        "10 DDn": -5.741410231530075e-05,
+        "30 DHe3": -0.0001976175919226053,
+        "30 DDp": 5.345061710548826e-05,
+        "30 DDn": -7.789360695631409e-05,
+        "50 DHe3": -2.4495977874683383e-05,
+        "50 DDp": 3.309781877214313e-05,
+        "50 DDn": -1.8772317082027534e-05
+      },
+      "table1_W_m3": {
+        "brems_10": [
+          12000000000.0,
+          12000000000.0
+        ],
+        "fusion_10": [
+          8000000000.0,
+          2200000000.0
+        ],
+        "fusion_50": [
+          140000000000.0,
+          16000000000.0
+        ]
+      },
+      "beta1": [
+        {
+          "Ti": 10.0,
+          "Te": 1.0,
+          "n": 4.3189870502319615e+22,
+          "n_e": 1.2956961150695885e+23,
+          "charged_W_m3": 1584749042.605841,
+          "n_ion_term": 220494730.0496867,
+          "brems_nonrel": 14941572961.197178,
+          "brems_rel": 15036276460.3307
+        },
+        {
+          "Ti": 50.0,
+          "Te": 5.0,
+          "n": 8.637974100463923e+21,
+          "n_e": 2.591392230139177e+22,
+          "charged_W_m3": 12442640324.22826,
+          "n_ion_term": 165917438.626471,
+          "brems_nonrel": 1336414913.2803884,
+          "brems_rel": 1362694627.1042836
+        }
+      ],
+      "exchange": {
+        "lnL": 13.620414811522606,
+        "P_ie_W_m3": 539582409725.1603,
+        "cgs_W_m3": 547124241140.25165,
+        "rel_dev": -0.013784495089037896,
+        "U_e_J_m3": 31139010.60493604,
+        "clock_s": 5.770946206492701e-05
+      },
+      "eq28_s": 0.018514999999999993,
+      "eq15": 40192692.6855851,
+      "eq16_17": {
+        "large": 104823586.50865583,
+        "small": 7601076958.99606
+      },
+      "eq14_electron": 0.03984958982237164,
+      "eq14_species": 0.020613469862729997,
+      "ratio": 1.933182044931763,
+      "bank": [
+        {
+          "P_target_MW": 0.0,
+          "D_MJ": 50.0,
+          "nu_Hz": 10.0,
+          "b": 0.0,
+          "eta_f": 0.6,
+          "q": 0.01,
+          "r_required": 0.994,
+          "closure_over_D": 0.0
+        },
+        {
+          "P_target_MW": 50.0,
+          "D_MJ": 50.0,
+          "nu_Hz": 10.0,
+          "b": 0.0,
+          "eta_f": 0.6,
+          "q": 0.25,
+          "r_required": 0.9500000000000001,
+          "closure_over_D": 0.0
+        }
+      ],
+      "t386_table_iii": {
+        "target": {
+          "B_T": 3.5,
+          "radius_m": 1.425,
+          "Ti_keV": 12.0,
+          "mass_u": 2.5,
+          "thermal_MJ": 205.0,
+          "aux_MW": 300.0,
+          "alpha_MW": 597.0,
+          "radiation_MW": 73.8,
+          "reserve": 0.2
+        },
+        "x_ratio": 1.0,
+        "x_s": 0.31777777777777777,
+        "implied_coil_m": 4.484265734265734,
+        "rho_ratio": 0.8409906694621819,
+        "radius_ratio": 9.965034965034965,
+        "factor": 185.3631168450654,
+        "fit_s": [
+          0.0096388820759434,
+          0.013716870646534839
+        ],
+        "convention": "T-330 line 78 fixed a/r_coil, T-386 A rounded deposition",
+        "corrected_total_loss": {
+          "cases": [
+            {
+              "deposition": 1.0,
+              "loss_MW": 897.0,
+              "required_s": 0.22853957636566333,
+              "shortfall": [
+                16.66120372895673,
+                23.710174537361496
+              ]
+            },
+            {
+              "deposition": 0.527,
+              "loss_MW": 614.619,
+              "required_s": 0.333539965409465,
+              "shortfall": [
+                24.316039277787024,
+                34.60359435685076
+              ]
+            },
+            {
+              "deposition": 0.363,
+              "loss_MW": 516.711,
+              "required_s": 0.39674015068384455,
+              "shortfall": [
+                28.92351768178766,
+                41.16039054715936
+              ]
+            }
+          ],
+          "shortfall": [
+            16.66120372895673,
+            41.16039054715936
+          ]
+        },
+        "old_allocated_channel": {
+          "cases": [
+            {
+              "deposition": 1.0,
+              "loss_MW": 658.5600000000001,
+              "required_s": 0.31128522837706507,
+              "shortfall": [
+                22.693603840005743,
+                32.29474392616202
+              ]
+            },
+            {
+              "deposition": 0.527,
+              "loss_MW": 432.6552000000001,
+              "required_s": 0.4738184124448289,
+              "shortfall": [
+                34.54274846315075,
+                49.15698819756068
+              ]
+            },
+            {
+              "deposition": 0.363,
+              "loss_MW": 354.3288,
+              "required_s": 0.578558672058269,
+              "shortfall": [
+                42.17861981547699,
+                60.023420506640335
+              ]
+            }
+          ],
+          "shortfall": [
+            22.693603840005743,
+            60.023420506640335
+          ]
+        }
+      }
+    },
+    "B_T": 20.0,
+    "Ti_keV": 50.0,
+    "Te_keV": 5.0,
+    "x0": 0.31777777777777777,
+    "coil_m": 0.45,
+    "bank": {
+      "bank_J": 1000000000.0,
+      "output_W": 100000000.0,
+      "rate_Hz": 10.0,
+      "transfer_J": 10000000.0,
+      "r_circuit_strictly_above": 0.99,
+      "circuit_Q_strictly_above": 100,
+      "r0_interval": "[0,1]",
+      "eta_f_interval": "(0,1]",
+      "markers": [
+        {
+          "eta_f": 0.4,
+          "r0": 0.0,
+          "yield_required_J": 2525000000.0
+        },
+        {
+          "eta_f": 0.4,
+          "r0": 0.99,
+          "yield_required_J": 50000000.000000015
+        },
+        {
+          "eta_f": 0.4,
+          "r0": 1.0,
+          "yield_required_J": 25000000.0
+        },
+        {
+          "eta_f": 0.6,
+          "r0": 0.0,
+          "yield_required_J": 1683333333.3333335
+        },
+        {
+          "eta_f": 0.6,
+          "r0": 0.99,
+          "yield_required_J": 33333333.333333347
+        },
+        {
+          "eta_f": 0.6,
+          "r0": 1.0,
+          "yield_required_J": 16666666.666666668
+        },
+        {
+          "eta_f": 0.8,
+          "r0": 0.0,
+          "yield_required_J": 1262500000.0
+        },
+        {
+          "eta_f": 0.8,
+          "r0": 0.99,
+          "yield_required_J": 25000000.000000007
+        },
+        {
+          "eta_f": 0.8,
+          "r0": 1.0,
+          "yield_required_J": 12500000.0
+        },
+        {
+          "eta_f": 1.0,
+          "r0": 0.0,
+          "yield_required_J": 1010000000.0
+        },
+        {
+          "eta_f": 1.0,
+          "r0": 0.99,
+          "yield_required_J": 20000000.000000007
+        },
+        {
+          "eta_f": 1.0,
+          "r0": 1.0,
+          "yield_required_J": 10000000.0
+        }
+      ],
+      "same_r0_different_circuit_losses": [
+        {
+          "circuit_loss_J": 10000000.0,
+          "other_loss_J": 0.0,
+          "r0": 0.99,
+          "r_circuit": 0.99,
+          "Q_circuit": 100.0,
+          "circuit_pass": false,
+          "eta_f": 0.6,
+          "yield_required_J": 33333333.333333347
+        },
+        {
+          "circuit_loss_J": 5000000.0,
+          "other_loss_J": 5000000.0,
+          "r0": 0.99,
+          "r_circuit": 0.995,
+          "Q_circuit": 200.0,
+          "circuit_pass": true,
+          "eta_f": 0.6,
+          "yield_required_J": 33333333.333333347
+        }
+      ],
+      "verdict": "D",
+      "unknown": "fusion yield and zero-fusion recovery, conversion"
+    },
+    "exponents_x_radius_rho": {
+      "fig10": [
+        0.75,
+        1.97,
+        -0.985
+      ],
+      "table_iii": [
+        0.43,
+        2.16,
+        -1.48
+      ]
+    },
+    "large": {
+      "length_m": 10.0,
+      "rc_m": 1.0,
+      "x": 0.5,
+      "rs_m": 0.5,
+      "beta": 0.875,
+      "p_Pa": 139260575.20540842,
+      "u_J_m3": 208890862.80811262,
+      "n_each_m3": 7.558227337905934e+21,
+      "ne_m3": 2.26746820137178e+22,
+      "sv_m3_s": {
+        "DHe3": 5.553863949338884e-23,
+        "DDp": 9.83832561634108e-24,
+        "DDn": 1.1329787309647461e-23
+      },
+      "charged_W_m3": 9526396498.237265,
+      "transport": {
+        "eq13_ne": {
+          "tau_s": 0.032919936625113264,
+          "transport_W_m3": 6345421170.973895,
+          "cases": {
+            "eq18": {
+              "radiation_W_m3": 1021915273.8879377,
+              "total_W_m3": 7367336444.861833,
+              "margin_W_m3": 2159060053.375432,
+              "burden": 0.773360257073602,
+              "verdict": "M",
+              "minimum_s": 0.024562446232467842,
+              "minimum_coefficient": 0.029732846042334494
+            },
+            "relativistic": {
+              "radiation_W_m3": 1043313073.8767174,
+              "total_W_m3": 7388734244.850613,
+              "margin_W_m3": 2137662253.386652,
+              "burden": 0.7756064159430905,
+              "verdict": "M",
+              "minimum_s": 0.024624402750566935,
+              "minimum_coefficient": 0.029807844419797582
+            }
+          }
+        },
+        "eq13_n": {
+          "tau_s": 0.01702888598175205,
+          "transport_W_m3": 12266854275.256617,
+          "cases": {
+            "eq18": {
+              "radiation_W_m3": 1021915273.8879377,
+              "total_W_m3": 13288769549.144554,
+              "margin_W_m3": -3762373050.9072895,
+              "burden": 1.394941891365058,
+              "verdict": "miss",
+              "minimum_s": 0.024562446232467842,
+              "minimum_coefficient": 0.029732846042334494
+            },
+            "relativistic": {
+              "radiation_W_m3": 1043313073.8767174,
+              "total_W_m3": 13310167349.133333,
+              "margin_W_m3": -3783770850.8960695,
+              "burden": 1.3971880502345464,
+              "verdict": "miss",
+              "minimum_s": 0.024624402750566935,
+              "minimum_coefficient": 0.029807844419797582
+            }
+          }
+        },
+        "eq14_printed": {
+          "tau_s": 0.017348200375685442,
+          "transport_W_m3": 12041068138.738234,
+          "cases": {
+            "eq18": {
+              "radiation_W_m3": 1021915273.8879377,
+              "total_W_m3": 13062983412.626171,
+              "margin_W_m3": -3536586914.3889065,
+              "burden": 1.371240785017011,
+              "verdict": "miss",
+              "minimum_s": 0.024562446232467842,
+              "minimum_coefficient": 0.029732846042334494
+            },
+            "relativistic": {
+              "radiation_W_m3": 1043313073.8767174,
+              "total_W_m3": 13084381212.61495,
+              "margin_W_m3": -3557984714.3776865,
+              "burden": 1.3734869438864994,
+              "verdict": "miss",
+              "minimum_s": 0.024624402750566935,
+              "minimum_coefficient": 0.029807844419797582
+            }
+          }
+        }
+      },
+      "required_total_s": 0.021927584354353206,
+      "both_fits": {
+        "burden": [
+          1.1297084569121587,
+          9.8142722633919
+        ],
+        "verdict": "miss"
+      },
+      "scaled_x": {
+        "fit": "fig10",
+        "fixed_x": false,
+        "rows": [
+          {
+            "ion": "D",
+            "rho_ratio": 0.26870057685088805,
+            "anchor_s": 5.2e-05,
+            "fit_s": 0.003138828223776267,
+            "multiplier": 6.985914102675084,
+            "margin_s": -0.01878875613057694,
+            "radius_at_fixed_x_m": 1.341249956080262
+          },
+          {
+            "ion": "D",
+            "rho_ratio": 0.26870057685088805,
+            "anchor_s": 7.4e-05,
+            "fit_s": 0.0044667940107585334,
+            "multiplier": 4.909020720798708,
+            "margin_s": -0.017460790343594674,
+            "radius_at_fixed_x_m": 1.1213180656948034
+          },
+          {
+            "ion": "He3",
+            "rho_ratio": 0.16454482671904333,
+            "anchor_s": 5.2e-05,
+            "fit_s": 0.005088117708178172,
+            "multiplier": 4.3095670367666274,
+            "margin_s": -0.016839466646175034,
+            "radius_at_fixed_x_m": 1.049584812142596
+          },
+          {
+            "ion": "He3",
+            "rho_ratio": 0.16454482671904333,
+            "anchor_s": 7.4e-05,
+            "fit_s": 0.007240782892407399,
+            "multiplier": 3.0283444042143866,
+            "margin_s": -0.014686801461945807,
+            "radius_at_fixed_x_m": 0.8774788069882711
+          }
+        ],
+        "burden": [
+          3.0283444042143866,
+          6.985914102675084
+        ],
+        "verdict": "O"
+      },
+      "fixed_x": {
+        "fit": "fig10",
+        "fixed_x": true,
+        "rows": [
+          {
+            "ion": "D",
+            "rho_ratio": 0.26870057685088805,
+            "anchor_s": 5.2e-05,
+            "fit_s": 0.0022342547430791206,
+            "multiplier": 9.8142722633919,
+            "margin_s": -0.019693329611274086,
+            "radius_at_fixed_x_m": 1.5938640469853973
+          },
+          {
+            "ion": "D",
+            "rho_ratio": 0.26870057685088805,
+            "anchor_s": 7.4e-05,
+            "fit_s": 0.0031795163651510564,
+            "multiplier": 6.896515644545659,
+            "margin_s": -0.01874806798920215,
+            "radius_at_fixed_x_m": 1.3325096802755882
+          },
+          {
+            "ion": "He3",
+            "rho_ratio": 0.16454482671904333,
+            "anchor_s": 5.2e-05,
+            "fit_s": 0.0036217818600997325,
+            "multiplier": 6.0543636257953395,
+            "margin_s": -0.018305802494253474,
+            "radius_at_fixed_x_m": 1.2472660213350253
+          },
+          {
+            "ion": "He3",
+            "rho_ratio": 0.16454482671904333,
+            "anchor_s": 7.4e-05,
+            "fit_s": 0.005154074185526543,
+            "multiplier": 4.25441768299132,
+            "margin_s": -0.016773510168826663,
+            "radius_at_fixed_x_m": 1.0427451766988547
+          }
+        ],
+        "burden": [
+          4.25441768299132,
+          9.8142722633919
+        ],
+        "verdict": "O"
+      },
+      "table_iii_scaled_x": {
+        "fit": "table_iii",
+        "fixed_x": false,
+        "rows": [
+          {
+            "ion": "D",
+            "rho_ratio": 0.26870057685088805,
+            "anchor_s": 5.2e-05,
+            "fit_s": 0.006600535520745548,
+            "multiplier": 3.3220917129276244,
+            "margin_s": -0.015327048833607658,
+            "radius_at_fixed_x_m": 0.8716944318841916
+          },
+          {
+            "ion": "D",
+            "rho_ratio": 0.26870057685088805,
+            "anchor_s": 7.4e-05,
+            "fit_s": 0.00939306977952251,
+            "multiplier": 2.334442825300493,
+            "margin_s": -0.012534514574830697,
+            "radius_at_fixed_x_m": 0.7403297620681958
+          },
+          {
+            "ion": "He3",
+            "rho_ratio": 0.16454482671904333,
+            "anchor_s": 5.2e-05,
+            "fit_s": 0.013639424132188823,
+            "multiplier": 1.6076620348365338,
+            "margin_s": -0.008288160222164383,
+            "radius_at_fixed_x_m": 0.6229175108406686
+          },
+          {
+            "ion": "He3",
+            "rho_ratio": 0.16454482671904333,
+            "anchor_s": 7.4e-05,
+            "fit_s": 0.019409949726576402,
+            "multiplier": 1.1297084569121587,
+            "margin_s": -0.002517634627776804,
+            "radius_at_fixed_x_m": 0.5290436140471443
+          }
+        ],
+        "burden": [
+          1.1297084569121587,
+          3.3220917129276244
+        ],
+        "verdict": "miss"
+      },
+      "table_iii_fixed_x": {
+        "fit": "table_iii",
+        "fixed_x": true,
+        "rows": [
+          {
+            "ion": "D",
+            "rho_ratio": 0.26870057685088805,
+            "anchor_s": 5.2e-05,
+            "fit_s": 0.00543169262841207,
+            "multiplier": 4.036970766654672,
+            "margin_s": -0.016495891725941136,
+            "radius_at_fixed_x_m": 0.9540064319048801
+          },
+          {
+            "ion": "D",
+            "rho_ratio": 0.26870057685088805,
+            "anchor_s": 7.4e-05,
+            "fit_s": 0.007729716432740253,
+            "multiplier": 2.83679026846004,
+            "margin_s": -0.014197867921612954,
+            "radius_at_fixed_x_m": 0.8102373135698779
+          },
+          {
+            "ion": "He3",
+            "rho_ratio": 0.16454482671904333,
+            "anchor_s": 5.2e-05,
+            "fit_s": 0.011224113449847417,
+            "multiplier": 1.953613927044839,
+            "margin_s": -0.01070347090450579,
+            "radius_at_fixed_x_m": 0.681738107014921
+          },
+          {
+            "ion": "He3",
+            "rho_ratio": 0.16454482671904333,
+            "anchor_s": 7.4e-05,
+            "fit_s": 0.01597277683247517,
+            "multiplier": 1.372809786572049,
+            "margin_s": -0.005954807521878037,
+            "radius_at_fixed_x_m": 0.5789999248569615
+          }
+        ],
+        "burden": [
+          1.372809786572049,
+          4.036970766654672
+        ],
+        "verdict": "miss"
+      }
+    },
+    "small": {
+      "length_m": 2.0,
+      "rc_m": 0.25,
+      "x": 0.3,
+      "rs_m": 0.075,
+      "beta": 0.955,
+      "p_Pa": 151992970.65276006,
+      "u_J_m3": 227989455.9791401,
+      "n_each_m3": 8.249265265943049e+21,
+      "ne_m3": 2.4747795797829145e+22,
+      "sv_m3_s": {
+        "DHe3": 5.553863949338884e-23,
+        "DDp": 9.83832561634108e-24,
+        "DDn": 1.1329787309647461e-23
+      },
+      "charged_W_m3": 11347999041.704285,
+      "transport": {
+        "eq13_ne": {
+          "tau_s": 0.0004954937653250805,
+          "transport_W_m3": 460125781460.76605,
+          "cases": {
+            "eq18": {
+              "radiation_W_m3": 1217322158.5863142,
+              "total_W_m3": 461343103619.35236,
+              "margin_W_m3": -449995104577.6481,
+              "burden": 40.654136638882385,
+              "verdict": "O",
+              "minimum_s": 0.02250485911351766,
+              "minimum_coefficient": 1.8099307548210384
+            },
+            "relativistic": {
+              "radiation_W_m3": 1242811567.2847848,
+              "total_W_m3": 461368593028.05084,
+              "margin_W_m3": -450020593986.34656,
+              "burden": 40.656382797751874,
+              "verdict": "O",
+              "minimum_s": 0.022561625556802162,
+              "minimum_coefficient": 1.8144961391686663
+            }
+          }
+        },
+        "eq13_n": {
+          "tau_s": 0.000256309935540794,
+          "transport_W_m3": 889506899130.1492,
+          "cases": {
+            "eq18": {
+              "radiation_W_m3": 1217322158.5863142,
+              "total_W_m3": 890724221288.7355,
+              "margin_W_m3": -879376222247.0311,
+              "burden": 78.49174273061652,
+              "verdict": "O",
+              "minimum_s": 0.02250485911351766,
+              "minimum_coefficient": 1.8099307548210384
+            },
+            "relativistic": {
+              "radiation_W_m3": 1242811567.2847848,
+              "total_W_m3": 890749710697.434,
+              "margin_W_m3": -879401711655.7296,
+              "burden": 78.493988889486,
+              "verdict": "O",
+              "minimum_s": 0.022561625556802162,
+              "minimum_coefficient": 1.8144961391686663
+            }
+          }
+        },
+        "eq14_printed": {
+          "tau_s": 0.00026111608973162104,
+          "transport_W_m3": 873134459900.4642,
+          "cases": {
+            "eq18": {
+              "radiation_W_m3": 1217322158.5863142,
+              "total_W_m3": 874351782059.0505,
+              "margin_W_m3": -863003783017.3463,
+              "burden": 77.04898271896022,
+              "verdict": "O",
+              "minimum_s": 0.02250485911351766,
+              "minimum_coefficient": 1.8099307548210384
+            },
+            "relativistic": {
+              "radiation_W_m3": 1242811567.2847848,
+              "total_W_m3": 874377271467.749,
+              "margin_W_m3": -863029272426.0448,
+              "burden": 77.0512288778297,
+              "verdict": "O",
+              "minimum_s": 0.022561625556802162,
+              "minimum_coefficient": 1.8144961391686663
+            }
+          }
+        }
+      },
+      "required_total_s": 0.020090718649276498,
+      "both_fits": {
+        "burden": [
+          75.72825131937378,
+          394.1982615342534
+        ],
+        "verdict": "O"
+      },
+      "scaled_x": {
+        "fit": "fig10",
+        "fixed_x": false,
+        "rows": [
+          {
+            "ion": "D",
+            "rho_ratio": 0.26870057685088805,
+            "anchor_s": 5.2e-05,
+            "fit_s": 5.0966025499660244e-05,
+            "multiplier": 394.1982615342534,
+            "margin_s": -0.020039752623776837,
+            "radius_at_fixed_x_m": 1.5584143582892664
+          },
+          {
+            "ion": "D",
+            "rho_ratio": 0.26870057685088805,
+            "anchor_s": 7.4e-05,
+            "fit_s": 7.25285747495165e-05,
+            "multiplier": 277.00418378082674,
+            "margin_s": -0.02001819007452698,
+            "radius_at_fixed_x_m": 1.3028728656177175
+          },
+          {
+            "ion": "He3",
+            "rho_ratio": 0.16454482671904333,
+            "anchor_s": 5.2e-05,
+            "fit_s": 8.261718016167736e-05,
+            "multiplier": 243.1784600970409,
+            "margin_s": -0.02000810146911482,
+            "radius_at_fixed_x_m": 1.2195251407616692
+          },
+          {
+            "ion": "He3",
+            "rho_ratio": 0.16454482671904333,
+            "anchor_s": 7.4e-05,
+            "fit_s": 0.00011757060253777163,
+            "multiplier": 170.88216114927198,
+            "margin_s": -0.019973148046738727,
+            "radius_at_fixed_x_m": 1.0195531158870927
+          }
+        ],
+        "burden": [
+          170.88216114927198,
+          394.1982615342534
+        ],
+        "verdict": "O"
+      },
+      "fixed_x": {
+        "fit": "fig10",
+        "fixed_x": true,
+        "rows": [
+          {
+            "ion": "D",
+            "rho_ratio": 0.26870057685088805,
+            "anchor_s": 5.2e-05,
+            "fit_s": 5.321480424560271e-05,
+            "multiplier": 377.54002733058354,
+            "margin_s": -0.020037503845030894,
+            "radius_at_fixed_x_m": 1.5246294715586644
+          },
+          {
+            "ion": "D",
+            "rho_ratio": 0.26870057685088805,
+            "anchor_s": 7.4e-05,
+            "fit_s": 7.572875988797308e-05,
+            "multiplier": 265.2983975836533,
+            "margin_s": -0.020014989889388525,
+            "radius_at_fixed_x_m": 1.274627866490791
+          },
+          {
+            "ion": "He3",
+            "rho_ratio": 0.16454482671904333,
+            "anchor_s": 5.2e-05,
+            "fit_s": 8.626250578744187e-05,
+            "multiplier": 232.90209884212882,
+            "margin_s": -0.020004456143489054,
+            "radius_at_fixed_x_m": 1.193087038130875
+          },
+          {
+            "ion": "He3",
+            "rho_ratio": 0.16454482671904333,
+            "anchor_s": 7.4e-05,
+            "fit_s": 0.00012275818131289804,
+            "multiplier": 163.66093432149594,
+            "margin_s": -0.0199679604679636,
+            "radius_at_fixed_x_m": 0.9974502095882248
+          }
+        ],
+        "burden": [
+          163.66093432149594,
+          377.54002733058354
+        ],
+        "verdict": "O"
+      },
+      "table_iii_scaled_x": {
+        "fit": "table_iii",
+        "fixed_x": false,
+        "rows": [
+          {
+            "ion": "D",
+            "rho_ratio": 0.26870057685088805,
+            "anchor_s": 5.2e-05,
+            "fit_s": 8.801188645042437e-05,
+            "multiplier": 228.2727874557406,
+            "margin_s": -0.02000270676282607,
+            "radius_at_fixed_x_m": 0.9266979045803836
+          },
+          {
+            "ion": "D",
+            "rho_ratio": 0.26870057685088805,
+            "anchor_s": 7.4e-05,
+            "fit_s": 0.00012524768456406544,
+            "multiplier": 160.40790469862853,
+            "margin_s": -0.01996547096471243,
+            "radius_at_fixed_x_m": 0.7870441913046857
+          },
+          {
+            "ion": "He3",
+            "rho_ratio": 0.16454482671904333,
+            "anchor_s": 5.2e-05,
+            "fit_s": 0.00018186879597851006,
+            "multiplier": 110.46820066731212,
+            "margin_s": -0.019908849853297987,
+            "radius_at_fixed_x_m": 0.6622232870923822
+          },
+          {
+            "ion": "He3",
+            "rho_ratio": 0.16454482671904333,
+            "anchor_s": 7.4e-05,
+            "fit_s": 0.00025881328658480275,
+            "multiplier": 77.62630317162474,
+            "margin_s": -0.019831905362691696,
+            "radius_at_fixed_x_m": 0.5624259954367306
+          }
+        ],
+        "burden": [
+          77.62630317162474,
+          228.2727874557406
+        ],
+        "verdict": "O"
+      },
+      "table_iii_fixed_x": {
+        "fit": "table_iii",
+        "fixed_x": true,
+        "rows": [
+          {
+            "ion": "D",
+            "rho_ratio": 0.26870057685088805,
+            "anchor_s": 5.2e-05,
+            "fit_s": 9.02178151650967e-05,
+            "multiplier": 222.69125684889295,
+            "margin_s": -0.020000500834111402,
+            "radius_at_fixed_x_m": 0.9161379579791852
+          },
+          {
+            "ion": "D",
+            "rho_ratio": 0.26870057685088805,
+            "anchor_s": 7.4e-05,
+            "fit_s": 0.0001283868908118684,
+            "multiplier": 156.4857480559788,
+            "margin_s": -0.019962331758464628,
+            "radius_at_fixed_x_m": 0.7780756325199065
+          },
+          {
+            "ion": "He3",
+            "rho_ratio": 0.16454482671904333,
+            "anchor_s": 5.2e-05,
+            "fit_s": 0.0001864271529860929,
+            "multiplier": 107.76712687757039,
+            "margin_s": -0.019904291496290406,
+            "radius_at_fixed_x_m": 0.6546770926797251
+          },
+          {
+            "ion": "He3",
+            "rho_ratio": 0.16454482671904333,
+            "anchor_s": 7.4e-05,
+            "fit_s": 0.0002653001792494399,
+            "multiplier": 75.72825131937378,
+            "margin_s": -0.019825418470027056,
+            "radius_at_fixed_x_m": 0.5560170152830235
+          }
+        ],
+        "burden": [
+          75.72825131937378,
+          222.69125684889295
+        ],
+        "verdict": "O"
+      }
+    }
+  },
+  "7": {
+    "controls": {
+      "t342": {
+        "P_fus_flat_W": 3118967853549.8438,
+        "P_fus_bennett_W": 1039655951183.2811,
+        "poster_W": 3100000000000.0,
+        "n_flat_m3": 4.3114888088253075e+26,
+        "a_over_rho_i": 13.851139794433017
+      },
+      "t240": {
+        "Ti_keV": 15.0,
+        "Te_keV": 0.0,
+        "sv_m3_s": 2.7399296107880726e-22,
+        "fraction_burned": 0.01332248791916619,
+        "Q_fill": 5.210573052829445,
+        "Q_undepleted": 5.280928154367997,
+        "Q10_time_s": 1.3680782659567541e-05,
+        "dwell_multiple": 1.9432929914158439,
+        "Q10_n_t_s_m3": 1.9153095723394558e+20,
+        "maximum_growth_rate_for_100x_s": 336615.98905436194
+      },
+      "drift": {
+        "ratio": 0.1443924492628275,
+        "two_rho_over_a": 0.1443924492628275,
+        "rel": 0.0
+      }
+    },
+    "current_A": 2000000.0,
+    "Ti_keV": 32.0,
+    "Te_keV": 32.0,
+    "length_m": 0.75,
+    "radius_m": 0.00012,
+    "Q_per_fill": 29.0,
+    "N_m_inv": 1.9504715857689883e+19,
+    "n0_m3": 4.3114888088253075e+26,
+    "thermal_J": 224999.99999999994,
+    "sv_m3_s": 7.014870756428051e-22,
+    "powers_W": {
+      "flat": 3118967853549.8447,
+      "bennett": 1039655951183.2815
+    },
+    "parcel_burn": 0.31636363636363635,
+    "speeds_SI": {
+      "c_s": 1567077.5801290283,
+      "v_d": 160000.0,
+      "v_th": 1108091.1835546412,
+      "a_over_rho_i": 13.851139794433017
+    },
+    "mean_speed_m_s": [
+      0.0,
+      1567077.5801290283
+    ],
+    "cases": [
+      {
+        "profile": "flat",
+        "refill": true,
+        "exits": 1,
+        "required_s": 2.092038233922029e-06,
+        "limit_m_s": 358502.0521321661,
+        "sonic_margin_m_s": -1208575.5279968623,
+        "burden": [
+          0.0,
+          4.371181617535919
+        ],
+        "verdict": "D",
+        "parcel_64_128_s": null,
+        "refinement": 0.0
+      },
+      {
+        "profile": "flat",
+        "refill": true,
+        "exits": 2,
+        "required_s": 2.092038233922029e-06,
+        "limit_m_s": 179251.02606608305,
+        "sonic_margin_m_s": -1387826.5540629453,
+        "burden": [
+          0.0,
+          8.742363235071839
+        ],
+        "verdict": "D",
+        "parcel_64_128_s": null,
+        "refinement": 0.0
+      },
+      {
+        "profile": "flat",
+        "refill": false,
+        "exits": 1,
+        "required_s": 3.0601623102582877e-06,
+        "limit_m_s": 245085.03927580809,
+        "sonic_margin_m_s": -1321992.5408532203,
+        "burden": [
+          0.0,
+          6.394015663948818
+        ],
+        "verdict": "D",
+        "parcel_64_128_s": [
+          3.0601623102582873e-06,
+          3.0601623102582877e-06
+        ],
+        "refinement": 2.220446049250313e-16
+      },
+      {
+        "profile": "flat",
+        "refill": false,
+        "exits": 2,
+        "required_s": 3.0601623102582877e-06,
+        "limit_m_s": 122542.51963790404,
+        "sonic_margin_m_s": -1444535.0604911242,
+        "burden": [
+          0.0,
+          12.788031327897636
+        ],
+        "verdict": "D",
+        "parcel_64_128_s": [
+          3.0601623102582873e-06,
+          3.0601623102582877e-06
+        ],
+        "refinement": 2.220446049250313e-16
+      },
+      {
+        "profile": "bennett",
+        "refill": true,
+        "exits": 1,
+        "required_s": 6.276114701766087e-06,
+        "limit_m_s": 119500.68404405538,
+        "sonic_margin_m_s": -1447576.896084973,
+        "burden": [
+          0.0,
+          13.113544852607756
+        ],
+        "verdict": "D",
+        "parcel_64_128_s": null,
+        "refinement": 0.0
+      },
+      {
+        "profile": "bennett",
+        "refill": true,
+        "exits": 2,
+        "required_s": 6.276114701766087e-06,
+        "limit_m_s": 59750.34202202769,
+        "sonic_margin_m_s": -1507327.2381070007,
+        "burden": [
+          0.0,
+          26.227089705215512
+        ],
+        "verdict": "D",
+        "parcel_64_128_s": null,
+        "refinement": 0.0
+      },
+      {
+        "profile": "bennett",
+        "refill": false,
+        "exits": 1,
+        "required_s": 1.2609885199546271e-05,
+        "limit_m_s": 59477.14734365595,
+        "sonic_margin_m_s": -1507600.4327853722,
+        "burden": [
+          0.0,
+          26.347557845613093
+        ],
+        "verdict": "D",
+        "parcel_64_128_s": [
+          1.260988519954628e-05,
+          1.2609885199546271e-05
+        ],
+        "refinement": 6.661338147750939e-16
+      },
+      {
+        "profile": "bennett",
+        "refill": false,
+        "exits": 2,
+        "required_s": 1.2609885199546271e-05,
+        "limit_m_s": 29738.573671827977,
+        "sonic_margin_m_s": -1537339.0064572003,
+        "burden": [
+          0.0,
+          52.695115691226185
+        ],
+        "verdict": "D",
+        "parcel_64_128_s": [
+          1.260988519954628e-05,
+          1.2609885199546271e-05
+        ],
+        "refinement": 6.661338147750939e-16
+      }
+    ]
+  },
+  "8": {
+    "controls": {
+      "old_A": {
+        "cold_m3_min": 3.1216532797858094,
+        "hot_m3_min": 18.140659885884396
+      },
+      "stress": {
+        "load_W": 40479760.11994003,
+        "heat_J": 291454272863.5682,
+        "solid_kg": 717867.6671516458,
+        "volume_m3": 215.1881496257931,
+        "removal_W": 971514242.8785605,
+        "flight_s": 7199.999999999999
+      },
+      "eq9_conventions": 64,
+      "eq9_joint_matches": 0,
+      "A": {
+        "duty": 0.900990099009901,
+        "net_MWe": 208.44998019801986,
+        "tau_eq9_s": 3.9926470588235294,
+        "cold_sum_kW": 18.400000000000002,
+        "dock": {
+          "dock_min": 5.0,
+          "duty": 0.900990099009901,
+          "net_as_printed": 208.44998019801986,
+          "net_held_rec0": 183.8106591230552,
+          "net_held_rec100": 190.7096690240453,
+          "hot_MW": 70.616,
+          "cold_kW": 167.44,
+          "hot_MW_10pct_rule": 81.9,
+          "fridge_at_dock_MWe": 13.3952,
+          "fridge_cycle_avg_MWe": 1.3262574257425743
+        },
+        "hot_GJ": 21.1848,
+        "cold_MJ": 50.23199999999999
+      },
+      "B": {
+        "duty": 0.9021526418786693,
+        "net_MWe": 74.03837852949401,
+        "tau_eq9_s": 5.655913978494623,
+        "cold_sum_kW": 11.97,
+        "dock": {
+          "dock_min": 5.0,
+          "duty": 0.9021526418786693,
+          "net_as_printed": 74.03837852949401,
+          "net_held_rec0": 76.51766000293782,
+          "net_held_rec100": 75.82346119037355,
+          "hot_MW": 24.433,
+          "cold_kW": 110.64,
+          "hot_MW_10pct_rule": 27.660000000000004,
+          "fridge_at_dock_MWe": 8.8512,
+          "fridge_cycle_avg_MWe": 0.8660665362035225
+        },
+        "hot_GJ": 7.3299,
+        "cold_MJ": 33.192
+      }
+    },
+    "dock_s": 300.0,
+    "solid_fraction": 0.6,
+    "materials_kg_m3_J_kg": {
+      "neon": [
+        1440.0,
+        16600.0
+      ],
+      "AlCu": [
+        5560.0,
+        406000.0
+      ]
+    },
+    "journal": {
+      "RBC": {
+        "A": 113.0,
+        "B": 40.2,
+        "line": 804,
+        "text": "RBC / 4He heating 113 40.2",
+        "extract_line": 1485
+      },
+      "RGC": {
+        "A": 20.0,
+        "B": 7.1,
+        "line": 806,
+        "text": "RGC / 4He heating 20.0 7.1",
+        "extract_line": 1486
+      },
+      "aux": {
+        "A": 44.5,
+        "B": 15.8,
+        "line": 808,
+        "text": "Auxiliary heating 44.5 15.8",
+        "extract_line": 1487
+      },
+      "rad": {
+        "A": -41.5,
+        "B": -16.6,
+        "line": 809,
+        "text": "Plasma radiation \u221241.5 \u221216.6",
+        "extract_line": 1489
+      },
+      "cond": {
+        "A": -136.0,
+        "B": -46.5,
+        "line": 810,
+        "text": "Conduction \u2212136 \u221246.5",
+        "extract_line": 1491
+      },
+      "first_wall": {
+        "A": 733.0,
+        "B": 261.0,
+        "line": 811,
+        "text": "First wall 733 261 MW",
+        "extract_line": 1493
+      },
+      "fw_rad": {
+        "A": 33.4,
+        "B": 13.6,
+        "line": 814,
+        "text": "Plasma radiation 33.4 13.6",
+        "extract_line": 1499
+      },
+      "fw_bb": {
+        "A": 90.4,
+        "B": 30.2,
+        "line": 815,
+        "text": "Core magnet black body radiation 90.4 30.2",
+        "extract_line": 1501
+      },
+      "shield": {
+        "A": 7.76,
+        "B": 2.65,
+        "line": 817,
+        "text": "Neutron shield 7.76 2.65 MW",
+        "extract_line": 1505
+      },
+      "ns_free": {
+        "A": 104.0,
+        "B": 34.7,
+        "line": 818,
+        "text": "Neutron free power 104 34.7",
+        "extract_line": 1507
+      },
+      "ns_endo": {
+        "A": -14.0,
+        "B": -4.9,
+        "line": 819,
+        "text": "Endothermic effects \u221214.0 \u22124.9",
+        "extract_line": 1508
+      },
+      "ns_rad": {
+        "A": 8.05,
+        "B": 2.99,
+        "line": 820,
+        "text": "Plasma radiation 8.05 2.99",
+        "extract_line": 1509
+      },
+      "ns_prompt": {
+        "A": 0.106,
+        "B": 0.058,
+        "line": 821,
+        "text": "Prompt 4He heating 0.106 0.058",
+        "extract_line": 1510
+      },
+      "ns_bb": {
+        "A": -90.4,
+        "B": -30.2,
+        "line": 822,
+        "text": "Black body radiation \u221290.4 \u221230.2",
+        "extract_line": 1511
+      },
+      "cm_kW": {
+        "A": 18.4,
+        "B": 12.0,
+        "line": 823,
+        "text": "Core magnet 18.4 12.0 kW",
+        "extract_line": 1513
+      },
+      "P_fus": {
+        "A": 667.0,
+        "B": 237.0,
+        "line": 829,
+        "text": "Fusion power 667 237",
+        "extract_line": 1525
+      },
+      "P_th": {
+        "A": 741.0,
+        "B": 264.0,
+        "line": 830,
+        "text": "Thermal power 741 264",
+        "extract_line": 1526
+      },
+      "P_el": {
+        "A": 296.0,
+        "B": 106.0,
+        "line": 831,
+        "text": "Total electrical power 296 106",
+        "extract_line": 1527
+      },
+      "cryo_MW": {
+        "A": -1.47,
+        "B": -0.96,
+        "line": 832,
+        "text": "Cryogenic cooling \u22121.47 \u22120.96",
+        "extract_line": 1528
+      },
+      "heat_wall": {
+        "A": -63.6,
+        "B": -22.6,
+        "line": 833,
+        "text": "Plasma heating wall power \u221263.6 \u221222.6",
+        "extract_line": 1529
+      },
+      "net": {
+        "A": 208.0,
+        "B": 74.4,
+        "line": 834,
+        "text": "Net electric power 208 74.4",
+        "extract_line": 1530
+      },
+      "U_p": {
+        "A": 543.0,
+        "B": 263.0,
+        "line": 573,
+        "text": "Plasma stored energy \ufffd\ufffd\ufffd\ufffd\ufffd\ufffdp / 543 263 MJ",
+        "extract_line": 1157
+      },
+      "tau_printed": {
+        "A": 3.5,
+        "B": 5.9,
+        "line": 586,
+        "text": "Energy confinement time \ufffd\ufffd\ufffd\ufffd\ufffd\ufffde / 3.5 5.9 s",
+        "extract_line": 1162
+      },
+      "P_brem": {
+        "A": 21.5,
+        "B": 9.5,
+        "line": 571,
+        "text": "Bremsstrahlung power \ufffd\ufffd\ufffd\ufffd\ufffd\ufffdbrem / 21.5 9.5 MW",
+        "extract_line": 1156
+      },
+      "P_n_DT": {
+        "A": 532.0,
+        "B": 189.0,
+        "line": 565,
+        "text": "14.1 MeV neutron power \ufffd\ufffd\ufffd\ufffd\ufffd\ufffd DT / n / 532 189 MW",
+        "extract_line": 1154
+      },
+      "duty": {
+        "A": 90.1,
+        "B": 90.2,
+        "line": 421,
+        "text": "Plasma duty cycle \ufffd\ufffd\ufffd\ufffd\ufffd\ufffdd / 90.1 90.2 %",
+        "extract_line": 1076
+      },
+      "net_t5": {
+        "A": 208.0,
+        "B": 74.4,
+        "line": 415,
+        "text": "Net electric power \ufffd\ufffd\ufffd\ufffd\ufffd\ufffdnet / 208 74.4 MW",
+        "extract_line": 1070
+      },
+      "float_min": {
+        "A": 45.5,
+        "B": 46.1,
+        "line": 676,
+        "text": "Float time \ufffd\ufffd\ufffd\ufffd\ufffd\ufffdfloat / 45.5 46.1 min",
+        "extract_line": 1209
+      },
+      "P_ns_t8": {
+        "A": 90.0,
+        "B": 30.0,
+        "line": 732,
+        "text": "Total neutron shield heating \ufffd\ufffd\ufffd\ufffd\ufffd\ufffdns / 90 30 MW",
+        "extract_line": 1384
+      },
+      "f_b_t8": {
+        "A": 80.6,
+        "B": 81.7,
+        "line": 730,
+        "text": "Blanket neutron energy fraction \ufffd\ufffd\ufffd\ufffd\ufffd\ufffdb / 80.6 81.7 %",
+        "extract_line": 1383
+      },
+      "eta_th": {
+        "value": 0.4,
+        "line": 117,
+        "text": "Thermal efficiency \ufffd\ufffd\ufffd\ufffd\ufffd\ufffdth / 0.4",
+        "extract_line": 857
+      },
+      "eta_aux": {
+        "value": 0.7,
+        "line": 119,
+        "text": "Auxiliary heating efficiency \ufffd\ufffd\ufffd\ufffd\ufffd\ufffdaux / 0.7",
+        "extract_line": 858
+      },
+      "eta_cryo": {
+        "value": 0.0125,
+        "line": 121,
+        "text": "Cryogenic efficiency \ufffd\ufffd\ufffd\ufffd\ufffd\ufffdcryo / 0.0125",
+        "extract_line": 859
+      },
+      "t_dock": {
+        "value": 5.0,
+        "line": 133,
+        "text": "Core magnet docked time \ufffd\ufffd\ufffd\ufffd\ufffd\ufffddock / 5 min",
+        "extract_line": 865
+      },
+      "P_kappa_kW": {
+        "value": 3.0,
+        "line": 131,
+        "text": "Shield conduction heating \ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd,cryo / 3 kW",
+        "extract_line": 864
+      },
+      "P_ohm_kW": {
+        "value": 1.3,
+        "line": 129,
+        "text": "Electrical heating \ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\u03a9 / 1.3 kW",
+        "extract_line": 863
+      },
+      "f_r": {
+        "value": 0.1,
+        "line": 242,
+        "text": "Neutron power fraction \ufffd\ufffd\ufffd\ufffd\ufffd\ufffdr / 0.1",
+        "extract_line": 991
+      },
+      "f_gcr": {
+        "value": 0.15,
+        "line": null,
+        "extract_line": 1489,
+        "text": "Plasma radiation                  -136       -46.5                           shield, it was assumed that 15 % of the  energy was deposited in"
+      }
+    },
+    "A": {
+      "flight_s": 2730.0,
+      "outer_m": 7.1,
+      "area_m2": 320.0,
+      "core_kg": 2560000.0,
+      "nuclear_cold_W": 14100.0,
+      "torus_m3": 228.70924577806102,
+      "minor_m": 1.4294327861128813,
+      "table9": {
+        "neon": {
+          "load_W": 18400.0,
+          "heat_J": 50232000.0,
+          "solid_kg": 3026.024096385542,
+          "volume_m3": 3.502342704149933,
+          "removal_W": 167440.0,
+          "flight_s": 2730.0,
+          "core_share": 0.0011820406626506024,
+          "torus_share": 0.015313516041885772
+        },
+        "AlCu": {
+          "load_W": 7760000.0,
+          "heat_J": 21184800000.0,
+          "solid_kg": 52179.31034482759,
+          "volume_m3": 15.641280079384769,
+          "removal_W": 70616000.0,
+          "flight_s": 2730.0,
+          "core_share": 0.020382543103448277,
+          "torus_share": 0.06838936496062356
+        },
+        "core_share": 0.02156458376609888,
+        "torus_share": 0.08370288100250933,
+        "mass_verdict": "M",
+        "volume_verdict": "M",
+        "gross_mass_minus_solid_kg": 2504794.6655587866,
+        "torus_minus_stores_m3": 209.5656229945263,
+        "combined_solid_kg": 55205.334441213134,
+        "combined_m3": 19.143622783534703,
+        "inverse_flight_s": 2730.0,
+        "inverse_duty": 0.900990099009901,
+        "installed_capacity": "unknown"
+      },
+      "tenth_table8": {
+        "neon": {
+          "load_W": 18400.0,
+          "heat_J": 50232000.0,
+          "solid_kg": 3026.024096385542,
+          "volume_m3": 3.502342704149933,
+          "removal_W": 167440.0,
+          "flight_s": 2730.0,
+          "core_share": 0.0011820406626506024,
+          "torus_share": 0.015313516041885772
+        },
+        "AlCu": {
+          "load_W": 9000000.0,
+          "heat_J": 24570000000.0,
+          "solid_kg": 60517.24137931035,
+          "volume_m3": 18.140659885884396,
+          "removal_W": 81900000.0,
+          "flight_s": 2730.0,
+          "core_share": 0.023639547413793104,
+          "torus_share": 0.07931756245433146
+        },
+        "core_share": 0.024821588076443708,
+        "torus_share": 0.09463107849621723,
+        "mass_verdict": "M",
+        "volume_verdict": "M",
+        "gross_mass_minus_solid_kg": 2496456.734524304,
+        "torus_minus_stores_m3": 207.0662431880267,
+        "combined_solid_kg": 63543.265475695895,
+        "combined_m3": 21.64300259003433,
+        "inverse_flight_s": 2730.0,
+        "inverse_duty": 0.900990099009901,
+        "installed_capacity": "unknown"
+      },
+      "eq24_at_table9_volumes": {
+        "f_b": 0.8,
+        "f_r": 0.1,
+        "DT_MW": 532.0,
+        "DD_MW": 0.51,
+        "shield_W": 10650199.999999998,
+        "hot_s": 1989.145743741902,
+        "flight_s": 1989.145743741902,
+        "duty": 0.8689467453873811,
+        "fraction": 0.7286248145574732
+      }
+    },
+    "B": {
+      "flight_s": 2766.0,
+      "outer_m": 6.1,
+      "area_m2": 221.0,
+      "core_kg": 1490000.0,
+      "nuclear_cold_W": 7670.0,
+      "torus_m3": 124.34465925814685,
+      "minor_m": 1.1252910340103788,
+      "table9": {
+        "neon": {
+          "load_W": 12000.0,
+          "heat_J": 33192000.0,
+          "solid_kg": 1999.5180722891566,
+          "volume_m3": 2.3142570281124497,
+          "removal_W": 110640.0,
+          "flight_s": 2766.0,
+          "core_share": 0.0013419584377779574,
+          "torus_share": 0.018611631910204648
+        },
+        "AlCu": {
+          "load_W": 2650000.0,
+          "heat_J": 7329900000.0,
+          "solid_kg": 18053.940886699507,
+          "volume_m3": 5.411852783782826,
+          "removal_W": 24433000.0,
+          "flight_s": 2766.0,
+          "core_share": 0.012116738850133897,
+          "torus_share": 0.04352300143866654
+        },
+        "core_share": 0.013458697287911854,
+        "torus_share": 0.06213463334887119,
+        "mass_verdict": "M",
+        "volume_verdict": "M",
+        "gross_mass_minus_solid_kg": 1469946.5410410115,
+        "torus_minus_stores_m3": 116.61854944625158,
+        "combined_solid_kg": 20053.458958988664,
+        "combined_m3": 7.726109811895276,
+        "inverse_flight_s": 2766.0,
+        "inverse_duty": 0.9021526418786693,
+        "installed_capacity": "unknown"
+      },
+      "tenth_table8": {
+        "neon": {
+          "load_W": 12000.0,
+          "heat_J": 33192000.0,
+          "solid_kg": 1999.5180722891566,
+          "volume_m3": 2.3142570281124497,
+          "removal_W": 110640.0,
+          "flight_s": 2766.0,
+          "core_share": 0.0013419584377779574,
+          "torus_share": 0.018611631910204648
+        },
+        "AlCu": {
+          "load_W": 3000000.0,
+          "heat_J": 8298000000.0,
+          "solid_kg": 20438.423645320196,
+          "volume_m3": 6.126625792961689,
+          "removal_W": 27660000.0,
+          "flight_s": 2765.9999999999995,
+          "core_share": 0.013717062849208185,
+          "torus_share": 0.04927132238339608
+        },
+        "core_share": 0.015059021286986142,
+        "torus_share": 0.06788295429360072,
+        "mass_verdict": "M",
+        "volume_verdict": "M",
+        "gross_mass_minus_solid_kg": 1467562.0582823907,
+        "torus_minus_stores_m3": 115.90377643707271,
+        "combined_solid_kg": 22437.941717609352,
+        "combined_m3": 8.440882821074139,
+        "inverse_flight_s": 2765.9999999999995,
+        "inverse_duty": 0.9021526418786693,
+        "installed_capacity": "unknown"
+      },
+      "eq24_at_table9_volumes": {
+        "f_b": 0.8,
+        "f_r": 0.1,
+        "DT_MW": 189.0,
+        "DD_MW": 0.18,
+        "shield_W": 3783599.9999999995,
+        "hot_s": 1937.281953694894,
+        "flight_s": 1937.281953694894,
+        "duty": 0.8659087203986306,
+        "fraction": 0.7003911618564331
+      }
+    }
+  },
+  "9": {
+    "controls": {
+      "bank": [
+        {
+          "P_target_MW": 0.0,
+          "D_MJ": 50.0,
+          "nu_Hz": 10.0,
+          "b": 0.0,
+          "eta_f": 0.6,
+          "q": 0.01,
+          "r_required": 0.994,
+          "closure_over_D": 0.0
+        },
+        {
+          "P_target_MW": 50.0,
+          "D_MJ": 50.0,
+          "nu_Hz": 10.0,
+          "b": 0.0,
+          "eta_f": 0.6,
+          "q": 0.25,
+          "r_required": 0.9500000000000001,
+          "closure_over_D": 0.0
+        }
+      ],
+      "pacific": {
+        "inputs": {
+          "E_store": {
+            "value": 80.0,
+            "paper": "Pacific Fusion 2025, arXiv:2504.10680 (AMPS), page numbers of the PDF",
+            "page": 15,
+            "where": "table 1, energy stored in capacitors (Be and Al DS) [MJ]"
+          },
+          "E_target_Be": {
+            "value": 8.3,
+            "paper": "Pacific Fusion 2025, arXiv:2504.10680 (AMPS), page numbers of the PDF",
+            "page": 15,
+            "where": "table 1, energy delivered to target, Be [MJ]"
+          },
+          "E_target_Al": {
+            "value": 8.4,
+            "paper": "Pacific Fusion 2025, arXiv:2504.10680 (AMPS), page numbers of the PDF",
+            "page": 15,
+            "where": "table 1, energy delivered to target, Al [MJ]"
+          },
+          "Y_Be": {
+            "value": 109.0,
+            "paper": "Pacific Fusion 2025, arXiv:2504.10680 (AMPS), page numbers of the PDF",
+            "page": 15,
+            "where": "table 1, nuclear energy yield, Be [MJ]"
+          },
+          "Y_Al": {
+            "value": 380.0,
+            "paper": "Pacific Fusion 2025, arXiv:2504.10680 (AMPS), page numbers of the PDF",
+            "page": 15,
+            "where": "table 1, nuclear energy yield, Al [MJ]"
+          },
+          "Gf_Be": {
+            "value": 1.36,
+            "paper": "Pacific Fusion 2025, arXiv:2504.10680 (AMPS), page numbers of the PDF",
+            "page": 15,
+            "where": "table 1, facility gain, Be"
+          },
+          "Gf_Al": {
+            "value": 4.75,
+            "paper": "Pacific Fusion 2025, arXiv:2504.10680 (AMPS), page numbers of the PDF",
+            "page": 15,
+            "where": "table 1, facility gain, Al"
+          },
+          "Y_plant": {
+            "value": 816.0,
+            "paper": "Pacific Fusion 2025, arXiv:2504.10680 (AMPS), page numbers of the PDF",
+            "page": 15,
+            "where": "text below table 1: 65 MA scaling, 816 MJ, Q_f >~ 7 (an inequality; the text extract loses the sign); the stored energy for that case is not given"
+          },
+          "pulse_fraction": {
+            "value": 0.9,
+            "paper": "Pacific Fusion 2025, arXiv:2504.10680 (AMPS), page numbers of the PDF",
+            "page": 7,
+            "where": "section 2.3 text: ~90 % of stored energy to the electrical pulse (separate from charger efficiency)"
+          }
+        },
+        "control": {
+          "Gf_Be": {
+            "printed": 1.36,
+            "ours": 1.3625
+          },
+          "Gf_Al": {
+            "printed": 4.75,
+            "ours": 4.75
+          },
+          "convention": "facility gain = fusion yield / energy stored in the capacitors"
+        },
+        "conventions": {
+          "eta_th": 0.4,
+          "blanket_M": 1.0,
+          "charger": 1.0,
+          "recovery": 0.0,
+          "auxiliaries": 0.0,
+          "source": "lab convention (T-374 note), not the paper's; results are before other loads"
+        },
+        "rows": [
+          {
+            "case": "Be",
+            "Y": 109.0,
+            "base": -36.4,
+            "eta_charger": {
+              "1.0": -36.4,
+              "0.9": -45.288888888888884,
+              "0.8": -56.4
+            },
+            "recovery": {
+              "0.0": -36.4,
+              "0.25": -16.4,
+              "0.5": 3.6000000000000014
+            },
+            "blanket_M": {
+              "1.0": -36.4,
+              "1.15": -29.860000000000007
+            },
+            "recovery_for_zero": 0.45499999999999996,
+            "eta_th_M_for_zero": 0.7339449541284404
+          },
+          {
+            "case": "Al",
+            "Y": 380.0,
+            "base": 72.0,
+            "eta_charger": {
+              "1.0": 72.0,
+              "0.9": 63.111111111111114,
+              "0.8": 52.0
+            },
+            "recovery": {
+              "0.0": 72.0,
+              "0.25": 92.0,
+              "0.5": 112.0
+            },
+            "blanket_M": {
+              "1.0": 72.0,
+              "1.15": 94.79999999999998
+            },
+            "recovery_for_zero": 0.0,
+            "eta_th_M_for_zero": 0.21052631578947367
+          }
+        ],
+        "plant_scaling": {
+          "Y": 816.0,
+          "note": "65 MA scaling with Q_f >~ 7; its stored energy is not given, so no plant electricity balance follows (not computed)"
+        },
+        "margin": {
+          "Be_MJ_per_shot": -36.4,
+          "Al_MJ_per_shot": 72.0,
+          "claim": "facility gain > 1 on the DS (table 1); a separate 65 MA scaling with Q_f >~ 7 (p. 15)"
+        },
+        "paper_addresses": "The paper does not give a per-shot electricity balance, a thermal conversion efficiency, a blanket multiplier or stored-energy recovery; 'energy recovery and heat exchange' is listed as a chamber design item (p. 25) without numbers.",
+        "flip": "recovering at least the 'recovery_for_zero' share of the stored energy each shot, or eta_th x M >= 0.73 at 109 MJ"
+      }
+    },
+    "bank_J": 80000000.0,
+    "conversion": 0.4,
+    "blanket_multiplier": 1.0,
+    "eta_interval": "(0,1]",
+    "r_interval": "[0,1]",
+    "scaling_65_MA": {
+      "nominal_gain_floor": 7,
+      "simulated_J": 816000000.0,
+      "sufficient_eta_at_zero_return": 0.3571428571428571,
+      "sufficient_eta": "(1-r)/2.8",
+      "verdict": "D"
+    },
+    "Be": {
+      "simulated_J": 109000000.0,
+      "gain": 1.3625,
+      "markers": [
+        {
+          "eta": 1.0,
+          "r": 0.0,
+          "net_J": -36400000.0,
+          "debit_J": 80000000.0,
+          "credit_J": 43600000.0,
+          "raw_r_star": 0.45499999999999996,
+          "minimum_r": 0.45499999999999996,
+          "y_star": 1.8348623853211008,
+          "yield_required_J": 200000000.0,
+          "verdict": "miss"
+        },
+        {
+          "eta": 1.0,
+          "r": 1.0,
+          "net_J": 43600000.0,
+          "debit_J": 0.0,
+          "credit_J": 43600000.0,
+          "raw_r_star": 0.45499999999999996,
+          "minimum_r": 0.45499999999999996,
+          "y_star": 0.0,
+          "yield_required_J": 0.0,
+          "verdict": "M"
+        },
+        {
+          "eta": 0.8,
+          "r": 0.0,
+          "net_J": -56400000.0,
+          "debit_J": 100000000.0,
+          "credit_J": 43600000.0,
+          "raw_r_star": 0.5639999999999998,
+          "minimum_r": 0.5639999999999998,
+          "y_star": 2.2935779816513757,
+          "yield_required_J": 250000000.0,
+          "verdict": "O"
+        },
+        {
+          "eta": 0.8,
+          "r": 1.0,
+          "net_J": 43600000.0,
+          "debit_J": 0.0,
+          "credit_J": 43600000.0,
+          "raw_r_star": 0.5639999999999998,
+          "minimum_r": 0.5639999999999998,
+          "y_star": 0.0,
+          "yield_required_J": 0.0,
+          "verdict": "M"
+        }
+      ],
+      "eta_min_at_zero_return": 1.834862385321101,
+      "burden_interval": "[0,infinity)",
+      "verdict": "D"
+    },
+    "Al": {
+      "simulated_J": 380000000.0,
+      "gain": 4.75,
+      "markers": [
+        {
+          "eta": 1.0,
+          "r": 0.0,
+          "net_J": 72000000.0,
+          "debit_J": 80000000.0,
+          "credit_J": 152000000.0,
+          "raw_r_star": -0.9000000000000001,
+          "minimum_r": 0.0,
+          "y_star": 0.5263157894736842,
+          "yield_required_J": 200000000.0,
+          "verdict": "M"
+        },
+        {
+          "eta": 1.0,
+          "r": 1.0,
+          "net_J": 152000000.0,
+          "debit_J": 0.0,
+          "credit_J": 152000000.0,
+          "raw_r_star": -0.9000000000000001,
+          "minimum_r": 0.0,
+          "y_star": 0.0,
+          "yield_required_J": 0.0,
+          "verdict": "M"
+        },
+        {
+          "eta": 0.8,
+          "r": 0.0,
+          "net_J": 52000000.0,
+          "debit_J": 100000000.0,
+          "credit_J": 152000000.0,
+          "raw_r_star": -0.5200000000000002,
+          "minimum_r": 0.0,
+          "y_star": 0.6578947368421052,
+          "yield_required_J": 250000000.0,
+          "verdict": "M"
+        },
+        {
+          "eta": 0.8,
+          "r": 1.0,
+          "net_J": 152000000.0,
+          "debit_J": 0.0,
+          "credit_J": 152000000.0,
+          "raw_r_star": -0.5200000000000002,
+          "minimum_r": 0.0,
+          "y_star": 0.0,
+          "yield_required_J": 0.0,
+          "verdict": "M"
+        }
+      ],
+      "eta_min_at_zero_return": 0.5263157894736842,
+      "burden_interval": "[0,infinity)",
+      "verdict": "D"
+    }
+  }
+}

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" font-family="DejaVu Sans, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+  <title>Magnetic ridge and local electron pocket</title>
+  <desc>A magnetic ridge precedes the plug peak. A small well beside the ridge holds electrons.</desc>
+  <rect id="paper" width="960" height="540" fill="#ffffff" />
+  <g id="machine">
+    <path d="M74 126 H874 V326 H74Z" fill="#303841" fill-opacity=".11" />
+    <polyline points="74.00,126.00 874.00,126.00" stroke="#303841" fill="none" stroke-width="2.5" opacity="1" />
+    <polyline points="74.00,326.00 874.00,326.00" stroke="#303841" fill="none" stroke-width="2.5" opacity="1" />
+    <path d="M74 150 H180 C270 150 295 194 350 194 S430 150 517 150 H874" fill="none" stroke="#303841" stroke-width="2.5" />
+    <path d="M74 302 H180 C270 302 295 258 350 258 S430 302 517 302 H874" fill="none" stroke="#303841" stroke-width="2.5" />
+    <ellipse cx="766" cy="226" rx="50.459999999999994" ry="87" fill="#303841" fill-opacity="0.2" stroke="#303841" stroke-width="2.6" />
+    <ellipse cx="766" cy="226" rx="12.614999999999998" ry="21.75" fill="#303841" fill-opacity="0.08" stroke="#303841" stroke-width="0.9" />
+    <ellipse cx="766" cy="226" rx="25.229999999999997" ry="43.5" fill="#303841" fill-opacity="0.08" stroke="#303841" stroke-width="0.9" />
+    <ellipse cx="766" cy="226" rx="37.845" ry="65.25" fill="#303841" fill-opacity="0.08" stroke="#303841" stroke-width="0.9" />
+    <ellipse cx="520" cy="226" rx="87" ry="37" fill="#303841" fill-opacity="0.1" stroke="#303841" stroke-width="0.9" stroke-dasharray="7 5" />
+    <circle cx="470" cy="226" r="7" fill="#303841" />
+    <circle cx="520" cy="226" r="7" fill="#303841" />
+    <circle cx="570" cy="226" r="7" fill="#303841" />
+    <polyline points="304.00,85.00 350.00,194.00" stroke="#303841" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="350" cy="194" r="3" fill="#303841" />
+    <text x="304" y="69" text-anchor="middle" fill="#303841" font-size="21" font-weight="bold">
+      <tspan x="304" y="69">Magnetic ridge · 12 T</tspan>
+    </text>
+    <polyline points="766.00,86.00 766.00,140.00" stroke="#303841" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="766" cy="140" r="3" fill="#303841" />
+    <text x="766" y="69" text-anchor="middle" fill="#303841" font-size="21" font-weight="bold">
+      <tspan x="766" y="69">Plug peak</tspan>
+    </text>
+    <polyline points="387.00,371.00 451.00,249.00" stroke="#303841" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="451" cy="249" r="3" fill="#303841" />
+    <text x="262" y="379" text-anchor="middle" fill="#303841" font-size="21" font-weight="normal">
+      <tspan x="262" y="379">Local electron pocket</tspan>
+    </text>
+  </g>
+  <g id="stop">
+    <circle cx="520" cy="263" r="10" fill="none" stroke="#B3480C" stroke-width="2.6" />
+    <polyline points="520.00,263.00 520.00,424.00 480.00,424.00 480.00,448.00" stroke="#B3480C" fill="none" stroke-width="2.6" opacity="1" />
+    <text x="480" y="479" text-anchor="middle" fill="#B3480C" font-size="22" font-weight="bold">
+      <tspan x="480" y="479">The replacement cost crossed the 120 MW limit</tspan>
+      <tspan x="480" y="507">as we refined the grid.</tspan>
+    </text>
+  </g>
+</svg>

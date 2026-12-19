@@ -1,0 +1,7 @@
+Full catalysis credits the burn of both bred fuels. The lab compared burning the tritium with storing it for decay or sending it elsewhere. The cycle choice remained open. Schematic, not to scale.
+One deuterium branch makes helium-3 and a neutron, the other tritium and a proton. The diagram follows both bred fuels into further burns.
+[report/dossiers/32_catalysed_dd.md:3,19]
+[report/dossiers/32_catalysed_dd.md:11,19]
+[report/dossiers/32_catalysed_dd.md:19]
+[report/dossiers/32_catalysed_dd.md:19,33]
+[report/dossiers/32_catalysed_dd.md:11]

@@ -1,0 +1,50 @@
+{
+ "test": "T-355",
+ "spec": "notes/council18_kill_round.md section 2 rows 03, 05, 09, 13, 19, 20, 24, 25, 26 (lines 44-71); section 3 rows S 09, S 25, R 05, J 20, K 19, D 03, M 24, Z 26 (lines 99-109); chair brief",
+ "driver": "scripts/t355_council18_screens.py",
+ "block_checkpoints": "logs/t355/<block>.json (b09, b25, b13, b05, b20, b19, b03, b24, b26)",
+ "compute": {"cpu_s": 42, "gpu_min": 0},
+ "verdicts": [
+  {"cluster": "09 modulated neutron probe", "entries": "A4", "first_inequality": "ideal S-wave law reaches 1.5 modulation at >= 1e7 /s", "verdict": "PASSES FIRST SCREEN; OPEN on analysing-power data", "deciding": "modulation 4:1 at P_zz -2, 2:1 at -1; needs effective -P_zz >= 4/7 (dilution >= 0.29 at P_zz -2); 0.125 uA for 1e7 /s; lab tilt 1.9 deg moves the ratio by < 0.2%", "missing": "D-T tensor analysing power A_zz(theta, E) over E_cm 0-120 keV: only theta_cm = 0 is measured (Hupin et al. 2019)"},
+  {"cluster": "25 spin-preserving return", "entries": "D6", "first_inequality": "source P >= 0.9 for both species", "verdict": "FAILS MARK", "deciding": "one polarised electron gives D at most d = 16/27 = 0.593 (zero field, 173 ns; Hilbert bound 2/3); T reaches 1.0; G <= 1.21 with these sources even at perfect return; ideal 0.9 sources need return fraction about 0.97 for G 1.25 (1.20 at 0.95, 1.32 at 1.0)", "binds": "single-transfer D polarisation and the returned fraction; retentions pass at >= 0.1 T (D 0.997, T 0.887)"},
+  {"cluster": "13 channelled ash (pitch budget)", "entries": "B3, D2", "first_inequality": "B3: >= 70% of births leave above 0.4 MeV by perpendicular removal", "verdict": "FAILS MARK (B3)", "deciding": "ceiling 67.5% with the 180 kV plug, 68.4% at zero plug (3 T); 69.8% best over the three T-291 masks; D2 gain 115 MW, not 180", "binds": "fixed K_par needs >= 371 keV of 3,520 at birth; pitch change or parallel work required"},
+  {"cluster": "05 orbit-charged rotor", "entries": "H5, B2", "first_inequality": "signed charging >= 126 MW with both walls, 3 GW volume restored", "verdict": "FAILS MARK", "deciding": "signed charging <= 21.6 MW over 0.13-0.49 m and 0.8-3 T (both walls); outer wall only <= 121 MW at K_D 220 (0.49 m, 1 T) and 128 MW at K_D 260 against 146", "binds": "inner-wall hits cancel outer-wall climbs; where outer-only charging nears the torque, 43-47% of alphas hit the wall (about 150 MW of alpha heat) at a field whose torque is unpriced"},
+  {"cluster": "20 cold FRC jacket", "entries": "C5", "first_inequality": "n_s/n_0 >= 0.10 at <= 80 MW, d <= 0.25 m, a = 1 m", "verdict": "FAILS MARK", "deciding": "seat's 20-50x raises 1e-4 to 0.002-0.005; holding 0.10 costs 0.53-0.74 GW at M 50 (1.3-1.8 GW at 20); 80 MW needs M 330-460, independent of FRC length", "missing": "helical-pump flux law"},
+  {"cluster": "19 bumpy torus", "entries": "C4", "first_inequality": "ring synchrotron <= 150 MW for the ring a beta_core 0.08 well needs", "verdict": "FAILS MARK optically thin", "deciding": "177 MW/m^3 at beta_ring 0.30, 300 keV, 7 T; 0.85 m^3 allowed; the most compact ring (24 sectors, 0.1 m square section) is 1.51 m^3 (266 MW), 36 sectors 2.26 m^3", "missing": "escape fraction: passes only if <= 56% (24 sectors) or 38% (36) of ring emission escapes, with no drag on cold electrons"},
+  {"cluster": "03 dipole thermal store", "entries": "H3", "first_inequality": "both stores > 2 h at 3 GW", "verdict": "OPEN (space and mass on the core magnet)", "deciding": "10 min float in OpenStar A's envelope at 3 GW; 2 h needs 291 GJ hot (215 m^3, 718 t Al-Cu solid, about the whole 229 m^3 torus of A's core magnet) and 136-473 MJ cold (9.5-33 m^3 slush); shield 0.53-0.54 m for a one-year coil (extrapolated); tiles 2,840 K at A's area against 2,500 K (area x1.66); winding 30 K", "missing": "t246 area budget on a larger magnet; attenuation beyond the two rows"},
+  {"cluster": "24 muon return", "entries": "C12, D8", "first_inequality": "C12 X >= 400 at omega_eff 0.12%; D8 X >= 1000 and R >= 0.75", "verdict": "C12 FAILS MARK at the on-file rate; D8 DEAD", "deciding": "reference cycle rate 1.37e8 /s (Kou & Chen 2026 collision-only case) gives X 222 (C12) and 243 (D8); C12 needs 3.5e8 /s, 1.5e9 with the 300 ns delay; D8 capped at X 444 by R 0.75 (needs R >= 0.89 and 2.3e9 /s)", "binds": "cycle rate; D8's own reactivation"},
+  {"cluster": "26 degenerate p-11B", "entries": "D7", "first_inequality": "ion share of alpha energy >= 0.8 at E_F <= 30 keV, T_i <= 300 keV", "verdict": "FAILS MARK", "deciding": "ion share 0.52 (Lindhard, T_e = 0), 0.55 (relativistic -15%), 0.60 (electron stopping x0.70) at n_e 2.46e34; 0.8 needs n_e about 1e35 (E_F 73 keV); electrons absorb the whole cold sea's 54 keV per ion by 2.6-3.1% burn-up", "binds": "finite low-speed electron stopping at v_alpha/v_F 0.12"}
+ ],
+ "desk_reproduction": {"checked": 51, "within_3pct": 45,
+  "not_reproduced": [
+   {"block": "25", "item": "one-electron bound on D vector polarisation (desk 2/3)", "ours": "bound holds; attainable maximum 16/27 = 0.593 (zero field, t 173 ns)"},
+   {"block": "05", "item": "B2: 14% collected at 0.49 m, 3 T", "ours": "15.3% (outer wall); B2's 48 MW reproduces (47.1)"},
+   {"block": "20", "item": "SOL ion mean free path about 14 m", "ours": "16.4 m (NRL lnL 15.4)"},
+   {"block": "20", "item": "nine cell lengths", "ours": "10.9"},
+   {"block": "20", "item": "R141 mean free path 213 km at 30 keV, 5e19", "ours": "165 km with the same NRL formula (R141 not re-derived)"},
+   {"block": "26", "item": "seat D: alpha v/v_F 0.13", "ours": "0.120"}
+  ],
+  "seat_numbers_corrected": [
+   "D2 (seat D): 180 MW is 0.307 x 596.6 = 183 MW, the existing ion heating; the gain to 0.50 is 115 MW",
+   "D8 (seat D): X >= 1000 at omega_s 0.08% needs lambda_c 2.28e9 /s, not 4.6e8",
+   "C5 (seat C): the multiplier raises n_s/n_0 to 0.002-0.005, not about 0.15"
+  ]},
+ "gates": {
+  "b09": {"angular_law_normalisation": "1 at P_zz -2, -1, -4/7, 0, 1"},
+  "b25": {"t333_recovered_max": 2.2e-16, "identity_nu_independent": 3.8e-15, "random_return_equals_h0": 0.0, "tritium_zero_field_average": [0.75, 0.25]},
+  "b13": {"monte_carlo_vs_closed_form_3T": [0.67557, 0.67531], "zero_plug": [0.68406, 0.68377]},
+  "b05": {"boris_H": 1.3e-14, "boris_P_phi": 1.4e-14, "turning_radius": 2.7e-8, "omega_dL_equals_q_dPhi": 4.2e-15},
+  "b26": {"son_fisch_nu_ie_ratio": 1.43}
+ },
+ "forecast": [
+  {"item": "at most one block passes its first screen", "p": 0.80, "score": "HIT (only 09)"},
+  {"item": "block 2 (25) fails P >= 0.9", "p": 0.90, "score": "HIT (D <= 0.593)"},
+  {"item": "block 3 (13) ceiling under 70%", "p": 0.85, "score": "HIT (67.5%)"},
+  {"item": "block 4 (05) charging >= torque with heat closed", "p": 0.03, "score": "HIT (not found; <= 21.6 MW signed)"},
+  {"item": "block 7 (03) both stores at 2 h with shield under 1 m", "p": 0.15, "score": "HIT (not shown; OPEN on space)"},
+  {"item": "blocks 5, 6, 8, 9 (20, 19, 24, 26) all fail or dead", "p": 0.85, "score": "HIT (19 fails optically thin, reopens only on escape <= 56%)"},
+  {"item": "block 1 (09) passes the ideal limit, open on data", "p": 0.70, "score": "HIT"},
+  {"item": ">= 25 desk numbers reproduce within 3%", "p": 0.75, "score": "HIT (45 of 51)"}
+ ],
+ "paper_filed": "papers/Son_Fisch_2006_PLA356_65_Hot_Ion_Mode_Degenerate_Plasma.pdf"
+}

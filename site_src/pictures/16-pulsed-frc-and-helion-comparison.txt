@@ -1,0 +1,6 @@
+Merger heating fell short and the equal-temperature D–T pulse yielded less energy than its initial thermal fill. The separate pulsed compression comparison needs a time history to establish how much energy is returned to the bank. Schematic, not to scale.
+Two magnetised rings approach, merge and are squeezed. An arrow points back from the expanding plasma towards the drive bank.
+[report/dossiers/16_pulsed_frc_and_helion_comparison.md:11,21]
+[report/dossiers/16_pulsed_frc_and_helion_comparison.md:13]
+[report/dossiers/16_pulsed_frc_and_helion_comparison.md:49]
+[report/dossiers/16_pulsed_frc_and_helion_comparison.md:17]

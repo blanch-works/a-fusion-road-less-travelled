@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" font-family="DejaVu Sans, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+  <title>Five alternative fuel pairs</title>
+  <desc>Five rows link fuel pairs to the products or reaction channels identified in the survey. The boron row is marked.</desc>
+  <rect id="paper" width="960" height="540" fill="#ffffff" />
+  <g id="machine">
+    <ellipse cx="168" cy="72" rx="117" ry="30" fill="#303841" fill-opacity="0.11" stroke="#303841" stroke-width="2.6" />
+    <path d="M303 72 L376 72" stroke="#303841" stroke-width="2.5" fill="none" />
+    <polygon points="376.00,72.00 363.00,78.00 363.00,66.00" fill="#303841" />
+    <text x="168" y="79" text-anchor="middle" fill="#303841" font-size="20" font-weight="normal">
+      <tspan x="168" y="79" font-weight="bold">Proton–⁶Li</tspan>
+      <tspan x="658" y="79">Helium fuel and an alpha particle</tspan>
+    </text>
+    <ellipse cx="168" cy="148" rx="117" ry="30" fill="#303841" fill-opacity="0.11" stroke="#303841" stroke-width="2.6" />
+    <path d="M303 148 L376 148" stroke="#303841" stroke-width="2.5" fill="none" />
+    <polygon points="376.00,148.00 363.00,154.00 363.00,142.00" fill="#303841" />
+    <text x="168" y="155" text-anchor="middle" fill="#303841" font-size="20" font-weight="normal">
+      <tspan x="168" y="155" font-weight="bold">Proton–⁷Li</tspan>
+      <tspan x="658" y="155">Charged branch and neutron channel</tspan>
+    </text>
+    <ellipse cx="168" cy="224" rx="117" ry="30" fill="#303841" fill-opacity="0.11" stroke="#303841" stroke-width="2.6" />
+    <path d="M303 224 L376 224" stroke="#303841" stroke-width="2.5" fill="none" />
+    <polygon points="376.00,224.00 363.00,230.00 363.00,218.00" fill="#303841" />
+    <text x="168" y="231" text-anchor="middle" fill="#303841" font-size="20" font-weight="normal">
+      <tspan x="168" y="231" font-weight="bold">³He–³He</tspan>
+      <tspan x="658" y="231">An alpha and a pair of protons</tspan>
+    </text>
+    <ellipse cx="168" cy="300" rx="117" ry="30" fill="#303841" fill-opacity="0.11" stroke="#303841" stroke-width="2.6" />
+    <path d="M303 300 L376 300" stroke="#303841" stroke-width="2.5" fill="none" />
+    <polygon points="376.00,300.00 363.00,306.00 363.00,294.00" fill="#303841" />
+    <text x="168" y="307" text-anchor="middle" fill="#303841" font-size="20" font-weight="normal">
+      <tspan x="168" y="307" font-weight="bold">D–⁶Li</tspan>
+      <tspan x="658" y="307">Alpha particles or competing neutron channels</tspan>
+    </text>
+    <ellipse cx="168" cy="376" rx="117" ry="30" fill="#303841" fill-opacity="0.11" stroke="#303841" stroke-width="2.6" />
+    <path d="M303 376 L376 376" stroke="#303841" stroke-width="2.5" fill="none" />
+    <polygon points="376.00,376.00 363.00,382.00 363.00,370.00" fill="#303841" />
+    <text x="168" y="383" text-anchor="middle" fill="#303841" font-size="20" font-weight="normal">
+      <tspan x="168" y="383" font-weight="bold">Proton–boron</tspan>
+      <tspan x="658" y="383">Spent helium</tspan>
+    </text>
+  </g>
+  <g id="stop">
+    <circle cx="338" cy="376" r="10" fill="none" stroke="#B3480C" stroke-width="2.6" />
+    <polyline points="338.00,376.00 338.00,424.00 480.00,424.00 480.00,448.00" stroke="#B3480C" fill="none" stroke-width="2.6" opacity="1" />
+    <text x="480" y="479" text-anchor="middle" fill="#B3480C" font-size="22" font-weight="bold">
+      <tspan x="480" y="479">Proton–boron retained conditional heat-balance solutions,</tspan>
+      <tspan x="480" y="507">but radiation losses and power delivery remain unresolved.</tspan>
+    </text>
+  </g>
+</svg>

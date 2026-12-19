@@ -1,0 +1,57 @@
+{
+  "branches": [
+    {
+      "applicability": "Cool electrons, typically Te/Ti about 0.1. Equal-T transfer unsupported.",
+      "branch": "slow",
+      "coefficient": 1,
+      "conversion": 1.0,
+      "heat_only_W": 0.0,
+      "incident_pairs_m2_s": 1.8782107448909268e+21,
+      "max_conversion_at_thermal_proxy": 0.4952461174704425,
+      "max_energy_keV_per_net_pair": 17.82886022893593,
+      "max_energy_over_T": 1.4857383524113277,
+      "net_pairs_m2_s": 1.8782107448909268e+21,
+      "proxy_fits": false,
+      "proxy_over_allowance": 2.019198060769618,
+      "recovered_fraction": 0.0,
+      "speed_m_s": 2.6890696000994274,
+      "thermal_proxy_W": 680670742.5251676
+    },
+    {
+      "applicability": "Reversal, singular ion loss and rescaled resistivity required. Warm electrons alone do not select this branch.",
+      "branch": "fast",
+      "coefficient": 30,
+      "conversion": 1.0,
+      "heat_only_W": 0.0,
+      "incident_pairs_m2_s": 5.6346322346727805e+22,
+      "max_conversion_at_thermal_proxy": 0.016508203915681415,
+      "max_energy_keV_per_net_pair": 0.594295340964531,
+      "max_energy_over_T": 0.04952461174704425,
+      "net_pairs_m2_s": 5.6346322346727805e+22,
+      "proxy_fits": false,
+      "proxy_over_allowance": 60.57594182308854,
+      "recovered_fraction": 0.0,
+      "speed_m_s": 80.67208800298282,
+      "thermal_proxy_W": 20420122275.755028
+    }
+  ],
+  "budget": {
+    "T_J": 1.9226119608e-15,
+    "area_m2": 62.83185307179586,
+    "n_upstream_m3": 6.984611870297e+20,
+    "power_W": 337099542.5113125,
+    "rho_m": 0.008336463818981564,
+    "tau_ii_s": 0.0031001294346094
+  },
+  "normalization": "Hammer pp. 38\u201339, 106\u2013108, IV.7. Interior density times sheath-frame speed. Nominal rho and collision clock from T-267. 3 kT at 12 keV is an upstream inventory proxy, no enthalpy bound.",
+  "paper": "papers/Hammer_1979_Tormac_Annihilation.pdf",
+  "paper_sha256": "615e8c4d06f3257b4ee8cdf6a30348123d15f35adbd06f9471ef600cf4ab9ca3",
+  "scripts_sha256": {
+    "c17_io.py": "89e218c222e1f6472b826c79e2d7ee02523e97f240033efa606c962ff08f16eb",
+    "t268_replenishment.py": "71a61b064e32eafa51097f8de8daf1f0abb9549badef912b682b7069998f28c6"
+  },
+  "status": "PRELIMINARY",
+  "t267_sha256": "7fb10cae85dec6627cfe7cea993357da0f35e779ad990a9928387dcbbcdfaf6b",
+  "test": "T-268",
+  "verdict": "Conditional energy ceilings only. Physical transfer unscored without matching branch, speed convention and net energy path."
+}

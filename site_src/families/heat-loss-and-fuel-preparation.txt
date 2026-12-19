@@ -1,0 +1,11 @@
+These studies ask how much heat a cylinder can afford to lose, how a magnetic boundary affects heat flow and whether aligning fuel spins helps. We closed the study of a simulated patch with the absolute energy flux unresolved and no assured saving. The cylinder budget remains conditional on actual heat transport. Steady spin-polarised fuel stays parked because the supply fell short, while the directional neutron probe remains open.
+[report/dossiers/18_dt_cylinder.md:11]
+[report/dossiers/19_direction_c_slab.md:1]
+[report/dossiers/19_direction_c_slab.md:11]
+[report/dossiers/20_polarised_fuel.md:3]
+[report/dossiers/20_polarised_fuel.md:11]
+[report/dossiers/19_direction_c_slab.md:6]
+[report/dossiers/19_direction_c_slab.md:7]
+[report/dossiers/18_dt_cylinder.md:7]
+[report/dossiers/20_polarised_fuel.md:6]
+[report/dossiers/20_polarised_fuel.md:7]

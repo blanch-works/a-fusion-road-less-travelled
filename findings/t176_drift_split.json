@@ -1,0 +1,368 @@
+{
+ "test": "T-176",
+ "what": "T-176: electric and magnetic parts of the 128 -> 256 change in electron transport (offline, numpy only, no runs).",
+ "prediction": {
+  "electric_qe": "dQe_electric / dQe > 0.5 in both T-169 pairs",
+  "magnetic_reduced": "|d(Qe-Ge)_magnetic| / |d(Qe-Ge)| < 0.5 in both T-169 pairs"
+ },
+ "forecasts": {
+  "electric_qe": {
+   "rule": "dQe_electric / dQe > 0.5 in both T-169 pairs",
+   "values": {
+    "seed1": 1.4177084267067526,
+    "seed2": 1.416979661709806
+   },
+   "verdict": "HIT"
+  },
+  "magnetic_reduced": {
+   "rule": "|d(Qe-Ge)_magnetic| / |d(Qe-Ge)| < 0.5 in both T-169 pairs",
+   "values": {
+    "seed1": 0.9668590231742541,
+    "seed2": 1.0967332021923801
+   },
+   "verdict": "MISS"
+  }
+ },
+ "keys": {
+  "t169_s1_m128": "S2|d0.2|m128|fixed1",
+  "t169_s1_m256": "S2|d0.2|m256|fixed1",
+  "t169_s2_m128": "S2|d0.2|m128|fixed2",
+  "t169_s2_m256": "S2|d0.2|m256|fixed2",
+  "t172_s1_m128": "logs/t172"
+ },
+ "series_sha256": {
+  "t169_s1_m128": "919a87e8b589804b41ea9ae41ff68f4474b252139163c9aa01e6911e79fb78cf",
+  "t169_s1_m256": "e818c734cd203ba45752f4871a90f3bc6284420f299d3e883b4a192f2a2a1cda",
+  "t169_s2_m128": "4b3067cb5e83845735bb0f4fa4643a28a8b24e1a5f6aba7bf011f648e968e9b9",
+  "t169_s2_m256": "9c510f93d2c753560749c61201a38269d4f0a72e3261422bdcdd4f49d6a09e92",
+  "t172_s1_m128": "f60c86b7b5f98180981981bf878b65f93f148efe09ee91f5bbd845552c0016d3"
+ },
+ "span": {
+  "steps": [
+   42456,
+   66729
+  ],
+  "t": [
+   140.15469133618672,
+   220.28411527634265
+  ],
+  "n_samples": 280,
+  "stride": 87
+ },
+ "t174_check": {
+  "verdict": "HIT",
+  "file_sha256": "9b3e25415ae001944cba6d9605721e8b72a80f4a142d9e56cf66ff003c17d39c",
+  "compared": [
+   "qe",
+   "qe_minus_ge"
+  ],
+  "tolerance": "1e-12 x max |series|",
+  "passed": true
+ },
+ "means": {
+  "t169_s1_m128": {
+   "qe": {
+    "electric": 0.000215377683747781,
+    "magnetic": -5.3864470582005734e-05,
+    "total": 0.00016151321316577524
+   },
+   "ge": {
+    "electric": 0.0001622030490296374,
+    "magnetic": -1.2217133711175392e-05,
+    "total": 0.000149985915318462
+   },
+   "qe_minus_ge": {
+    "electric": 5.31746347181436e-05,
+    "magnetic": -4.1647336870830353e-05,
+    "total": 1.1527297847313251e-05
+   }
+  },
+  "t169_s1_m256": {
+   "qe": {
+    "electric": 0.0003270387429788185,
+    "magnetic": -8.676387676255021e-05,
+    "total": 0.0002402748662162682
+   },
+   "ge": {
+    "electric": 0.000221064701130591,
+    "magnetic": -1.9161663309063097e-05,
+    "total": 0.00020190303782152791
+   },
+   "qe_minus_ge": {
+    "electric": 0.00010597404184822744,
+    "magnetic": -6.760221345348711e-05,
+    "total": 3.837182839474032e-05
+   }
+  },
+  "t169_s2_m128": {
+   "qe": {
+    "electric": 0.00021335889258678508,
+    "magnetic": -5.5240018727833574e-05,
+    "total": 0.00015811887385895152
+   },
+   "ge": {
+    "electric": 0.0001573764785248606,
+    "magnetic": -1.2086290153634095e-05,
+    "total": 0.00014529018837122654
+   },
+   "qe_minus_ge": {
+    "electric": 5.5982414061924464e-05,
+    "magnetic": -4.315372857419947e-05,
+    "total": 1.2828685487724997e-05
+   }
+  },
+  "t169_s2_m256": {
+   "qe": {
+    "electric": 0.00033227965857784563,
+    "magnetic": -9.023525691875325e-05,
+    "total": 0.0002420444016590924
+   },
+   "ge": {
+    "electric": 0.00022352544119476833,
+    "magnetic": -1.947830787694365e-05,
+    "total": 0.0002040471333178247
+   },
+   "qe_minus_ge": {
+    "electric": 0.00010875421738307727,
+    "magnetic": -7.075694904180957e-05,
+    "total": 3.7997268341267686e-05
+   }
+  },
+  "t172_s1_m128": {
+   "qe": {
+    "electric": 0.00021548374911830359,
+    "magnetic": -5.242585919970568e-05,
+    "total": 0.00016305788991859789
+   },
+   "ge": {
+    "electric": 0.00016219976421474053,
+    "magnetic": -1.2201182439024505e-05,
+    "total": 0.00014999858177571602
+   },
+   "qe_minus_ge": {
+    "electric": 5.328398490356305e-05,
+    "magnetic": -4.0224676760681186e-05,
+    "total": 1.3059308142881865e-05
+   }
+  }
+ },
+ "gaps_256_minus_128": {
+  "seed1": {
+   "qe": {
+    "difference": {
+     "electric": 0.00011166105923103749,
+     "magnetic": -3.289940618054448e-05,
+     "total": 7.876165305049297e-05
+    },
+    "fraction": {
+     "electric": 1.4177084267067526,
+     "magnetic": -0.41770842670675207
+    }
+   },
+   "ge": {
+    "difference": {
+     "electric": 5.886165210095359e-05,
+     "magnetic": -6.944529597887705e-06,
+     "total": 5.191712250306592e-05
+    },
+    "fraction": {
+     "electric": 1.133761835461462,
+     "magnetic": -0.1337618354614627
+    }
+   },
+   "qe_minus_ge": {
+    "difference": {
+     "electric": 5.279940713008384e-05,
+     "magnetic": -2.5954876582656758e-05,
+     "total": 2.6844530547427066e-05
+    },
+    "fraction": {
+     "electric": 1.9668590231742547,
+     "magnetic": -0.9668590231742541
+    }
+   }
+  },
+  "seed2": {
+   "qe": {
+    "difference": {
+     "electric": 0.00011892076599106054,
+     "magnetic": -3.499523819091967e-05,
+     "total": 8.392552780014088e-05
+    },
+    "fraction": {
+     "electric": 1.416979661709806,
+     "magnetic": -0.4169796617098061
+    }
+   },
+   "ge": {
+    "difference": {
+     "electric": 6.614896266990771e-05,
+     "magnetic": -7.392017723309556e-06,
+     "total": 5.875694494659816e-05
+    },
+    "fraction": {
+     "electric": 1.1258067064247106,
+     "magnetic": -0.12580670642471056
+    }
+   },
+   "qe_minus_ge": {
+    "difference": {
+     "electric": 5.277180332115281e-05,
+     "magnetic": -2.7603220467610104e-05,
+     "total": 2.516858285354269e-05
+    },
+    "fraction": {
+     "electric": 2.0967332021923806,
+     "magnetic": -1.0967332021923801
+    }
+   }
+  },
+  "seed1_with_repeat": {
+   "qe": {
+    "difference": {
+     "electric": 0.00011155499386051489,
+     "magnetic": -3.433801756284453e-05,
+     "total": 7.721697629767033e-05
+    },
+    "fraction": {
+     "electric": 1.4446951850389997,
+     "magnetic": -0.44469518503899935
+    }
+   },
+   "ge": {
+    "difference": {
+     "electric": 5.8864936915850455e-05,
+     "magnetic": -6.960480870038592e-06,
+     "total": 5.1904456045811896e-05
+    },
+    "fraction": {
+     "electric": 1.1341017978089416,
+     "magnetic": -0.13410179780894216
+    }
+   },
+   "qe_minus_ge": {
+    "difference": {
+     "electric": 5.269005694466439e-05,
+     "magnetic": -2.7377536692805925e-05,
+     "total": 2.5312520251858454e-05
+    },
+    "fraction": {
+     "electric": 2.0815808311618387,
+     "magnetic": -1.081580831161838
+    }
+   }
+  }
+ },
+ "t172_offsets": {
+  "n_offsets": 87,
+  "rows": 280,
+  "window_steps": [
+   42456,
+   66815
+  ],
+  "mean_range": {
+   "qe": {
+    "electric": [
+     0.0002126301335402672,
+     0.00022285281359610065
+    ],
+    "magnetic": [
+     -5.3222814652012054e-05,
+     -5.203583402445796e-05
+    ],
+    "total": [
+     0.0001605745765797651,
+     0.00016964043700772453
+    ]
+   },
+   "ge": {
+    "electric": [
+     0.00016010731700970252,
+     0.00017018690312896158
+    ],
+    "magnetic": [
+     -1.2626929657001001e-05,
+     -1.2015843160575606e-05
+    ],
+    "total": [
+     0.0001480898883538581,
+     0.0001575599734719605
+    ]
+   },
+   "qe_minus_ge": {
+    "electric": [
+     5.129904583698645e-05,
+     5.328604821659269e-05
+    ],
+    "magnetic": [
+     -4.0600586626669425e-05,
+     -3.998202675079581e-05
+    ],
+    "total": [
+     1.1282421644138429e-05,
+     1.3076510862216338e-05
+    ]
+   }
+  },
+  "difference_vs_seed1_m256_range": {
+   "qe": {
+    "electric": [
+     0.00010418592938271783,
+     0.00011440860943855128
+    ],
+    "magnetic": [
+     -3.472804273809225e-05,
+     -3.354106211053816e-05
+    ],
+    "total": [
+     7.063442920854368e-05,
+     7.970028963650311e-05
+    ]
+   },
+   "ge": {
+    "electric": [
+     5.087779800162941e-05,
+     6.0957384120888464e-05
+    ],
+    "magnetic": [
+     -7.145820148487491e-06,
+     -6.534733652062096e-06
+    ],
+    "total": [
+     4.4343064349567415e-05,
+     5.3813149467669817e-05
+    ]
+   },
+   "qe_minus_ge": {
+    "electric": [
+     5.268799363163475e-05,
+     5.4674996011240984e-05
+    ],
+    "magnetic": [
+     -2.76201867026913e-05,
+     -2.7001626826817686e-05
+    ],
+    "total": [
+     2.529531753252398e-05,
+     2.708940675060189e-05
+    ]
+   }
+  },
+  "statistic_range": {
+   "electric_qe": [
+    1.4354854914623998,
+    1.4750242464128624
+   ],
+   "magnetic_reduced": [
+    1.0128121977575666,
+    1.0837025922483354
+   ]
+  }
+ },
+ "definitions": {
+  "magnetic": "geb, qeb (db part of the guiding-centre velocity)",
+  "electric": "total - magnetic, per sample",
+  "qe_minus_ge": "tau = 1 reduced moment"
+ },
+ "caveat": "particle-carried perpendicular energy on one electromagnetic trajectory per run; not field energy, not a run without magnetic feedback; seed1_with_repeat and the T-172 offsets are sensitivity checks only; two pairs cannot bound the distribution"
+}

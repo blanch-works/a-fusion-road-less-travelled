@@ -1,0 +1,2118 @@
+{
+  "test": "T-267",
+  "status": "PRELIMINARY",
+  "t217_sha256": "868e3edfea4e2165408908347d154ac4e2a5ece672b41581029b2365c14e1492",
+  "case": "uniform Q10, 70% alpha deposition, 20% reserve",
+  "interpretation": "Area proxy. Collision time is a conditional yardstick only.",
+  "temperature_eV": 12000,
+  "ion_mass_kg": 4.175470317520498e-27,
+  "lnLambda": 20,
+  "rows": [
+    {
+      "B_T": 2.0,
+      "a_m": 1.0,
+      "major_m": 2.3873241463784303,
+      "Bp_over_B": [
+        1,
+        1
+      ],
+      "width_in_rho": 1,
+      "p_over_core": 1,
+      "n_m3": 3.104271942354222e+20,
+      "zones": {
+        "inner": {
+          "Bp_T": 2.0,
+          "thickness_m": 0.012504695728472345,
+          "area_m2": 34.55751918948772,
+          "volume_m3": 0.4338424216716784,
+          "energy_J": 776791.866735068
+        },
+        "outer": {
+          "Bp_T": 2.0,
+          "thickness_m": 0.012504695728472345,
+          "area_m2": 59.690260418206066,
+          "volume_m3": 0.7520660262523566,
+          "energy_J": 1346569.038107344
+        }
+      },
+      "skin_J": 2123360.904842412,
+      "allowance_W": 99881345.92927773,
+      "allowance_W_m2": 1059773.9951544073,
+      "core_J_over_allowance_s": 0.8447523330306622,
+      "required_skin_s": 0.021258833519783416,
+      "transit_s": 1.0420579773726954e-06,
+      "collision_s": 0.006975291227871153,
+      "transit_power_over_budget": 20400.81644342148,
+      "collision_power_over_budget": 3.0477341841785113,
+      "critical_pressure_fraction_if_collision_clock": 0.5728111418030326,
+      "max_prompt_inventory_fraction_if_rest_lossless": 4.901764607182981e-05
+    },
+    {
+      "B_T": 2.0,
+      "a_m": 1.0,
+      "major_m": 2.3873241463784303,
+      "Bp_over_B": [
+        1,
+        1
+      ],
+      "width_in_rho": 1,
+      "p_over_core": 0.5,
+      "n_m3": 1.552135971177111e+20,
+      "zones": {
+        "inner": {
+          "Bp_T": 2.0,
+          "thickness_m": 0.012504695728472345,
+          "area_m2": 34.55751918948772,
+          "volume_m3": 0.4338424216716784,
+          "energy_J": 388395.933367534
+        },
+        "outer": {
+          "Bp_T": 2.0,
+          "thickness_m": 0.012504695728472345,
+          "area_m2": 59.690260418206066,
+          "volume_m3": 0.7520660262523566,
+          "energy_J": 673284.519053672
+        }
+      },
+      "skin_J": 1061680.452421206,
+      "allowance_W": 99881345.92927773,
+      "allowance_W_m2": 1059773.9951544073,
+      "core_J_over_allowance_s": 0.8447523330306622,
+      "required_skin_s": 0.010629416759891708,
+      "transit_s": 1.0420579773726954e-06,
+      "collision_s": 0.013950582455742306,
+      "transit_power_over_budget": 10200.40822171074,
+      "collision_power_over_budget": 0.7619335460446278,
+      "critical_pressure_fraction_if_collision_clock": 0.5728111418030326,
+      "max_prompt_inventory_fraction_if_rest_lossless": 9.803529214365962e-05
+    },
+    {
+      "B_T": 2.0,
+      "a_m": 1.0,
+      "major_m": 2.3873241463784303,
+      "Bp_over_B": [
+        1,
+        1
+      ],
+      "width_in_rho": 1,
+      "p_over_core": 0.25,
+      "n_m3": 7.760679855885554e+19,
+      "zones": {
+        "inner": {
+          "Bp_T": 2.0,
+          "thickness_m": 0.012504695728472345,
+          "area_m2": 34.55751918948772,
+          "volume_m3": 0.4338424216716784,
+          "energy_J": 194197.966683767
+        },
+        "outer": {
+          "Bp_T": 2.0,
+          "thickness_m": 0.012504695728472345,
+          "area_m2": 59.690260418206066,
+          "volume_m3": 0.7520660262523566,
+          "energy_J": 336642.259526836
+        }
+      },
+      "skin_J": 530840.226210603,
+      "allowance_W": 99881345.92927773,
+      "allowance_W_m2": 1059773.9951544073,
+      "core_J_over_allowance_s": 0.8447523330306622,
+      "required_skin_s": 0.005314708379945854,
+      "transit_s": 1.0420579773726954e-06,
+      "collision_s": 0.027901164911484613,
+      "transit_power_over_budget": 5100.20411085537,
+      "collision_power_over_budget": 0.19048338651115695,
+      "critical_pressure_fraction_if_collision_clock": 0.5728111418030326,
+      "max_prompt_inventory_fraction_if_rest_lossless": 0.00019607058428731925
+    },
+    {
+      "B_T": 2.0,
+      "a_m": 1.0,
+      "major_m": 2.3873241463784303,
+      "Bp_over_B": [
+        1,
+        1
+      ],
+      "width_in_rho": 1.5,
+      "p_over_core": 1,
+      "n_m3": 3.104271942354222e+20,
+      "zones": {
+        "inner": {
+          "Bp_T": 2.0,
+          "thickness_m": 0.01875704359270852,
+          "area_m2": 34.55751918948772,
+          "volume_m3": 0.6520377875535643,
+          "energy_J": 1167469.165933345
+        },
+        "outer": {
+          "Bp_T": 2.0,
+          "thickness_m": 0.01875704359270852,
+          "area_m2": 59.690260418206066,
+          "volume_m3": 1.132351364966766,
+          "energy_J": 2027467.3168273012
+        }
+      },
+      "skin_J": 3194936.4827606464,
+      "allowance_W": 99881345.92927773,
+      "allowance_W_m2": 1059773.9951544073,
+      "core_J_over_allowance_s": 0.8447523330306622,
+      "required_skin_s": 0.03198731908381433,
+      "transit_s": 1.0420579773726954e-06,
+      "collision_s": 0.006975291227871153,
+      "transit_power_over_budget": 30696.295003146417,
+      "collision_power_over_budget": 4.58580409603583,
+      "critical_pressure_fraction_if_collision_clock": 0.46697351646465574,
+      "max_prompt_inventory_fraction_if_rest_lossless": 3.257722144960812e-05
+    },
+    {
+      "B_T": 2.0,
+      "a_m": 1.0,
+      "major_m": 2.3873241463784303,
+      "Bp_over_B": [
+        1,
+        1
+      ],
+      "width_in_rho": 1.5,
+      "p_over_core": 0.5,
+      "n_m3": 1.552135971177111e+20,
+      "zones": {
+        "inner": {
+          "Bp_T": 2.0,
+          "thickness_m": 0.01875704359270852,
+          "area_m2": 34.55751918948772,
+          "volume_m3": 0.6520377875535643,
+          "energy_J": 583734.5829666725
+        },
+        "outer": {
+          "Bp_T": 2.0,
+          "thickness_m": 0.01875704359270852,
+          "area_m2": 59.690260418206066,
+          "volume_m3": 1.132351364966766,
+          "energy_J": 1013733.6584136506
+        }
+      },
+      "skin_J": 1597468.2413803232,
+      "allowance_W": 99881345.92927773,
+      "allowance_W_m2": 1059773.9951544073,
+      "core_J_over_allowance_s": 0.8447523330306622,
+      "required_skin_s": 0.015993659541907165,
+      "transit_s": 1.0420579773726954e-06,
+      "collision_s": 0.013950582455742306,
+      "transit_power_over_budget": 15348.147501573209,
+      "collision_power_over_budget": 1.1464510240089576,
+      "critical_pressure_fraction_if_collision_clock": 0.46697351646465574,
+      "max_prompt_inventory_fraction_if_rest_lossless": 6.515444289921624e-05
+    },
+    {
+      "B_T": 2.0,
+      "a_m": 1.0,
+      "major_m": 2.3873241463784303,
+      "Bp_over_B": [
+        1,
+        1
+      ],
+      "width_in_rho": 1.5,
+      "p_over_core": 0.25,
+      "n_m3": 7.760679855885554e+19,
+      "zones": {
+        "inner": {
+          "Bp_T": 2.0,
+          "thickness_m": 0.01875704359270852,
+          "area_m2": 34.55751918948772,
+          "volume_m3": 0.6520377875535643,
+          "energy_J": 291867.29148333624
+        },
+        "outer": {
+          "Bp_T": 2.0,
+          "thickness_m": 0.01875704359270852,
+          "area_m2": 59.690260418206066,
+          "volume_m3": 1.132351364966766,
+          "energy_J": 506866.8292068253
+        }
+      },
+      "skin_J": 798734.1206901616,
+      "allowance_W": 99881345.92927773,
+      "allowance_W_m2": 1059773.9951544073,
+      "core_J_over_allowance_s": 0.8447523330306622,
+      "required_skin_s": 0.007996829770953583,
+      "transit_s": 1.0420579773726954e-06,
+      "collision_s": 0.027901164911484613,
+      "transit_power_over_budget": 7674.073750786604,
+      "collision_power_over_budget": 0.2866127560022394,
+      "critical_pressure_fraction_if_collision_clock": 0.46697351646465574,
+      "max_prompt_inventory_fraction_if_rest_lossless": 0.00013030888579843247
+    },
+    {
+      "B_T": 2.0,
+      "a_m": 1.0,
+      "major_m": 2.3873241463784303,
+      "Bp_over_B": [
+        0.5,
+        1
+      ],
+      "width_in_rho": 1,
+      "p_over_core": 1,
+      "n_m3": 3.104271942354222e+20,
+      "zones": {
+        "inner": {
+          "Bp_T": 1.0,
+          "thickness_m": 0.02500939145694469,
+          "area_m2": 34.55751918948772,
+          "volume_m3": 0.8710743996784407,
+          "energy_J": 1559652.7107333278
+        },
+        "outer": {
+          "Bp_T": 2.0,
+          "thickness_m": 0.012504695728472345,
+          "area_m2": 59.690260418206066,
+          "volume_m3": 0.7520660262523566,
+          "energy_J": 1346569.038107344
+        }
+      },
+      "skin_J": 2906221.748840672,
+      "allowance_W": 99881345.92927773,
+      "allowance_W_m2": 1059773.9951544073,
+      "core_J_over_allowance_s": 0.8447523330306622,
+      "required_skin_s": 0.029096741957186475,
+      "transit_s": 1.0420579773726954e-06,
+      "collision_s": 0.006975291227871153,
+      "transit_power_over_budget": 27922.383004587788,
+      "collision_power_over_budget": 4.171401738887217,
+      "critical_pressure_fraction_if_collision_clock": 0.48961982132560006,
+      "max_prompt_inventory_fraction_if_rest_lossless": 3.5813562181841536e-05
+    },
+    {
+      "B_T": 2.0,
+      "a_m": 1.0,
+      "major_m": 2.3873241463784303,
+      "Bp_over_B": [
+        0.5,
+        1
+      ],
+      "width_in_rho": 1,
+      "p_over_core": 0.5,
+      "n_m3": 1.552135971177111e+20,
+      "zones": {
+        "inner": {
+          "Bp_T": 1.0,
+          "thickness_m": 0.02500939145694469,
+          "area_m2": 34.55751918948772,
+          "volume_m3": 0.8710743996784407,
+          "energy_J": 779826.3553666639
+        },
+        "outer": {
+          "Bp_T": 2.0,
+          "thickness_m": 0.012504695728472345,
+          "area_m2": 59.690260418206066,
+          "volume_m3": 0.7520660262523566,
+          "energy_J": 673284.519053672
+        }
+      },
+      "skin_J": 1453110.874420336,
+      "allowance_W": 99881345.92927773,
+      "allowance_W_m2": 1059773.9951544073,
+      "core_J_over_allowance_s": 0.8447523330306622,
+      "required_skin_s": 0.014548370978593237,
+      "transit_s": 1.0420579773726954e-06,
+      "collision_s": 0.013950582455742306,
+      "transit_power_over_budget": 13961.191502293894,
+      "collision_power_over_budget": 1.0428504347218042,
+      "critical_pressure_fraction_if_collision_clock": 0.48961982132560006,
+      "max_prompt_inventory_fraction_if_rest_lossless": 7.162712436368307e-05
+    },
+    {
+      "B_T": 2.0,
+      "a_m": 1.0,
+      "major_m": 2.3873241463784303,
+      "Bp_over_B": [
+        0.5,
+        1
+      ],
+      "width_in_rho": 1,
+      "p_over_core": 0.25,
+      "n_m3": 7.760679855885554e+19,
+      "zones": {
+        "inner": {
+          "Bp_T": 1.0,
+          "thickness_m": 0.02500939145694469,
+          "area_m2": 34.55751918948772,
+          "volume_m3": 0.8710743996784407,
+          "energy_J": 389913.17768333195
+        },
+        "outer": {
+          "Bp_T": 2.0,
+          "thickness_m": 0.012504695728472345,
+          "area_m2": 59.690260418206066,
+          "volume_m3": 0.7520660262523566,
+          "energy_J": 336642.259526836
+        }
+      },
+      "skin_J": 726555.437210168,
+      "allowance_W": 99881345.92927773,
+      "allowance_W_m2": 1059773.9951544073,
+      "core_J_over_allowance_s": 0.8447523330306622,
+      "required_skin_s": 0.007274185489296619,
+      "transit_s": 1.0420579773726954e-06,
+      "collision_s": 0.027901164911484613,
+      "transit_power_over_budget": 6980.595751146947,
+      "collision_power_over_budget": 0.26071260868045104,
+      "critical_pressure_fraction_if_collision_clock": 0.48961982132560006,
+      "max_prompt_inventory_fraction_if_rest_lossless": 0.00014325424872736614
+    },
+    {
+      "B_T": 2.0,
+      "a_m": 1.0,
+      "major_m": 2.3873241463784303,
+      "Bp_over_B": [
+        0.5,
+        1
+      ],
+      "width_in_rho": 1.5,
+      "p_over_core": 1,
+      "n_m3": 3.104271942354222e+20,
+      "zones": {
+        "inner": {
+          "Bp_T": 1.0,
+          "thickness_m": 0.03751408718541704,
+          "area_m2": 34.55751918948772,
+          "volume_m3": 1.3116467912940433,
+          "energy_J": 2348494.542282044
+        },
+        "outer": {
+          "Bp_T": 2.0,
+          "thickness_m": 0.01875704359270852,
+          "area_m2": 59.690260418206066,
+          "volume_m3": 1.132351364966766,
+          "energy_J": 2027467.3168273012
+        }
+      },
+      "skin_J": 4375961.859109345,
+      "allowance_W": 99881345.92927773,
+      "allowance_W_m2": 1059773.9951544073,
+      "core_J_over_allowance_s": 0.8447523330306622,
+      "required_skin_s": 0.04381160284131334,
+      "transit_s": 1.0420579773726954e-06,
+      "collision_s": 0.006975291227871153,
+      "transit_power_over_budget": 42043.34479716187,
+      "collision_power_over_budget": 6.280971132252576,
+      "critical_pressure_fraction_if_collision_clock": 0.3990125919935232,
+      "max_prompt_inventory_fraction_if_rest_lossless": 2.378497726154996e-05
+    },
+    {
+      "B_T": 2.0,
+      "a_m": 1.0,
+      "major_m": 2.3873241463784303,
+      "Bp_over_B": [
+        0.5,
+        1
+      ],
+      "width_in_rho": 1.5,
+      "p_over_core": 0.5,
+      "n_m3": 1.552135971177111e+20,
+      "zones": {
+        "inner": {
+          "Bp_T": 1.0,
+          "thickness_m": 0.03751408718541704,
+          "area_m2": 34.55751918948772,
+          "volume_m3": 1.3116467912940433,
+          "energy_J": 1174247.271141022
+        },
+        "outer": {
+          "Bp_T": 2.0,
+          "thickness_m": 0.01875704359270852,
+          "area_m2": 59.690260418206066,
+          "volume_m3": 1.132351364966766,
+          "energy_J": 1013733.6584136506
+        }
+      },
+      "skin_J": 2187980.9295546724,
+      "allowance_W": 99881345.92927773,
+      "allowance_W_m2": 1059773.9951544073,
+      "core_J_over_allowance_s": 0.8447523330306622,
+      "required_skin_s": 0.02190580142065667,
+      "transit_s": 1.0420579773726954e-06,
+      "collision_s": 0.013950582455742306,
+      "transit_power_over_budget": 21021.672398580937,
+      "collision_power_over_budget": 1.570242783063144,
+      "critical_pressure_fraction_if_collision_clock": 0.3990125919935232,
+      "max_prompt_inventory_fraction_if_rest_lossless": 4.756995452309992e-05
+    },
+    {
+      "B_T": 2.0,
+      "a_m": 1.0,
+      "major_m": 2.3873241463784303,
+      "Bp_over_B": [
+        0.5,
+        1
+      ],
+      "width_in_rho": 1.5,
+      "p_over_core": 0.25,
+      "n_m3": 7.760679855885554e+19,
+      "zones": {
+        "inner": {
+          "Bp_T": 1.0,
+          "thickness_m": 0.03751408718541704,
+          "area_m2": 34.55751918948772,
+          "volume_m3": 1.3116467912940433,
+          "energy_J": 587123.635570511
+        },
+        "outer": {
+          "Bp_T": 2.0,
+          "thickness_m": 0.01875704359270852,
+          "area_m2": 59.690260418206066,
+          "volume_m3": 1.132351364966766,
+          "energy_J": 506866.8292068253
+        }
+      },
+      "skin_J": 1093990.4647773362,
+      "allowance_W": 99881345.92927773,
+      "allowance_W_m2": 1059773.9951544073,
+      "core_J_over_allowance_s": 0.8447523330306622,
+      "required_skin_s": 0.010952900710328334,
+      "transit_s": 1.0420579773726954e-06,
+      "collision_s": 0.027901164911484613,
+      "transit_power_over_budget": 10510.836199290468,
+      "collision_power_over_budget": 0.392560695765786,
+      "critical_pressure_fraction_if_collision_clock": 0.3990125919935232,
+      "max_prompt_inventory_fraction_if_rest_lossless": 9.513990904619984e-05
+    },
+    {
+      "B_T": 2.0,
+      "a_m": 1.0,
+      "major_m": 2.3873241463784303,
+      "Bp_over_B": [
+        0.5,
+        0.5
+      ],
+      "width_in_rho": 1,
+      "p_over_core": 1,
+      "n_m3": 3.104271942354222e+20,
+      "zones": {
+        "inner": {
+          "Bp_T": 1.0,
+          "thickness_m": 0.02500939145694469,
+          "area_m2": 34.55751918948772,
+          "volume_m3": 0.8710743996784407,
+          "energy_J": 1559652.7107333278
+        },
+        "outer": {
+          "Bp_T": 1.0,
+          "thickness_m": 0.02500939145694469,
+          "area_m2": 59.690260418206066,
+          "volume_m3": 1.515479777861036,
+          "energy_J": 2713456.1002769032
+        }
+      },
+      "skin_J": 4273108.811010231,
+      "allowance_W": 99881345.92927773,
+      "allowance_W_m2": 1059773.9951544073,
+      "core_J_over_allowance_s": 0.8447523330306622,
+      "required_skin_s": 0.04278185051727137,
+      "transit_s": 1.0420579773726954e-06,
+      "collision_s": 0.006975291227871153,
+      "transit_power_over_budget": 41055.15378821413,
+      "collision_power_over_budget": 6.133342554405189,
+      "critical_pressure_fraction_if_collision_clock": 0.40378612301051636,
+      "max_prompt_inventory_fraction_if_rest_lossless": 2.4357477873754162e-05
+    },
+    {
+      "B_T": 2.0,
+      "a_m": 1.0,
+      "major_m": 2.3873241463784303,
+      "Bp_over_B": [
+        0.5,
+        0.5
+      ],
+      "width_in_rho": 1,
+      "p_over_core": 0.5,
+      "n_m3": 1.552135971177111e+20,
+      "zones": {
+        "inner": {
+          "Bp_T": 1.0,
+          "thickness_m": 0.02500939145694469,
+          "area_m2": 34.55751918948772,
+          "volume_m3": 0.8710743996784407,
+          "energy_J": 779826.3553666639
+        },
+        "outer": {
+          "Bp_T": 1.0,
+          "thickness_m": 0.02500939145694469,
+          "area_m2": 59.690260418206066,
+          "volume_m3": 1.515479777861036,
+          "energy_J": 1356728.0501384516
+        }
+      },
+      "skin_J": 2136554.4055051156,
+      "allowance_W": 99881345.92927773,
+      "allowance_W_m2": 1059773.9951544073,
+      "core_J_over_allowance_s": 0.8447523330306622,
+      "required_skin_s": 0.021390925258635684,
+      "transit_s": 1.0420579773726954e-06,
+      "collision_s": 0.013950582455742306,
+      "transit_power_over_budget": 20527.576894107064,
+      "collision_power_over_budget": 1.5333356386012973,
+      "critical_pressure_fraction_if_collision_clock": 0.40378612301051636,
+      "max_prompt_inventory_fraction_if_rest_lossless": 4.8714955747508325e-05
+    },
+    {
+      "B_T": 2.0,
+      "a_m": 1.0,
+      "major_m": 2.3873241463784303,
+      "Bp_over_B": [
+        0.5,
+        0.5
+      ],
+      "width_in_rho": 1,
+      "p_over_core": 0.25,
+      "n_m3": 7.760679855885554e+19,
+      "zones": {
+        "inner": {
+          "Bp_T": 1.0,
+          "thickness_m": 0.02500939145694469,
+          "area_m2": 34.55751918948772,
+          "volume_m3": 0.8710743996784407,
+          "energy_J": 389913.17768333195
+        },
+        "outer": {
+          "Bp_T": 1.0,
+          "thickness_m": 0.02500939145694469,
+          "area_m2": 59.690260418206066,
+          "volume_m3": 1.515479777861036,
+          "energy_J": 678364.0250692258
+        }
+      },
+      "skin_J": 1068277.2027525578,
+      "allowance_W": 99881345.92927773,
+      "allowance_W_m2": 1059773.9951544073,
+      "core_J_over_allowance_s": 0.8447523330306622,
+      "required_skin_s": 0.010695462629317842,
+      "transit_s": 1.0420579773726954e-06,
+      "collision_s": 0.027901164911484613,
+      "transit_power_over_budget": 10263.788447053532,
+      "collision_power_over_budget": 0.3833339096503243,
+      "critical_pressure_fraction_if_collision_clock": 0.40378612301051636,
+      "max_prompt_inventory_fraction_if_rest_lossless": 9.742991149501665e-05
+    },
+    {
+      "B_T": 2.0,
+      "a_m": 1.0,
+      "major_m": 2.3873241463784303,
+      "Bp_over_B": [
+        0.5,
+        0.5
+      ],
+      "width_in_rho": 1.5,
+      "p_over_core": 1,
+      "n_m3": 3.104271942354222e+20,
+      "zones": {
+        "inner": {
+          "Bp_T": 1.0,
+          "thickness_m": 0.03751408718541704,
+          "area_m2": 34.55751918948772,
+          "volume_m3": 1.3116467912940433,
+          "energy_J": 2348494.542282044
+        },
+        "outer": {
+          "Bp_T": 1.0,
+          "thickness_m": 0.03751408718541704,
+          "area_m2": 59.690260418206066,
+          "volume_m3": 2.2902903975522833,
+          "energy_J": 4100749.176221415
+        }
+      },
+      "skin_J": 6449243.718503458,
+      "allowance_W": 99881345.92927773,
+      "allowance_W_m2": 1059773.9951544073,
+      "core_J_over_allowance_s": 0.8447523330306622,
+      "required_skin_s": 0.06456905099246388,
+      "transit_s": 1.0420579773726954e-06,
+      "collision_s": 0.006975291227871153,
+      "transit_power_over_budget": 61963.012034377956,
+      "collision_power_over_budget": 9.256825110680037,
+      "critical_pressure_fraction_if_collision_clock": 0.32867673993588936,
+      "max_prompt_inventory_fraction_if_rest_lossless": 1.6138660261466727e-05
+    },
+    {
+      "B_T": 2.0,
+      "a_m": 1.0,
+      "major_m": 2.3873241463784303,
+      "Bp_over_B": [
+        0.5,
+        0.5
+      ],
+      "width_in_rho": 1.5,
+      "p_over_core": 0.5,
+      "n_m3": 1.552135971177111e+20,
+      "zones": {
+        "inner": {
+          "Bp_T": 1.0,
+          "thickness_m": 0.03751408718541704,
+          "area_m2": 34.55751918948772,
+          "volume_m3": 1.3116467912940433,
+          "energy_J": 1174247.271141022
+        },
+        "outer": {
+          "Bp_T": 1.0,
+          "thickness_m": 0.03751408718541704,
+          "area_m2": 59.690260418206066,
+          "volume_m3": 2.2902903975522833,
+          "energy_J": 2050374.5881107075
+        }
+      },
+      "skin_J": 3224621.859251729,
+      "allowance_W": 99881345.92927773,
+      "allowance_W_m2": 1059773.9951544073,
+      "core_J_over_allowance_s": 0.8447523330306622,
+      "required_skin_s": 0.03228452549623194,
+      "transit_s": 1.0420579773726954e-06,
+      "collision_s": 0.013950582455742306,
+      "transit_power_over_budget": 30981.506017188978,
+      "collision_power_over_budget": 2.314206277670009,
+      "critical_pressure_fraction_if_collision_clock": 0.32867673993588936,
+      "max_prompt_inventory_fraction_if_rest_lossless": 3.2277320522933454e-05
+    },
+    {
+      "B_T": 2.0,
+      "a_m": 1.0,
+      "major_m": 2.3873241463784303,
+      "Bp_over_B": [
+        0.5,
+        0.5
+      ],
+      "width_in_rho": 1.5,
+      "p_over_core": 0.25,
+      "n_m3": 7.760679855885554e+19,
+      "zones": {
+        "inner": {
+          "Bp_T": 1.0,
+          "thickness_m": 0.03751408718541704,
+          "area_m2": 34.55751918948772,
+          "volume_m3": 1.3116467912940433,
+          "energy_J": 587123.635570511
+        },
+        "outer": {
+          "Bp_T": 1.0,
+          "thickness_m": 0.03751408718541704,
+          "area_m2": 59.690260418206066,
+          "volume_m3": 2.2902903975522833,
+          "energy_J": 1025187.2940553537
+        }
+      },
+      "skin_J": 1612310.9296258646,
+      "allowance_W": 99881345.92927773,
+      "allowance_W_m2": 1059773.9951544073,
+      "core_J_over_allowance_s": 0.8447523330306622,
+      "required_skin_s": 0.01614226274811597,
+      "transit_s": 1.0420579773726954e-06,
+      "collision_s": 0.027901164911484613,
+      "transit_power_over_budget": 15490.753008594489,
+      "collision_power_over_budget": 0.5785515694175023,
+      "critical_pressure_fraction_if_collision_clock": 0.32867673993588936,
+      "max_prompt_inventory_fraction_if_rest_lossless": 6.455464104586691e-05
+    },
+    {
+      "B_T": 2.5,
+      "a_m": 0.8,
+      "major_m": 1.909859317102744,
+      "Bp_over_B": [
+        1,
+        1
+      ],
+      "width_in_rho": 1,
+      "p_over_core": 1,
+      "n_m3": 4.850424909928472e+20,
+      "zones": {
+        "inner": {
+          "Bp_T": 2.5,
+          "thickness_m": 0.010003756582777875,
+          "area_m2": 22.116812281272146,
+          "volume_m3": 0.22212731989589932,
+          "energy_J": 621433.4933880543
+        },
+        "outer": {
+          "Bp_T": 2.5,
+          "thickness_m": 0.010003756582777875,
+          "area_m2": 38.20176666765188,
+          "volume_m3": 0.38505780544120666,
+          "energy_J": 1077255.2304858754
+        }
+      },
+      "skin_J": 1698688.7238739296,
+      "allowance_W": 124851682.41159725,
+      "allowance_W_m2": 2069871.0842859533,
+      "core_J_over_allowance_s": 0.5406414931396234,
+      "required_skin_s": 0.013605653452661374,
+      "transit_s": 8.336463818981564e-07,
+      "collision_s": 0.0044641863858375375,
+      "transit_power_over_budget": 16320.65315473717,
+      "collision_power_over_budget": 3.047734184178509,
+      "critical_pressure_fraction_if_collision_clock": 0.5728111418030328,
+      "max_prompt_inventory_fraction_if_rest_lossless": 6.127205758978731e-05
+    },
+    {
+      "B_T": 2.5,
+      "a_m": 0.8,
+      "major_m": 1.909859317102744,
+      "Bp_over_B": [
+        1,
+        1
+      ],
+      "width_in_rho": 1,
+      "p_over_core": 0.5,
+      "n_m3": 2.425212454964236e+20,
+      "zones": {
+        "inner": {
+          "Bp_T": 2.5,
+          "thickness_m": 0.010003756582777875,
+          "area_m2": 22.116812281272146,
+          "volume_m3": 0.22212731989589932,
+          "energy_J": 310716.74669402716
+        },
+        "outer": {
+          "Bp_T": 2.5,
+          "thickness_m": 0.010003756582777875,
+          "area_m2": 38.20176666765188,
+          "volume_m3": 0.38505780544120666,
+          "energy_J": 538627.6152429377
+        }
+      },
+      "skin_J": 849344.3619369648,
+      "allowance_W": 124851682.41159725,
+      "allowance_W_m2": 2069871.0842859533,
+      "core_J_over_allowance_s": 0.5406414931396234,
+      "required_skin_s": 0.006802826726330687,
+      "transit_s": 8.336463818981564e-07,
+      "collision_s": 0.008928372771675075,
+      "transit_power_over_budget": 8160.326577368585,
+      "collision_power_over_budget": 0.7619335460446273,
+      "critical_pressure_fraction_if_collision_clock": 0.5728111418030328,
+      "max_prompt_inventory_fraction_if_rest_lossless": 0.00012254411517957463
+    },
+    {
+      "B_T": 2.5,
+      "a_m": 0.8,
+      "major_m": 1.909859317102744,
+      "Bp_over_B": [
+        1,
+        1
+      ],
+      "width_in_rho": 1,
+      "p_over_core": 0.25,
+      "n_m3": 1.212606227482118e+20,
+      "zones": {
+        "inner": {
+          "Bp_T": 2.5,
+          "thickness_m": 0.010003756582777875,
+          "area_m2": 22.116812281272146,
+          "volume_m3": 0.22212731989589932,
+          "energy_J": 155358.37334701358
+        },
+        "outer": {
+          "Bp_T": 2.5,
+          "thickness_m": 0.010003756582777875,
+          "area_m2": 38.20176666765188,
+          "volume_m3": 0.38505780544120666,
+          "energy_J": 269313.80762146885
+        }
+      },
+      "skin_J": 424672.1809684824,
+      "allowance_W": 124851682.41159725,
+      "allowance_W_m2": 2069871.0842859533,
+      "core_J_over_allowance_s": 0.5406414931396234,
+      "required_skin_s": 0.0034014133631653436,
+      "transit_s": 8.336463818981564e-07,
+      "collision_s": 0.01785674554335015,
+      "transit_power_over_budget": 4080.1632886842926,
+      "collision_power_over_budget": 0.19048338651115682,
+      "critical_pressure_fraction_if_collision_clock": 0.5728111418030328,
+      "max_prompt_inventory_fraction_if_rest_lossless": 0.00024508823035914926
+    },
+    {
+      "B_T": 2.5,
+      "a_m": 0.8,
+      "major_m": 1.909859317102744,
+      "Bp_over_B": [
+        1,
+        1
+      ],
+      "width_in_rho": 1.5,
+      "p_over_core": 1,
+      "n_m3": 4.850424909928472e+20,
+      "zones": {
+        "inner": {
+          "Bp_T": 2.5,
+          "thickness_m": 0.015005634874166814,
+          "area_m2": 22.116812281272146,
+          "volume_m3": 0.3338433472274249,
+          "energy_J": 933975.3327466758
+        },
+        "outer": {
+          "Bp_T": 2.5,
+          "thickness_m": 0.015005634874166814,
+          "area_m2": 38.20176666765188,
+          "volume_m3": 0.5797638988629842,
+          "energy_J": 1621973.853461841
+        }
+      },
+      "skin_J": 2555949.186208517,
+      "allowance_W": 124851682.41159725,
+      "allowance_W_m2": 2069871.0842859533,
+      "core_J_over_allowance_s": 0.5406414931396234,
+      "required_skin_s": 0.020471884213641156,
+      "transit_s": 8.336463818981564e-07,
+      "collision_s": 0.0044641863858375375,
+      "transit_power_over_budget": 24557.03600251711,
+      "collision_power_over_budget": 4.585804096035828,
+      "critical_pressure_fraction_if_collision_clock": 0.46697351646465585,
+      "max_prompt_inventory_fraction_if_rest_lossless": 4.0721526812010186e-05
+    },
+    {
+      "B_T": 2.5,
+      "a_m": 0.8,
+      "major_m": 1.909859317102744,
+      "Bp_over_B": [
+        1,
+        1
+      ],
+      "width_in_rho": 1.5,
+      "p_over_core": 0.5,
+      "n_m3": 2.425212454964236e+20,
+      "zones": {
+        "inner": {
+          "Bp_T": 2.5,
+          "thickness_m": 0.015005634874166814,
+          "area_m2": 22.116812281272146,
+          "volume_m3": 0.3338433472274249,
+          "energy_J": 466987.6663733379
+        },
+        "outer": {
+          "Bp_T": 2.5,
+          "thickness_m": 0.015005634874166814,
+          "area_m2": 38.20176666765188,
+          "volume_m3": 0.5797638988629842,
+          "energy_J": 810986.9267309204
+        }
+      },
+      "skin_J": 1277974.5931042584,
+      "allowance_W": 124851682.41159725,
+      "allowance_W_m2": 2069871.0842859533,
+      "core_J_over_allowance_s": 0.5406414931396234,
+      "required_skin_s": 0.010235942106820578,
+      "transit_s": 8.336463818981564e-07,
+      "collision_s": 0.008928372771675075,
+      "transit_power_over_budget": 12278.518001258555,
+      "collision_power_over_budget": 1.146451024008957,
+      "critical_pressure_fraction_if_collision_clock": 0.46697351646465585,
+      "max_prompt_inventory_fraction_if_rest_lossless": 8.144305362402037e-05
+    },
+    {
+      "B_T": 2.5,
+      "a_m": 0.8,
+      "major_m": 1.909859317102744,
+      "Bp_over_B": [
+        1,
+        1
+      ],
+      "width_in_rho": 1.5,
+      "p_over_core": 0.25,
+      "n_m3": 1.212606227482118e+20,
+      "zones": {
+        "inner": {
+          "Bp_T": 2.5,
+          "thickness_m": 0.015005634874166814,
+          "area_m2": 22.116812281272146,
+          "volume_m3": 0.3338433472274249,
+          "energy_J": 233493.83318666896
+        },
+        "outer": {
+          "Bp_T": 2.5,
+          "thickness_m": 0.015005634874166814,
+          "area_m2": 38.20176666765188,
+          "volume_m3": 0.5797638988629842,
+          "energy_J": 405493.4633654602
+        }
+      },
+      "skin_J": 638987.2965521292,
+      "allowance_W": 124851682.41159725,
+      "allowance_W_m2": 2069871.0842859533,
+      "core_J_over_allowance_s": 0.5406414931396234,
+      "required_skin_s": 0.005117971053410289,
+      "transit_s": 8.336463818981564e-07,
+      "collision_s": 0.01785674554335015,
+      "transit_power_over_budget": 6139.259000629278,
+      "collision_power_over_budget": 0.28661275600223923,
+      "critical_pressure_fraction_if_collision_clock": 0.46697351646465585,
+      "max_prompt_inventory_fraction_if_rest_lossless": 0.00016288610724804074
+    },
+    {
+      "B_T": 2.5,
+      "a_m": 0.8,
+      "major_m": 1.909859317102744,
+      "Bp_over_B": [
+        0.5,
+        1
+      ],
+      "width_in_rho": 1,
+      "p_over_core": 1,
+      "n_m3": 4.850424909928472e+20,
+      "zones": {
+        "inner": {
+          "Bp_T": 1.25,
+          "thickness_m": 0.02000751316555575,
+          "area_m2": 22.116812281272146,
+          "volume_m3": 0.44599009263536166,
+          "energy_J": 1247722.1685866623
+        },
+        "outer": {
+          "Bp_T": 2.5,
+          "thickness_m": 0.010003756582777875,
+          "area_m2": 38.20176666765188,
+          "volume_m3": 0.38505780544120666,
+          "energy_J": 1077255.2304858754
+        }
+      },
+      "skin_J": 2324977.3990725377,
+      "allowance_W": 124851682.41159725,
+      "allowance_W_m2": 2069871.0842859533,
+      "core_J_over_allowance_s": 0.5406414931396234,
+      "required_skin_s": 0.01862191485259933,
+      "transit_s": 8.336463818981564e-07,
+      "collision_s": 0.0044641863858375375,
+      "transit_power_over_budget": 22337.90640367021,
+      "collision_power_over_budget": 4.171401738887214,
+      "critical_pressure_fraction_if_collision_clock": 0.4896198213256002,
+      "max_prompt_inventory_fraction_if_rest_lossless": 4.4766952727301956e-05
+    },
+    {
+      "B_T": 2.5,
+      "a_m": 0.8,
+      "major_m": 1.909859317102744,
+      "Bp_over_B": [
+        0.5,
+        1
+      ],
+      "width_in_rho": 1,
+      "p_over_core": 0.5,
+      "n_m3": 2.425212454964236e+20,
+      "zones": {
+        "inner": {
+          "Bp_T": 1.25,
+          "thickness_m": 0.02000751316555575,
+          "area_m2": 22.116812281272146,
+          "volume_m3": 0.44599009263536166,
+          "energy_J": 623861.0842933311
+        },
+        "outer": {
+          "Bp_T": 2.5,
+          "thickness_m": 0.010003756582777875,
+          "area_m2": 38.20176666765188,
+          "volume_m3": 0.38505780544120666,
+          "energy_J": 538627.6152429377
+        }
+      },
+      "skin_J": 1162488.6995362688,
+      "allowance_W": 124851682.41159725,
+      "allowance_W_m2": 2069871.0842859533,
+      "core_J_over_allowance_s": 0.5406414931396234,
+      "required_skin_s": 0.009310957426299666,
+      "transit_s": 8.336463818981564e-07,
+      "collision_s": 0.008928372771675075,
+      "transit_power_over_budget": 11168.953201835106,
+      "collision_power_over_budget": 1.0428504347218035,
+      "critical_pressure_fraction_if_collision_clock": 0.4896198213256002,
+      "max_prompt_inventory_fraction_if_rest_lossless": 8.953390545460391e-05
+    },
+    {
+      "B_T": 2.5,
+      "a_m": 0.8,
+      "major_m": 1.909859317102744,
+      "Bp_over_B": [
+        0.5,
+        1
+      ],
+      "width_in_rho": 1,
+      "p_over_core": 0.25,
+      "n_m3": 1.212606227482118e+20,
+      "zones": {
+        "inner": {
+          "Bp_T": 1.25,
+          "thickness_m": 0.02000751316555575,
+          "area_m2": 22.116812281272146,
+          "volume_m3": 0.44599009263536166,
+          "energy_J": 311930.54214666557
+        },
+        "outer": {
+          "Bp_T": 2.5,
+          "thickness_m": 0.010003756582777875,
+          "area_m2": 38.20176666765188,
+          "volume_m3": 0.38505780544120666,
+          "energy_J": 269313.80762146885
+        }
+      },
+      "skin_J": 581244.3497681344,
+      "allowance_W": 124851682.41159725,
+      "allowance_W_m2": 2069871.0842859533,
+      "core_J_over_allowance_s": 0.5406414931396234,
+      "required_skin_s": 0.004655478713149833,
+      "transit_s": 8.336463818981564e-07,
+      "collision_s": 0.01785674554335015,
+      "transit_power_over_budget": 5584.476600917553,
+      "collision_power_over_budget": 0.2607126086804509,
+      "critical_pressure_fraction_if_collision_clock": 0.4896198213256002,
+      "max_prompt_inventory_fraction_if_rest_lossless": 0.00017906781090920782
+    },
+    {
+      "B_T": 2.5,
+      "a_m": 0.8,
+      "major_m": 1.909859317102744,
+      "Bp_over_B": [
+        0.5,
+        1
+      ],
+      "width_in_rho": 1.5,
+      "p_over_core": 1,
+      "n_m3": 4.850424909928472e+20,
+      "zones": {
+        "inner": {
+          "Bp_T": 1.25,
+          "thickness_m": 0.030011269748333628,
+          "area_m2": 22.116812281272146,
+          "volume_m3": 0.6715631571425502,
+          "energy_J": 1878795.6338256353
+        },
+        "outer": {
+          "Bp_T": 2.5,
+          "thickness_m": 0.015005634874166814,
+          "area_m2": 38.20176666765188,
+          "volume_m3": 0.5797638988629842,
+          "energy_J": 1621973.853461841
+        }
+      },
+      "skin_J": 3500769.487287476,
+      "allowance_W": 124851682.41159725,
+      "allowance_W_m2": 2069871.0842859533,
+      "core_J_over_allowance_s": 0.5406414931396234,
+      "required_skin_s": 0.02803942581844052,
+      "transit_s": 8.336463818981564e-07,
+      "collision_s": 0.0044641863858375375,
+      "transit_power_over_budget": 33634.675837729475,
+      "collision_power_over_budget": 6.280971132252573,
+      "critical_pressure_fraction_if_collision_clock": 0.39901259199352324,
+      "max_prompt_inventory_fraction_if_rest_lossless": 2.9731221576937473e-05
+    },
+    {
+      "B_T": 2.5,
+      "a_m": 0.8,
+      "major_m": 1.909859317102744,
+      "Bp_over_B": [
+        0.5,
+        1
+      ],
+      "width_in_rho": 1.5,
+      "p_over_core": 0.5,
+      "n_m3": 2.425212454964236e+20,
+      "zones": {
+        "inner": {
+          "Bp_T": 1.25,
+          "thickness_m": 0.030011269748333628,
+          "area_m2": 22.116812281272146,
+          "volume_m3": 0.6715631571425502,
+          "energy_J": 939397.8169128177
+        },
+        "outer": {
+          "Bp_T": 2.5,
+          "thickness_m": 0.015005634874166814,
+          "area_m2": 38.20176666765188,
+          "volume_m3": 0.5797638988629842,
+          "energy_J": 810986.9267309204
+        }
+      },
+      "skin_J": 1750384.743643738,
+      "allowance_W": 124851682.41159725,
+      "allowance_W_m2": 2069871.0842859533,
+      "core_J_over_allowance_s": 0.5406414931396234,
+      "required_skin_s": 0.01401971290922026,
+      "transit_s": 8.336463818981564e-07,
+      "collision_s": 0.008928372771675075,
+      "transit_power_over_budget": 16817.337918864738,
+      "collision_power_over_budget": 1.5702427830631434,
+      "critical_pressure_fraction_if_collision_clock": 0.39901259199352324,
+      "max_prompt_inventory_fraction_if_rest_lossless": 5.9462443153874945e-05
+    },
+    {
+      "B_T": 2.5,
+      "a_m": 0.8,
+      "major_m": 1.909859317102744,
+      "Bp_over_B": [
+        0.5,
+        1
+      ],
+      "width_in_rho": 1.5,
+      "p_over_core": 0.25,
+      "n_m3": 1.212606227482118e+20,
+      "zones": {
+        "inner": {
+          "Bp_T": 1.25,
+          "thickness_m": 0.030011269748333628,
+          "area_m2": 22.116812281272146,
+          "volume_m3": 0.6715631571425502,
+          "energy_J": 469698.9084564088
+        },
+        "outer": {
+          "Bp_T": 2.5,
+          "thickness_m": 0.015005634874166814,
+          "area_m2": 38.20176666765188,
+          "volume_m3": 0.5797638988629842,
+          "energy_J": 405493.4633654602
+        }
+      },
+      "skin_J": 875192.371821869,
+      "allowance_W": 124851682.41159725,
+      "allowance_W_m2": 2069871.0842859533,
+      "core_J_over_allowance_s": 0.5406414931396234,
+      "required_skin_s": 0.00700985645461013,
+      "transit_s": 8.336463818981564e-07,
+      "collision_s": 0.01785674554335015,
+      "transit_power_over_budget": 8408.668959432369,
+      "collision_power_over_budget": 0.39256069576578584,
+      "critical_pressure_fraction_if_collision_clock": 0.39901259199352324,
+      "max_prompt_inventory_fraction_if_rest_lossless": 0.00011892488630774989
+    },
+    {
+      "B_T": 2.5,
+      "a_m": 0.8,
+      "major_m": 1.909859317102744,
+      "Bp_over_B": [
+        0.5,
+        0.5
+      ],
+      "width_in_rho": 1,
+      "p_over_core": 1,
+      "n_m3": 4.850424909928472e+20,
+      "zones": {
+        "inner": {
+          "Bp_T": 1.25,
+          "thickness_m": 0.02000751316555575,
+          "area_m2": 22.116812281272146,
+          "volume_m3": 0.44599009263536166,
+          "energy_J": 1247722.1685866623
+        },
+        "outer": {
+          "Bp_T": 1.25,
+          "thickness_m": 0.02000751316555575,
+          "area_m2": 38.20176666765188,
+          "volume_m3": 0.7759256462648506,
+          "energy_J": 2170764.880221523
+        }
+      },
+      "skin_J": 3418487.0488081854,
+      "allowance_W": 124851682.41159725,
+      "allowance_W_m2": 2069871.0842859533,
+      "core_J_over_allowance_s": 0.5406414931396234,
+      "required_skin_s": 0.02738038433105366,
+      "transit_s": 8.336463818981564e-07,
+      "collision_s": 0.0044641863858375375,
+      "transit_power_over_budget": 32844.12303057128,
+      "collision_power_over_budget": 6.1333425544051865,
+      "critical_pressure_fraction_if_collision_clock": 0.4037861230105164,
+      "max_prompt_inventory_fraction_if_rest_lossless": 3.044684734219272e-05
+    },
+    {
+      "B_T": 2.5,
+      "a_m": 0.8,
+      "major_m": 1.909859317102744,
+      "Bp_over_B": [
+        0.5,
+        0.5
+      ],
+      "width_in_rho": 1,
+      "p_over_core": 0.5,
+      "n_m3": 2.425212454964236e+20,
+      "zones": {
+        "inner": {
+          "Bp_T": 1.25,
+          "thickness_m": 0.02000751316555575,
+          "area_m2": 22.116812281272146,
+          "volume_m3": 0.44599009263536166,
+          "energy_J": 623861.0842933311
+        },
+        "outer": {
+          "Bp_T": 1.25,
+          "thickness_m": 0.02000751316555575,
+          "area_m2": 38.20176666765188,
+          "volume_m3": 0.7759256462648506,
+          "energy_J": 1085382.4401107614
+        }
+      },
+      "skin_J": 1709243.5244040927,
+      "allowance_W": 124851682.41159725,
+      "allowance_W_m2": 2069871.0842859533,
+      "core_J_over_allowance_s": 0.5406414931396234,
+      "required_skin_s": 0.01369019216552683,
+      "transit_s": 8.336463818981564e-07,
+      "collision_s": 0.008928372771675075,
+      "transit_power_over_budget": 16422.06151528564,
+      "collision_power_over_budget": 1.5333356386012966,
+      "critical_pressure_fraction_if_collision_clock": 0.4037861230105164,
+      "max_prompt_inventory_fraction_if_rest_lossless": 6.089369468438544e-05
+    },
+    {
+      "B_T": 2.5,
+      "a_m": 0.8,
+      "major_m": 1.909859317102744,
+      "Bp_over_B": [
+        0.5,
+        0.5
+      ],
+      "width_in_rho": 1,
+      "p_over_core": 0.25,
+      "n_m3": 1.212606227482118e+20,
+      "zones": {
+        "inner": {
+          "Bp_T": 1.25,
+          "thickness_m": 0.02000751316555575,
+          "area_m2": 22.116812281272146,
+          "volume_m3": 0.44599009263536166,
+          "energy_J": 311930.54214666557
+        },
+        "outer": {
+          "Bp_T": 1.25,
+          "thickness_m": 0.02000751316555575,
+          "area_m2": 38.20176666765188,
+          "volume_m3": 0.7759256462648506,
+          "energy_J": 542691.2200553807
+        }
+      },
+      "skin_J": 854621.7622020463,
+      "allowance_W": 124851682.41159725,
+      "allowance_W_m2": 2069871.0842859533,
+      "core_J_over_allowance_s": 0.5406414931396234,
+      "required_skin_s": 0.006845096082763415,
+      "transit_s": 8.336463818981564e-07,
+      "collision_s": 0.01785674554335015,
+      "transit_power_over_budget": 8211.03075764282,
+      "collision_power_over_budget": 0.38333390965032416,
+      "critical_pressure_fraction_if_collision_clock": 0.4037861230105164,
+      "max_prompt_inventory_fraction_if_rest_lossless": 0.00012178738936877089
+    },
+    {
+      "B_T": 2.5,
+      "a_m": 0.8,
+      "major_m": 1.909859317102744,
+      "Bp_over_B": [
+        0.5,
+        0.5
+      ],
+      "width_in_rho": 1.5,
+      "p_over_core": 1,
+      "n_m3": 4.850424909928472e+20,
+      "zones": {
+        "inner": {
+          "Bp_T": 1.25,
+          "thickness_m": 0.030011269748333628,
+          "area_m2": 22.116812281272146,
+          "volume_m3": 0.6715631571425502,
+          "energy_J": 1878795.6338256353
+        },
+        "outer": {
+          "Bp_T": 1.25,
+          "thickness_m": 0.030011269748333628,
+          "area_m2": 38.20176666765188,
+          "volume_m3": 1.1726286835467692,
+          "energy_J": 3280599.3409771323
+        }
+      },
+      "skin_J": 5159394.974802768,
+      "allowance_W": 124851682.41159725,
+      "allowance_W_m2": 2069871.0842859533,
+      "core_J_over_allowance_s": 0.5406414931396234,
+      "required_skin_s": 0.041324192635176865,
+      "transit_s": 8.336463818981564e-07,
+      "collision_s": 0.0044641863858375375,
+      "transit_power_over_budget": 49570.40962750234,
+      "collision_power_over_budget": 9.256825110680035,
+      "critical_pressure_fraction_if_collision_clock": 0.32867673993588936,
+      "max_prompt_inventory_fraction_if_rest_lossless": 2.0173325326833416e-05
+    },
+    {
+      "B_T": 2.5,
+      "a_m": 0.8,
+      "major_m": 1.909859317102744,
+      "Bp_over_B": [
+        0.5,
+        0.5
+      ],
+      "width_in_rho": 1.5,
+      "p_over_core": 0.5,
+      "n_m3": 2.425212454964236e+20,
+      "zones": {
+        "inner": {
+          "Bp_T": 1.25,
+          "thickness_m": 0.030011269748333628,
+          "area_m2": 22.116812281272146,
+          "volume_m3": 0.6715631571425502,
+          "energy_J": 939397.8169128177
+        },
+        "outer": {
+          "Bp_T": 1.25,
+          "thickness_m": 0.030011269748333628,
+          "area_m2": 38.20176666765188,
+          "volume_m3": 1.1726286835467692,
+          "energy_J": 1640299.6704885662
+        }
+      },
+      "skin_J": 2579697.487401384,
+      "allowance_W": 124851682.41159725,
+      "allowance_W_m2": 2069871.0842859533,
+      "core_J_over_allowance_s": 0.5406414931396234,
+      "required_skin_s": 0.020662096317588433,
+      "transit_s": 8.336463818981564e-07,
+      "collision_s": 0.008928372771675075,
+      "transit_power_over_budget": 24785.20481375117,
+      "collision_power_over_budget": 2.3142062776700087,
+      "critical_pressure_fraction_if_collision_clock": 0.32867673993588936,
+      "max_prompt_inventory_fraction_if_rest_lossless": 4.034665065366683e-05
+    },
+    {
+      "B_T": 2.5,
+      "a_m": 0.8,
+      "major_m": 1.909859317102744,
+      "Bp_over_B": [
+        0.5,
+        0.5
+      ],
+      "width_in_rho": 1.5,
+      "p_over_core": 0.25,
+      "n_m3": 1.212606227482118e+20,
+      "zones": {
+        "inner": {
+          "Bp_T": 1.25,
+          "thickness_m": 0.030011269748333628,
+          "area_m2": 22.116812281272146,
+          "volume_m3": 0.6715631571425502,
+          "energy_J": 469698.9084564088
+        },
+        "outer": {
+          "Bp_T": 1.25,
+          "thickness_m": 0.030011269748333628,
+          "area_m2": 38.20176666765188,
+          "volume_m3": 1.1726286835467692,
+          "energy_J": 820149.8352442831
+        }
+      },
+      "skin_J": 1289848.743700692,
+      "allowance_W": 124851682.41159725,
+      "allowance_W_m2": 2069871.0842859533,
+      "core_J_over_allowance_s": 0.5406414931396234,
+      "required_skin_s": 0.010331048158794216,
+      "transit_s": 8.336463818981564e-07,
+      "collision_s": 0.01785674554335015,
+      "transit_power_over_budget": 12392.602406875585,
+      "collision_power_over_budget": 0.5785515694175022,
+      "critical_pressure_fraction_if_collision_clock": 0.32867673993588936,
+      "max_prompt_inventory_fraction_if_rest_lossless": 8.069330130733367e-05
+    },
+    {
+      "B_T": 3.0,
+      "a_m": 1.0,
+      "major_m": 1.5915494309189535,
+      "Bp_over_B": [
+        1,
+        1
+      ],
+      "width_in_rho": 1,
+      "p_over_core": 1,
+      "n_m3": 6.984611870297e+20,
+      "zones": {
+        "inner": {
+          "Bp_T": 3.0,
+          "thickness_m": 0.008336463818981564,
+          "area_m2": 18.84955592153876,
+          "volume_m3": 0.1573545442416135,
+          "energy_J": 633920.011330011
+        },
+        "outer": {
+          "Bp_T": 3.0,
+          "thickness_m": 0.008336463818981564,
+          "area_m2": 43.982297150257104,
+          "volume_m3": 0.3686242265622979,
+          "energy_J": 1485043.0599581664
+        }
+      },
+      "skin_J": 2118963.0712881773,
+      "allowance_W": 337099542.5113125,
+      "allowance_W_m2": 5365105.85046919,
+      "core_J_over_allowance_s": 0.3754454813469608,
+      "required_skin_s": 0.006285867537826956,
+      "transit_s": 1.0420579773726954e-06,
+      "collision_s": 0.0031001294346094,
+      "transit_power_over_budget": 6032.166802921365,
+      "collision_power_over_budget": 2.0276145465580995,
+      "critical_pressure_fraction_if_collision_clock": 0.7022751494733845,
+      "max_prompt_inventory_fraction_if_rest_lossless": 0.0001657779091114825
+    },
+    {
+      "B_T": 3.0,
+      "a_m": 1.0,
+      "major_m": 1.5915494309189535,
+      "Bp_over_B": [
+        1,
+        1
+      ],
+      "width_in_rho": 1,
+      "p_over_core": 0.5,
+      "n_m3": 3.4923059351485e+20,
+      "zones": {
+        "inner": {
+          "Bp_T": 3.0,
+          "thickness_m": 0.008336463818981564,
+          "area_m2": 18.84955592153876,
+          "volume_m3": 0.1573545442416135,
+          "energy_J": 316960.0056650055
+        },
+        "outer": {
+          "Bp_T": 3.0,
+          "thickness_m": 0.008336463818981564,
+          "area_m2": 43.982297150257104,
+          "volume_m3": 0.3686242265622979,
+          "energy_J": 742521.5299790832
+        }
+      },
+      "skin_J": 1059481.5356440886,
+      "allowance_W": 337099542.5113125,
+      "allowance_W_m2": 5365105.85046919,
+      "core_J_over_allowance_s": 0.3754454813469608,
+      "required_skin_s": 0.003142933768913478,
+      "transit_s": 1.0420579773726954e-06,
+      "collision_s": 0.0062002588692188,
+      "transit_power_over_budget": 3016.0834014606826,
+      "collision_power_over_budget": 0.5069036366395249,
+      "critical_pressure_fraction_if_collision_clock": 0.7022751494733845,
+      "max_prompt_inventory_fraction_if_rest_lossless": 0.000331555818222965
+    },
+    {
+      "B_T": 3.0,
+      "a_m": 1.0,
+      "major_m": 1.5915494309189535,
+      "Bp_over_B": [
+        1,
+        1
+      ],
+      "width_in_rho": 1,
+      "p_over_core": 0.25,
+      "n_m3": 1.74615296757425e+20,
+      "zones": {
+        "inner": {
+          "Bp_T": 3.0,
+          "thickness_m": 0.008336463818981564,
+          "area_m2": 18.84955592153876,
+          "volume_m3": 0.1573545442416135,
+          "energy_J": 158480.00283250274
+        },
+        "outer": {
+          "Bp_T": 3.0,
+          "thickness_m": 0.008336463818981564,
+          "area_m2": 43.982297150257104,
+          "volume_m3": 0.3686242265622979,
+          "energy_J": 371260.7649895416
+        }
+      },
+      "skin_J": 529740.7678220443,
+      "allowance_W": 337099542.5113125,
+      "allowance_W_m2": 5365105.85046919,
+      "core_J_over_allowance_s": 0.3754454813469608,
+      "required_skin_s": 0.001571466884456739,
+      "transit_s": 1.0420579773726954e-06,
+      "collision_s": 0.0124005177384376,
+      "transit_power_over_budget": 1508.0417007303413,
+      "collision_power_over_budget": 0.12672590915988122,
+      "critical_pressure_fraction_if_collision_clock": 0.7022751494733845,
+      "max_prompt_inventory_fraction_if_rest_lossless": 0.00066311163644593
+    },
+    {
+      "B_T": 3.0,
+      "a_m": 1.0,
+      "major_m": 1.5915494309189535,
+      "Bp_over_B": [
+        1,
+        1
+      ],
+      "width_in_rho": 1.5,
+      "p_over_core": 1,
+      "n_m3": 6.984611870297e+20,
+      "zones": {
+        "inner": {
+          "Bp_T": 3.0,
+          "thickness_m": 0.012504695728472346,
+          "area_m2": 18.84955592153876,
+          "volume_m3": 0.23619101368433923,
+          "energy_J": 951521.3608379985
+        },
+        "outer": {
+          "Bp_T": 3.0,
+          "thickness_m": 0.012504695728472346,
+          "area_m2": 43.982297150257104,
+          "volume_m3": 0.5544146182650176,
+          "energy_J": 2233519.9964256203
+        }
+      },
+      "skin_J": 3185041.3572636186,
+      "allowance_W": 337099542.5113125,
+      "allowance_W_m2": 5365105.85046919,
+      "core_J_over_allowance_s": 0.3754454813469608,
+      "required_skin_s": 0.00944837045323707,
+      "transit_s": 1.0420579773726954e-06,
+      "collision_s": 0.0031001294346094,
+      "transit_power_over_budget": 9067.029530409545,
+      "collision_power_over_budget": 3.0477341841785117,
+      "critical_pressure_fraction_if_collision_clock": 0.5728111418030326,
+      "max_prompt_inventory_fraction_if_rest_lossless": 0.00011028970366161711
+    },
+    {
+      "B_T": 3.0,
+      "a_m": 1.0,
+      "major_m": 1.5915494309189535,
+      "Bp_over_B": [
+        1,
+        1
+      ],
+      "width_in_rho": 1.5,
+      "p_over_core": 0.5,
+      "n_m3": 3.4923059351485e+20,
+      "zones": {
+        "inner": {
+          "Bp_T": 3.0,
+          "thickness_m": 0.012504695728472346,
+          "area_m2": 18.84955592153876,
+          "volume_m3": 0.23619101368433923,
+          "energy_J": 475760.6804189992
+        },
+        "outer": {
+          "Bp_T": 3.0,
+          "thickness_m": 0.012504695728472346,
+          "area_m2": 43.982297150257104,
+          "volume_m3": 0.5544146182650176,
+          "energy_J": 1116759.9982128101
+        }
+      },
+      "skin_J": 1592520.6786318093,
+      "allowance_W": 337099542.5113125,
+      "allowance_W_m2": 5365105.85046919,
+      "core_J_over_allowance_s": 0.3754454813469608,
+      "required_skin_s": 0.004724185226618535,
+      "transit_s": 1.0420579773726954e-06,
+      "collision_s": 0.0062002588692188,
+      "transit_power_over_budget": 4533.514765204773,
+      "collision_power_over_budget": 0.7619335460446279,
+      "critical_pressure_fraction_if_collision_clock": 0.5728111418030326,
+      "max_prompt_inventory_fraction_if_rest_lossless": 0.00022057940732323421
+    },
+    {
+      "B_T": 3.0,
+      "a_m": 1.0,
+      "major_m": 1.5915494309189535,
+      "Bp_over_B": [
+        1,
+        1
+      ],
+      "width_in_rho": 1.5,
+      "p_over_core": 0.25,
+      "n_m3": 1.74615296757425e+20,
+      "zones": {
+        "inner": {
+          "Bp_T": 3.0,
+          "thickness_m": 0.012504695728472346,
+          "area_m2": 18.84955592153876,
+          "volume_m3": 0.23619101368433923,
+          "energy_J": 237880.3402094996
+        },
+        "outer": {
+          "Bp_T": 3.0,
+          "thickness_m": 0.012504695728472346,
+          "area_m2": 43.982297150257104,
+          "volume_m3": 0.5544146182650176,
+          "energy_J": 558379.9991064051
+        }
+      },
+      "skin_J": 796260.3393159047,
+      "allowance_W": 337099542.5113125,
+      "allowance_W_m2": 5365105.85046919,
+      "core_J_over_allowance_s": 0.3754454813469608,
+      "required_skin_s": 0.0023620926133092676,
+      "transit_s": 1.0420579773726954e-06,
+      "collision_s": 0.0124005177384376,
+      "transit_power_over_budget": 2266.7573826023863,
+      "collision_power_over_budget": 0.19048338651115698,
+      "critical_pressure_fraction_if_collision_clock": 0.5728111418030326,
+      "max_prompt_inventory_fraction_if_rest_lossless": 0.00044115881464646843
+    },
+    {
+      "B_T": 3.0,
+      "a_m": 1.0,
+      "major_m": 1.5915494309189535,
+      "Bp_over_B": [
+        0.5,
+        1
+      ],
+      "width_in_rho": 1,
+      "p_over_core": 1,
+      "n_m3": 6.984611870297e+20,
+      "zones": {
+        "inner": {
+          "Bp_T": 1.5,
+          "thickness_m": 0.016672927637963127,
+          "area_m2": 18.84955592153876,
+          "volume_m3": 0.31513118787371486,
+          "energy_J": 1269540.496273225
+        },
+        "outer": {
+          "Bp_T": 3.0,
+          "thickness_m": 0.008336463818981564,
+          "area_m2": 43.982297150257104,
+          "volume_m3": 0.3686242265622979,
+          "energy_J": 1485043.0599581664
+        }
+      },
+      "skin_J": 2754583.5562313916,
+      "allowance_W": 337099542.5113125,
+      "allowance_W_m2": 5365105.85046919,
+      "core_J_over_allowance_s": 0.3754454813469608,
+      "required_skin_s": 0.008171424783642215,
+      "transit_s": 1.0420579773726954e-06,
+      "collision_s": 0.0031001294346094,
+      "transit_power_over_budget": 7841.622022072654,
+      "collision_power_over_budget": 2.6358334243782218,
+      "critical_pressure_fraction_if_collision_clock": 0.6159437028912431,
+      "max_prompt_inventory_fraction_if_rest_lossless": 0.00012752463676331157
+    },
+    {
+      "B_T": 3.0,
+      "a_m": 1.0,
+      "major_m": 1.5915494309189535,
+      "Bp_over_B": [
+        0.5,
+        1
+      ],
+      "width_in_rho": 1,
+      "p_over_core": 0.5,
+      "n_m3": 3.4923059351485e+20,
+      "zones": {
+        "inner": {
+          "Bp_T": 1.5,
+          "thickness_m": 0.016672927637963127,
+          "area_m2": 18.84955592153876,
+          "volume_m3": 0.31513118787371486,
+          "energy_J": 634770.2481366125
+        },
+        "outer": {
+          "Bp_T": 3.0,
+          "thickness_m": 0.008336463818981564,
+          "area_m2": 43.982297150257104,
+          "volume_m3": 0.3686242265622979,
+          "energy_J": 742521.5299790832
+        }
+      },
+      "skin_J": 1377291.7781156958,
+      "allowance_W": 337099542.5113125,
+      "allowance_W_m2": 5365105.85046919,
+      "core_J_over_allowance_s": 0.3754454813469608,
+      "required_skin_s": 0.004085712391821108,
+      "transit_s": 1.0420579773726954e-06,
+      "collision_s": 0.0062002588692188,
+      "transit_power_over_budget": 3920.811011036327,
+      "collision_power_over_budget": 0.6589583560945554,
+      "critical_pressure_fraction_if_collision_clock": 0.6159437028912431,
+      "max_prompt_inventory_fraction_if_rest_lossless": 0.00025504927352662315
+    },
+    {
+      "B_T": 3.0,
+      "a_m": 1.0,
+      "major_m": 1.5915494309189535,
+      "Bp_over_B": [
+        0.5,
+        1
+      ],
+      "width_in_rho": 1,
+      "p_over_core": 0.25,
+      "n_m3": 1.74615296757425e+20,
+      "zones": {
+        "inner": {
+          "Bp_T": 1.5,
+          "thickness_m": 0.016672927637963127,
+          "area_m2": 18.84955592153876,
+          "volume_m3": 0.31513118787371486,
+          "energy_J": 317385.12406830624
+        },
+        "outer": {
+          "Bp_T": 3.0,
+          "thickness_m": 0.008336463818981564,
+          "area_m2": 43.982297150257104,
+          "volume_m3": 0.3686242265622979,
+          "energy_J": 371260.7649895416
+        }
+      },
+      "skin_J": 688645.8890578479,
+      "allowance_W": 337099542.5113125,
+      "allowance_W_m2": 5365105.85046919,
+      "core_J_over_allowance_s": 0.3754454813469608,
+      "required_skin_s": 0.002042856195910554,
+      "transit_s": 1.0420579773726954e-06,
+      "collision_s": 0.0124005177384376,
+      "transit_power_over_budget": 1960.4055055181634,
+      "collision_power_over_budget": 0.16473958902363886,
+      "critical_pressure_fraction_if_collision_clock": 0.6159437028912431,
+      "max_prompt_inventory_fraction_if_rest_lossless": 0.0005100985470532463
+    },
+    {
+      "B_T": 3.0,
+      "a_m": 1.0,
+      "major_m": 1.5915494309189535,
+      "Bp_over_B": [
+        0.5,
+        1
+      ],
+      "width_in_rho": 1.5,
+      "p_over_core": 1,
+      "n_m3": 6.984611870297e+20,
+      "zones": {
+        "inner": {
+          "Bp_T": 1.5,
+          "thickness_m": 0.025009391456944693,
+          "area_m2": 18.84955592153876,
+          "volume_m3": 0.4733153700885278,
+          "energy_J": 1906802.7950211505
+        },
+        "outer": {
+          "Bp_T": 3.0,
+          "thickness_m": 0.012504695728472346,
+          "area_m2": 43.982297150257104,
+          "volume_m3": 0.5544146182650176,
+          "energy_J": 2233519.9964256203
+        }
+      },
+      "skin_J": 4140322.7914467705,
+      "allowance_W": 337099542.5113125,
+      "allowance_W_m2": 5365105.85046919,
+      "core_J_over_allowance_s": 0.3754454813469608,
+      "required_skin_s": 0.012282196411784891,
+      "transit_s": 1.0420579773726954e-06,
+      "collision_s": 0.0031001294346094,
+      "transit_power_over_budget": 11786.480866210119,
+      "collision_power_over_budget": 3.9618334236848995,
+      "critical_pressure_fraction_if_collision_clock": 0.5024026184542649,
+      "max_prompt_inventory_fraction_if_rest_lossless": 8.484296639099748e-05
+    },
+    {
+      "B_T": 3.0,
+      "a_m": 1.0,
+      "major_m": 1.5915494309189535,
+      "Bp_over_B": [
+        0.5,
+        1
+      ],
+      "width_in_rho": 1.5,
+      "p_over_core": 0.5,
+      "n_m3": 3.4923059351485e+20,
+      "zones": {
+        "inner": {
+          "Bp_T": 1.5,
+          "thickness_m": 0.025009391456944693,
+          "area_m2": 18.84955592153876,
+          "volume_m3": 0.4733153700885278,
+          "energy_J": 953401.3975105752
+        },
+        "outer": {
+          "Bp_T": 3.0,
+          "thickness_m": 0.012504695728472346,
+          "area_m2": 43.982297150257104,
+          "volume_m3": 0.5544146182650176,
+          "energy_J": 1116759.9982128101
+        }
+      },
+      "skin_J": 2070161.3957233853,
+      "allowance_W": 337099542.5113125,
+      "allowance_W_m2": 5365105.85046919,
+      "core_J_over_allowance_s": 0.3754454813469608,
+      "required_skin_s": 0.006141098205892446,
+      "transit_s": 1.0420579773726954e-06,
+      "collision_s": 0.0062002588692188,
+      "transit_power_over_budget": 5893.240433105059,
+      "collision_power_over_budget": 0.9904583559212249,
+      "critical_pressure_fraction_if_collision_clock": 0.5024026184542649,
+      "max_prompt_inventory_fraction_if_rest_lossless": 0.00016968593278199497
+    },
+    {
+      "B_T": 3.0,
+      "a_m": 1.0,
+      "major_m": 1.5915494309189535,
+      "Bp_over_B": [
+        0.5,
+        1
+      ],
+      "width_in_rho": 1.5,
+      "p_over_core": 0.25,
+      "n_m3": 1.74615296757425e+20,
+      "zones": {
+        "inner": {
+          "Bp_T": 1.5,
+          "thickness_m": 0.025009391456944693,
+          "area_m2": 18.84955592153876,
+          "volume_m3": 0.4733153700885278,
+          "energy_J": 476700.6987552876
+        },
+        "outer": {
+          "Bp_T": 3.0,
+          "thickness_m": 0.012504695728472346,
+          "area_m2": 43.982297150257104,
+          "volume_m3": 0.5544146182650176,
+          "energy_J": 558379.9991064051
+        }
+      },
+      "skin_J": 1035080.6978616926,
+      "allowance_W": 337099542.5113125,
+      "allowance_W_m2": 5365105.85046919,
+      "core_J_over_allowance_s": 0.3754454813469608,
+      "required_skin_s": 0.003070549102946223,
+      "transit_s": 1.0420579773726954e-06,
+      "collision_s": 0.0124005177384376,
+      "transit_power_over_budget": 2946.6202165525297,
+      "collision_power_over_budget": 0.24761458898030622,
+      "critical_pressure_fraction_if_collision_clock": 0.5024026184542649,
+      "max_prompt_inventory_fraction_if_rest_lossless": 0.00033937186556398994
+    },
+    {
+      "B_T": 3.0,
+      "a_m": 1.0,
+      "major_m": 1.5915494309189535,
+      "Bp_over_B": [
+        0.5,
+        0.5
+      ],
+      "width_in_rho": 1,
+      "p_over_core": 1,
+      "n_m3": 6.984611870297e+20,
+      "zones": {
+        "inner": {
+          "Bp_T": 1.5,
+          "thickness_m": 0.016672927637963127,
+          "area_m2": 18.84955592153876,
+          "volume_m3": 0.31513118787371486,
+          "energy_J": 1269540.496273225
+        },
+        "outer": {
+          "Bp_T": 1.5,
+          "thickness_m": 0.016672927637963127,
+          "area_m2": 43.982297150257104,
+          "volume_m3": 0.7411929557167471,
+          "energy_J": 2985976.980520069
+        }
+      },
+      "skin_J": 4255517.476793294,
+      "allowance_W": 337099542.5113125,
+      "allowance_W_m2": 5365105.85046919,
+      "core_J_over_allowance_s": 0.3754454813469608,
+      "required_skin_s": 0.012623919466311605,
+      "transit_s": 1.0420579773726954e-06,
+      "collision_s": 0.0031001294346094,
+      "transit_power_over_budget": 12114.41180858272,
+      "collision_power_over_budget": 4.072062064693164,
+      "critical_pressure_fraction_if_collision_clock": 0.4955560762994591,
+      "max_prompt_inventory_fraction_if_rest_lossless": 8.254631060928012e-05
+    },
+    {
+      "B_T": 3.0,
+      "a_m": 1.0,
+      "major_m": 1.5915494309189535,
+      "Bp_over_B": [
+        0.5,
+        0.5
+      ],
+      "width_in_rho": 1,
+      "p_over_core": 0.5,
+      "n_m3": 3.4923059351485e+20,
+      "zones": {
+        "inner": {
+          "Bp_T": 1.5,
+          "thickness_m": 0.016672927637963127,
+          "area_m2": 18.84955592153876,
+          "volume_m3": 0.31513118787371486,
+          "energy_J": 634770.2481366125
+        },
+        "outer": {
+          "Bp_T": 1.5,
+          "thickness_m": 0.016672927637963127,
+          "area_m2": 43.982297150257104,
+          "volume_m3": 0.7411929557167471,
+          "energy_J": 1492988.4902600346
+        }
+      },
+      "skin_J": 2127758.738396647,
+      "allowance_W": 337099542.5113125,
+      "allowance_W_m2": 5365105.85046919,
+      "core_J_over_allowance_s": 0.3754454813469608,
+      "required_skin_s": 0.006311959733155802,
+      "transit_s": 1.0420579773726954e-06,
+      "collision_s": 0.0062002588692188,
+      "transit_power_over_budget": 6057.20590429136,
+      "collision_power_over_budget": 1.018015516173291,
+      "critical_pressure_fraction_if_collision_clock": 0.4955560762994591,
+      "max_prompt_inventory_fraction_if_rest_lossless": 0.00016509262121856025
+    },
+    {
+      "B_T": 3.0,
+      "a_m": 1.0,
+      "major_m": 1.5915494309189535,
+      "Bp_over_B": [
+        0.5,
+        0.5
+      ],
+      "width_in_rho": 1,
+      "p_over_core": 0.25,
+      "n_m3": 1.74615296757425e+20,
+      "zones": {
+        "inner": {
+          "Bp_T": 1.5,
+          "thickness_m": 0.016672927637963127,
+          "area_m2": 18.84955592153876,
+          "volume_m3": 0.31513118787371486,
+          "energy_J": 317385.12406830624
+        },
+        "outer": {
+          "Bp_T": 1.5,
+          "thickness_m": 0.016672927637963127,
+          "area_m2": 43.982297150257104,
+          "volume_m3": 0.7411929557167471,
+          "energy_J": 746494.2451300173
+        }
+      },
+      "skin_J": 1063879.3691983235,
+      "allowance_W": 337099542.5113125,
+      "allowance_W_m2": 5365105.85046919,
+      "core_J_over_allowance_s": 0.3754454813469608,
+      "required_skin_s": 0.003155979866577901,
+      "transit_s": 1.0420579773726954e-06,
+      "collision_s": 0.0124005177384376,
+      "transit_power_over_budget": 3028.60295214568,
+      "collision_power_over_budget": 0.2545038790433227,
+      "critical_pressure_fraction_if_collision_clock": 0.4955560762994591,
+      "max_prompt_inventory_fraction_if_rest_lossless": 0.0003301852424371205
+    },
+    {
+      "B_T": 3.0,
+      "a_m": 1.0,
+      "major_m": 1.5915494309189535,
+      "Bp_over_B": [
+        0.5,
+        0.5
+      ],
+      "width_in_rho": 1.5,
+      "p_over_core": 1,
+      "n_m3": 6.984611870297e+20,
+      "zones": {
+        "inner": {
+          "Bp_T": 1.5,
+          "thickness_m": 0.025009391456944693,
+          "area_m2": 18.84955592153876,
+          "volume_m3": 0.4733153700885278,
+          "energy_J": 1906802.7950211505
+        },
+        "outer": {
+          "Bp_T": 1.5,
+          "thickness_m": 0.025009391456944693,
+          "area_m2": 43.982297150257104,
+          "volume_m3": 1.1177207482711236,
+          "energy_J": 4502860.421494197
+        }
+      },
+      "skin_J": 6409663.216515347,
+      "allowance_W": 337099542.5113125,
+      "allowance_W_m2": 5365105.85046919,
+      "core_J_over_allowance_s": 0.3754454813469608,
+      "required_skin_s": 0.019014155785453936,
+      "transit_s": 1.0420579773726954e-06,
+      "collision_s": 0.0031001294346094,
+      "transit_power_over_budget": 18246.73501698405,
+      "collision_power_over_budget": 6.13334255440519,
+      "critical_pressure_fraction_if_collision_clock": 0.40378612301051636,
+      "max_prompt_inventory_fraction_if_rest_lossless": 5.4804325215946884e-05
+    },
+    {
+      "B_T": 3.0,
+      "a_m": 1.0,
+      "major_m": 1.5915494309189535,
+      "Bp_over_B": [
+        0.5,
+        0.5
+      ],
+      "width_in_rho": 1.5,
+      "p_over_core": 0.5,
+      "n_m3": 3.4923059351485e+20,
+      "zones": {
+        "inner": {
+          "Bp_T": 1.5,
+          "thickness_m": 0.025009391456944693,
+          "area_m2": 18.84955592153876,
+          "volume_m3": 0.4733153700885278,
+          "energy_J": 953401.3975105752
+        },
+        "outer": {
+          "Bp_T": 1.5,
+          "thickness_m": 0.025009391456944693,
+          "area_m2": 43.982297150257104,
+          "volume_m3": 1.1177207482711236,
+          "energy_J": 2251430.2107470986
+        }
+      },
+      "skin_J": 3204831.6082576737,
+      "allowance_W": 337099542.5113125,
+      "allowance_W_m2": 5365105.85046919,
+      "core_J_over_allowance_s": 0.3754454813469608,
+      "required_skin_s": 0.009507077892726968,
+      "transit_s": 1.0420579773726954e-06,
+      "collision_s": 0.0062002588692188,
+      "transit_power_over_budget": 9123.367508492025,
+      "collision_power_over_budget": 1.5333356386012975,
+      "critical_pressure_fraction_if_collision_clock": 0.40378612301051636,
+      "max_prompt_inventory_fraction_if_rest_lossless": 0.00010960865043189377
+    },
+    {
+      "B_T": 3.0,
+      "a_m": 1.0,
+      "major_m": 1.5915494309189535,
+      "Bp_over_B": [
+        0.5,
+        0.5
+      ],
+      "width_in_rho": 1.5,
+      "p_over_core": 0.25,
+      "n_m3": 1.74615296757425e+20,
+      "zones": {
+        "inner": {
+          "Bp_T": 1.5,
+          "thickness_m": 0.025009391456944693,
+          "area_m2": 18.84955592153876,
+          "volume_m3": 0.4733153700885278,
+          "energy_J": 476700.6987552876
+        },
+        "outer": {
+          "Bp_T": 1.5,
+          "thickness_m": 0.025009391456944693,
+          "area_m2": 43.982297150257104,
+          "volume_m3": 1.1177207482711236,
+          "energy_J": 1125715.1053735493
+        }
+      },
+      "skin_J": 1602415.8041288368,
+      "allowance_W": 337099542.5113125,
+      "allowance_W_m2": 5365105.85046919,
+      "core_J_over_allowance_s": 0.3754454813469608,
+      "required_skin_s": 0.004753538946363484,
+      "transit_s": 1.0420579773726954e-06,
+      "collision_s": 0.0124005177384376,
+      "transit_power_over_budget": 4561.6837542460125,
+      "collision_power_over_budget": 0.3833339096503244,
+      "critical_pressure_fraction_if_collision_clock": 0.40378612301051636,
+      "max_prompt_inventory_fraction_if_rest_lossless": 0.00021921730086378754
+    }
+  ]
+}

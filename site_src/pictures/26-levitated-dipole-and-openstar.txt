@@ -1,0 +1,5 @@
+The magnet stores heat in flight and docks for cooling. The space available for the installed heat stores remains an open question. Schematic, not to scale.
+A floating ring above a cross-section showing the plasma and magnetic field around the two cut faces of that same ring.
+[report/dossiers/26_levitated_dipole_and_openstar.md:4]
+[report/dossiers/26_levitated_dipole_and_openstar.md:29]
+[report/dossiers/26_levitated_dipole_and_openstar.md:11]

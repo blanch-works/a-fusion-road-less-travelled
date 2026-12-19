@@ -1,0 +1,4 @@
+Aligning fuel spins changes both the fusion rate and the direction of the products. Circulating fuel also needs its alignment restored. Schematic, not to scale.
+Parallel arrows indicate fuel spins. Arrows across the field show the preferred direction of fast helium after fusion.
+[report/dossiers/20_polarised_fuel.md:19]
+[report/dossiers/20_polarised_fuel.md:11]

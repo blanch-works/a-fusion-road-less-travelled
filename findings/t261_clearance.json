@@ -1,0 +1,83 @@
+{
+  "test": "T-261",
+  "sources": {
+    "t260_slam.json": "2df98785d1a1d45e66f45753fcd4da6d664391a55b2bee2ce38b9221a729742e",
+    "t259_SLAM-field-09-09-26_2.h5": "22e1777fa06adbd7436e3c0a7d34fbef90ad6578d32ad62d5960cc3eb213e2b8",
+    "t261_clearance.py": "2d43c12e06970646aaf14bc4f1bcd5c0cbef8eadca04937100463a6dc7fb9897",
+    "t260_slam.py": "5b255ffcf93174414e1fd5c42e8ba537f97d0b41a9d179349650cabe40e30f41",
+    "t260_archive.py": "dd9e3fa9508d389934947202bc77b124e5674c3b9f62d6b183e7ad9bbfdcc83d"
+  },
+  "levels": [
+    {
+      "factor": 1,
+      "samples": 33,
+      "max_axis_relative_error": 1.5590167157242263e-08,
+      "min_sampled_m": 1.1900556938951417,
+      "closest": "/_coils/0/_coils/3",
+      "min_by_family_m": [
+        1.1900556938951417,
+        1.729211718820504,
+        4.605712256648932,
+        4.627038129733037
+      ],
+      "focus_m": 2.081339070620931
+    },
+    {
+      "factor": 2,
+      "samples": 33,
+      "max_axis_relative_error": 1.3223000472351032e-10,
+      "min_sampled_m": 1.1596563315105224,
+      "closest": "/_coils/0/_coils/4",
+      "min_by_family_m": [
+        1.1596563315105224,
+        1.6932940832857342,
+        4.604301573256931,
+        4.627038129733037
+      ],
+      "focus_m": 0.9619694952548743
+    },
+    {
+      "factor": 4,
+      "samples": 513,
+      "max_axis_relative_error": 1.3558798528379157e-10,
+      "min_sampled_m": 1.1591326469333376,
+      "closest": "/_coils/0/_coils/4",
+      "min_by_family_m": [
+        1.1591326469333376,
+        1.6923377442082503,
+        4.604123034207397,
+        4.627038129733037
+      ],
+      "focus_m": 0.9522789346361146
+    },
+    {
+      "factor": 8,
+      "samples": 33,
+      "max_axis_relative_error": 1.3223733219547285e-10,
+      "min_sampled_m": 1.1561618217160963,
+      "closest": "/_coils/0/_coils/4",
+      "min_by_family_m": [
+        1.1561618217160963,
+        1.6918366530823026,
+        4.603044596209578,
+        4.627038129733037
+      ],
+      "focus_m": 0.9366554455530676
+    }
+  ],
+  "walls": [
+    {
+      "limit_W_m2": 3000000.0,
+      "formal_offset_m": 0.3885728342416598,
+      "remaining_to_filament_m": 0.7675889874744365,
+      "before_sampled_focus": true
+    },
+    {
+      "limit_W_m2": 2000000.0,
+      "formal_offset_m": 0.9417234181274201,
+      "remaining_to_filament_m": 0.21443840358867616,
+      "before_sampled_focus": false
+    }
+  ],
+  "scope": "Sampled upper bounds on uniform build, no winding pack."
+}

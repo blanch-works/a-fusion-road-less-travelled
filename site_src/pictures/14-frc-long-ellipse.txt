@@ -1,0 +1,6 @@
+Length is compressed relative to radius. The radial scale matches the static Hill picture. Stretching the plasma reduced the margin for helium heating. Schematic, not to scale.
+A long plasma narrows towards both tips. Shaped windings follow its surface.
+[report/dossiers/14_frc_long_ellipse.md:5]
+[report/dossiers/14_frc_long_ellipse.md:4]
+[report/dossiers/14_frc_long_ellipse.md:15]
+[report/dossiers/14_frc_long_ellipse.md:11]

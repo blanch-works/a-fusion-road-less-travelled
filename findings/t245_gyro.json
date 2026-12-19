@@ -1,0 +1,254 @@
+{
+ "test": "T-245",
+ "size_sha256": "5e434b6c6a48017e0880e9a45ea9291301c746ad5b0e29470e67e66afdb4889a",
+ "rows": [
+  {
+   "keV": 20,
+   "length_m": 100,
+   "GW": 1,
+   "radius_m": 0.5105748988512284,
+   "neutron_1m_wall_W_m2": 1275048.123633934,
+   "nominal": {
+    "beta_vac": 0.03120833742773325,
+    "B_plasma_T": 10.0,
+    "rho_perp_m": 0.02694015699611113,
+    "a_over_rho": 18.952187209782444,
+    "within_two_rho": 0.19992112383243932,
+    "flag": false,
+    "magnetic_cone_fraction": 0.10557280900008414,
+    "inside_plasma_and_outside_cone": 0.8167295691686117,
+    "inside_1m_wall_and_outside_cone": 0.8944271909999159,
+    "wall_area_m2": 628.3185307179587
+   },
+   "depressed": {
+    "beta_vac": 0.032213672591763526,
+    "B_plasma_T": 9.837613162796332,
+    "rho_perp_m": 0.02738485092907782,
+    "a_over_rho": 18.644428635873606,
+    "within_two_rho": 0.20303430969324887,
+    "flag": false,
+    "magnetic_cone_fraction": 0.10375910785990505,
+    "inside_plasma_and_outside_cone": 0.8172057578888995,
+    "inside_1m_wall_and_outside_cone": 0.896240892140095,
+    "wall_area_m2": 628.3185307179587
+   }
+  },
+  {
+   "keV": 20,
+   "length_m": 100,
+   "GW": 3,
+   "radius_m": 0.884341665879668,
+   "neutron_1m_wall_W_m2": 3825144.3709018026,
+   "nominal": {
+    "beta_vac": 0.03120833742773325,
+    "B_plasma_T": 10.0,
+    "rho_perp_m": 0.02694015699611113,
+    "a_over_rho": 32.82615116190023,
+    "within_two_rho": 0.1181419629299364,
+    "flag": false,
+    "magnetic_cone_fraction": 0.10557280900008414,
+    "inside_plasma_and_outside_cone": 0.849122845522933,
+    "inside_1m_wall_and_outside_cone": 0.8944271909999159,
+    "wall_area_m2": 628.3185307179587
+   },
+   "depressed": {
+    "beta_vac": 0.032213672591763526,
+    "B_plasma_T": 9.837613162796332,
+    "rho_perp_m": 0.02738485092907782,
+    "a_over_rho": 32.29309767542518,
+    "within_two_rho": 0.12002981443059513,
+    "flag": false,
+    "magnetic_cone_fraction": 0.10375910785990505,
+    "inside_plasma_and_outside_cone": 0.8501492486405435,
+    "inside_1m_wall_and_outside_cone": 0.896240892140095,
+    "wall_area_m2": 628.3185307179587
+   }
+  },
+  {
+   "keV": 20,
+   "length_m": 300,
+   "GW": 1,
+   "radius_m": 0.29478055529322267,
+   "neutron_1m_wall_W_m2": 425016.0412113114,
+   "nominal": {
+    "beta_vac": 0.03120833742773325,
+    "B_plasma_T": 10.0,
+    "rho_perp_m": 0.02694015699611113,
+    "a_over_rho": 10.942050387300077,
+    "within_two_rho": 0.3321532685796659,
+    "flag": true,
+    "magnetic_cone_fraction": 0.10557280900008414,
+    "inside_plasma_and_outside_cone": 0.7621663813762747,
+    "inside_1m_wall_and_outside_cone": 0.8944271909999159,
+    "wall_area_m2": 1884.9555921538758
+   },
+   "depressed": {
+    "beta_vac": 0.032213672591763526,
+    "B_plasma_T": 9.837613162796332,
+    "rho_perp_m": 0.02738485092907782,
+    "a_over_rho": 10.764365891808392,
+    "within_two_rho": 0.3370754580975637,
+    "flag": true,
+    "magnetic_cone_fraction": 0.10375910785990505,
+    "inside_plasma_and_outside_cone": 0.761741826317135,
+    "inside_1m_wall_and_outside_cone": 0.896240892140095,
+    "wall_area_m2": 1884.9555921538758
+   }
+  },
+  {
+   "keV": 20,
+   "length_m": 300,
+   "GW": 3,
+   "radius_m": 0.5105748988512284,
+   "neutron_1m_wall_W_m2": 1275048.123633934,
+   "nominal": {
+    "beta_vac": 0.03120833742773325,
+    "B_plasma_T": 10.0,
+    "rho_perp_m": 0.02694015699611113,
+    "a_over_rho": 18.952187209782444,
+    "within_two_rho": 0.19992112383243932,
+    "flag": false,
+    "magnetic_cone_fraction": 0.10557280900008414,
+    "inside_plasma_and_outside_cone": 0.8167295691686117,
+    "inside_1m_wall_and_outside_cone": 0.8944271909999159,
+    "wall_area_m2": 1884.9555921538758
+   },
+   "depressed": {
+    "beta_vac": 0.032213672591763526,
+    "B_plasma_T": 9.837613162796332,
+    "rho_perp_m": 0.02738485092907782,
+    "a_over_rho": 18.644428635873606,
+    "within_two_rho": 0.20303430969324887,
+    "flag": false,
+    "magnetic_cone_fraction": 0.10375910785990505,
+    "inside_plasma_and_outside_cone": 0.8172057578888995,
+    "inside_1m_wall_and_outside_cone": 0.896240892140095,
+    "wall_area_m2": 1884.9555921538758
+   }
+  },
+  {
+   "keV": 30,
+   "length_m": 100,
+   "GW": 1,
+   "radius_m": 0.4110549255781768,
+   "neutron_1m_wall_W_m2": 1275048.1236339342,
+   "nominal": {
+    "beta_vac": 0.046093259149262794,
+    "B_plasma_T": 10.0,
+    "rho_perp_m": 0.02694015699611113,
+    "a_over_rho": 15.258074614691868,
+    "within_two_rho": 0.2449747966041701,
+    "flag": false,
+    "magnetic_cone_fraction": 0.10557280900008414,
+    "inside_plasma_and_outside_cone": 0.7984674575670393,
+    "inside_1m_wall_and_outside_cone": 0.8944271909999159,
+    "wall_area_m2": 628.3185307179587
+   },
+   "depressed": {
+    "beta_vac": 0.04832050888764528,
+    "B_plasma_T": 9.755406147938459,
+    "rho_perp_m": 0.02761561803534362,
+    "a_over_rho": 14.884871490186876,
+    "within_two_rho": 0.2506753770834804,
+    "flag": false,
+    "magnetic_cone_fraction": 0.10284233434628076,
+    "inside_plasma_and_outside_cone": 0.798703746458753,
+    "inside_1m_wall_and_outside_cone": 0.8971576656537192,
+    "wall_area_m2": 628.3185307179587
+   }
+  },
+  {
+   "keV": 30,
+   "length_m": 100,
+   "GW": 3,
+   "radius_m": 0.7119680158028459,
+   "neutron_1m_wall_W_m2": 3825144.370901802,
+   "nominal": {
+    "beta_vac": 0.046093259149262794,
+    "B_plasma_T": 10.0,
+    "rho_perp_m": 0.02694015699611113,
+    "a_over_rho": 26.427760458323235,
+    "within_two_rho": 0.1456288364012024,
+    "flag": false,
+    "magnetic_cone_fraction": 0.10557280900008414,
+    "inside_plasma_and_outside_cone": 0.8383373222244646,
+    "inside_1m_wall_and_outside_cone": 0.8944271909999159,
+    "wall_area_m2": 628.3185307179587
+   },
+   "depressed": {
+    "beta_vac": 0.04832050888764528,
+    "B_plasma_T": 9.755406147938459,
+    "rho_perp_m": 0.02761561803534362,
+    "a_over_rho": 25.78135368513714,
+    "within_two_rho": 0.14913294141880062,
+    "flag": false,
+    "magnetic_cone_fraction": 0.10284233434628076,
+    "inside_plasma_and_outside_cone": 0.8395922773482475,
+    "inside_1m_wall_and_outside_cone": 0.8971576656537192,
+    "wall_area_m2": 628.3185307179587
+   }
+  },
+  {
+   "keV": 30,
+   "length_m": 300,
+   "GW": 1,
+   "radius_m": 0.23732267193428197,
+   "neutron_1m_wall_W_m2": 425016.0412113114,
+   "nominal": {
+    "beta_vac": 0.046093259149262794,
+    "B_plasma_T": 10.0,
+    "rho_perp_m": 0.02694015699611113,
+    "a_over_rho": 8.809253486107746,
+    "within_two_rho": 0.40252355302272924,
+    "flag": true,
+    "magnetic_cone_fraction": 0.10557280900008414,
+    "inside_plasma_and_outside_cone": 0.7317923644416366,
+    "inside_1m_wall_and_outside_cone": 0.8944271909999159,
+    "wall_area_m2": 1884.9555921538758
+   },
+   "depressed": {
+    "beta_vac": 0.04832050888764528,
+    "B_plasma_T": 9.755406147938459,
+    "rho_perp_m": 0.02761561803534362,
+    "a_over_rho": 8.593784561712381,
+    "within_two_rho": 0.41129112570684867,
+    "flag": true,
+    "magnetic_cone_fraction": 0.10284233434628076,
+    "inside_plasma_and_outside_cone": 0.7303872497263832,
+    "inside_1m_wall_and_outside_cone": 0.8971576656537192,
+    "wall_area_m2": 1884.9555921538758
+   }
+  },
+  {
+   "keV": 30,
+   "length_m": 300,
+   "GW": 3,
+   "radius_m": 0.4110549255781768,
+   "neutron_1m_wall_W_m2": 1275048.1236339342,
+   "nominal": {
+    "beta_vac": 0.046093259149262794,
+    "B_plasma_T": 10.0,
+    "rho_perp_m": 0.02694015699611113,
+    "a_over_rho": 15.258074614691868,
+    "within_two_rho": 0.2449747966041701,
+    "flag": false,
+    "magnetic_cone_fraction": 0.10557280900008414,
+    "inside_plasma_and_outside_cone": 0.7984674575670393,
+    "inside_1m_wall_and_outside_cone": 0.8944271909999159,
+    "wall_area_m2": 1884.9555921538758
+   },
+   "depressed": {
+    "beta_vac": 0.04832050888764528,
+    "B_plasma_T": 9.755406147938459,
+    "rho_perp_m": 0.02761561803534362,
+    "a_over_rho": 14.884871490186876,
+    "within_two_rho": 0.2506753770834804,
+    "flag": false,
+    "magnetic_cone_fraction": 0.10284233434628076,
+    "inside_plasma_and_outside_cone": 0.798703746458753,
+    "inside_1m_wall_and_outside_cone": 0.8971576656537192,
+    "wall_area_m2": 1884.9555921538758
+   }
+  }
+ ]
+}

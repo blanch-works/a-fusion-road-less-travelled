@@ -1,0 +1,5 @@
+The pinch missed its gain target within model uncertainty, leaving cycle feasibility open. Heat escaped too quickly from the spheromak for a cheap burn. Schematic, not to scale.
+Opposing arrows follow the pinch ring. A separate liquid shell surrounds a spheromak.
+[report/dossiers/24_rfp_and_spheromak.md:4]
+[report/dossiers/24_rfp_and_spheromak.md:4,23]
+[report/dossiers/24_rfp_and_spheromak.md:11]

@@ -1,0 +1,15 @@
+cff-version: "1.2.0"
+message: "Please cite the version of the report and software that you used."
+title: "A Fusion Road Less Travelled"
+type: "software"
+authors:
+  - given-names: "Rob"
+    family-names: "Blanch"
+    # If added later, an ORCID iD must use the full https://orcid.org/… form.
+version: "1.0.0"
+date-released: "2026-12-19"
+license: ["MIT", "CC-BY-4.0", "CC0-1.0"]
+abstract: "Under an engineer’s direction, a team of AI models ran calculations to screen unusual ways of keeping fusion fuel hot and confined. The team built no machine and made no experimental measurements. The work has not been peer reviewed."
+keywords: ["nuclear fusion", "plasma confinement", "magnetic mirrors", "heat loss", "helium exhaust", "computer simulation"]
+repository-code: "https://github.com/blanch-works/a-fusion-road-less-travelled"
+url: "https://blanch.org/fusion/"

@@ -1,0 +1,54 @@
+path	reason
+findings/stage2_em_pic_dashboard.html	private tooling
+findings/t139_stability_map.json	working result excluded
+findings/t151_interex_points.json	data quality review
+findings/t190_donors.json	machine-specific path
+findings/t346_rf_anchor.json	digest conflicts with privacy cleaning
+findings/t387_review5_checks.json	digest conflicts with privacy cleaning
+findings/t388_hot_electron_tandem.json	digest conflicts with privacy cleaning
+scripts/bench_colab_a100.py	private tooling
+scripts/build_public_export.py	private tooling
+scripts/build_stage2_dashboard.py	private tooling
+scripts/c17_heavy.ps1	private tooling
+scripts/check_md_links.py	private tooling
+scripts/colab_checkpoint_pull.py	private tooling
+scripts/colab_relay.py	private tooling
+scripts/colab_watchdog.py	private tooling
+scripts/launch.py	private tooling
+scripts/pause_all.cmd	private tooling
+scripts/public_export_pins.py	private tooling
+scripts/public_release.py	private tooling
+scripts/refresh_site_preview.py	private tooling
+scripts/repin_pinpoints.py	private tooling
+scripts/resume_all.cmd	private tooling
+scripts/run_console.cmd	private tooling
+scripts/run_console.py	private tooling
+scripts/t200_inputs.py	machine-specific path
+scripts/t229_checkpoint.py	machine-specific path
+scripts/t242_resonance.py	machine-specific path
+scripts/t272_strip.py	parked and unparseable
+scripts/t303_broadband.py	machine-specific path
+scripts/t303_precision.py	machine-specific path
+scripts/t339_collisional.py	machine-specific path
+scripts/t339_throughput.py	machine-specific path
+src/opentrap/console/__init__.py	private tooling
+src/opentrap/console/adapters.py	private tooling
+src/opentrap/console/server.py	private tooling
+src/opentrap/console/state.py	private tooling
+src/opentrap/console/static/app.js	private tooling
+src/opentrap/console/static/index.html	private tooling
+src/opentrap/console/static/style.css	private tooling
+src/opentrap/launch.py	private tooling
+tests/_dummy_job.py	private tooling
+tests/test_build_public_export.py	private tooling
+tests/test_c17_checks.py	private tooling
+tests/test_colab_checkpoint_pull.py	private tooling
+tests/test_colab_relay.py	private tooling
+tests/test_colab_watchdog.py	private tooling
+tests/test_console.py	private tooling
+tests/test_console_launch.py	private tooling
+tests/test_console_older_and_set_aside.py	private tooling
+tests/test_launch.py	private tooling
+tests/test_public_release.py	private tooling
+tests/test_repin_pinpoints.py	private tooling
+tests/test_t272_score.py	parked and unparseable

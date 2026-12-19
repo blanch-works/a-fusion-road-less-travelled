@@ -1,0 +1,7 @@
+Trapped electrons could supply the missing negative charge. The cost of keeping them there changed with grid refinement. Schematic, not to scale.
+A magnetic ridge precedes the plug peak. A small well beside the ridge holds electrons.
+[report/dossiers/03_split_ridge_and_rings.md:4–5]
+[report/dossiers/03_split_ridge_and_rings.md:4]
+[report/dossiers/03_split_ridge_and_rings.md:6,17]
+[report/dossiers/03_split_ridge_and_rings.md:11]
+[report/dossiers/03_split_ridge_and_rings.md:17]

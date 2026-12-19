@@ -1,0 +1,7 @@
+Fuel lost with the helium must be replaced from a stationary supply and brought up to speed. Schematic, not to scale.
+The end view shows a hollow spinning ring. In side view the rotating fuel narrows towards a neck and a collector takes both ash and fuel.
+[report/dossiers/10_centrifugal_annulus.md:4]
+[report/dossiers/10_centrifugal_annulus.md:5]
+[report/dossiers/10_centrifugal_annulus.md:13]
+[report/dossiers/10_centrifugal_annulus.md:15]
+[report/dossiers/10_centrifugal_annulus.md:11]

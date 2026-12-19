@@ -1,0 +1,4 @@
+The core replenishes the boundary. The heat lost with escaping particles depends on what comes back. Schematic, not to scale.
+A closed core is surrounded by a thin open skin. Plasma can escape through two magnetic cusps.
+[report/dossiers/17_tormac_cusp.md:4]
+[report/dossiers/17_tormac_cusp.md:11]

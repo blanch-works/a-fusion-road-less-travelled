@@ -1,0 +1,51 @@
+{
+ "test": "T-148",
+ "date": "2026-12-10",
+ "unit_m2_s": 12098.400000000001,
+ "n_s": [
+  0.0001,
+  0.01,
+  0.1
+ ],
+ "floor": "flat 0.005 m^2/s",
+ "eta": 0.0,
+ "a_m": 1.0,
+ "rows": [
+  {
+   "law": "T-141 check, C 600",
+   "C_m2_s": 600.0,
+   "thickness_rho_i0": [
+    308.5,
+    258.7,
+    183.7
+   ]
+  },
+  {
+   "law": "Drake et al. 1984 mode coupling, 0.0198",
+   "C_m2_s": 239.5,
+   "thickness_rho_i0": [
+    227.7,
+    191.0,
+    135.8
+   ]
+  },
+  {
+   "law": "Steinhauer & Santarius 2010, 0.144",
+   "C_m2_s": 1742.2,
+   "thickness_rho_i0": [
+    439.1,
+    368.2,
+    261.3
+   ]
+  },
+  {
+   "law": "Steinhauer & Santarius 2010, 0.29",
+   "C_m2_s": 3508.5,
+   "thickness_rho_i0": [
+    554.0,
+    464.4,
+    329.4
+   ]
+  }
+ ]
+}

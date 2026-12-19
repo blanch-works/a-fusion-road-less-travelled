@@ -1,0 +1,997 @@
+{
+ "budget_objection": "unresolved",
+ "case": {
+  "basis": {
+   "egrid": [
+    192,
+    4
+   ],
+   "family": [
+    128,
+    256
+   ],
+   "generic": [
+    256,
+    1024
+   ]
+  },
+  "bins": [
+   32,
+   64
+  ],
+  "fb_closed": 1,
+  "field": "ridge",
+  "kappa_rescale": 1e-06,
+  "profile": "drawn",
+  "station_limit": 0.1,
+  "trapped_fuel": 0,
+  "upstream": false
+ },
+ "corrected": {
+  "free_conservative": {
+   "MW_32": 87.47135736617294,
+   "MW_64": 95.18218959870208,
+   "budget": "unresolved",
+   "shift_pct": 8.815265321938504
+  },
+  "free_optimistic": {
+   "MW_32": 79.7655730556283,
+   "MW_64": 87.9018923021965,
+   "budget": "unresolved",
+   "shift_pct": 10.200289341485647
+  },
+  "paid_conservative": {
+   "MW_32": 113.96073542387684,
+   "MW_64": 125.10384822478608,
+   "budget": "unresolved",
+   "shift_pct": 9.77802815984159
+  },
+  "paid_optimistic": {
+   "MW_32": 89.37423472791006,
+   "MW_64": 97.2574586008752,
+   "budget": "unresolved",
+   "shift_pct": 8.820465872479621
+  }
+ },
+ "cpu_seconds": 491.59375,
+ "gates": {
+  "MW": 120.0,
+  "ceiling_n0": 0.0001,
+  "free_MW": 0.1,
+  "kappa_MW": 0.01,
+  "kappa_fill": 1e-08,
+  "regression": {
+   "legacy/capacity": [
+    "setB_n0",
+    0.00459,
+    0.0001
+   ],
+   "legacy/free/32/conservative": [
+    "MW",
+    109.62,
+    0.02
+   ],
+   "legacy/free/64/conservative": [
+    "MW",
+    122.18,
+    0.02
+   ],
+   "legacy/off/32/conservative": [
+    "MW",
+    113.961,
+    0.01
+   ],
+   "legacy/off/64/conservative": [
+    "MW",
+    125.104,
+    0.01
+   ],
+   "legacy/p1/64/conservative": [
+    "MW",
+    80.09,
+    0.1
+   ],
+   "legacy/paid/64/conservative": [
+    "MW",
+    125.1,
+    0.02
+   ],
+   "legacy/paid/64/optimistic": [
+    "MW",
+    99.85,
+    0.02
+   ]
+  },
+  "residual": 1e-08,
+  "shift_pct": 5.0
+ },
+ "legacy": {
+  "free_conservative": {
+   "MW_32": 109.62102257072365,
+   "MW_64": 122.18179495849579,
+   "budget": "unresolved",
+   "shift_pct": 11.458360899405374
+  },
+  "free_optimistic": {
+   "MW_32": 89.9682974734354,
+   "MW_64": 99.02007467098477,
+   "budget": "unresolved",
+   "shift_pct": 10.061074235868528
+  },
+  "paid_conservative": {
+   "MW_32": 113.96073542387684,
+   "MW_64": 125.10384822478608,
+   "budget": "unresolved",
+   "shift_pct": 9.77802815984159
+  },
+  "paid_optimistic": {
+   "MW_32": 91.32518075247393,
+   "MW_64": 99.85085489985559,
+   "budget": "unresolved",
+   "shift_pct": 9.335513028426945
+  }
+ },
+ "prior_cpu_seconds": 56.65625,
+ "refined": {
+  "MW_32": 113.96073542387684,
+  "MW_64": 125.10384822478608,
+  "budget": "unresolved",
+  "shift_pct": 9.77802815984159
+ },
+ "rows": {
+  "cells_x2/capacity": {
+   "bin20_n0": 0.05040208219343606,
+   "ceiling_n0m3": 5.576213563132936,
+   "columns": 128808,
+   "max_bin_closure": 6.661338147750939e-16,
+   "max_half_closure": 6.661338147750939e-16,
+   "min_mean_K_keV": 0.23339815166291047,
+   "min_sample_keV": 0.0012326549405656806,
+   "negative_n0": 0.004138754046891134,
+   "nonpositive_mean_K": 0,
+   "setA_n0": 0.046024301791531094,
+   "setB_n0": 0.004377780401904953,
+   "zero_to_one_n0": 0.0002390263550138189
+  },
+  "cells_x2/delta": {
+   "bin20_n0": 0.00012495238868372172,
+   "free_MW": 0.0013658971211185644,
+   "negative_n0": 7.421380000226848e-05,
+   "p1_MW": 0.0009134691587036059,
+   "passed": false,
+   "previous": "corrected",
+   "setB_n0": 7.617751192653868e-05,
+   "zero_to_one_n0": 1.963711924269978e-06
+  },
+  "cells_x2/fill": {
+   "bin20_n0": 0.026372248073191284,
+   "bin20_pct": 52.323727365028965,
+   "full_upkeep_MW": {
+    "conservative": 667.0188099416868,
+    "optimistic": 274.87601561986384
+   },
+   "overall_pct": 37.5246609340453,
+   "source_A": 228.8372676295481,
+   "sparse": {
+    "edges": 128378,
+    "gap_gt_one_fraction": 0.9715406040425102,
+    "gap_quantiles": [
+     0.0008849664882291108,
+     125.63326859041263,
+     639.9153578384075,
+     1844.7517236728654,
+     130958.52684742212
+    ],
+    "net_inflow": 36.89389874246183,
+    "raw_max": 0.9999934131781703,
+    "raw_min": 0.0,
+    "relative_balance": 1.365507652160401e-11,
+    "residual_L1_over_inflow": 3.550183810077804e-10,
+    "slowing": 36.89389874195804,
+    "source_edges": 156
+   }
+  },
+  "cells_x2/free/64/conservative": {
+   "MW": 95.1835554958232,
+   "bound_violation": 0.0,
+   "charge_max": 1.000000000000013,
+   "negative_MW": 0.0,
+   "negative_available": 0,
+   "negative_prices": 0,
+   "pocket_A": 40.260743212152484,
+   "pocket_MW": 0.0,
+   "station_relative": [
+    0.04438444921820329,
+    0.015781273162453296
+   ],
+   "used_fraction": 0.06496678227660109,
+   "used_n0m3": 0.3622686524838874,
+   "violation": 9.367506770274758e-17
+  },
+  "cells_x2/p1/64/conservative": {
+   "MW": 80.08988531970681,
+   "bound_violation": 0.0,
+   "charge_max": 1.0000000000002276,
+   "negative_MW": 0.0,
+   "negative_available": 0,
+   "negative_prices": 0,
+   "pocket_A": 61.41896850327701,
+   "pocket_MW": 0.0,
+   "station_relative": [
+    0.05040155206973874,
+    0.015781273162453008
+   ],
+   "used_fraction": 0.08499361800353683,
+   "used_n0m3": 0.4739425654910618,
+   "violation": 1.1041514924592377e-15
+  },
+  "cells_x4/capacity": {
+   "bin20_n0": 0.05033920360927664,
+   "ceiling_n0m3": 5.57890546586963,
+   "columns": 128808,
+   "max_bin_closure": 7.771561172376096e-16,
+   "max_half_closure": 6.661338147750939e-16,
+   "min_mean_K_keV": 0.2333985445620132,
+   "min_sample_keV": 0.0004455441189747944,
+   "negative_n0": 0.004093658689306945,
+   "nonpositive_mean_K": 0,
+   "setA_n0": 0.046007395359794215,
+   "setB_n0": 0.004331808249482426,
+   "zero_to_one_n0": 0.0002381495601754815
+  },
+  "cells_x4/delta": {
+   "bin20_n0": 6.28785841594176e-05,
+   "free_MW": 0.00033895018512453134,
+   "negative_n0": 4.5095357584189026e-05,
+   "p1_MW": 0.0002583821702728528,
+   "passed": true,
+   "previous": "cells_x2",
+   "setB_n0": 4.5972152422526884e-05,
+   "zero_to_one_n0": 8.767948383373969e-07
+  },
+  "cells_x4/fill": {
+   "bin20_n0": 0.026373135764852774,
+   "bin20_pct": 52.390848233428656,
+   "full_upkeep_MW": {
+    "conservative": 695.3688434360863,
+    "optimistic": 280.9428169037176
+   },
+   "overall_pct": 37.518331128465015,
+   "source_A": 228.98009246214633,
+   "sparse": {
+    "edges": 128378,
+    "gap_gt_one_fraction": 0.9715406040425102,
+    "gap_quantiles": [
+     0.0008849664882291108,
+     125.63326859041263,
+     639.9153578384075,
+     1844.7517236728654,
+     130958.52684742212
+    ],
+    "net_inflow": 36.89375845847111,
+    "raw_max": 0.999993413198543,
+    "raw_min": 0.0,
+    "relative_balance": 1.1405543194768066e-10,
+    "residual_L1_over_inflow": 3.9144726724419104e-10,
+    "slowing": 36.89375845426318,
+    "source_edges": 156
+   }
+  },
+  "cells_x4/free/64/conservative": {
+   "MW": 95.18389444600832,
+   "bound_violation": 0.0,
+   "charge_max": 1.0000000000000522,
+   "negative_MW": 0.0,
+   "negative_available": 0,
+   "negative_prices": 0,
+   "pocket_A": 40.25999718046904,
+   "pocket_MW": 0.0,
+   "station_relative": [
+    0.04438442527216485,
+    0.015781273162453296
+   ],
+   "used_fraction": 0.06493210466733074,
+   "used_n0m3": 0.36225007363899037,
+   "violation": 5.93275428784068e-16
+  },
+  "cells_x4/p1/64/conservative": {
+   "MW": 80.09014370187708,
+   "bound_violation": 0.0,
+   "charge_max": 1.0000000000000093,
+   "negative_MW": 0.0,
+   "negative_available": 0,
+   "negative_prices": 0,
+   "pocket_A": 61.422842517176534,
+   "pocket_MW": 0.0,
+   "station_relative": [
+    0.050401550632928956,
+    0.01578127316245315
+   ],
+   "used_fraction": 0.08495098975860456,
+   "used_n0m3": 0.4739335410953139,
+   "violation": 1.0928757898653885e-16
+  },
+  "cells_x4/paid/32/conservative": {
+   "MW": 113.96073542387684,
+   "bound_violation": 0.0,
+   "charge_max": 1.0000000000000104,
+   "negative_MW": 0.0,
+   "negative_available": 0,
+   "negative_prices": 0,
+   "pocket_A": 0.0,
+   "pocket_MW": 0.0,
+   "station_relative": [
+    0.08660675653265898,
+    0.015781273162452723
+   ],
+   "used_fraction": 0.0,
+   "used_n0m3": 0.0,
+   "violation": 2.393918396847994e-16
+  },
+  "cells_x4/paid/64/conservative": {
+   "MW": 125.10384822478608,
+   "bound_violation": 0.0,
+   "charge_max": 1.000000000000013,
+   "negative_MW": 0.0,
+   "negative_available": 0,
+   "negative_prices": 0,
+   "pocket_A": 0.0,
+   "pocket_MW": 0.0,
+   "station_relative": [
+    0.04764370138540724,
+    0.015781273162453008
+   ],
+   "used_fraction": 0.0,
+   "used_n0m3": 0.0,
+   "violation": 9.367506770274758e-17
+  },
+  "convergence": {
+   "bin20_n0": 6.28785841594176e-05,
+   "free_MW": 0.00033895018512453134,
+   "negative_n0": 4.5095357584189026e-05,
+   "p1_MW": 0.0002583821702728528,
+   "prefix": "cells_x4",
+   "setB_n0": 4.5972152422526884e-05,
+   "subdivisions": 4,
+   "zero_to_one_n0": 8.767948383373969e-07
+  },
+  "corrected/capacity": {
+   "bin20_n0": 0.05052703458211978,
+   "ceiling_n0m3": 5.574009391947529,
+   "columns": 128808,
+   "max_bin_closure": 4.440892098500626e-16,
+   "max_half_closure": 6.661338147750939e-16,
+   "min_mean_K_keV": 0.2333850310337744,
+   "min_sample_keV": 0.0012326549050385438,
+   "negative_n0": 0.004212967846893402,
+   "nonpositive_mean_K": 0,
+   "setA_n0": 0.04607307666828829,
+   "setB_n0": 0.004453957913831492,
+   "zero_to_one_n0": 0.00024099006693808887
+  },
+  "corrected/fill": {
+   "bin20_n0": 0.026377763313400793,
+   "bin20_pct": 52.20524721380582,
+   "full_upkeep_MW": {
+    "conservative": 619.3373577820928,
+    "optimistic": 260.7967754542277
+   },
+   "overall_pct": 37.510915613508196,
+   "source_A": 228.5697072614312,
+   "sparse": {
+    "edges": 128378,
+    "gap_gt_one_fraction": 0.9715406040425102,
+    "gap_quantiles": [
+     0.0008849664882291108,
+     125.63326859041263,
+     639.9153578384075,
+     1844.7517236728654,
+     130958.52684742212
+    ],
+    "net_inflow": 36.894147582167335,
+    "raw_max": 0.9999934130242508,
+    "raw_min": 0.0,
+    "relative_balance": 1.437438343518045e-10,
+    "residual_L1_over_inflow": 3.5201890483727586e-10,
+    "slowing": 36.89414757686403,
+    "source_edges": 156
+   }
+  },
+  "corrected/free/32/conservative": {
+   "MW": 87.47135736617294,
+   "bound_violation": 0.0,
+   "charge_max": 1.0000000000000568,
+   "negative_MW": 0.0,
+   "negative_available": 0,
+   "negative_prices": 0,
+   "pocket_A": 44.7224201456696,
+   "pocket_MW": 0.0,
+   "station_relative": [
+    0.08660675653265855,
+    0.015781273162452297
+   ],
+   "used_fraction": 0.07017634210698345,
+   "used_n0m3": 0.39116358999684864,
+   "violation": 5.759281940243e-16
+  },
+  "corrected/free/32/optimistic": {
+   "MW": 79.7655730556283,
+   "bound_violation": 0.0,
+   "charge_max": 1.000000000000093,
+   "negative_MW": 0.0,
+   "negative_available": 0,
+   "negative_prices": 0,
+   "pocket_A": 41.1553580571588,
+   "pocket_MW": 0.0,
+   "station_relative": [
+    0.08660675653265898,
+    0.015781273162453438
+   ],
+   "used_fraction": 0.06788579447661464,
+   "used_n0m3": 0.37839605599246967,
+   "violation": 8.569533971325427e-16
+  },
+  "corrected/free/64/conservative": {
+   "MW": 95.18218959870208,
+   "bound_violation": 0.0,
+   "charge_max": 1.0000000000000675,
+   "negative_MW": 0.0,
+   "negative_available": 0,
+   "negative_prices": 0,
+   "pocket_A": 40.262820534340435,
+   "pocket_MW": 0.0,
+   "station_relative": [
+    0.04438453622029209,
+    0.015781273162453296
+   ],
+   "used_fraction": 0.06500332545708976,
+   "used_n0m3": 0.3623291466056402,
+   "violation": 8.829742492721948e-16
+  },
+  "corrected/free/64/optimistic": {
+   "MW": 87.9018923021965,
+   "bound_violation": 0.0,
+   "charge_max": 1.000000000000034,
+   "negative_MW": 0.0,
+   "negative_available": 0,
+   "negative_prices": 0,
+   "pocket_A": 36.46772885775055,
+   "pocket_MW": 0.0,
+   "station_relative": [
+    0.04611567386733493,
+    0.015781273162453296
+   ],
+   "used_fraction": 0.06103541058111099,
+   "used_n0m3": 0.34021195182048625,
+   "violation": 4.388850394221322e-16
+  },
+  "corrected/p1/32/conservative": {
+   "MW": 71.48444186883025,
+   "bound_violation": 0.0,
+   "charge_max": 1.0000000000000389,
+   "negative_MW": 0.0,
+   "negative_available": 0,
+   "negative_prices": 0,
+   "pocket_A": 118.1909203398558,
+   "pocket_MW": 0.0,
+   "station_relative": [
+    0.08660675653265883,
+    0.015781273162453008
+   ],
+   "used_fraction": 0.08900669100081128,
+   "used_n0m3": 0.49612413158469365,
+   "violation": 3.5735303605122226e-16
+  },
+  "corrected/p1/64/conservative": {
+   "MW": 80.0889718505481,
+   "bound_violation": 0.0,
+   "charge_max": 1.0000000000001261,
+   "negative_MW": 0.0,
+   "negative_available": 0,
+   "negative_prices": 0,
+   "pocket_A": 61.38633754828699,
+   "pocket_MW": 0.0,
+   "station_relative": [
+    0.05040155737733141,
+    0.01578127316245315
+   ],
+   "used_fraction": 0.08503569724698926,
+   "used_n0m3": 0.4739897751055247,
+   "violation": 6.114900252818245e-16
+  },
+  "corrected/paid/32/conservative": {
+   "MW": 113.96073542387684,
+   "bound_violation": 0.0,
+   "charge_max": 1.0000000000000104,
+   "negative_MW": 0.0,
+   "negative_available": 0,
+   "negative_prices": 0,
+   "pocket_A": 0.0,
+   "pocket_MW": 0.0,
+   "station_relative": [
+    0.08660675653265898,
+    0.015781273162452723
+   ],
+   "used_fraction": 0.0,
+   "used_n0m3": 0.0,
+   "violation": 2.393918396847994e-16
+  },
+  "corrected/paid/32/optimistic": {
+   "MW": 89.37423472791006,
+   "bound_violation": 0.0,
+   "charge_max": 1.0000000000000175,
+   "negative_MW": 0.0,
+   "negative_available": 0,
+   "negative_prices": 0,
+   "pocket_A": 13.307999099037346,
+   "pocket_MW": 5.950148914205665,
+   "station_relative": [
+    0.08660675653265898,
+    0.015781273162453438
+   ],
+   "used_fraction": 0.03143888112548328,
+   "used_n0m3": 0.17524061866576568,
+   "violation": 1.8561541192951836e-16
+  },
+  "corrected/paid/64/conservative": {
+   "MW": 125.10384822478608,
+   "bound_violation": 0.0,
+   "charge_max": 1.000000000000013,
+   "negative_MW": 0.0,
+   "negative_available": 0,
+   "negative_prices": 0,
+   "pocket_A": 0.0,
+   "pocket_MW": 0.0,
+   "station_relative": [
+    0.04764370138540724,
+    0.015781273162453008
+   ],
+   "used_fraction": 0.0,
+   "used_n0m3": 0.0,
+   "violation": 9.367506770274758e-17
+  },
+  "corrected/paid/64/optimistic": {
+   "MW": 97.2574586008752,
+   "bound_violation": 0.0,
+   "charge_max": 1.0000000000000169,
+   "negative_MW": 0.0,
+   "negative_available": 0,
+   "negative_prices": 0,
+   "pocket_A": 12.992821804263421,
+   "pocket_MW": 6.567904405610794,
+   "station_relative": [
+    0.048341599405372734,
+    0.015781273162453008
+   ],
+   "used_fraction": 0.03349913137727035,
+   "used_n0m3": 0.18672447291898908,
+   "violation": 9.367506770274758e-17
+  },
+  "legacy/capacity": {
+   "bin20_n0": 0.05073150139794244,
+   "ceiling_n0m3": 5.611786102917719,
+   "columns": 128808,
+   "max_bin_closure": 5.551115123125783e-16,
+   "max_half_closure": 5.551115123125783e-16,
+   "min_mean_K_keV": -0.2831962015266821,
+   "min_sample_keV": null,
+   "negative_n0": 0.0043499951496158975,
+   "nonpositive_mean_K": 6,
+   "setA_n0": 0.04613814238254535,
+   "setB_n0": 0.004593359015397092,
+   "zero_to_one_n0": 0.0002433638657811948
+  },
+  "legacy/fill": {
+   "bin20_n0": 0.0017333689486694192,
+   "bin20_pct": 3.416750738506076,
+   "full_upkeep_MW": {
+    "conservative": 51.957164753903044,
+    "optimistic": 7.918967122915323
+   },
+   "overall_pct": 2.2738690130234867,
+   "source_A": 17.290444639564697,
+   "sparse": {}
+  },
+  "legacy/free/32/conservative": {
+   "MW": 109.62102257072365,
+   "bound_violation": 0.0,
+   "charge_max": 1.0000000000000622,
+   "negative_MW": 0.0,
+   "negative_available": 0,
+   "negative_prices": 0,
+   "pocket_A": 9.906418686961732,
+   "pocket_MW": 0.0,
+   "station_relative": [
+    0.08660675653265898,
+    0.01578127316245358
+   ],
+   "used_fraction": 0.010923865800957411,
+   "used_n0m3": 0.061302398291950944,
+   "violation": 8.708311849403572e-16
+  },
+  "legacy/free/32/optimistic": {
+   "MW": 89.9682974734354,
+   "bound_violation": 0.0,
+   "charge_max": 1.0000000000000697,
+   "negative_MW": 0.0,
+   "negative_available": 0,
+   "negative_prices": 0,
+   "pocket_A": 9.334792835773943,
+   "pocket_MW": 0.0,
+   "station_relative": [
+    0.08660675653265883,
+    0.01578127316245415
+   ],
+   "used_fraction": 0.010829013990788809,
+   "used_n0m3": 0.06077011022181019,
+   "violation": 1.700029006457271e-15
+  },
+  "legacy/free/64/conservative": {
+   "MW": 122.18179495849579,
+   "bound_violation": 0.0,
+   "charge_max": 1.0000000000001035,
+   "negative_MW": 0.0,
+   "negative_available": 0,
+   "negative_prices": 0,
+   "pocket_A": 9.913585780882052,
+   "pocket_MW": 0.0,
+   "station_relative": [
+    0.04673670780724052,
+    0.01578127316245258
+   ],
+   "used_fraction": 0.01092311388482115,
+   "used_n0m3": 0.06129817869942691,
+   "violation": 1.0651202142497596e-15
+  },
+  "legacy/free/64/optimistic": {
+   "MW": 99.02007467098477,
+   "bound_violation": 0.0,
+   "charge_max": 1.0000000000135478,
+   "negative_MW": 0.0,
+   "negative_available": 0,
+   "negative_prices": 0,
+   "pocket_A": 8.00660019849936,
+   "pocket_MW": 0.0,
+   "station_relative": [
+    0.047308783129067215,
+    0.015781273162453008
+   ],
+   "used_fraction": 0.010196741251681171,
+   "used_n0m3": 0.05722193085123222,
+   "violation": 6.33069985322976e-14
+  },
+  "legacy/gates": {
+   "bin20_pct": true,
+   "legacy/capacity": true,
+   "legacy/free/32/conservative": true,
+   "legacy/free/64/conservative": true,
+   "legacy/off/32/conservative": true,
+   "legacy/off/64/conservative": true,
+   "legacy/p1/64/conservative": true,
+   "legacy/paid/64/conservative": true,
+   "legacy/paid/64/optimistic": true,
+   "overall_pct": true
+  },
+  "legacy/off/32/conservative": {
+   "MW": 113.96073542387684,
+   "charge_max": 1.0000000000000104,
+   "station_relative": [
+    0.08660675653265898,
+    0.015781273162452723
+   ],
+   "violation": 2.393918396847994e-16
+  },
+  "legacy/off/64/conservative": {
+   "MW": 125.10384822478608,
+   "charge_max": 1.000000000000013,
+   "station_relative": [
+    0.04764370138540724,
+    0.015781273162453008
+   ],
+   "violation": 9.367506770274758e-17
+  },
+  "legacy/p1/32/conservative": {
+   "MW": 71.48427205811564,
+   "bound_violation": 0.0,
+   "charge_max": 1.0000000000000306,
+   "negative_MW": 0.0,
+   "negative_available": 0,
+   "negative_prices": 0,
+   "pocket_A": 185.3032395459544,
+   "pocket_MW": 0.0,
+   "station_relative": [
+    0.08660675653265883,
+    0.01578127316245315
+   ],
+   "used_fraction": 0.090063328957458,
+   "used_n0m3": 0.5054161378259698,
+   "violation": 3.2439329000766293e-16
+  },
+  "legacy/p1/64/conservative": {
+   "MW": 80.08802535063305,
+   "bound_violation": 0.0,
+   "charge_max": 1.000000000000025,
+   "negative_MW": 0.0,
+   "negative_available": 0,
+   "negative_prices": 0,
+   "pocket_A": 719.8485529849212,
+   "pocket_MW": 0.0,
+   "station_relative": [
+    0.05040156358340498,
+    0.01578127316245315
+   ],
+   "used_fraction": 0.08444758176978946,
+   "used_n0m3": 0.4739017658007122,
+   "violation": 3.2786273695961654e-16
+  },
+  "legacy/paid/32/conservative": {
+   "MW": 113.96073542387684,
+   "bound_violation": 0.0,
+   "charge_max": 1.0000000000000104,
+   "negative_MW": 0.0,
+   "negative_available": 0,
+   "negative_prices": 6,
+   "pocket_A": 0.0,
+   "pocket_MW": 0.0,
+   "station_relative": [
+    0.08660675653265898,
+    0.015781273162452723
+   ],
+   "used_fraction": 0.0,
+   "used_n0m3": 0.0,
+   "violation": 2.393918396847994e-16
+  },
+  "legacy/paid/32/optimistic": {
+   "MW": 91.32518075247393,
+   "bound_violation": 0.0,
+   "charge_max": 1.0000000000000087,
+   "negative_MW": 0.0,
+   "negative_available": 0,
+   "negative_prices": 6,
+   "pocket_A": 0.8872815988841136,
+   "pocket_MW": 0.7143367869823019,
+   "station_relative": [
+    0.08660675653265898,
+    0.015781273162453438
+   ],
+   "used_fraction": 0.0036326008466429885,
+   "used_n0m3": 0.020385378948638264,
+   "violation": 1.8735013540549517e-16
+  },
+  "legacy/paid/64/conservative": {
+   "MW": 125.10384822478608,
+   "bound_violation": 0.0,
+   "charge_max": 1.000000000000013,
+   "negative_MW": 0.0,
+   "negative_available": 0,
+   "negative_prices": 6,
+   "pocket_A": 0.0,
+   "pocket_MW": 0.0,
+   "station_relative": [
+    0.04764370138540724,
+    0.015781273162453008
+   ],
+   "used_fraction": 0.0,
+   "used_n0m3": 0.0,
+   "violation": 9.367506770274758e-17
+  },
+  "legacy/paid/64/optimistic": {
+   "MW": 99.85085489985559,
+   "bound_violation": 0.0,
+   "charge_max": 1.0000000000021305,
+   "negative_MW": 0.0,
+   "negative_available": 0,
+   "negative_prices": 6,
+   "pocket_A": 0.21418067178140157,
+   "pocket_MW": 0.29036501258199626,
+   "station_relative": [
+    0.0473873421150906,
+    0.015781273162453008
+   ],
+   "used_fraction": 0.0013857966957565562,
+   "used_n0m3": 0.007776794638715937,
+   "violation": 1.8355109099310596e-14
+  },
+  "rescaled/fill": {
+   "bin20_n0": 0.026377763313374325,
+   "bin20_pct": 52.20524721375343,
+   "full_upkeep_MW": {
+    "conservative": 619.3373577804907,
+    "optimistic": 260.7967754540181
+   },
+   "overall_pct": 37.51091561348395,
+   "source_A": 228.56970726112792,
+   "sparse": {
+    "edges": 128378,
+    "gap_gt_one_fraction": 0.0,
+    "gap_quantiles": [
+     8.849664881113717e-10,
+     0.0001256332685904138,
+     0.0006399153578383913,
+     0.0018447517236728668,
+     0.13095852684742226
+    ],
+    "net_inflow": 36.8941475826438,
+    "raw_max": 0.9999934130242583,
+    "raw_min": 0.0,
+    "relative_balance": 1.6123077308996447e-10,
+    "residual_L1_over_inflow": 3.845813973766546e-10,
+    "slowing": 36.894147576695325,
+    "source_edges": 156
+   }
+  },
+  "rescaled/free/32/conservative": {
+   "MW": 87.47135736619211,
+   "bound_violation": 0.0,
+   "charge_max": 1.000000000000016,
+   "negative_MW": 0.0,
+   "negative_available": 0,
+   "negative_prices": 0,
+   "pocket_A": 44.722420145549556,
+   "pocket_MW": 0.0,
+   "station_relative": [
+    0.08660675653265869,
+    0.01578127316245215
+   ],
+   "used_fraction": 0.07017634210690958,
+   "used_n0m3": 0.39116358999643686,
+   "violation": 4.0939474033052647e-16
+  },
+  "rescaled/free/32/optimistic": {
+   "MW": 79.76557305563738,
+   "bound_violation": 0.0,
+   "charge_max": 1.0000000000000568,
+   "negative_MW": 0.0,
+   "negative_available": 0,
+   "negative_prices": 0,
+   "pocket_A": 41.155358057074174,
+   "pocket_MW": 0.0,
+   "station_relative": [
+    0.08660675653265898,
+    0.015781273162453438
+   ],
+   "used_fraction": 0.06788579447656316,
+   "used_n0m3": 0.3783960559921828,
+   "violation": 5.48172618408671e-16
+  },
+  "rescaled/free/64/conservative": {
+   "MW": 95.18218959872021,
+   "bound_violation": 0.0,
+   "charge_max": 1.0000000000000506,
+   "negative_MW": 0.0,
+   "negative_available": 0,
+   "negative_prices": 0,
+   "pocket_A": 40.26282053425534,
+   "pocket_MW": 0.0,
+   "station_relative": [
+    0.04438453622029322,
+    0.015781273162453296
+   ],
+   "used_fraction": 0.0650033254570368,
+   "used_n0m3": 0.362329146605345,
+   "violation": 6.609296443471635e-16
+  },
+  "rescaled/free/64/optimistic": {
+   "MW": 87.90189230220466,
+   "bound_violation": 0.0,
+   "charge_max": 1.000000000000025,
+   "negative_MW": 0.0,
+   "negative_available": 0,
+   "negative_prices": 0,
+   "pocket_A": 36.46772885767171,
+   "pocket_MW": 0.0,
+   "station_relative": [
+    0.046115673867334075,
+    0.01578127316245315
+   ],
+   "used_fraction": 0.06103541058106452,
+   "used_n0m3": 0.34021195182022723,
+   "violation": 3.2786273695961654e-16
+  },
+  "rescaled/paid/32/conservative": {
+   "MW": 113.96073542387684,
+   "bound_violation": 0.0,
+   "charge_max": 1.0000000000000104,
+   "negative_MW": 0.0,
+   "negative_available": 0,
+   "negative_prices": 0,
+   "pocket_A": 0.0,
+   "pocket_MW": 0.0,
+   "station_relative": [
+    0.08660675653265898,
+    0.015781273162452723
+   ],
+   "used_fraction": 0.0,
+   "used_n0m3": 0.0,
+   "violation": 2.393918396847994e-16
+  },
+  "rescaled/paid/32/optimistic": {
+   "MW": 89.37423472791208,
+   "bound_violation": 0.0,
+   "charge_max": 1.0000000000000149,
+   "negative_MW": 0.0,
+   "negative_available": 0,
+   "negative_prices": 0,
+   "pocket_A": 13.307999098997058,
+   "pocket_MW": 5.950148914201149,
+   "station_relative": [
+    0.08660675653265869,
+    0.015781273162453438
+   ],
+   "used_fraction": 0.031438881125456536,
+   "used_n0m3": 0.17524061866561663,
+   "violation": 1.5785983631388945e-16
+  },
+  "rescaled/paid/64/conservative": {
+   "MW": 125.10384822478608,
+   "bound_violation": 0.0,
+   "charge_max": 1.000000000000013,
+   "negative_MW": 0.0,
+   "negative_available": 0,
+   "negative_prices": 0,
+   "pocket_A": 0.0,
+   "pocket_MW": 0.0,
+   "station_relative": [
+    0.04764370138540724,
+    0.015781273162453008
+   ],
+   "used_fraction": 0.0,
+   "used_n0m3": 0.0,
+   "violation": 9.367506770274758e-17
+  },
+  "rescaled/paid/64/optimistic": {
+   "MW": 97.25745860087883,
+   "bound_violation": 0.0,
+   "charge_max": 1.0000000000000169,
+   "negative_MW": 0.0,
+   "negative_available": 0,
+   "negative_prices": 0,
+   "pocket_A": 12.992821804217199,
+   "pocket_MW": 6.567904405606939,
+   "station_relative": [
+    0.04834159940537231,
+    0.015781273162453008
+   ],
+   "used_fraction": 0.033499131377243994,
+   "used_n0m3": 0.18672447291884217,
+   "violation": 9.367506770274758e-17
+  },
+  "ridge": {
+   "bin20_m3": 6.896206849192968,
+   "cells": 256,
+   "ion_b": 59578,
+   "ion_rest": 18401,
+   "peak_kV": 180.0,
+   "ring": 72996
+  },
+  "units": {
+   "max_abs_f": 2.684864552904287e-10,
+   "max_delta_MW": 1.9170443010807503e-11,
+   "price_delta_MW": {
+    "rescaled/free/32/conservative": 1.9170443010807503e-11,
+    "rescaled/free/32/optimistic": 9.08073616301408e-12,
+    "rescaled/free/64/conservative": 1.8133050616597757e-11,
+    "rescaled/free/64/optimistic": 8.15703060652595e-12,
+    "rescaled/paid/32/conservative": 0.0,
+    "rescaled/paid/32/optimistic": 2.0179413695586845e-12,
+    "rescaled/paid/64/conservative": 0.0,
+    "rescaled/paid/64/optimistic": 3.637978807091713e-12
+   }
+  }
+ },
+ "sources": {
+  "findings/t298_pump_profile.json": "3af286558459749a9d019780461dcd1b30746f8dd3833b233107cce5a4769c04",
+  "findings/t300_veto_check.json": "36cac1dae1081f3efda9b5478e2817bb0292842bcc09ba34c2ffda4a2d73af7b",
+  "findings/t366_pocket_fill.json": "00e051427285473ff23c211d54152a4c374663c2d514f61678877c3ab70cf1c8",
+  "scripts/c17_batches.py": "ea3ee1c4252e643401a53bd369179dc8899e3a581b6d2b1c3e13bd62784ad4ce",
+  "scripts/t298_geometry.py": "e634beb6faafe41f30c199208efce5a08f4b8465e901c6e6e7b727fa4ea32682",
+  "scripts/t304_host.py": "a5a605a5cf760e34e7f86f98ae24c38d8ad60bdd9301c18b2a42f8e248eb8631",
+  "scripts/t322_charge.py": "6db056c218970ecf9145b48c359ef42778afed25f38098320bf67f27e7941d71",
+  "scripts/t325_charge_fit.py": "045cb8f8efcc72c00aa67b9882271ad82868f6e44873eb773c89bb7f1b5640a8",
+  "scripts/t354_split_plug.py": "65fbcfd08659f20a15f0518c01a179f7b5abac82ae5df778fb902fbe108ca01c",
+  "scripts/t364_exit_pocket_gate.py": "4f617cd928d367bdd0d28750a83d06a1b45d988e6f1753e466ba94f20bf7a111",
+  "scripts/t382_pocket_fill_recheck.py": "93ed4a79d6ec1c858deec1f92032ff9f5448fb0d8a085871a7a74897304d6007"
+ },
+ "state": "finished",
+ "test": "T-382"
+}

@@ -1,0 +1,115 @@
+{
+  "test": "T-232",
+  "status": "PRELIMINARY",
+  "sources": {
+    "scripts/t232_prompt.py": "f5e45fb1137ffd8857112b2e66c2d1a37bf80ed07b7bd97e60961e9bf2a46d55",
+    "scripts/t231_equilibrium.py": "c74c86b168460fb9e3307244cbc5e92f45afd4024f6b48adaa999d00cfbd59f1",
+    "scripts/t231_budget.py": "d621e6d2a58f00c04fd85eff87e116f7b3f4a67d6461eee362585ac902628dad",
+    "findings/t231_equilibrium.json": "b521e6ca51524869e9680e3b897efaa4717c20b0d8c3c1ad03f8ac993bdb0b0b",
+    "findings/t231_budget.json": "5270877681ec5da9283d7d0a3e1d0fde46e6a439bbc93fa0cb0bd694751afa44"
+  },
+  "rows": [
+    {
+      "B_T": 3.0,
+      "F": 0.3675689697265625,
+      "refinements": [
+        {
+          "n_steps": 25000,
+          "dt_s": 2e-10,
+          "count": 65536,
+          "hits": [
+            6024,
+            6015,
+            6021,
+            6021
+          ],
+          "F_small": 0.36767578125,
+          "F": 0.3674468994140625,
+          "pushes": 1065692187,
+          "kernel_s": 0.599154199793702,
+          "pushes_per_s": 1778660964.6847744,
+          "max_energy": 5.540012892879531e-14,
+          "max_angular": 3.381583402328068e-05
+        },
+        {
+          "n_steps": 50000,
+          "dt_s": 1e-10,
+          "count": 65536,
+          "hits": [
+            6030,
+            6013,
+            6019,
+            6027
+          ],
+          "F_small": 0.3680419921875,
+          "F": 0.3675689697265625,
+          "pushes": 2131053950,
+          "kernel_s": 1.166225200111512,
+          "pushes_per_s": 1827309125.026824,
+          "max_energy": 7.205347429817266e-14,
+          "max_angular": 8.454126221751767e-06
+        }
+      ],
+      "max_shift": 0.0004730224609375,
+      "required_fraction": 0.41507321850798357,
+      "immediate_loss_margin": 0.217357811765454,
+      "immediate_loss_model": "survives prompt screen",
+      "max_reference_error_m": 5.1668267994239634e-06
+    },
+    {
+      "B_T": 4.0,
+      "F": 0.1988677978515625,
+      "refinements": [
+        {
+          "n_steps": 25000,
+          "dt_s": 2e-10,
+          "count": 65536,
+          "hits": [
+            3279,
+            3296,
+            3227,
+            3226
+          ],
+          "F_small": 0.20013427734375,
+          "F": 0.19879150390625,
+          "pushes": 1351762108,
+          "kernel_s": 0.5900602994952351,
+          "pushes_per_s": 2290888082.381343,
+          "max_energy": 4.6851411639181606e-14,
+          "max_angular": 4.6209369380945675e-05
+        },
+        {
+          "n_steps": 50000,
+          "dt_s": 1e-10,
+          "count": 65536,
+          "hits": [
+            3287,
+            3310,
+            3208,
+            3228
+          ],
+          "F_small": 0.20062255859375,
+          "F": 0.1988677978515625,
+          "pushes": 2703418531,
+          "kernel_s": 1.1671460999932606,
+          "pushes_per_s": 2316264031.568636,
+          "max_energy": 6.872280522429719e-14,
+          "max_angular": 1.1552278374055983e-05
+        }
+      ],
+      "max_shift": 0.0017547607421875,
+      "required_fraction": 0.048708979513096384,
+      "immediate_loss_margin": 0.7524232226353411,
+      "immediate_loss_model": "survives prompt screen",
+      "max_reference_error_m": 7.752896337113286e-06
+    }
+  ],
+  "horizon_s": 5e-06,
+  "gpu": "NVIDIA GeForce RTX 4060 Ti",
+  "warp": "1.20.0",
+  "forecasts": {
+    "over_five_pct": true,
+    "lower_at_4T": true
+  },
+  "scope": "First outward crossing by 5 microseconds. No exterior, collisions or deposition."
+}

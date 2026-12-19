@@ -1,0 +1,7 @@
+A mirror can hold ions along the field while the whole column slips sideways. An anchor must push the column back. Schematic, not to scale.
+A cross-section shows the column slipping sideways. A return arrow points towards its original centre. The labels name alternative restraints.
+[report/dossiers/07_anchors.md:13]
+[report/dossiers/07_anchors.md:11]
+[report/dossiers/07_anchors.md:15]
+[report/dossiers/07_anchors.md:37]
+[report/dossiers/07_anchors.md:41]

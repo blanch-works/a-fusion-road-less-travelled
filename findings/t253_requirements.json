@@ -1,0 +1,29 @@
+{
+ "test": "T-253",
+ "sources": {
+  "t243_budget.json": "fed73ab810cbd16d60686209cc3553634f83d308c0910406212f1574ab7c036d",
+  "t251_short_mirror.json": "b3beb3590ce90c49d10c5b40f23a0ad0fd348f28043a6c1b95611c799766e4c8",
+  "t252_barrier.json": "45239876f4e33d4514cd9d8ca21054da0e023ce129685c5d017b04f4919dfaf0",
+  "t253_requirements.py": "0759d64fa4338407b4270c24762c091d7b472b73e2dbe636c4b86ae76a78edb7"
+ },
+ "rows": {
+  "nominal": {
+   "total_pumped_A": 1416.0915002675986,
+   "local_fraction_at_70": 0.0,
+   "local_A_both_ends": 0.0,
+   "end_required_deposition": 0.6397403763465538,
+   "prompt_intact_at_edge": 0.8225101110371824,
+   "prompt_intact_at_wall": 0.9016175939467274,
+   "core_return_fraction_optimistic": 0.0
+  },
+  "upper": {
+   "total_pumped_A": 1907.9854176743927,
+   "local_fraction_at_70": 0.28505023254001693,
+   "local_A_both_ends": 543.871686991047,
+   "end_required_deposition": 0.8432897704335989,
+   "prompt_intact_at_edge": 0.8225101110371824,
+   "prompt_intact_at_wall": 0.9016175939467274,
+   "core_return_fraction_optimistic": 0.26267628082891803
+  }
+ }
+}

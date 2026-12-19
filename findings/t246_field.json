@@ -1,0 +1,197 @@
+{
+ "test": "T-246",
+ "sources": {
+  "t243_pump.json": "0333212089d276666adb554b455bec9e3ecb7e567c12061bbf3b3d55b1c43857",
+  "t244_charge.json": "95f7459ea997f7edb8833dc6c4ca6ba56fc8619fd5dbc6d1ae2aed4c56c95f98",
+  "t245_size.json": "5e434b6c6a48017e0880e9a45ea9291301c746ad5b0e29470e67e66afdb4889a",
+  "t246_field.py": "e5221bc3d12772e00c1159f6f5512ac7cb3c23f768806c89714b44a3a161a19f"
+ },
+ "rows": [
+  {
+   "fusion_GW": 1,
+   "a_m": 0.23732267193428197,
+   "B_plasma_T": 4.0,
+   "B_throat_T": 20.0,
+   "B_barrier_T": 1.2,
+   "beta_vac": 0.2319527210530494,
+   "alpha_required": 0.5789567434802971,
+   "alpha": {
+    "rho_m": 0.06735039249027783,
+    "a_over_rho": 3.5237013944430986,
+    "edge_births": 0.8130172540393866,
+    "intact": 0.5250428456430839,
+    "in_1m_wall": 0.9016175939467274,
+    "edge_positive_margin": false,
+    "wall_positive_margin": true
+   },
+   "transport": {
+    "chi_limit_a": 0.01328413280392466,
+    "chi_limit_tenth": 0.001328413280392466,
+    "ion_classical": 0.002283621657239279,
+    "gyro_Bohm": 220.91244058341314,
+    "Bohm": 468.75,
+    "ratio_to_gB": 6.0133022698234034e-05,
+    "classical_W_m2": 9250.102985032025,
+    "gB_W_m2": 894834229.4764043,
+    "ion_tau_s": 0.04279589582133063,
+    "ion_mfp_m": 45916.12668988235,
+    "rho_i_m": 0.006990337421703854
+   }
+  },
+  {
+   "fusion_GW": 1,
+   "a_m": 0.23732267193428197,
+   "B_plasma_T": 5.0,
+   "B_throat_T": 25.0,
+   "B_barrier_T": 1.5,
+   "beta_vac": 0.16197514903624663,
+   "alpha_required": 0.5789567434802971,
+   "alpha": {
+    "rho_m": 0.05388031399222226,
+    "a_over_rho": 4.404626743053873,
+    "edge_births": 0.7019582375028257,
+    "intact": 0.591887691885729,
+    "in_1m_wall": 0.9016175939467274,
+    "edge_positive_margin": true,
+    "wall_positive_margin": true
+   },
+   "transport": {
+    "chi_limit_a": 0.01328413280392466,
+    "chi_limit_tenth": 0.001328413280392466,
+    "ion_classical": 0.0014615178606331382,
+    "gyro_Bohm": 141.38396197338437,
+    "Bohm": 375.0,
+    "ratio_to_gB": 9.39578479659907e-05,
+    "classical_W_m2": 5920.065910420494,
+    "gB_W_m2": 572693906.8648986,
+    "ion_tau_s": 0.04279589582133063,
+    "ion_mfp_m": 45916.12668988235,
+    "rho_i_m": 0.0055922699373630825
+   }
+  },
+  {
+   "fusion_GW": 1,
+   "a_m": 0.23732267193428197,
+   "B_plasma_T": 10.0,
+   "B_throat_T": 50.0,
+   "B_barrier_T": 3.0,
+   "beta_vac": 0.046093259149262794,
+   "alpha_required": 0.5789567434802971,
+   "alpha": {
+    "rho_m": 0.02694015699611113,
+    "a_over_rho": 8.809253486107746,
+    "edge_births": 0.40252355302272924,
+    "intact": 0.7382825394981445,
+    "in_1m_wall": 0.9016175939467274,
+    "edge_positive_margin": true,
+    "wall_positive_margin": true
+   },
+   "transport": {
+    "chi_limit_a": 0.01328413280392466,
+    "chi_limit_tenth": 0.001328413280392466,
+    "ion_classical": 0.00036537946515828454,
+    "gyro_Bohm": 35.34599049334609,
+    "Bohm": 187.5,
+    "ratio_to_gB": 0.0003758313918639628,
+    "classical_W_m2": 1480.0164776051236,
+    "gB_W_m2": 143173476.71622464,
+    "ion_tau_s": 0.04279589582133063,
+    "ion_mfp_m": 45916.12668988235,
+    "rho_i_m": 0.0027961349686815413
+   }
+  },
+  {
+   "fusion_GW": 3,
+   "a_m": 0.4110549255781768,
+   "B_plasma_T": 4.0,
+   "B_throat_T": 20.0,
+   "B_barrier_T": 1.2,
+   "beta_vac": 0.2319527210530494,
+   "alpha_required": 0.5789567434802971,
+   "alpha": {
+    "rho_m": 0.06735039249027783,
+    "a_over_rho": 6.103229845876747,
+    "edge_births": 0.5480064486712797,
+    "intact": 0.6712842573781865,
+    "in_1m_wall": 0.9016175939467274,
+    "edge_positive_margin": true,
+    "wall_positive_margin": true
+   },
+   "transport": {
+    "chi_limit_a": 0.03985239841177397,
+    "chi_limit_tenth": 0.0039852398411773975,
+    "ion_classical": 0.002283621657239279,
+    "gyro_Bohm": 127.54385703817078,
+    "Bohm": 468.75,
+    "ratio_to_gB": 0.0003124603515781016,
+    "classical_W_m2": 5340.549448440001,
+    "gB_W_m2": 298278076.4921348,
+    "ion_tau_s": 0.04279589582133063,
+    "ion_mfp_m": 45916.12668988235,
+    "rho_i_m": 0.006990337421703854
+   }
+  },
+  {
+   "fusion_GW": 3,
+   "a_m": 0.4110549255781768,
+   "B_plasma_T": 5.0,
+   "B_throat_T": 25.0,
+   "B_barrier_T": 1.5,
+   "beta_vac": 0.16197514903624663,
+   "alpha_required": 0.5789567434802971,
+   "alpha": {
+    "rho_m": 0.05388031399222226,
+    "a_over_rho": 7.629037307345934,
+    "edge_births": 0.4555866370274626,
+    "intact": 0.7145275568858668,
+    "in_1m_wall": 0.9016175939467274,
+    "edge_positive_margin": true,
+    "wall_positive_margin": true
+   },
+   "transport": {
+    "chi_limit_a": 0.03985239841177397,
+    "chi_limit_tenth": 0.0039852398411773975,
+    "ion_classical": 0.0014615178606331382,
+    "gyro_Bohm": 81.62806850442928,
+    "Bohm": 375.0,
+    "ratio_to_gB": 0.0004882192993407839,
+    "classical_W_m2": 3417.951647001599,
+    "gB_W_m2": 190897968.9549662,
+    "ion_tau_s": 0.04279589582133063,
+    "ion_mfp_m": 45916.12668988235,
+    "rho_i_m": 0.0055922699373630825
+   }
+  },
+  {
+   "fusion_GW": 3,
+   "a_m": 0.4110549255781768,
+   "B_plasma_T": 10.0,
+   "B_throat_T": 50.0,
+   "B_barrier_T": 3.0,
+   "beta_vac": 0.046093259149262794,
+   "alpha_required": 0.5789567434802971,
+   "alpha": {
+    "rho_m": 0.02694015699611113,
+    "a_over_rho": 15.258074614691868,
+    "edge_births": 0.2449747966041701,
+    "intact": 0.8052492076102692,
+    "in_1m_wall": 0.9016175939467274,
+    "edge_positive_margin": true,
+    "wall_positive_margin": true
+   },
+   "transport": {
+    "chi_limit_a": 0.03985239841177397,
+    "chi_limit_tenth": 0.0039852398411773975,
+    "ion_classical": 0.00036537946515828454,
+    "gyro_Bohm": 20.40701712610732,
+    "Bohm": 187.5,
+    "ratio_to_gB": 0.0019528771973631356,
+    "classical_W_m2": 854.4879117503998,
+    "gB_W_m2": 47724492.23874155,
+    "ion_tau_s": 0.04279589582133063,
+    "ion_mfp_m": 45916.12668988235,
+    "rho_i_m": 0.0027961349686815413
+   }
+  }
+ ]
+}

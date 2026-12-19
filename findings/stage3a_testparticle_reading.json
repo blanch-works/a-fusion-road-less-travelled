@@ -1,0 +1,484 @@
+{
+ "metadata": {
+  "description": "Reading of the S3 single-crossing results: fluctuation identity, power throughput, phase-memory estimate",
+  "inputs": [
+   "findings/stage3a_testparticle.json",
+   "findings/stage3a_g6a_checks.json"
+  ],
+  "fusion_power_density_W_m3": 859999.9999999999,
+  "sigma_v_m3_s": 4.850183251139654e-22,
+  "n_p_m3": 8.5e+19,
+  "n_B_m3": 1.5e+19,
+  "E_fus_MeV": 8.68
+ },
+ "cases": {
+  "B5-L10": {
+   "species": "B11",
+   "L_m": 10.0,
+   "sigma_z_m": 0.224,
+   "E0_sat_V_m": 2000000.0,
+   "steps_per_Tp": 140,
+   "rows": [
+    {
+     "a": 0.125,
+     "mean_dK_over_T": 9.091994709596804e-06,
+     "se_dK_over_T": 1.2171242243874921e-06,
+     "half_mean_dK2_over_T2": 9.038225550717823e-06,
+     "identity_ratio": 1.0059490835426994,
+     "P_ion_W_m2": 8481791.09002681,
+     "P_e_W_m2": 80315.93709997267,
+     "ion_to_electron": 105.60533060168575,
+     "ion_to_electron_se": 14.137140441149848
+    },
+    {
+     "a": 0.25,
+     "mean_dK_over_T": 0.0001455603926304924,
+     "se_dK_over_T": 1.9708042163410745e-05,
+     "half_mean_dK2_over_T2": 0.00014449219304887905,
+     "identity_ratio": 1.0073927840603263,
+     "P_ion_W_m2": 135791196.6194781,
+     "P_e_W_m2": 321263.7483998906,
+     "ion_to_electron": 422.67824270808495,
+     "ion_to_electron_se": 57.22820939342722
+    },
+    {
+     "a": 0.5,
+     "mean_dK_over_T": 0.00235936780943066,
+     "se_dK_over_T": 0.00035171419567716315,
+     "half_mean_dK2_over_T2": 0.002316844725721767,
+     "identity_ratio": 1.018353877252454,
+     "P_ion_W_m2": 2201020293.489864,
+     "P_e_W_m2": 1285054.9935995627,
+     "ion_to_electron": 1712.7829582799366,
+     "ion_to_electron_se": 255.32690500102555
+    },
+    {
+     "a": 1.0,
+     "mean_dK_over_T": 0.03554511360762604,
+     "se_dK_over_T": 0.005782093805133483,
+     "half_mean_dK2_over_T2": 0.037639604042191424,
+     "identity_ratio": 0.9443540789584928,
+     "P_ion_W_m2": 33159525221.998627,
+     "P_e_W_m2": 5140219.974398251,
+     "ion_to_electron": 6450.993418016222,
+     "ion_to_electron_se": 1049.3776863682851
+    },
+    {
+     "a": 2.0,
+     "mean_dK_over_T": 0.16406620336710093,
+     "se_dK_over_T": 0.01856520586411256,
+     "half_mean_dK2_over_T2": 0.23653227987223932,
+     "identity_ratio": 0.6936313447607224,
+     "P_ion_W_m2": 153055001277.63654,
+     "P_e_W_m2": 20560879.897593003,
+     "ion_to_electron": 7443.990823347701,
+     "ion_to_electron_se": 842.3381491725735
+    }
+   ],
+   "c_ion_W_m2": 34886399541.17219,
+   "c_e_W_m2": 5140219.974398251,
+   "ion_to_electron_per_a2": 6786.946806737824,
+   "a_where_ratio_is_20": 0.05428474163114766,
+   "P_where_ratio_is_20_W_m2": 318094.78558222955,
+   "column_length_for_ratio_20_m": 0.36987765765375535,
+   "throughput": [
+    {
+     "label": "all alpha power of a column 2L long",
+     "P_ch_W_m2": 17199999.999999996,
+     "a": 0.1487639184171139,
+     "E0_V_m": 297527.8368342278,
+     "ion_to_electron": 150.19990692632743,
+     "ion_share": 0.9933862393150331
+    },
+    {
+     "label": "half of it",
+     "P_ch_W_m2": 8599999.999999998,
+     "a": 0.12500911644673324,
+     "E0_V_m": 250018.23289346648,
+     "ion_to_electron": 106.06151262910018,
+     "ion_share": 0.9906595752717938
+    },
+    {
+     "label": "a fifth of it",
+     "P_ch_W_m2": 3440000.0,
+     "a": 0.0992806418051789,
+     "E0_V_m": 198561.2836103578,
+     "ion_to_electron": 66.89653099025757,
+     "ion_share": 0.9852717070310486
+    },
+    {
+     "label": "a twentieth of it",
+     "P_ch_W_m2": 860000.0,
+     "a": 0.06994210032417726,
+     "E0_V_m": 139884.2006483545,
+     "ion_to_electron": 33.20104742259782,
+     "ion_share": 0.970761129399234
+    }
+   ],
+   "resonance": {
+    "j": 11,
+    "delta": 0.0013389394886849093,
+    "z_res_m": 0.3659152208756708,
+    "z_res_over_sigma_z": 1.633550093194959
+   },
+   "phase_memory_estimate": {
+    "dPhi_rad_between_crossings": -16422.88924237207,
+    "rms_kick_over_T_at_a1": 0.2722848347284449,
+    "K_s_per_a2": 6707.555524684253,
+    "a_threshold": 0.012210061791630838,
+    "K_s_at_full_alpha_power": 148.44292200884288
+   }
+  },
+  "B5-L5": {
+   "species": "B11",
+   "L_m": 5.0,
+   "sigma_z_m": 0.138,
+   "E0_sat_V_m": 2000000.0,
+   "steps_per_Tp": 140,
+   "rows": [
+    {
+     "a": 0.125,
+     "mean_dK_over_T": 4.02940520260439e-06,
+     "se_dK_over_T": 5.498634553929935e-07,
+     "half_mean_dK2_over_T2": 4.078520852756473e-06,
+     "identity_ratio": 0.9879574846064871,
+     "P_ion_W_m2": 3758974.156626318,
+     "P_e_W_m2": 294525.917299007,
+     "ion_to_electron": 12.762795855449804,
+     "ion_to_electron_se": 1.7416453984367426
+    },
+    {
+     "a": 0.25,
+     "mean_dK_over_T": 6.449708626248674e-05,
+     "se_dK_over_T": 8.837021090762888e-06,
+     "half_mean_dK2_over_T2": 6.503227349862328e-05,
+     "identity_ratio": 0.9917704363180864,
+     "P_ion_W_m2": 60168404.081496686,
+     "P_e_W_m2": 1178103.6691960276,
+     "ion_to_electron": 51.07224911926245,
+     "ion_to_electron_se": 6.997626850658561
+    },
+    {
+     "a": 0.5,
+     "mean_dK_over_T": 0.0010370454726811268,
+     "se_dK_over_T": 0.00014775600391861597,
+     "half_mean_dK2_over_T2": 0.0010298861506754168,
+     "identity_ratio": 1.0069515664435478,
+     "P_ion_W_m2": 967444805.1377598,
+     "P_e_W_m2": 4712414.676784111,
+     "ion_to_electron": 205.2970444014431,
+     "ion_to_electron_se": 29.25028043238663
+    },
+    {
+     "a": 1.0,
+     "mean_dK_over_T": 0.01515452996178701,
+     "se_dK_over_T": 0.0024234993956168227,
+     "half_mean_dK2_over_T2": 0.01484868988634525,
+     "identity_ratio": 1.0205971084171546,
+     "P_ion_W_m2": 14137443026.419178,
+     "P_e_W_m2": 18849658.707136445,
+     "ion_to_electron": 750.0105570116646,
+     "ion_to_electron_se": 119.94104312092237
+    },
+    {
+     "a": 2.0,
+     "mean_dK_over_T": 0.1256680829313471,
+     "se_dK_over_T": 0.01577955888315714,
+     "half_mean_dK2_over_T2": 0.16271904913646779,
+     "identity_ratio": 0.7723009911762261,
+     "P_ion_W_m2": 117233947021.85419,
+     "P_e_W_m2": 75398634.8285458,
+     "ion_to_electron": 1554.8550353523062,
+     "ion_to_electron_se": 195.23594227596047
+    }
+   ],
+   "c_ion_W_m2": 15424893230.378561,
+   "c_e_W_m2": 18849658.70713645,
+   "ion_to_electron_per_a2": 818.3115392184116,
+   "a_where_ratio_is_20": 0.1563347992056246,
+   "P_where_ratio_is_20_W_m2": 9674624.244647564,
+   "column_length_for_ratio_20_m": 11.249563075171588,
+   "throughput": [
+    {
+     "label": "all alpha power of a column 2L long",
+     "P_ch_W_m2": 8599999.999999998,
+     "a": 0.15168777761001195,
+     "E0_V_m": 303375.5552200239,
+     "ion_to_electron": 18.82867903732233,
+     "ion_share": 0.9495679970351146
+    },
+    {
+     "label": "half of it",
+     "P_ch_W_m2": 4299999.999999999,
+     "a": 0.12687227396869238,
+     "E0_V_m": 253744.54793738478,
+     "ion_to_electron": 13.172012165877847,
+     "ion_share": 0.9294383896728713
+    },
+    {
+     "label": "a fifth of it",
+     "P_ch_W_m2": 1720000.0,
+     "a": 0.09983179038072054,
+     "E0_V_m": 199663.5807614411,
+     "ion_to_electron": 8.155608971387554,
+     "ion_share": 0.8907773362618339
+    },
+    {
+     "label": "a twentieth of it",
+     "P_ch_W_m2": 430000.0,
+     "a": 0.06858638375944233,
+     "E0_V_m": 137172.76751888465,
+     "ion_to_electron": 3.849412795584156,
+     "ion_share": 0.7937894664462068
+    }
+   ],
+   "resonance": {
+    "j": 11,
+    "delta": 0.0019508542711950128,
+    "z_res_m": 0.22084237994523453,
+    "z_res_over_sigma_z": 1.6003071010524241
+   },
+   "phase_memory_estimate": {
+    "dPhi_rad_between_crossings": -8191.237579765338,
+    "rms_kick_over_T_at_a1": 0.181538857607988,
+    "K_s_per_a2": 2230.5418689393296,
+    "a_threshold": 0.02117360515759296,
+    "K_s_at_full_alpha_power": 51.32294354504784
+   }
+  },
+  "P7-L10": {
+   "species": "p",
+   "L_m": 10.0,
+   "sigma_z_m": 0.231,
+   "E0_sat_V_m": 5000000.0,
+   "steps_per_Tp": 280,
+   "rows": [
+    {
+     "a": 0.125,
+     "mean_dK_over_T": 1.0753261835520712e-06,
+     "se_dK_over_T": 1.8503782474476353e-07,
+     "half_mean_dK2_over_T2": 1.0685415507423913e-06,
+     "identity_ratio": 1.0063494328367166,
+     "P_ion_W_m2": 18790908.947339624,
+     "P_e_W_m2": 230199.58347511626,
+     "ion_to_electron": 81.62877040727075,
+     "ion_to_electron_se": 14.04635202209758
+    },
+    {
+     "a": 0.25,
+     "mean_dK_over_T": 1.7247181812387664e-05,
+     "se_dK_over_T": 2.992177001145792e-06,
+     "half_mean_dK2_over_T2": 1.7143949059983493e-05,
+     "identity_ratio": 1.006021527014749,
+     "P_ion_W_m2": 301387828.1697165,
+     "P_e_W_m2": 920798.333900465,
+     "ion_to_electron": 327.3114395125474,
+     "ion_to_electron_se": 56.78456759920847
+    },
+    {
+     "a": 0.5,
+     "mean_dK_over_T": 0.0002798078019218149,
+     "se_dK_over_T": 5.078263393877182e-05,
+     "half_mean_dK2_over_T2": 0.00027856993669689696,
+     "identity_ratio": 1.004443642553808,
+     "P_ion_W_m2": 4889533063.63293,
+     "P_e_W_m2": 3683193.3356018597,
+     "ion_to_electron": 1327.5254970654278,
+     "ion_to_electron_se": 240.93410154695107
+    },
+    {
+     "a": 1.0,
+     "mean_dK_over_T": 0.00483024527084531,
+     "se_dK_over_T": 0.0010587833604741297,
+     "half_mean_dK2_over_T2": 0.004889402565179873,
+     "identity_ratio": 0.9879009155932763,
+     "P_ion_W_m2": 84406666987.27039,
+     "P_e_W_m2": 14732773.34240744,
+     "ion_to_electron": 5729.177054825832,
+     "ion_to_electron_se": 1255.8280159131975
+    },
+    {
+     "a": 2.0,
+     "mean_dK_over_T": 0.06160985595533362,
+     "se_dK_over_T": 0.010459818176501432,
+     "half_mean_dK2_over_T2": 0.06445315311710083,
+     "identity_ratio": 0.9558858329769934,
+     "P_ion_W_m2": 1076608392154.2712,
+     "P_e_W_m2": 58931093.36962976,
+     "ion_to_electron": 18268.93632197741,
+     "ion_to_electron_se": 3101.6101116111067
+    }
+   ],
+   "c_ion_W_m2": 77426088484.52147,
+   "c_e_W_m2": 14732773.34240744,
+   "ion_to_electron_per_a2": 5255.364124937355,
+   "a_where_ratio_is_20": 0.061689832605191744,
+   "P_where_ratio_is_20_W_m2": 1177418.853709758,
+   "column_length_for_ratio_20_m": 1.369091690360184,
+   "throughput": [
+    {
+     "label": "all alpha power of a column 2L long",
+     "P_ch_W_m2": 17199999.999999996,
+     "a": 0.12169540234623677,
+     "E0_V_m": 608477.0117311839,
+     "ion_to_electron": 77.83073896079664,
+     "ion_share": 0.9873145930993072
+    },
+    {
+     "label": "half of it",
+     "P_ch_W_m2": 8599999.999999998,
+     "a": 0.1021980335395986,
+     "E0_V_m": 510990.167697993,
+     "ion_to_electron": 54.889325082295706,
+     "ion_share": 0.9821074955096072
+    },
+    {
+     "label": "a fifth of it",
+     "P_ch_W_m2": 3440000.0,
+     "a": 0.08106220755260003,
+     "E0_V_m": 405311.0377630002,
+     "ion_to_electron": 34.53342594193284,
+     "ion_share": 0.9718574842281136
+    },
+    {
+     "label": "a twentieth of it",
+     "P_ch_W_m2": 860000.0,
+     "a": 0.05691211243730733,
+     "E0_V_m": 284560.56218653667,
+     "ion_to_electron": 17.0220641851131,
+     "ion_share": 0.944512460408057
+    }
+   ],
+   "resonance": {
+    "j": 7,
+    "delta": 0.004439999999410915,
+    "z_res_m": 0.6663332499141038,
+    "z_res_over_sigma_z": 2.884559523437679
+   },
+   "phase_memory_estimate": {
+    "dPhi_rad_between_crossings": -6823.17038824152,
+    "rms_kick_over_T_at_a1": 0.09441524227740297,
+    "K_s_per_a2": 966.3169279587373,
+    "a_threshold": 0.03216919595764028,
+    "K_s_at_full_alpha_power": 14.310932370314479
+   }
+  },
+  "P7-L5": {
+   "species": "p",
+   "L_m": 5.0,
+   "sigma_z_m": 0.127,
+   "E0_sat_V_m": 5000000.0,
+   "steps_per_Tp": 280,
+   "rows": [
+    {
+     "a": 0.125,
+     "mean_dK_over_T": 8.761282162548045e-07,
+     "se_dK_over_T": 1.5011152764130253e-07,
+     "half_mean_dK2_over_T2": 8.781066352932457e-07,
+     "identity_ratio": 0.9977469489935235,
+     "P_ion_W_m2": 15310001.55083818,
+     "P_e_W_m2": 616979.7277880145,
+     "ion_to_electron": 24.814432081467807,
+     "ion_to_electron_se": 4.25158354472761
+    },
+    {
+     "a": 0.25,
+     "mean_dK_over_T": 1.403997552811517e-05,
+     "se_dK_over_T": 2.4209469886999742e-06,
+     "half_mean_dK2_over_T2": 1.4071146222583939e-05,
+     "identity_ratio": 0.9977847792940464,
+     "P_ion_W_m2": 245343139.41860175,
+     "P_e_W_m2": 2467918.911152058,
+     "ion_to_electron": 99.41296624858401,
+     "ion_to_electron_se": 17.14201857369985
+    },
+    {
+     "a": 0.5,
+     "mean_dK_over_T": 0.00022698033276823462,
+     "se_dK_over_T": 4.036983336237186e-05,
+     "half_mean_dK2_over_T2": 0.00022698286939565475,
+     "identity_ratio": 0.9999888245865123,
+     "P_ion_W_m2": 3966393482.390463,
+     "P_e_W_m2": 9871675.644608231,
+     "ion_to_electron": 401.7953613130361,
+     "ion_to_electron_se": 71.4617499417609
+    },
+    {
+     "a": 1.0,
+     "mean_dK_over_T": 0.0037741554433478263,
+     "se_dK_over_T": 0.0007772068526089169,
+     "half_mean_dK2_over_T2": 0.0038362420162133364,
+     "identity_ratio": 0.9838157831015066,
+     "P_ion_W_m2": 65951905918.248314,
+     "P_e_W_m2": 39486702.578432925,
+     "ion_to_electron": 1670.2307767341988,
+     "ion_to_electron_se": 343.948420938554
+    },
+    {
+     "a": 2.0,
+     "mean_dK_over_T": 0.0487591239066266,
+     "se_dK_over_T": 0.008498620742731638,
+     "half_mean_dK2_over_T2": 0.05082042083907866,
+     "identity_ratio": 0.9594395934071642,
+     "P_ion_W_m2": 852046822346.444,
+     "P_e_W_m2": 157946810.31373173,
+     "ion_to_electron": 5394.517436939769,
+     "ion_to_electron_se": 940.2539281550371
+    }
+   ],
+   "c_ion_W_m2": 62982528753.091515,
+   "c_e_W_m2": 39486702.57843293,
+   "ion_to_electron_per_a2": 1595.031355884643,
+   "a_where_ratio_is_20": 0.11197740152244715,
+   "P_where_ratio_is_20_W_m2": 10397547.999138683,
+   "column_length_for_ratio_20_m": 12.090172092021726,
+   "throughput": [
+    {
+     "label": "all alpha power of a column 2L long",
+     "P_ch_W_m2": 8599999.999999998,
+     "a": 0.10665838902950922,
+     "E0_V_m": 533291.9451475461,
+     "ion_to_electron": 18.145095765758775,
+     "ion_share": 0.9477673022775623
+    },
+    {
+     "label": "half of it",
+     "P_ch_W_m2": 4299999.999999999,
+     "a": 0.0891919979166536,
+     "E0_V_m": 445959.989583268,
+     "ion_to_electron": 12.688813368046342,
+     "ion_share": 0.9269476489222733
+    },
+    {
+     "label": "a fifth of it",
+     "P_ch_W_m2": 1720000.0,
+     "a": 0.070155090943983,
+     "E0_V_m": 350775.45471991505,
+     "ion_to_electron": 7.850324498057736,
+     "ion_share": 0.8870097926669857
+    },
+    {
+     "label": "a twentieth of it",
+     "P_ch_W_m2": 430000.0,
+     "a": 0.04814739465053441,
+     "E0_V_m": 240736.97325267203,
+     "ion_to_electron": 3.69755640887836,
+     "ion_share": 0.7871233652223943
+    }
+   ],
+   "resonance": {
+    "j": 7,
+    "delta": 0.004679999999410711,
+    "z_res_m": 0.34205262750820636,
+    "z_res_over_sigma_z": 2.693327775655168
+   },
+   "phase_memory_estimate": {
+    "dPhi_rad_between_crossings": -3408.250854462077,
+    "rms_kick_over_T_at_a1": 0.08522588703358241,
+    "K_s_per_a2": 435.7068034567436,
+    "a_threshold": 0.04790742510240508,
+    "K_s_at_full_alpha_power": 4.956605802981486
+   }
+  }
+ }
+}

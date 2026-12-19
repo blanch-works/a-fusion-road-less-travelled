@@ -1,0 +1,643 @@
+{
+  "test": "T-221",
+  "status": "PRELIMINARY",
+  "t217_sha256": "868e3edfea4e2165408908347d154ac4e2a5ece672b41581029b2365c14e1492",
+  "rows": [
+    {
+      "B_T": 2.0,
+      "profile": "uniform",
+      "case": "Q10",
+      "excluded_width_m": 0.176,
+      "memo_s": 0.578,
+      "assumed_side_W_m2": 1548869.4721313347,
+      "total": {
+        "required_fraction": 0.889906648296642,
+        "full_deposition_margin_W": 12247138.470437527,
+        "offered_s": 0.578,
+        "reserve": 0.0,
+        "required_nonradiative_W": 145977508.65051904,
+        "fusion_W": 559394456.0806911,
+        "active_radius_m": 1.0
+      },
+      "side": {
+        "required_fraction": 1.2179659994551706,
+        "full_deposition_margin_W": -24247238.692192227,
+        "offered_s": 0.578,
+        "reserve": 0.2,
+        "required_nonradiative_W": 182471885.8131488,
+        "fusion_W": 559394456.0806911,
+        "active_radius_m": 1.0
+      },
+      "reduced_side": {
+        "required_fraction": 1.5683206463235024,
+        "full_deposition_margin_W": -42926095.90643601,
+        "offered_s": 0.476272,
+        "reserve": 0.2,
+        "required_nonradiative_W": 150356833.91003463,
+        "fusion_W": 379815410.2118434,
+        "active_radius_m": 0.8240000000000001
+      }
+    },
+    {
+      "B_T": 2.0,
+      "profile": "uniform",
+      "case": "ignition",
+      "excluded_width_m": 0.176,
+      "memo_s": 0.578,
+      "assumed_side_W_m2": 1548869.4721313347,
+      "total": {
+        "required_fraction": 1.392763791153785,
+        "full_deposition_margin_W": -43692307.137631595,
+        "offered_s": 0.578,
+        "reserve": 0.0,
+        "required_nonradiative_W": 145977508.65051904,
+        "fusion_W": 559394456.0806911,
+        "active_radius_m": 1.0
+      },
+      "side": {
+        "required_fraction": 1.7208231423123137,
+        "full_deposition_margin_W": -80186684.30026135,
+        "offered_s": 0.578,
+        "reserve": 0.2,
+        "required_nonradiative_W": 182471885.8131488,
+        "fusion_W": 559394456.0806911,
+        "active_radius_m": 1.0
+      },
+      "reduced_side": {
+        "required_fraction": 2.0711777891806453,
+        "full_deposition_margin_W": -80907636.92762035,
+        "offered_s": 0.476272,
+        "reserve": 0.2,
+        "required_nonradiative_W": 150356833.91003463,
+        "fusion_W": 379815410.2118434,
+        "active_radius_m": 0.8240000000000001
+      }
+    },
+    {
+      "B_T": 2.0,
+      "profile": "peaked",
+      "case": "Q10",
+      "excluded_width_m": 0.176,
+      "memo_s": 0.578,
+      "assumed_side_W_m2": 1548869.4721313342,
+      "total": {
+        "required_fraction": 0.8631262931000269,
+        "full_deposition_margin_W": 15543485.285457522,
+        "offered_s": 0.578,
+        "reserve": 0.0,
+        "required_nonradiative_W": 145977508.650519,
+        "fusion_W": 571048507.2490389,
+        "active_radius_m": 1.0
+      },
+      "side": {
+        "required_fraction": 1.1844905554594019,
+        "full_deposition_margin_W": -20950891.87717223,
+        "offered_s": 0.578,
+        "reserve": 0.2,
+        "required_nonradiative_W": 182471885.81314877,
+        "fusion_W": 571048507.2490389,
+        "active_radius_m": 1.0
+      },
+      "reduced_side": {
+        "required_fraction": 1.527695107493685,
+        "full_deposition_margin_W": -40687955.53136094,
+        "offered_s": 0.47627200000000014,
+        "reserve": 0.2,
+        "required_nonradiative_W": 150356833.91003457,
+        "fusion_W": 387728231.25792354,
+        "active_radius_m": 0.8240000000000001
+      }
+    },
+    {
+      "B_T": 2.0,
+      "profile": "peaked",
+      "case": "ignition",
+      "excluded_width_m": 0.176,
+      "memo_s": 0.578,
+      "assumed_side_W_m2": 1548869.4721313342,
+      "total": {
+        "required_fraction": 1.3659834359571699,
+        "full_deposition_margin_W": -41561365.439446375,
+        "offered_s": 0.578,
+        "reserve": 0.0,
+        "required_nonradiative_W": 145977508.650519,
+        "fusion_W": 571048507.2490389,
+        "active_radius_m": 1.0
+      },
+      "side": {
+        "required_fraction": 1.687347698316545,
+        "full_deposition_margin_W": -78055742.60207613,
+        "offered_s": 0.578,
+        "reserve": 0.2,
+        "required_nonradiative_W": 182471885.81314877,
+        "fusion_W": 571048507.2490389,
+        "active_radius_m": 1.0
+      },
+      "reduced_side": {
+        "required_fraction": 2.0305522503508278,
+        "full_deposition_margin_W": -79460778.6571533,
+        "offered_s": 0.47627200000000014,
+        "reserve": 0.2,
+        "required_nonradiative_W": 150356833.91003457,
+        "fusion_W": 387728231.25792354,
+        "active_radius_m": 0.8240000000000001
+      }
+    },
+    {
+      "B_T": 2.0,
+      "profile": "cool",
+      "case": "Q10",
+      "excluded_width_m": 0.176,
+      "memo_s": 0.578,
+      "assumed_side_W_m2": 1548869.4721313342,
+      "total": {
+        "required_fraction": 0.9823999444081306,
+        "full_deposition_margin_W": 1869422.0282701254,
+        "offered_s": 0.578,
+        "reserve": 0.0,
+        "required_nonradiative_W": 145977508.650519,
+        "fusion_W": 534118892.42236584,
+        "active_radius_m": 1.0
+      },
+      "side": {
+        "required_fraction": 1.325983713690704,
+        "full_deposition_margin_W": -34624955.13435963,
+        "offered_s": 0.578,
+        "reserve": 0.2,
+        "required_nonradiative_W": 182471885.81314877,
+        "fusion_W": 534118892.42236584,
+        "active_radius_m": 1.0
+      },
+      "reduced_side": {
+        "required_fraction": 1.6929178362254902,
+        "full_deposition_margin_W": -49972316.305473,
+        "offered_s": 0.47627200000000014,
+        "reserve": 0.2,
+        "required_nonradiative_W": 150356833.91003457,
+        "fusion_W": 362653909.10136837,
+        "active_radius_m": 0.8240000000000001
+      }
+    },
+    {
+      "B_T": 2.0,
+      "profile": "cool",
+      "case": "ignition",
+      "excluded_width_m": 0.176,
+      "memo_s": 0.578,
+      "assumed_side_W_m2": 1548869.4721313342,
+      "total": {
+        "required_fraction": 1.4852570872652735,
+        "full_deposition_margin_W": -51542467.213966444,
+        "offered_s": 0.578,
+        "reserve": 0.0,
+        "required_nonradiative_W": 145977508.650519,
+        "fusion_W": 534118892.42236584,
+        "active_radius_m": 1.0
+      },
+      "side": {
+        "required_fraction": 1.828840856547847,
+        "full_deposition_margin_W": -88036844.3765962,
+        "offered_s": 0.578,
+        "reserve": 0.2,
+        "required_nonradiative_W": 182471885.81314877,
+        "fusion_W": 534118892.42236584,
+        "active_radius_m": 1.0
+      },
+      "reduced_side": {
+        "required_fraction": 2.195774979082633,
+        "full_deposition_margin_W": -86237707.21560983,
+        "offered_s": 0.47627200000000014,
+        "reserve": 0.2,
+        "required_nonradiative_W": 150356833.91003457,
+        "fusion_W": 362653909.10136837,
+        "active_radius_m": 0.8240000000000001
+      }
+    },
+    {
+      "B_T": 2.5,
+      "profile": "uniform",
+      "case": "Q10",
+      "excluded_width_m": 0.141,
+      "memo_s": 0.462,
+      "assumed_side_W_m2": 2422203.8822833095,
+      "total": {
+        "required_fraction": 0.6283680763946731,
+        "full_deposition_margin_W": 51676912.79729971,
+        "offered_s": 0.462,
+        "reserve": 0.0,
+        "required_nonradiative_W": 146103896.1038961,
+        "fusion_W": 699243070.1008643,
+        "active_radius_m": 0.8
+      },
+      "side": {
+        "required_fraction": 0.8910427845777095,
+        "full_deposition_margin_W": 15150938.771325707,
+        "offered_s": 0.462,
+        "reserve": 0.2,
+        "required_nonradiative_W": 182629870.12987012,
+        "fusion_W": 699243070.1008643,
+        "active_radius_m": 0.8
+      },
+      "reduced_side": {
+        "required_fraction": 1.1720529048645696,
+        "full_deposition_margin_W": -16234406.346948922,
+        "offered_s": 0.3805725,
+        "reserve": 0.2,
+        "required_nonradiative_W": 150441355.5194805,
+        "fusion_W": 474481218.32261467,
+        "active_radius_m": 0.659
+      }
+    },
+    {
+      "B_T": 2.5,
+      "profile": "uniform",
+      "case": "ignition",
+      "excluded_width_m": 0.141,
+      "memo_s": 0.462,
+      "assumed_side_W_m2": 2422203.8822833095,
+      "total": {
+        "required_fraction": 1.131225219251816,
+        "full_deposition_margin_W": -18247394.212786704,
+        "offered_s": 0.462,
+        "reserve": 0.0,
+        "required_nonradiative_W": 146103896.1038961,
+        "fusion_W": 699243070.1008643,
+        "active_radius_m": 0.8
+      },
+      "side": {
+        "required_fraction": 1.3938999274348525,
+        "full_deposition_margin_W": -54773368.23876071,
+        "offered_s": 0.462,
+        "reserve": 0.2,
+        "required_nonradiative_W": 182629870.12987012,
+        "fusion_W": 699243070.1008643,
+        "active_radius_m": 0.8
+      },
+      "reduced_side": {
+        "required_fraction": 1.6749100477217127,
+        "full_deposition_margin_W": -63682528.17921038,
+        "offered_s": 0.3805725,
+        "reserve": 0.2,
+        "required_nonradiative_W": 150441355.5194805,
+        "fusion_W": 474481218.32261467,
+        "active_radius_m": 0.659
+      }
+    },
+    {
+      "B_T": 2.5,
+      "profile": "peaked",
+      "case": "Q10",
+      "excluded_width_m": 0.141,
+      "memo_s": 0.462,
+      "assumed_side_W_m2": 2422203.8822833095,
+      "total": {
+        "required_fraction": 0.6069252430736092,
+        "full_deposition_margin_W": 55797346.31607458,
+        "offered_s": 0.462,
+        "reserve": 0.0,
+        "required_nonradiative_W": 146103896.1038961,
+        "fusion_W": 713810634.0612987,
+        "active_radius_m": 0.8
+      },
+      "side": {
+        "required_fraction": 0.8642392429263797,
+        "full_deposition_margin_W": 19271372.290100574,
+        "offered_s": 0.462,
+        "reserve": 0.2,
+        "required_nonradiative_W": 182629870.12987012,
+        "fusion_W": 713810634.0612987,
+        "active_radius_m": 0.8
+      },
+      "reduced_side": {
+        "required_fraction": 1.1395144627992226,
+        "full_deposition_margin_W": -13438428.239187896,
+        "offered_s": 0.3805725,
+        "reserve": 0.2,
+        "required_nonradiative_W": 150441355.5194805,
+        "fusion_W": 484366243.70433563,
+        "active_radius_m": 0.659
+      }
+    },
+    {
+      "B_T": 2.5,
+      "profile": "peaked",
+      "case": "ignition",
+      "excluded_width_m": 0.141,
+      "memo_s": 0.462,
+      "assumed_side_W_m2": 2422203.8822833095,
+      "total": {
+        "required_fraction": 1.109782385930752,
+        "full_deposition_margin_W": -15583717.090055287,
+        "offered_s": 0.462,
+        "reserve": 0.0,
+        "required_nonradiative_W": 146103896.1038961,
+        "fusion_W": 713810634.0612987,
+        "active_radius_m": 0.8
+      },
+      "side": {
+        "required_fraction": 1.3670963857835225,
+        "full_deposition_margin_W": -52109691.11602929,
+        "offered_s": 0.462,
+        "reserve": 0.2,
+        "required_nonradiative_W": 182629870.12987012,
+        "fusion_W": 713810634.0612987,
+        "active_radius_m": 0.8
+      },
+      "reduced_side": {
+        "required_fraction": 1.6423716056563655,
+        "full_deposition_margin_W": -61875052.609621465,
+        "offered_s": 0.3805725,
+        "reserve": 0.2,
+        "required_nonradiative_W": 150441355.5194805,
+        "fusion_W": 484366243.70433563,
+        "active_radius_m": 0.659
+      }
+    },
+    {
+      "B_T": 2.5,
+      "profile": "cool",
+      "case": "Q10",
+      "excluded_width_m": 0.141,
+      "memo_s": 0.462,
+      "assumed_side_W_m2": 2422203.8822833095,
+      "total": {
+        "required_fraction": 0.7084848493818162,
+        "full_deposition_margin_W": 38704767.24459037,
+        "offered_s": 0.462,
+        "reserve": 0.0,
+        "required_nonradiative_W": 146103896.1038961,
+        "fusion_W": 667648615.5279574,
+        "active_radius_m": 0.8
+      },
+      "side": {
+        "required_fraction": 0.9835898449078105,
+        "full_deposition_margin_W": 2178793.2186163664,
+        "offered_s": 0.462,
+        "reserve": 0.2,
+        "required_nonradiative_W": 182629870.12987012,
+        "fusion_W": 667648615.5279574,
+        "active_radius_m": 0.8
+      },
+      "reduced_side": {
+        "required_fraction": 1.2778979205463932,
+        "full_deposition_margin_W": -25036838.13253668,
+        "offered_s": 0.3805725,
+        "reserve": 0.2,
+        "required_nonradiative_W": 150441355.5194805,
+        "fusion_W": 453042356.87515134,
+        "active_radius_m": 0.659
+      }
+    },
+    {
+      "B_T": 2.5,
+      "profile": "cool",
+      "case": "ignition",
+      "excluded_width_m": 0.141,
+      "memo_s": 0.462,
+      "assumed_side_W_m2": 2422203.8822833095,
+      "total": {
+        "required_fraction": 1.211341992238959,
+        "full_deposition_margin_W": -28060094.30820538,
+        "offered_s": 0.462,
+        "reserve": 0.0,
+        "required_nonradiative_W": 146103896.1038961,
+        "fusion_W": 667648615.5279574,
+        "active_radius_m": 0.8
+      },
+      "side": {
+        "required_fraction": 1.4864469877649533,
+        "full_deposition_margin_W": -64586068.33417939,
+        "offered_s": 0.462,
+        "reserve": 0.2,
+        "required_nonradiative_W": 182629870.12987012,
+        "fusion_W": 667648615.5279574,
+        "active_radius_m": 0.8
+      },
+      "reduced_side": {
+        "required_fraction": 1.780755063403536,
+        "full_deposition_margin_W": -70341073.8200518,
+        "offered_s": 0.3805725,
+        "reserve": 0.2,
+        "required_nonradiative_W": 150441355.5194805,
+        "fusion_W": 453042356.87515134,
+        "active_radius_m": 0.659
+      }
+    },
+    {
+      "B_T": 3.0,
+      "profile": "uniform",
+      "case": "Q10",
+      "excluded_width_m": 0.118,
+      "memo_s": 0.578,
+      "assumed_side_W_m2": 3484956.3122955025,
+      "total": {
+        "required_fraction": 0.16088586794435553,
+        "full_deposition_margin_W": 315041921.05745006,
+        "offered_s": 0.578,
+        "reserve": 0.0,
+        "required_nonradiative_W": 218966262.97577855,
+        "fusion_W": 1887956289.2723331,
+        "active_radius_m": 1.0
+      },
+      "side": {
+        "required_fraction": 0.30669002401481277,
+        "full_deposition_margin_W": 260300355.31350547,
+        "offered_s": 0.578,
+        "reserve": 0.2,
+        "required_nonradiative_W": 273707828.71972317,
+        "fusion_W": 1887956289.2723331,
+        "active_radius_m": 1.0
+      },
+      "reduced_side": {
+        "required_fraction": 0.4042234163975447,
+        "full_deposition_margin_W": 174007477.62506953,
+        "offered_s": 0.509796,
+        "reserve": 0.2,
+        "required_nonradiative_W": 241410304.93079582,
+        "fusion_W": 1468686508.3758905,
+        "active_radius_m": 0.882
+      }
+    },
+    {
+      "B_T": 3.0,
+      "profile": "uniform",
+      "case": "ignition",
+      "excluded_width_m": 0.118,
+      "memo_s": 0.578,
+      "assumed_side_W_m2": 3484956.3122955025,
+      "total": {
+        "required_fraction": 0.6637430108014984,
+        "full_deposition_margin_W": 126246292.13021675,
+        "offered_s": 0.578,
+        "reserve": 0.0,
+        "required_nonradiative_W": 218966262.97577855,
+        "fusion_W": 1887956289.2723331,
+        "active_radius_m": 1.0
+      },
+      "side": {
+        "required_fraction": 0.8095471668719556,
+        "full_deposition_margin_W": 71504726.38627213,
+        "offered_s": 0.578,
+        "reserve": 0.2,
+        "required_nonradiative_W": 273707828.71972317,
+        "fusion_W": 1887956289.2723331,
+        "active_radius_m": 1.0
+      },
+      "reduced_side": {
+        "required_fraction": 0.9070805592546877,
+        "full_deposition_margin_W": 27138826.787480444,
+        "offered_s": 0.509796,
+        "reserve": 0.2,
+        "required_nonradiative_W": 241410304.93079582,
+        "fusion_W": 1468686508.3758905,
+        "active_radius_m": 0.882
+      }
+    },
+    {
+      "B_T": 3.0,
+      "profile": "peaked",
+      "case": "Q10",
+      "excluded_width_m": 0.118,
+      "memo_s": 0.578,
+      "assumed_side_W_m2": 3484956.312295502,
+      "total": {
+        "required_fraction": 0.1489834878569713,
+        "full_deposition_margin_W": 326167091.5581423,
+        "offered_s": 0.578,
+        "reserve": 0.0,
+        "required_nonradiative_W": 218966262.97577855,
+        "fusion_W": 1927288711.9655066,
+        "active_radius_m": 1.0
+      },
+      "side": {
+        "required_fraction": 0.29181204890558243,
+        "full_deposition_margin_W": 271425525.8141977,
+        "offered_s": 0.578,
+        "reserve": 0.2,
+        "required_nonradiative_W": 273707828.71972317,
+        "fusion_W": 1927288711.9655066,
+        "active_radius_m": 1.0
+      },
+      "reduced_side": {
+        "required_fraction": 0.3873549638927483,
+        "full_deposition_margin_W": 182662014.76165006,
+        "offered_s": 0.5097960000000001,
+        "reserve": 0.2,
+        "required_nonradiative_W": 241410304.93079576,
+        "fusion_W": 1499284143.9670548,
+        "active_radius_m": 0.882
+      }
+    },
+    {
+      "B_T": 3.0,
+      "profile": "peaked",
+      "case": "ignition",
+      "excluded_width_m": 0.118,
+      "memo_s": 0.578,
+      "assumed_side_W_m2": 3484956.312295502,
+      "total": {
+        "required_fraction": 0.6518406307141142,
+        "full_deposition_margin_W": 133438220.3615916,
+        "offered_s": 0.578,
+        "reserve": 0.0,
+        "required_nonradiative_W": 218966262.97577855,
+        "fusion_W": 1927288711.9655066,
+        "active_radius_m": 1.0
+      },
+      "side": {
+        "required_fraction": 0.7946691917627253,
+        "full_deposition_margin_W": 78696654.61764699,
+        "offered_s": 0.578,
+        "reserve": 0.2,
+        "required_nonradiative_W": 273707828.71972317,
+        "fusion_W": 1927288711.9655066,
+        "active_radius_m": 1.0
+      },
+      "reduced_side": {
+        "required_fraction": 0.8902121067498913,
+        "full_deposition_margin_W": 32733600.364944607,
+        "offered_s": 0.5097960000000001,
+        "reserve": 0.2,
+        "required_nonradiative_W": 241410304.93079576,
+        "fusion_W": 1499284143.9670548,
+        "active_radius_m": 0.882
+      }
+    },
+    {
+      "B_T": 3.0,
+      "profile": "cool",
+      "case": "Q10",
+      "excluded_width_m": 0.118,
+      "memo_s": 0.578,
+      "assumed_side_W_m2": 3484956.312295502,
+      "total": {
+        "required_fraction": 0.21888045711352386,
+        "full_deposition_margin_W": 280017128.0651349,
+        "offered_s": 0.578,
+        "reserve": 0.0,
+        "required_nonradiative_W": 218966262.97577855,
+        "fusion_W": 1802651261.9254851,
+        "active_radius_m": 1.0
+      },
+      "side": {
+        "required_fraction": 0.3715843545724451,
+        "full_deposition_margin_W": 225275562.3211903,
+        "offered_s": 0.578,
+        "reserve": 0.2,
+        "required_nonradiative_W": 273707828.71972317,
+        "fusion_W": 1802651261.9254851,
+        "active_radius_m": 1.0
+      },
+      "reduced_side": {
+        "required_fraction": 0.4737332202195693,
+        "full_deposition_margin_W": 146760850.5613158,
+        "offered_s": 0.5097960000000001,
+        "reserve": 0.2,
+        "required_nonradiative_W": 241410304.93079576,
+        "fusion_W": 1402325680.282121,
+        "active_radius_m": 0.882
+      }
+    },
+    {
+      "B_T": 3.0,
+      "profile": "cool",
+      "case": "ignition",
+      "excluded_width_m": 0.118,
+      "memo_s": 0.578,
+      "assumed_side_W_m2": 3484956.312295502,
+      "total": {
+        "required_fraction": 0.7217375999706668,
+        "full_deposition_margin_W": 99752001.87258646,
+        "offered_s": 0.578,
+        "reserve": 0.0,
+        "required_nonradiative_W": 218966262.97577855,
+        "fusion_W": 1802651261.9254851,
+        "active_radius_m": 1.0
+      },
+      "side": {
+        "required_fraction": 0.874441497429588,
+        "full_deposition_margin_W": 45010436.128641844,
+        "offered_s": 0.578,
+        "reserve": 0.2,
+        "required_nonradiative_W": 273707828.71972317,
+        "fusion_W": 1802651261.9254851,
+        "active_radius_m": 1.0
+      },
+      "reduced_side": {
+        "required_fraction": 0.9765903630767123,
+        "full_deposition_margin_W": 6528282.533103675,
+        "offered_s": 0.5097960000000001,
+        "reserve": 0.2,
+        "required_nonradiative_W": 241410304.93079576,
+        "fusion_W": 1402325680.282121,
+        "active_radius_m": 0.882
+      }
+    }
+  ],
+  "verdicts": {
+    "full_25_above_095": "HIT",
+    "reduced_25_above_1": "HIT",
+    "reduced_30_admits_070": "HIT"
+  },
+  "scope": "Conditional thresholds, no alpha orbit prediction. Only side cases use the 20% reserve."
+}

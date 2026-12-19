@@ -1,0 +1,225 @@
+{
+ "metadata": {
+  "description": "Independent check of opentrap.multibounce: the same ions through several passes of the wave layer (turning points included) by adaptive 8th-order Runge-Kutta (DOP853, rtol 1e-11), compared ion by ion with the Boris kernel with (freq_corr true) and without the exact-rotation-angle correction",
+  "script": "scripts/check_multibounce_reference.py",
+  "columns": "rms_diff_by_pass_over_rms_kick1: rms over ions of the difference in (K_m - K_0), divided by the rms of (K_1 - K_0)"
+ },
+ "checks": [
+  {
+   "case": "B5-L5",
+   "a": 0.015625,
+   "n_ions": 64,
+   "passes": 4,
+   "rtol": 1e-11,
+   "rms_dK_ref_by_pass_over_T": [
+    5.3214021462741946e-05,
+    6.620634581409039e-05,
+    9.345848261968994e-05,
+    0.00010006343954754134
+   ],
+   "boris": [
+    {
+     "freq_corr": true,
+     "steps_per_Tp": 140,
+     "n_common": 64,
+     "rms_diff_by_pass_over_rms_kick1": [
+      0.0002089679764942116,
+      0.00028886946930627237,
+      0.0005168868338795285,
+      0.0007963202221667805
+     ]
+    },
+    {
+     "freq_corr": true,
+     "steps_per_Tp": 280,
+     "n_common": 64,
+     "rms_diff_by_pass_over_rms_kick1": [
+      6.807122429641032e-05,
+      0.00012608074848530549,
+      0.0002525295643131795,
+      0.00034306730026795163
+     ]
+    },
+    {
+     "freq_corr": true,
+     "steps_per_Tp": 560,
+     "n_common": 64,
+     "rms_diff_by_pass_over_rms_kick1": [
+      4.404050775430455e-05,
+      0.00010902052066307413,
+      0.00022622931121527744,
+      0.0002928047638547509
+     ]
+    },
+    {
+     "freq_corr": false,
+     "steps_per_Tp": 140,
+     "n_common": 64,
+     "rms_diff_by_pass_over_rms_kick1": [
+      0.1215971834321756,
+      1.3057344652986735,
+      2.464466162480261,
+      3.308842580883619
+     ]
+    },
+    {
+     "freq_corr": false,
+     "steps_per_Tp": 280,
+     "n_common": 64,
+     "rms_diff_by_pass_over_rms_kick1": [
+      0.03057807357745021,
+      0.35914041230915106,
+      0.6702663445862423,
+      1.1259749613939494
+     ]
+    },
+    {
+     "freq_corr": false,
+     "steps_per_Tp": 560,
+     "n_common": 64,
+     "rms_diff_by_pass_over_rms_kick1": [
+      0.007647832236788184,
+      0.09094737978602069,
+      0.1930558722865513,
+      0.4110638813994776
+     ]
+    }
+   ]
+  },
+  {
+   "case": "P7-L5",
+   "a": 0.03125,
+   "n_ions": 64,
+   "passes": 4,
+   "rtol": 1e-11,
+   "rms_dK_ref_by_pass_over_T": [
+    8.751419938405469e-05,
+    0.00010305523771442026,
+    0.00012548889661279498,
+    0.00012483737366472306
+   ],
+   "boris": [
+    {
+     "freq_corr": true,
+     "steps_per_Tp": 280,
+     "n_common": 64,
+     "rms_diff_by_pass_over_rms_kick1": [
+      0.00021934470804895744,
+      0.0004702756989671957,
+      0.0010768688953542759,
+      0.004277153618611844
+     ]
+    },
+    {
+     "freq_corr": true,
+     "steps_per_Tp": 560,
+     "n_common": 64,
+     "rms_diff_by_pass_over_rms_kick1": [
+      5.984833212070385e-05,
+      0.00013896982479336733,
+      0.0003124532791466714,
+      0.0011998500126577248
+     ]
+    },
+    {
+     "freq_corr": true,
+     "steps_per_Tp": 1120,
+     "n_common": 64,
+     "rms_diff_by_pass_over_rms_kick1": [
+      2.8853330105934866e-05,
+      7.952724862635113e-05,
+      0.0001887822094686071,
+      0.0005058872470055326
+     ]
+    },
+    {
+     "freq_corr": false,
+     "steps_per_Tp": 280,
+     "n_common": 64,
+     "rms_diff_by_pass_over_rms_kick1": [
+      0.06677967232845154,
+      1.141014235594734,
+      1.7870066524530763,
+      1.8928371129190595
+     ]
+    },
+    {
+     "freq_corr": false,
+     "steps_per_Tp": 560,
+     "n_common": 64,
+     "rms_diff_by_pass_over_rms_kick1": [
+      0.016790603705993064,
+      0.7546452547240029,
+      1.1878500288352905,
+      1.3221753290164546
+     ]
+    },
+    {
+     "freq_corr": false,
+     "steps_per_Tp": 1120,
+     "n_common": 64,
+     "rms_diff_by_pass_over_rms_kick1": [
+      0.004204268247180845,
+      0.306466077268289,
+      0.9442397490362902,
+      1.3495807553438677
+     ]
+    }
+   ]
+  },
+  {
+   "case": "B5-L10",
+   "a": 0.0078125,
+   "n_ions": 32,
+   "passes": 3,
+   "rtol": 1e-11,
+   "rms_dK_ref_by_pass_over_T": [
+    2.5258573563515338e-05,
+    3.0609560195560287e-05,
+    2.8191835569723443e-05
+   ],
+   "boris": [
+    {
+     "freq_corr": true,
+     "steps_per_Tp": 140,
+     "n_common": 32,
+     "rms_diff_by_pass_over_rms_kick1": [
+      0.00019801779158476745,
+      0.0004562024742490754,
+      0.0008036291720512335
+     ]
+    },
+    {
+     "freq_corr": true,
+     "steps_per_Tp": 280,
+     "n_common": 32,
+     "rms_diff_by_pass_over_rms_kick1": [
+      6.296720211817518e-05,
+      0.00038864292664235716,
+      0.000762088052153506
+     ]
+    },
+    {
+     "freq_corr": false,
+     "steps_per_Tp": 140,
+     "n_common": 32,
+     "rms_diff_by_pass_over_rms_kick1": [
+      0.19750572711243677,
+      1.7967020177455897,
+      3.105672253226808
+     ]
+    },
+    {
+     "freq_corr": false,
+     "steps_per_Tp": 280,
+     "n_common": 32,
+     "rms_diff_by_pass_over_rms_kick1": [
+      0.04994053456972583,
+      0.695884805889663,
+      1.0105114326044404
+     ]
+    }
+   ]
+  }
+ ]
+}

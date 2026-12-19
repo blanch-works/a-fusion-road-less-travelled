@@ -1,0 +1,637 @@
+{
+    "test":  "T-153",
+    "date":  "2026-12-11",
+    "prediction":  "notes/t153_prediction.md (commit cbb98cc; not scored here)",
+    "script":  "scripts/t145_lhd_box.py --stage ix (gate), --stage ixprod (runs); rows in findings/t145_lhd_box.json under IX|\u003cfill\u003e|lin and IX|\u003cfill\u003e",
+    "code_commit":  "d214ac9 (gate, ripple_diag); runs at the same code",
+    "model":  "stage 2 as runs 2a: em on, ion grad-B drift on, true-field ion orbit, mass ratio 3670.48 (D), 128 markers per cell per species, dt_lh 0.2, noise seed 1e-3, double precision everywhere (grid_fp32 off)",
+    "mapping":  {
+                    "beta":  "beta total; beta_i = beta/(1 + tau), beta_e = tau beta_i (LayerParams beta_i = beta/(1+tau), as T-151)",
+                    "tau":  "T_e/T_i; rho_e = sqrt(tau/M) rho_i",
+                    "sigma":  "omega_pe^2/Omega_e^2 given; lambda_De^2 = rho_e^2/sigma",
+                    "kappa_b":  "beta/2 + beta_e eta_e/2 + beta_i eta_i/2 (the kernel -eps_B/eps_n)",
+                    "drift":  "d = rho_i/L_n",
+                    "kernel":  "disp_lhd magnetised ions, em, grad_b, ion_grad_b, eta_e = eta_i, at b = k rho_e sqrt 2 of the box wavenumber; T-151 search_mag (T-149 stage-L rules, 120 s CPU cap, Muller polish); frequencies in Omega_i, Re omega in the E x B frame"
+                },
+    "gate":  {
+                 "rule":  "growth within 5 %, frequency within 2 % of the magnetised kernel at the box wavenumber; 4-wavelength single-mode box, grid 32, 65536 markers per species, fit over [T/2, T], T = 14/gamma",
+                 "pass_all":  true,
+                 "rows":  {
+                              "8mTorr":  {
+                                             "key":  "IX|8mTorr|lin",
+                                             "k_rho_e_box":  0.46,
+                                             "k_rho_i_box":  70.56,
+                                             "kernel_gamma_over_Om":  0.35132,
+                                             "box_gamma_over_Om":  0.34728,
+                                             "gamma_ratio":  0.9885,
+                                             "kernel_wr_exb_over_Om":  -6.6799,
+                                             "box_wr_over_Om":  -6.6676,
+                                             "wr_ratio":  0.9982,
+                                             "pass":  true,
+                                             "kernel_search_cpu_s":  3.625,
+                                             "kernel_capped":  false,
+                                             "kernel_polished":  true,
+                                             "unmagnetised_gamma_same_k":  0.34693,
+                                             "unmagnetised_wr_exb_same_k":  -6.7736,
+                                             "T_over_Om":  39.85,
+                                             "markers_per_species":  65536,
+                                             "dt_lh":  0.2
+                                         },
+                              "3mTorr":  {
+                                             "key":  "IX|3mTorr|lin",
+                                             "k_rho_e_box":  0.439,
+                                             "k_rho_i_box":  60.384,
+                                             "kernel_gamma_over_Om":  4.2063,
+                                             "box_gamma_over_Om":  4.1256,
+                                             "gamma_ratio":  0.9808,
+                                             "kernel_wr_exb_over_Om":  -17.804,
+                                             "box_wr_over_Om":  -17.704,
+                                             "wr_ratio":  0.9944,
+                                             "pass":  true,
+                                             "kernel_search_cpu_s":  3.234,
+                                             "kernel_capped":  false,
+                                             "kernel_polished":  true,
+                                             "unmagnetised_gamma_same_k":  4.294,
+                                             "unmagnetised_wr_exb_same_k":  -20.636,
+                                             "T_over_Om":  3.328,
+                                             "markers_per_species":  65536,
+                                             "dt_lh":  0.2
+                                         },
+                              "5mTorr":  {
+                                             "key":  "IX|5mTorr|lin",
+                                             "k_rho_e_box":  0.408,
+                                             "k_rho_i_box":  66.3,
+                                             "kernel_gamma_over_Om":  0.87086,
+                                             "box_gamma_over_Om":  0.86409,
+                                             "gamma_ratio":  0.9922,
+                                             "kernel_wr_exb_over_Om":  -9.6085,
+                                             "box_wr_over_Om":  -9.5936,
+                                             "wr_ratio":  0.9985,
+                                             "pass":  true,
+                                             "kernel_search_cpu_s":  3.0,
+                                             "kernel_capped":  false,
+                                             "kernel_polished":  true,
+                                             "unmagnetised_gamma_same_k":  0.86877,
+                                             "unmagnetised_wr_exb_same_k":  -9.9472,
+                                             "T_over_Om":  16.08,
+                                             "markers_per_species":  65536,
+                                             "dt_lh":  0.2
+                                         },
+                              "8mTorr|eta0":  {
+                                                  "key":  "IX|8mTorr|eta0|lin",
+                                                  "k_rho_e_box":  0.41,
+                                                  "k_rho_i_box":  62.89,
+                                                  "kernel_gamma_over_Om":  0.5652,
+                                                  "box_gamma_over_Om":  0.56101,
+                                                  "gamma_ratio":  0.9926,
+                                                  "kernel_wr_exb_over_Om":  -6.9432,
+                                                  "box_wr_over_Om":  -6.9352,
+                                                  "wr_ratio":  0.9988,
+                                                  "pass":  true,
+                                                  "kernel_search_cpu_s":  2.406,
+                                                  "kernel_capped":  false,
+                                                  "kernel_polished":  true,
+                                                  "unmagnetised_gamma_same_k":  0.55625,
+                                                  "unmagnetised_wr_exb_same_k":  -7.0561,
+                                                  "T_over_Om":  24.77,
+                                                  "markers_per_species":  65536,
+                                                  "dt_lh":  0.2
+                                              }
+                          },
+                 "dt_half_check_3mTorr":  {
+                                              "dt_lh":  0.1,
+                                              "gamma":  4.12578,
+                                              "gamma_dt_lh_0p2":  4.12559,
+                                              "rel_change":  4.6E-05,
+                                              "wr":  -17.7044,
+                                              "wr_dt_lh_0p2":  -17.704,
+                                              "verdict":  "dt_lh 0.2 kept for 3 mTorr"
+                                          }
+             },
+    "poisson_check":  {
+                          "relation":  "(dn_i - dn_e)/n_0 = k^2 lambda_De^2 S e phi_grid / T_e for the seeded mode over [T/2, T]; dn_e = gyrocentre deposit + (1 - Gamma_0) e S phi/T_e + G01 S dB (the solve divides by S^2, so S phi is the field the particles feel)",
+                          "note":  "holds by construction of the field solve once the electron particle density is built from the felt field; the first gate pass used phi_grid and missed by a factor 0.2 to -3.8 (diagnostic error, fixed before the runs, gate rerun with --redo, dynamics bit for bit)",
+                          "rows":  {
+                                       "8mTorr":  {
+                                                      "k2_lambda_De2":  0.002116,
+                                                      "sigma":  100.0,
+                                                      "shape_factor":  0.9496,
+                                                      "ratio_particle_density_median":  1,
+                                                      "max_abs_ratio_minus_1":  4.3E-14,
+                                                      "ratio_gyrocentre_deposit_only":  91.84,
+                                                      "dn_e_over_e_phi_Te":  0.1591,
+                                                      "dn_i_over_dn_e":  0.9868,
+                                                      "pass_5pc":  true
+                                                  },
+                                       "3mTorr":  {
+                                                      "k2_lambda_De2":  0.01168,
+                                                      "sigma":  16.5,
+                                                      "shape_factor":  0.9496,
+                                                      "ratio_particle_density_median":  1,
+                                                      "max_abs_ratio_minus_1":  9.3E-15,
+                                                      "ratio_gyrocentre_deposit_only":  15.59,
+                                                      "dn_e_over_e_phi_Te":  0.2286,
+                                                      "dn_i_over_dn_e":  0.9531,
+                                                      "pass_5pc":  true
+                                                  },
+                                       "5mTorr":  {
+                                                      "k2_lambda_De2":  0.004162,
+                                                      "sigma":  40.0,
+                                                      "shape_factor":  0.9496,
+                                                      "ratio_particle_density_median":  1,
+                                                      "max_abs_ratio_minus_1":  2.7E-14,
+                                                      "ratio_gyrocentre_deposit_only":  37.61,
+                                                      "dn_e_over_e_phi_Te":  0.1459,
+                                                      "dn_i_over_dn_e":  0.972,
+                                                      "pass_5pc":  true
+                                                  },
+                                       "8mTorr|eta0":  {
+                                                           "k2_lambda_De2":  0.001681,
+                                                           "sigma":  100.0,
+                                                           "shape_factor":  0.9496,
+                                                           "ratio_particle_density_median":  1,
+                                                           "max_abs_ratio_minus_1":  4E-14,
+                                                           "ratio_gyrocentre_deposit_only":  95.56,
+                                                           "dn_e_over_e_phi_Te":  0.1609,
+                                                           "dn_i_over_dn_e":  0.9897,
+                                                           "pass_5pc":  true
+                                                       }
+                                   }
+                      },
+    "sizing":  {
+                   "rule":  "10 wavelengths each way at the gate k; grid so that k_cut rho_e = nx kre/30 \u003e= 1.0; grids 72 / 72 / 80 / 80",
+                   "cut_leaves_out_from_T151_unmagnetised_curves":  {
+                                                                        "8mTorr":  {
+                                                                                       "k_cut_rho_e":  1.104,
+                                                                                       "gamma_at_last_point_below_cut_over_peak":  0,
+                                                                                       "share_of_int_gamma_plus_dk_above_cut":  0,
+                                                                                       "share_of_int_gamma_plus_over_k2_dk_above_cut":  0,
+                                                                                       "note":  "stable above k rho_e 0.85 in T-151; nothing unstable is cut"
+                                                                                   },
+                                                                        "3mTorr":  {
+                                                                                       "k_cut_rho_e":  1.054,
+                                                                                       "gamma_at_last_point_below_cut_over_peak":  0.43,
+                                                                                       "share_of_int_gamma_plus_dk_above_cut":  0.179,
+                                                                                       "share_of_int_gamma_plus_over_k2_dk_above_cut":  0.027,
+                                                                                       "note":  "still unstable at k rho_e 1.5 (gamma 0.97 Omega_i, 0.23 of the peak), the top of the T-151 range: the cut drops k rho_e 1.05 to beyond 1.5"
+                                                                                   },
+                                                                        "5mTorr":  {
+                                                                                       "k_cut_rho_e":  1.088,
+                                                                                       "gamma_at_last_point_below_cut_over_peak":  0.35,
+                                                                                       "share_of_int_gamma_plus_dk_above_cut":  0.11,
+                                                                                       "share_of_int_gamma_plus_over_k2_dk_above_cut":  0.016,
+                                                                                       "note":  "still unstable at k rho_e 1.5 (gamma 0.09 Omega_i, 0.10 of the peak)"
+                                                                                   },
+                                                                        "8mTorr|eta0":  {
+                                                                                            "k_cut_rho_e":  1.093,
+                                                                                            "gamma_at_last_point_below_cut_over_peak":  0.42,
+                                                                                            "share_of_int_gamma_plus_dk_above_cut":  0.074,
+                                                                                            "share_of_int_gamma_plus_over_k2_dk_above_cut":  0.008,
+                                                                                            "note":  "stable above k rho_e 1.30 to 1.5"
+                                                                                        }
+                                                                    }
+               },
+    "ripple_definition":  "rms over the kept modes (k = 0 removed, |k| \u003c= cut), Parseval on the half spectrum, time-averaged as a mean square over the saturated window with 8-block standard errors; window k rho_e 0.11 to 0.78 with each fill\u0027s tau; the electron density is the particle density (see poisson_check), the ion density the ion deposit over S",
+    "runs":  {
+                 "8mTorr":  {
+                                "key":  "IX|8mTorr",
+                                "fill":  {
+                                             "d":  0.243,
+                                             "tau":  0.156,
+                                             "beta":  0.18,
+                                             "sigma":  100,
+                                             "eta_e":  0.42,
+                                             "eta_i":  0.42
+                                         },
+                                "precision":  "double (grid_fp32 off)",
+                                "nx":  72,
+                                "box_L_rho_i":  0.89048,
+                                "n_wave":  10,
+                                "k_cut_rho_e":  1.104,
+                                "markers_per_species":  663552,
+                                "dt_lh":  0.2,
+                                "dt_over_Om":  0.003301,
+                                "t_end":  121.79,
+                                "t_peak":  45.992,
+                                "sat_window":  [
+                                                   60.224,
+                                                   121.79
+                                               ],
+                                "sat_window_growth_times":  21.63,
+                                "wall_s":  833.1,
+                                "wall_capped":  false,
+                                "counts":  true,
+                                "w2_i_max":  0.00484,
+                                "w2_e_max":  0.00472,
+                                "linear":  {
+                                               "kernel_gamma":  0.35132,
+                                               "gate_box_gamma":  0.34728,
+                                               "nl_box_mode_fit_band_window":  0.3191,
+                                               "nl_box_mode_fit_own_window":  0.3765,
+                                               "nl_box_band_fit":  0.293,
+                                               "nl_box_mode_wr":  -6.7175,
+                                               "kernel_wr_exb":  -6.6799
+                                           },
+                                "dn_e_rms":  0.008252,
+                                "dn_e_rms_err":  0.00016,
+                                "dn_e_rms_window":  0.007789,
+                                "dn_e_rms_window_err":  0.00016,
+                                "dn_i_rms":  0.00823,
+                                "dn_i_rms_err":  0.00015,
+                                "dn_i_rms_window":  0.00776,
+                                "dn_i_rms_window_err":  0.00016,
+                                "dn_e_gyrocentre_deposit_rms":  0.01206,
+                                "dn_spectrum_peak_k_rho_e":  {
+                                                                 "e":  0.1898,
+                                                                 "i":  0.1898,
+                                                                 "bin_width":  0.0345
+                                                             },
+                                "dn_spectrum_peak_ky_rho_e":  {
+                                                                  "e":  0.184,
+                                                                  "i":  0.184
+                                                              },
+                                "e_phi_over_Te":  0.05483,
+                                "e_phi_over_Ti":  0.008554,
+                                "dB_over_B":  0.0007934,
+                                "D_rho_i2_Om":  0.0003322,
+                                "D_err":  1.6E-05,
+                                "D_over_0p0198_d2":  0.2841,
+                                "D_over_gamma_over_k2_kernel":  4.707,
+                                "D_over_gamma_over_k2_kernel_err":  0.22,
+                                "D_over_gamma_over_k2_box_linear":  4.762,
+                                "D_over_gamma_over_k2_box_linear_err":  0.22,
+                                "Q_i":  0.0001124,
+                                "Q_i_err":  5E-06,
+                                "Q_e":  1.505E-05,
+                                "Q_e_err":  8.9E-07,
+                                "Q_i_per_particle_Ti":  1.392,
+                                "Q_e_per_particle_Ti":  0.1865,
+                                "Q_e_per_particle_Te":  1.195,
+                                "Gamma_e_over_Gamma_i":  1.000007,
+                                "ky0_energy_fraction":  0.0868,
+                                "ky_peak_phi2_rho_e":  0.184,
+                                "D_thirds":  [
+                                                 0.0003384,
+                                                 0.00036,
+                                                 0.0002987
+                                             ],
+                                "D_last_over_first_third":  0.883,
+                                "steady_last_third":  true,
+                                "dn_e_rms_thirds":  [
+                                                        0.008735,
+                                                        0.008211,
+                                                        0.007771
+                                                    ],
+                                "dn_e_ripple_last_over_first_third":  0.89,
+                                "dn_e_rms_window_thirds":  [
+                                                               0.008286,
+                                                               0.007779,
+                                                               0.007258
+                                                           ],
+                                "xi_max_times_d_kappa_b":  0.155,
+                                "kappa_b":  0.1278,
+                                "electron_markers_across_gradB_resonance":  0.00232,
+                                "gradB_resonance_s":  19.5,
+                                "noise_rate_ky0_over_gamma":  0.313,
+                                "db_part_of_Gamma_e":  -0.0125,
+                                "flags":  [
+                                              "noise growth in k_y = 0 above 0.1 gamma",
+                                              "fewer than 30 electron markers across the grad-B resonance of the peak mode (kernel, box_linear: 0.0, 0.0)"
+                                          ],
+                                "measured_alongside":  {
+                                                           "interex_dn_over_n":  0.0002,
+                                                           "mode_coupling_level":  0.01
+                                                       }
+                            },
+                 "3mTorr":  {
+                                "key":  "IX|3mTorr",
+                                "fill":  {
+                                             "d":  0.729,
+                                             "tau":  0.194,
+                                             "beta":  0.04,
+                                             "sigma":  16.5,
+                                             "eta_e":  0.14,
+                                             "eta_i":  0.14
+                                         },
+                                "precision":  "double (grid_fp32 off)",
+                                "nx":  72,
+                                "box_L_rho_i":  1.0405,
+                                "n_wave":  10,
+                                "k_cut_rho_e":  1.054,
+                                "markers_per_species":  663552,
+                                "dt_lh":  0.2,
+                                "dt_over_Om":  0.003301,
+                                "t_end":  9.2433,
+                                "t_peak":  2.5749,
+                                "sat_window":  [
+                                                   3.7636,
+                                                   9.2433
+                                               ],
+                                "sat_window_growth_times":  23.05,
+                                "wall_s":  73.36,
+                                "wall_capped":  false,
+                                "counts":  true,
+                                "w2_i_max":  0.0417,
+                                "w2_e_max":  0.0439,
+                                "linear":  {
+                                               "kernel_gamma":  4.2063,
+                                               "gate_box_gamma":  4.1256,
+                                               "nl_box_mode_fit_band_window":  5.348,
+                                               "nl_box_mode_fit_own_window":  5.464,
+                                               "nl_box_band_fit":  3.72,
+                                               "nl_box_mode_wr":  -17.785,
+                                               "kernel_wr_exb":  -17.804
+                                           },
+                                "dn_e_rms":  0.02018,
+                                "dn_e_rms_err":  0.00023,
+                                "dn_e_rms_window":  0.01887,
+                                "dn_e_rms_window_err":  0.00029,
+                                "dn_i_rms":  0.01956,
+                                "dn_i_rms_err":  0.0002,
+                                "dn_i_rms_window":  0.01821,
+                                "dn_i_rms_window_err":  0.00027,
+                                "dn_e_gyrocentre_deposit_rms":  0.03268,
+                                "dn_spectrum_peak_k_rho_e":  {
+                                                                 "e":  0.2799,
+                                                                 "i":  0.2799,
+                                                                 "bin_width":  0.0329
+                                                             },
+                                "dn_spectrum_peak_ky_rho_e":  {
+                                                                  "e":  0.3073,
+                                                                  "i":  0.3073
+                                                              },
+                                "e_phi_over_Te":  0.1045,
+                                "e_phi_over_Ti":  0.02028,
+                                "dB_over_B":  0.0003768,
+                                "D_rho_i2_Om":  0.005074,
+                                "D_err":  0.00013,
+                                "D_over_0p0198_d2":  0.4822,
+                                "D_over_gamma_over_k2_kernel":  4.399,
+                                "D_over_gamma_over_k2_kernel_err":  0.11,
+                                "D_over_gamma_over_k2_box_linear":  4.485,
+                                "D_over_gamma_over_k2_box_linear_err":  0.11,
+                                "Q_i":  0.002665,
+                                "Q_i_err":  7.1E-05,
+                                "Q_e":  0.0006528,
+                                "Q_e_err":  2.2E-05,
+                                "Q_i_per_particle_Ti":  0.7205,
+                                "Q_e_per_particle_Ti":  0.1765,
+                                "Q_e_per_particle_Te":  0.9097,
+                                "Gamma_e_over_Gamma_i":  0.9999996,
+                                "ky0_energy_fraction":  0.0614,
+                                "ky_peak_phi2_rho_e":  0.0439,
+                                "D_thirds":  [
+                                                 0.005476,
+                                                 0.004925,
+                                                 0.004812
+                                             ],
+                                "D_last_over_first_third":  0.879,
+                                "steady_last_third":  true,
+                                "dn_e_rms_thirds":  [
+                                                        0.02061,
+                                                        0.01976,
+                                                        0.02014
+                                                    ],
+                                "dn_e_ripple_last_over_first_third":  0.977,
+                                "dn_e_rms_window_thirds":  [
+                                                               0.01961,
+                                                               0.01839,
+                                                               0.01855
+                                                           ],
+                                "xi_max_times_d_kappa_b":  0.0855,
+                                "kappa_b":  0.0228,
+                                "electron_markers_across_gradB_resonance":  6.32E-30,
+                                "gradB_resonance_s":  91.4,
+                                "noise_rate_ky0_over_gamma":  0.422,
+                                "db_part_of_Gamma_e":  -0.00231,
+                                "flags":  [
+                                              "noise growth in k_y = 0 above 0.1 gamma",
+                                              "fewer than 30 electron markers across the grad-B resonance of the peak mode (kernel, box_linear: 0.0, 0.0)"
+                                          ],
+                                "measured_alongside":  {
+                                                           "interex_dn_over_n":  0.014,
+                                                           "mode_coupling_level":  0.03
+                                                       }
+                            },
+                 "5mTorr":  {
+                                "key":  "IX|5mTorr",
+                                "fill":  {
+                                             "d":  0.358,
+                                             "tau":  0.139,
+                                             "beta":  0.09,
+                                             "sigma":  40,
+                                             "eta_e":  0.32,
+                                             "eta_i":  0.32
+                                         },
+                                "precision":  "double (grid_fp32 off)",
+                                "nx":  80,
+                                "box_L_rho_i":  0.94769,
+                                "n_wave":  10,
+                                "k_cut_rho_e":  1.088,
+                                "markers_per_species":  819200,
+                                "dt_lh":  0.2,
+                                "dt_over_Om":  0.003301,
+                                "t_end":  47.029,
+                                "t_peak":  17.173,
+                                "sat_window":  [
+                                                   22.914,
+                                                   47.029
+                                               ],
+                                "sat_window_growth_times":  21,
+                                "wall_s":  404.1,
+                                "wall_capped":  false,
+                                "counts":  true,
+                                "w2_i_max":  0.0111,
+                                "w2_e_max":  0.0122,
+                                "linear":  {
+                                               "kernel_gamma":  0.87086,
+                                               "gate_box_gamma":  0.86409,
+                                               "nl_box_mode_fit_band_window":  0.5975,
+                                               "nl_box_mode_fit_own_window":  0.8681,
+                                               "nl_box_band_fit":  0.707,
+                                               "nl_box_mode_wr":  -9.8769,
+                                               "kernel_wr_exb":  -9.6085
+                                           },
+                                "dn_e_rms":  0.0112,
+                                "dn_e_rms_err":  0.00019,
+                                "dn_e_rms_window":  0.01062,
+                                "dn_e_rms_window_err":  0.00024,
+                                "dn_i_rms":  0.0111,
+                                "dn_i_rms_err":  0.00018,
+                                "dn_i_rms_window":  0.01049,
+                                "dn_i_rms_window_err":  0.00023,
+                                "dn_e_gyrocentre_deposit_rms":  0.0174,
+                                "dn_spectrum_peak_k_rho_e":  {
+                                                                 "e":  0.221,
+                                                                 "i":  0.221,
+                                                                 "bin_width":  0.034
+                                                             },
+                                "dn_spectrum_peak_ky_rho_e":  {
+                                                                  "e":  0.1632,
+                                                                  "i":  0.1632
+                                                              },
+                                "e_phi_over_Te":  0.08271,
+                                "e_phi_over_Ti":  0.0115,
+                                "dB_over_B":  0.0005176,
+                                "D_rho_i2_Om":  0.001047,
+                                "D_err":  3.2E-05,
+                                "D_over_0p0198_d2":  0.4126,
+                                "D_over_gamma_over_k2_kernel":  5.284,
+                                "D_over_gamma_over_k2_kernel_err":  0.16,
+                                "D_over_gamma_over_k2_box_linear":  5.326,
+                                "D_over_gamma_over_k2_box_linear_err":  0.16,
+                                "Q_i":  0.0003741,
+                                "Q_i_err":  1.4E-05,
+                                "Q_e":  5.738E-05,
+                                "Q_e_err":  2.5E-06,
+                                "Q_i_per_particle_Ti":  0.9982,
+                                "Q_e_per_particle_Ti":  0.1531,
+                                "Q_e_per_particle_Te":  1.101,
+                                "Gamma_e_over_Gamma_i":  1.000002,
+                                "ky0_energy_fraction":  0.0674,
+                                "ky_peak_phi2_rho_e":  0.1632,
+                                "D_thirds":  [
+                                                 0.001112,
+                                                 0.001045,
+                                                 0.0009808
+                                             ],
+                                "D_last_over_first_third":  0.882,
+                                "steady_last_third":  true,
+                                "dn_e_rms_thirds":  [
+                                                        0.0116,
+                                                        0.01125,
+                                                        0.01069
+                                                    ],
+                                "dn_e_ripple_last_over_first_third":  0.922,
+                                "dn_e_rms_window_thirds":  [
+                                                               0.01119,
+                                                               0.01068,
+                                                               0.009931
+                                                           ],
+                                "xi_max_times_d_kappa_b":  0.107,
+                                "kappa_b":  0.0594,
+                                "electron_markers_across_gradB_resonance":  3.8E-15,
+                                "gradB_resonance_s":  49,
+                                "noise_rate_ky0_over_gamma":  0.293,
+                                "db_part_of_Gamma_e":  -0.00518,
+                                "flags":  [
+                                              "noise growth in k_y = 0 above 0.1 gamma",
+                                              "fewer than 30 electron markers across the grad-B resonance of the peak mode (kernel, box_linear: 0.0, 0.0)"
+                                          ],
+                                "measured_alongside":  {
+                                                           "interex_dn_over_n":  0.0023,
+                                                           "mode_coupling_level":  0.015
+                                                       }
+                            },
+                 "8mTorr|eta0":  {
+                                     "key":  "IX|8mTorr|eta0",
+                                     "fill":  {
+                                                  "d":  0.243,
+                                                  "tau":  0.156,
+                                                  "beta":  0.18,
+                                                  "sigma":  100,
+                                                  "eta_e":  0,
+                                                  "eta_i":  0
+                                              },
+                                     "precision":  "double (grid_fp32 off)",
+                                     "nx":  80,
+                                     "box_L_rho_i":  0.99907,
+                                     "n_wave":  10,
+                                     "k_cut_rho_e":  1.093,
+                                     "markers_per_species":  819200,
+                                     "dt_lh":  0.2,
+                                     "dt_over_Om":  0.003301,
+                                     "t_end":  72.018,
+                                     "t_peak":  24.689,
+                                     "sat_window":  [
+                                                        33.536,
+                                                        72.018
+                                                    ],
+                                     "sat_window_growth_times":  21.75,
+                                     "wall_s":  613.7,
+                                     "wall_capped":  false,
+                                     "counts":  true,
+                                     "w2_i_max":  0.00698,
+                                     "w2_e_max":  0.00715,
+                                     "linear":  {
+                                                    "kernel_gamma":  0.5652,
+                                                    "gate_box_gamma":  0.56101,
+                                                    "nl_box_mode_fit_band_window":  0.5603,
+                                                    "nl_box_mode_fit_own_window":  0.5684,
+                                                    "nl_box_band_fit":  0.4814,
+                                                    "nl_box_mode_wr":  -6.9253,
+                                                    "kernel_wr_exb":  -6.9432
+                                                },
+                                     "dn_e_rms":  0.00967,
+                                     "dn_e_rms_err":  0.00029,
+                                     "dn_e_rms_window":  0.00903,
+                                     "dn_e_rms_window_err":  0.00032,
+                                     "dn_i_rms":  0.009642,
+                                     "dn_i_rms_err":  0.00029,
+                                     "dn_i_rms_window":  0.008994,
+                                     "dn_i_rms_window_err":  0.00032,
+                                     "dn_e_gyrocentre_deposit_rms":  0.01431,
+                                     "dn_spectrum_peak_k_rho_e":  {
+                                                                      "e":  0.2221,
+                                                                      "i":  0.2221,
+                                                                      "bin_width":  0.0342
+                                                                  },
+                                     "dn_spectrum_peak_ky_rho_e":  {
+                                                                       "e":  0.205,
+                                                                       "i":  0.205
+                                                                   },
+                                     "e_phi_over_Te":  0.06205,
+                                     "e_phi_over_Ti":  0.00968,
+                                     "dB_over_B":  0.000834,
+                                     "D_rho_i2_Om":  0.0008371,
+                                     "D_err":  3.9E-05,
+                                     "D_over_0p0198_d2":  0.716,
+                                     "D_over_gamma_over_k2_kernel":  5.858,
+                                     "D_over_gamma_over_k2_kernel_err":  0.28,
+                                     "D_over_gamma_over_k2_box_linear":  5.902,
+                                     "D_over_gamma_over_k2_box_linear_err":  0.28,
+                                     "Q_i":  0.0001067,
+                                     "Q_i_err":  5.4E-06,
+                                     "Q_e":  2.869E-05,
+                                     "Q_e_err":  1.7E-06,
+                                     "Q_i_per_particle_Ti":  0.5247,
+                                     "Q_e_per_particle_Ti":  0.1411,
+                                     "Q_e_per_particle_Te":  0.9042,
+                                     "Gamma_e_over_Gamma_i":  1.000001,
+                                     "ky0_energy_fraction":  0.0627,
+                                     "ky_peak_phi2_rho_e":  0.205,
+                                     "D_thirds":  [
+                                                      0.0009539,
+                                                      0.0008287,
+                                                      0.0007287
+                                                  ],
+                                     "D_last_over_first_third":  0.764,
+                                     "steady_last_third":  true,
+                                     "dn_e_rms_thirds":  [
+                                                             0.01051,
+                                                             0.009568,
+                                                             0.008855
+                                                         ],
+                                     "dn_e_ripple_last_over_first_third":  0.842,
+                                     "dn_e_rms_window_thirds":  [
+                                                                    0.009952,
+                                                                    0.008926,
+                                                                    0.008118
+                                                                ],
+                                     "xi_max_times_d_kappa_b":  0.11,
+                                     "kappa_b":  0.09,
+                                     "electron_markers_across_gradB_resonance":  2.51E-08,
+                                     "gradB_resonance_s":  32.4,
+                                     "noise_rate_ky0_over_gamma":  0.332,
+                                     "db_part_of_Gamma_e":  -0.0093,
+                                     "flags":  [
+                                                   "noise growth in k_y = 0 above 0.1 gamma",
+                                                   "fewer than 30 electron markers across the grad-B resonance of the peak mode (kernel, box_linear: 0.0, 0.0)"
+                                               ],
+                                     "measured_alongside":  {
+                                                                "interex_dn_over_n":  0.0002,
+                                                                "mode_coupling_level":  0.01
+                                                            }
+                                 }
+             }
+}

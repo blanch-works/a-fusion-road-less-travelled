@@ -1,0 +1,65 @@
+{
+  "test": "T-259",
+  "sources": {
+    "t243_budget.json": "fed73ab810cbd16d60686209cc3553634f83d308c0910406212f1574ab7c036d",
+    "t251_short_mirror.json": "b3beb3590ce90c49d10c5b40f23a0ad0fd348f28043a6c1b95611c799766e4c8",
+    "t252_barrier.json": "45239876f4e33d4514cd9d8ca21054da0e023ce129685c5d017b04f4919dfaf0",
+    "t253_requirements.json": "890451bf5468cab9f910f23643b45b39946c3d9a84164f90a80327e7a855426d",
+    "t257_linked_budget.json": "615c20c1bbad107c00f570eb474ff79110cf22824db874c2737575e769d4e620",
+    "check_stage3a_door.py": "42769a7d71efd94a9062c50b16b7ebc5306d44e2b9b7757dd8ee387675d08928",
+    "t259_drift.py": "6ce4f5f039cecbb6f62194d23d4ab145172d1347afdac3ef120bc5da807a7f95"
+  },
+  "MARS_net_A": {
+    "halo": 1890,
+    "outer": -290,
+    "inner": -1600
+  },
+  "rows": {
+    "nominal": {
+      "species": {
+        "D": {
+          "pump_A": 729.0509018211978,
+          "min_mean_eV": 245.1654083283791
+        },
+        "T": {
+          "pump_A": 687.0405984464008,
+          "min_mean_eV": 263.3414496613102
+        }
+      },
+      "electron_A": 2018.3192661239189,
+      "electron_cost_eV": 230629.82269534405,
+      "electron_loss_W": 465484614.4887563,
+      "pump_A": 1416.0915002675988,
+      "min_pumped_ion_W": 359664.3292082163,
+      "min_mean_eV": 253.98382035359333,
+      "max_mean_at_40MW_eV": 70387.02029501031,
+      "ceiling_free_W": 139314796.83971885,
+      "ceiling_40MW_W": 99314796.83971885,
+      "linked_1s_advantage_W": 97136289.6031389,
+      "linked_parity_s": 0.8118886979009183
+    },
+    "upper": {
+      "species": {
+        "D": {
+          "pump_A": 1004.0882032919626,
+          "min_mean_eV": 287.87104464244595
+        },
+        "T": {
+          "pump_A": 903.8972143824298,
+          "min_mean_eV": 302.2027845165167
+        }
+      },
+      "electron_A": 2510.2131835307127,
+      "electron_cost_eV": 224994.87691892052,
+      "electron_loss_W": 564785106.2687443,
+      "pump_A": 1907.9854176743925,
+      "min_pumped_ion_W": 562208.175097907,
+      "min_mean_eV": 294.6606247039204,
+      "max_mean_at_40MW_eV": 196.00222594722305,
+      "ceiling_free_W": 39811761.21384112,
+      "ceiling_40MW_W": -188238.78615888208,
+      "linked_1s_advantage_W": 196639325.22901663,
+      "linked_parity_s": 0.6807179708686973
+    }
+  }
+}

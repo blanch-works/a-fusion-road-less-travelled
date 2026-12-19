@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" font-family="DejaVu Sans, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+  <title>Rotating annulus and narrow exit</title>
+  <desc>The end view shows a hollow spinning ring. In side view the rotating fuel narrows towards a neck and a collector takes both ash and fuel.</desc>
+  <rect id="paper" width="960" height="540" fill="#141c23" />
+  <g id="machine">
+    <ellipse cx="215" cy="224" rx="145.538" ry="145.538" fill="#e5ebef" fill-opacity="0" stroke="#e5ebef" stroke-width="26.075999999999993" stroke-opacity=".24" />
+    <ellipse cx="215" cy="224" rx="132.5" ry="132.5" fill="#e5ebef" fill-opacity="0" stroke="#e5ebef" stroke-width="2.5" />
+    <ellipse cx="215" cy="224" rx="158.576" ry="158.576" fill="#e5ebef" fill-opacity="0" stroke="#e5ebef" stroke-width="2.5" />
+    <path d="M141 128 A121 121 0 0 1 324 171" stroke="#e5ebef" stroke-width="2.5" fill="none" />
+    <polygon points="324.00,171.00 312.88,161.94 323.68,156.66" fill="#e5ebef" />
+    <text x="215" y="40" text-anchor="middle" fill="#e5ebef" font-size="21" font-weight="bold">
+      <tspan x="215" y="40">Rotating plasma</tspan>
+    </text>
+    <text x="215" y="210" text-anchor="middle" fill="#e5ebef" font-size="21" font-weight="normal">
+      <tspan x="215" y="210">Inner radius</tspan>
+    </text>
+    <text x="215" y="240" text-anchor="middle" fill="#e5ebef" font-size="21" font-weight="normal">
+      <tspan x="215" y="240">2.50 m</tspan>
+    </text>
+    <text x="215" y="417" text-anchor="middle" fill="#e5ebef" font-size="21" font-weight="normal">
+      <tspan x="215" y="417">Outer radius 2.992 m</tspan>
+    </text>
+    <g transform="translate(460 220) scale(1 -1)">
+      <path d="M0 88 H145 C227 88 245 34 318 34 H359 V57 H318 C245 57 227 116 145 116 H0Z" fill="#e5ebef" fill-opacity=".11" />
+      <path d="M0 88 H145 C227 88 245 34 318 34 H359 V57 H318 C245 57 227 116 145 116 H0Z" fill="none" stroke="#e5ebef" stroke-width="2.5" />
+    </g>
+    <g transform="translate(460 220) scale(1 1)">
+      <path d="M0 88 H145 C227 88 245 34 318 34 H359 V57 H318 C245 57 227 116 145 116 H0Z" fill="#e5ebef" fill-opacity=".11" />
+      <path d="M0 88 H145 C227 88 245 34 318 34 H359 V57 H318 C245 57 227 116 145 116 H0Z" fill="none" stroke="#e5ebef" stroke-width="2.5" />
+    </g>
+    <text x="530" y="48" text-anchor="middle" fill="#e5ebef" font-size="21" font-weight="normal">
+      <tspan x="530" y="48">Stationary feed</tspan>
+    </text>
+    <path d="M530 61 L530 108" stroke="#e5ebef" stroke-width="2.5" fill="none" />
+    <polygon points="530.00,108.00 524.00,95.00 536.00,95.00" fill="#e5ebef" />
+    <polyline points="779.00,145.00 779.00,163.00" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="779" cy="163" r="3" fill="#e5ebef" />
+    <text x="779" y="133" text-anchor="middle" fill="#e5ebef" font-size="21" font-weight="normal">
+      <tspan x="779" y="133">Neck</tspan>
+    </text>
+    <polyline points="863.00,142.00 863.00,298.00" stroke="#e5ebef" fill="none" stroke-width="7.800000000000001" opacity="1" />
+    <path d="M793 174 L853 174" stroke="#e5ebef" stroke-width="2.5" fill="none" />
+    <polygon points="853.00,174.00 840.00,180.00 840.00,168.00" fill="#e5ebef" />
+    <path d="M793 266 L853 266" stroke="#e5ebef" stroke-width="2.5" fill="none" />
+    <polygon points="853.00,266.00 840.00,272.00 840.00,260.00" fill="#e5ebef" />
+    <text x="633" y="229" text-anchor="middle" fill="#e5ebef" font-size="21" font-weight="normal">
+      <tspan x="633" y="229">Hollow centre</tspan>
+    </text>
+    <polyline points="760.00,348.00 863.00,298.00" stroke="#e5ebef" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="863" cy="298" r="3" fill="#e5ebef" />
+    <text x="760" y="375" text-anchor="middle" fill="#e5ebef" font-size="21" font-weight="normal">
+      <tspan x="760" y="375">Helium collector</tspan>
+    </text>
+  </g>
+  <g id="stop">
+    <circle cx="863" cy="266" r="10" fill="none" stroke="#ffb284" stroke-width="2.6" />
+    <polyline points="863.00,266.00 903.00,266.00 903.00,424.00 480.00,424.00 480.00,448.00" stroke="#ffb284" fill="none" stroke-width="2.6" opacity="1" />
+    <text x="480" y="479" text-anchor="middle" fill="#ffb284" font-size="22" font-weight="bold">
+      <tspan x="480" y="479">The helium collector swept up so much fuel that spinning up</tspan>
+      <tspan x="480" y="507">the replacement fuel took more power than the machine could afford.</tspan>
+    </text>
+  </g>
+</svg>

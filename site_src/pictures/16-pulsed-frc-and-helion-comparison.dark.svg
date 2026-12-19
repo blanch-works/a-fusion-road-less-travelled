@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" font-family="DejaVu Sans, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+  <title>Merger, compression and possible electrical return</title>
+  <desc>Two magnetised rings approach, merge and are squeezed. An arrow points back from the expanding plasma towards the drive bank.</desc>
+  <rect id="paper" width="960" height="540" fill="#141c23" />
+  <g id="machine">
+    <text x="161" y="71" text-anchor="middle" fill="#e5ebef" font-size="21" font-weight="bold">
+      <tspan x="161" y="71">Form two rings</tspan>
+    </text>
+    <text x="480" y="71" text-anchor="middle" fill="#e5ebef" font-size="21" font-weight="bold">
+      <tspan x="480" y="71">Drive together</tspan>
+    </text>
+    <text x="796" y="71" text-anchor="middle" fill="#e5ebef" font-size="21" font-weight="bold">
+      <tspan x="796" y="71">Merge and squeeze</tspan>
+    </text>
+    <ellipse cx="103" cy="197" rx="35" ry="70" fill="#e5ebef" fill-opacity="0.11" stroke="#e5ebef" stroke-width="2.6" />
+    <ellipse cx="103" cy="197" rx="14" ry="41" fill="#e5ebef" fill-opacity="0" stroke="#e5ebef" stroke-width="1.8" />
+    <ellipse cx="219" cy="197" rx="35" ry="70" fill="#e5ebef" fill-opacity="0.11" stroke="#e5ebef" stroke-width="2.6" />
+    <ellipse cx="219" cy="197" rx="14" ry="41" fill="#e5ebef" fill-opacity="0" stroke="#e5ebef" stroke-width="1.8" />
+    <ellipse cx="436" cy="197" rx="35" ry="70" fill="#e5ebef" fill-opacity="0.11" stroke="#e5ebef" stroke-width="2.6" />
+    <ellipse cx="436" cy="197" rx="14" ry="41" fill="#e5ebef" fill-opacity="0" stroke="#e5ebef" stroke-width="1.8" />
+    <ellipse cx="524" cy="197" rx="35" ry="70" fill="#e5ebef" fill-opacity="0.11" stroke="#e5ebef" stroke-width="2.6" />
+    <ellipse cx="524" cy="197" rx="14" ry="41" fill="#e5ebef" fill-opacity="0" stroke="#e5ebef" stroke-width="1.8" />
+    <polyline points="320.00,46.00 320.00,289.00" stroke="#e5ebef" fill="none" stroke-width="0.9" opacity="0.4" />
+    <polyline points="641.00,46.00 641.00,289.00" stroke="#e5ebef" fill="none" stroke-width="0.9" opacity="0.4" />
+    <path d="M336 197 L396 197" stroke="#e5ebef" stroke-width="2.5" fill="none" />
+    <polygon points="396.00,197.00 383.00,203.00 383.00,191.00" fill="#e5ebef" />
+    <path d="M624 197 L564 197" stroke="#e5ebef" stroke-width="2.5" fill="none" />
+    <polygon points="564.00,197.00 577.00,191.00 577.00,203.00" fill="#e5ebef" />
+    <ellipse cx="796" cy="197" rx="27.839999999999996" ry="48" fill="#e5ebef" fill-opacity="0.2" stroke="#e5ebef" stroke-width="2.6" />
+    <ellipse cx="796" cy="197" rx="6.959999999999999" ry="12.0" fill="#e5ebef" fill-opacity="0.08" stroke="#e5ebef" stroke-width="0.9" />
+    <ellipse cx="796" cy="197" rx="13.919999999999998" ry="24.0" fill="#e5ebef" fill-opacity="0.08" stroke="#e5ebef" stroke-width="0.9" />
+    <ellipse cx="796" cy="197" rx="20.879999999999995" ry="36.0" fill="#e5ebef" fill-opacity="0.08" stroke="#e5ebef" stroke-width="0.9" />
+    <path d="M796 105 L796 142" stroke="#e5ebef" stroke-width="2.5" fill="none" />
+    <polygon points="796.00,142.00 790.00,129.00 802.00,129.00" fill="#e5ebef" />
+    <path d="M796 289 L796 252" stroke="#e5ebef" stroke-width="2.5" fill="none" />
+    <polygon points="796.00,252.00 802.00,265.00 790.00,265.00" fill="#e5ebef" />
+    <path d="M837 232 Q913 365 749 365 H248" stroke="#e5ebef" stroke-width="2.5" fill="none" />
+    <polygon points="248.00,365.00 261.00,359.00 261.00,371.00" fill="#e5ebef" />
+    <text x="156" y="372" text-anchor="middle" fill="#e5ebef" font-size="21" font-weight="bold">
+      <tspan x="156" y="372">Drive bank</tspan>
+    </text>
+    <text x="480" y="335" text-anchor="middle" fill="#e5ebef" font-size="21" font-weight="normal">
+      <tspan x="480" y="335">Electrical return on expansion?</tspan>
+    </text>
+  </g>
+  <g id="stop">
+    <circle cx="480" cy="365" r="10" fill="none" stroke="#ffb284" stroke-width="2.6" />
+    <polyline points="480.00,365.00 480.00,424.00 480.00,448.00" stroke="#ffb284" fill="none" stroke-width="2.6" opacity="1" />
+    <text x="480" y="479" text-anchor="middle" fill="#ffb284" font-size="22" font-weight="bold">
+      <tspan x="480" y="479">Establishing the electrical return from a pulse still</tspan>
+      <tspan x="480" y="507">requires the history of that pulse.</tspan>
+    </text>
+  </g>
+</svg>

@@ -1,0 +1,8 @@
+The reference curves from Figure E show the pumped end up to the outer mirror. The beam left too much positive charge on the inner slope.
+The throat comes first, then a dip and a separate electric peak. The marked slope lies between the dip and the peak.
+[report/dossiers/02_sloshing_pumped_tandem.md:4]
+[report/dossiers/02_sloshing_pumped_tandem.md:5]
+[report/dossiers/02_sloshing_pumped_tandem.md:4–5]
+[report/dossiers/02_sloshing_pumped_tandem.md:11]
+[report/dossiers/02_sloshing_pumped_tandem.md:70]
+[report/dossiers/02_sloshing_pumped_tandem.md:19]

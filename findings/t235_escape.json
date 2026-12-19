@@ -1,0 +1,78 @@
+{
+  "test": "T-235",
+  "status": "PRELIMINARY",
+  "rows": [
+    {
+      "B_T": 3,
+      "levels": [
+        {
+          "order": 64,
+          "bins": 256,
+          "accessible": 0.4882905460303073,
+          "loss_ceiling": 0.5764653039661473,
+          "integration_bracket": 0.0011008408821910898,
+          "deposition_floor": 0.42353469603385274,
+          "additional_loss_allowance_used": 0.08817475793583995
+        },
+        {
+          "order": 128,
+          "bins": 512,
+          "accessible": 0.4882912045254514,
+          "loss_ceiling": 0.5762017215147719,
+          "integration_bracket": 0.0005505030627379615,
+          "deposition_floor": 0.4237982784852281,
+          "additional_loss_allowance_used": 0.08791051698932051
+        },
+        {
+          "order": 128,
+          "bins": 1024,
+          "accessible": 0.4882912045254514,
+          "loss_ceiling": 0.5760687804402792,
+          "integration_bracket": 0.00027526859671822557,
+          "deposition_floor": 0.4239312195597208,
+          "additional_loss_allowance_used": 0.08777757591482782
+        }
+      ],
+      "required": 0.41507321850798357,
+      "margin": 0.00885800105173723,
+      "clears_conditional_screen": true
+    },
+    {
+      "B_T": 4,
+      "levels": [
+        {
+          "order": 64,
+          "bins": 256,
+          "accessible": 0.2465574158802462,
+          "loss_ceiling": 0.33584456578176963,
+          "integration_bracket": 0.0010217923618994762,
+          "deposition_floor": 0.6641554342182303,
+          "additional_loss_allowance_used": 0.08928714990152342
+        },
+        {
+          "order": 128,
+          "bins": 512,
+          "accessible": 0.2465214099968492,
+          "loss_ceiling": 0.3355991203128942,
+          "integration_bracket": 0.0005112209154679581,
+          "deposition_floor": 0.6644008796871058,
+          "additional_loss_allowance_used": 0.08907771031604497
+        },
+        {
+          "order": 128,
+          "bins": 1024,
+          "accessible": 0.2465214099968492,
+          "loss_ceiling": 0.3354749379027754,
+          "integration_bracket": 0.0002556237835615871,
+          "deposition_floor": 0.6645250620972246,
+          "additional_loss_allowance_used": 0.08895352790592617
+        }
+      ],
+      "required": 0.048708979513096384,
+      "margin": 0.6158160825841282,
+      "clears_conditional_screen": true
+    }
+  ],
+  "cutoff_keV": 100.0,
+  "scope": "Static Hill, common Coulomb log, deterministic mean energy loss, angular diffusion, instantaneous loss at first access. No deadline or energy diffusion."
+}

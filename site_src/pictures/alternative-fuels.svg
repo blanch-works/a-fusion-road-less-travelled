@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540">
+  <title>Fuel pairs</title>
+  <desc>Two proton and lithium pairs, deuterium and lithium, helium-3 with itself and protons with boron. A neutron and charged helium illustrate different products.</desc>
+  <rect id="paper" width="960" height="540" fill="#ffffff" />
+  <g fill="none">
+    <ellipse cx="63" cy="154" rx="11" ry="11" stroke="#176497" stroke-width="2.4" fill="#f3f6f8" />
+    <ellipse cx="63" cy="154" rx="9.129999999999999" ry="9.129999999999999" stroke="#176497" stroke-width="1.4" fill="#176497" fill-opacity="0.26" />
+    <ellipse cx="169" cy="154" rx="11" ry="11" stroke="#176497" stroke-width="2.4" fill="#f3f6f8" />
+    <ellipse cx="169" cy="154" rx="9.129999999999999" ry="9.129999999999999" stroke="#176497" stroke-width="1.4" fill="#176497" fill-opacity="0.26" />
+    <ellipse cx="157" cy="175" rx="11" ry="11" stroke="#176497" stroke-width="2.4" fill="#f3f6f8" />
+    <ellipse cx="157" cy="175" rx="9.129999999999999" ry="9.129999999999999" stroke="#176497" stroke-width="1.4" fill="#176497" fill-opacity="0.26" />
+    <ellipse cx="133" cy="175" rx="11" ry="11" stroke="#176497" stroke-width="2.4" fill="#f3f6f8" />
+    <ellipse cx="133" cy="175" rx="9.129999999999999" ry="9.129999999999999" stroke="#176497" stroke-width="1.4" fill="#176497" fill-opacity="0.26" />
+    <ellipse cx="121" cy="154" rx="11" ry="11" stroke="#176497" stroke-width="2.4" fill="#f3f6f8" />
+    <ellipse cx="121" cy="154" rx="9.129999999999999" ry="9.129999999999999" stroke="#176497" stroke-width="1.4" fill="#176497" fill-opacity="0.26" />
+    <ellipse cx="133" cy="133" rx="11" ry="11" stroke="#176497" stroke-width="2.4" fill="#f3f6f8" />
+    <ellipse cx="133" cy="133" rx="9.129999999999999" ry="9.129999999999999" stroke="#176497" stroke-width="1.4" fill="#176497" fill-opacity="0.26" />
+    <ellipse cx="157" cy="133" rx="11" ry="11" stroke="#176497" stroke-width="2.4" fill="#f3f6f8" />
+    <ellipse cx="157" cy="133" rx="9.129999999999999" ry="9.129999999999999" stroke="#176497" stroke-width="1.4" fill="#176497" fill-opacity="0.26" />
+    <path d="M88 154h11m-5 -5l5 5 -5 5" stroke="#52606c" stroke-width="1.7" opacity="1" />
+    <ellipse cx="229" cy="154" rx="11" ry="11" stroke="#176497" stroke-width="2.4" fill="#f3f6f8" />
+    <ellipse cx="229" cy="154" rx="9.129999999999999" ry="9.129999999999999" stroke="#176497" stroke-width="1.4" fill="#176497" fill-opacity="0.26" />
+    <ellipse cx="335" cy="154" rx="11" ry="11" stroke="#176497" stroke-width="2.4" fill="#f3f6f8" />
+    <ellipse cx="335" cy="154" rx="9.129999999999999" ry="9.129999999999999" stroke="#176497" stroke-width="1.4" fill="#176497" fill-opacity="0.26" />
+    <ellipse cx="323" cy="175" rx="11" ry="11" stroke="#176497" stroke-width="2.4" fill="#f3f6f8" />
+    <ellipse cx="323" cy="175" rx="9.129999999999999" ry="9.129999999999999" stroke="#176497" stroke-width="1.4" fill="#176497" fill-opacity="0.26" />
+    <ellipse cx="299" cy="175" rx="11" ry="11" stroke="#176497" stroke-width="2.4" fill="#f3f6f8" />
+    <ellipse cx="299" cy="175" rx="9.129999999999999" ry="9.129999999999999" stroke="#176497" stroke-width="1.4" fill="#176497" fill-opacity="0.26" />
+    <ellipse cx="287" cy="154" rx="11" ry="11" stroke="#176497" stroke-width="2.4" fill="#f3f6f8" />
+    <ellipse cx="287" cy="154" rx="9.129999999999999" ry="9.129999999999999" stroke="#176497" stroke-width="1.4" fill="#176497" fill-opacity="0.26" />
+    <ellipse cx="299" cy="133" rx="11" ry="11" stroke="#176497" stroke-width="2.4" fill="#f3f6f8" />
+    <ellipse cx="299" cy="133" rx="9.129999999999999" ry="9.129999999999999" stroke="#176497" stroke-width="1.4" fill="#176497" fill-opacity="0.26" />
+    <ellipse cx="323" cy="133" rx="11" ry="11" stroke="#176497" stroke-width="2.4" fill="#f3f6f8" />
+    <ellipse cx="323" cy="133" rx="9.129999999999999" ry="9.129999999999999" stroke="#176497" stroke-width="1.4" fill="#176497" fill-opacity="0.26" />
+    <ellipse cx="311" cy="154" rx="11" ry="11" stroke="#176497" stroke-width="2.4" fill="#f3f6f8" />
+    <ellipse cx="311" cy="154" rx="9.129999999999999" ry="9.129999999999999" stroke="#176497" stroke-width="1.4" fill="#176497" fill-opacity="0.26" />
+    <path d="M254 154h11m-5 -5l5 5 -5 5" stroke="#52606c" stroke-width="1.7" opacity="1" />
+    <ellipse cx="154" cy="387" rx="11" ry="11" stroke="#176497" stroke-width="2.4" fill="#f3f6f8" />
+    <ellipse cx="154" cy="387" rx="9.129999999999999" ry="9.129999999999999" stroke="#176497" stroke-width="1.4" fill="#176497" fill-opacity="0.26" />
+    <ellipse cx="174" cy="387" rx="11" ry="11" stroke="#176497" stroke-width="2.4" fill="#f3f6f8" />
+    <ellipse cx="174" cy="387" rx="9.129999999999999" ry="9.129999999999999" stroke="#176497" stroke-width="1.4" fill="#176497" fill-opacity="0.26" />
+    <ellipse cx="270" cy="387" rx="11" ry="11" stroke="#176497" stroke-width="2.4" fill="#f3f6f8" />
+    <ellipse cx="270" cy="387" rx="9.129999999999999" ry="9.129999999999999" stroke="#176497" stroke-width="1.4" fill="#176497" fill-opacity="0.26" />
+    <ellipse cx="258" cy="408" rx="11" ry="11" stroke="#176497" stroke-width="2.4" fill="#f3f6f8" />
+    <ellipse cx="258" cy="408" rx="9.129999999999999" ry="9.129999999999999" stroke="#176497" stroke-width="1.4" fill="#176497" fill-opacity="0.26" />
+    <ellipse cx="234" cy="408" rx="11" ry="11" stroke="#176497" stroke-width="2.4" fill="#f3f6f8" />
+    <ellipse cx="234" cy="408" rx="9.129999999999999" ry="9.129999999999999" stroke="#176497" stroke-width="1.4" fill="#176497" fill-opacity="0.26" />
+    <ellipse cx="222" cy="387" rx="11" ry="11" stroke="#176497" stroke-width="2.4" fill="#f3f6f8" />
+    <ellipse cx="222" cy="387" rx="9.129999999999999" ry="9.129999999999999" stroke="#176497" stroke-width="1.4" fill="#176497" fill-opacity="0.26" />
+    <ellipse cx="234" cy="366" rx="11" ry="11" stroke="#176497" stroke-width="2.4" fill="#f3f6f8" />
+    <ellipse cx="234" cy="366" rx="9.129999999999999" ry="9.129999999999999" stroke="#176497" stroke-width="1.4" fill="#176497" fill-opacity="0.26" />
+    <ellipse cx="258" cy="366" rx="11" ry="11" stroke="#176497" stroke-width="2.4" fill="#f3f6f8" />
+    <ellipse cx="258" cy="366" rx="9.129999999999999" ry="9.129999999999999" stroke="#176497" stroke-width="1.4" fill="#176497" fill-opacity="0.26" />
+    <path d="M189 387h11m-5 -5l5 5 -5 5" stroke="#52606c" stroke-width="1.7" opacity="1" />
+    <ellipse cx="450" cy="143" rx="11" ry="11" stroke="#176497" stroke-width="2.4" fill="#f3f6f8" />
+    <ellipse cx="450" cy="143" rx="9.129999999999999" ry="9.129999999999999" stroke="#176497" stroke-width="1.4" fill="#176497" fill-opacity="0.26" />
+    <ellipse cx="439" cy="162" rx="11" ry="11" stroke="#176497" stroke-width="2.4" fill="#f3f6f8" />
+    <ellipse cx="439" cy="162" rx="9.129999999999999" ry="9.129999999999999" stroke="#176497" stroke-width="1.4" fill="#176497" fill-opacity="0.26" />
+    <ellipse cx="461" cy="162" rx="11" ry="11" stroke="#176497" stroke-width="2.4" fill="#f3f6f8" />
+    <ellipse cx="461" cy="162" rx="9.129999999999999" ry="9.129999999999999" stroke="#176497" stroke-width="1.4" fill="#176497" fill-opacity="0.26" />
+    <ellipse cx="532" cy="143" rx="11" ry="11" stroke="#176497" stroke-width="2.4" fill="#f3f6f8" />
+    <ellipse cx="532" cy="143" rx="9.129999999999999" ry="9.129999999999999" stroke="#176497" stroke-width="1.4" fill="#176497" fill-opacity="0.26" />
+    <ellipse cx="521" cy="162" rx="11" ry="11" stroke="#176497" stroke-width="2.4" fill="#f3f6f8" />
+    <ellipse cx="521" cy="162" rx="9.129999999999999" ry="9.129999999999999" stroke="#176497" stroke-width="1.4" fill="#176497" fill-opacity="0.26" />
+    <ellipse cx="543" cy="162" rx="11" ry="11" stroke="#176497" stroke-width="2.4" fill="#f3f6f8" />
+    <ellipse cx="543" cy="162" rx="9.129999999999999" ry="9.129999999999999" stroke="#176497" stroke-width="1.4" fill="#176497" fill-opacity="0.26" />
+    <path d="M475 154h11m-5 -5l5 5 -5 5" stroke="#52606c" stroke-width="1.7" opacity="1" />
+    <ellipse cx="737" cy="154" rx="11" ry="11" stroke="#176497" stroke-width="2.4" fill="#f3f6f8" />
+    <ellipse cx="737" cy="154" rx="9.129999999999999" ry="9.129999999999999" stroke="#176497" stroke-width="1.4" fill="#176497" fill-opacity="0.26" />
+    <ellipse cx="853" cy="154" rx="11" ry="11" stroke="#176497" stroke-width="2.4" fill="#f3f6f8" />
+    <ellipse cx="853" cy="154" rx="9.129999999999999" ry="9.129999999999999" stroke="#176497" stroke-width="1.4" fill="#176497" fill-opacity="0.26" />
+    <ellipse cx="843" cy="178" rx="11" ry="11" stroke="#176497" stroke-width="2.4" fill="#f3f6f8" />
+    <ellipse cx="843" cy="178" rx="9.129999999999999" ry="9.129999999999999" stroke="#176497" stroke-width="1.4" fill="#176497" fill-opacity="0.26" />
+    <ellipse cx="819" cy="188" rx="11" ry="11" stroke="#176497" stroke-width="2.4" fill="#f3f6f8" />
+    <ellipse cx="819" cy="188" rx="9.129999999999999" ry="9.129999999999999" stroke="#176497" stroke-width="1.4" fill="#176497" fill-opacity="0.26" />
+    <ellipse cx="795" cy="178" rx="11" ry="11" stroke="#176497" stroke-width="2.4" fill="#f3f6f8" />
+    <ellipse cx="795" cy="178" rx="9.129999999999999" ry="9.129999999999999" stroke="#176497" stroke-width="1.4" fill="#176497" fill-opacity="0.26" />
+    <ellipse cx="785" cy="154" rx="11" ry="11" stroke="#176497" stroke-width="2.4" fill="#f3f6f8" />
+    <ellipse cx="785" cy="154" rx="9.129999999999999" ry="9.129999999999999" stroke="#176497" stroke-width="1.4" fill="#176497" fill-opacity="0.26" />
+    <ellipse cx="795" cy="130" rx="11" ry="11" stroke="#176497" stroke-width="2.4" fill="#f3f6f8" />
+    <ellipse cx="795" cy="130" rx="9.129999999999999" ry="9.129999999999999" stroke="#176497" stroke-width="1.4" fill="#176497" fill-opacity="0.26" />
+    <ellipse cx="819" cy="120" rx="11" ry="11" stroke="#176497" stroke-width="2.4" fill="#f3f6f8" />
+    <ellipse cx="819" cy="120" rx="9.129999999999999" ry="9.129999999999999" stroke="#176497" stroke-width="1.4" fill="#176497" fill-opacity="0.26" />
+    <ellipse cx="843" cy="130" rx="11" ry="11" stroke="#176497" stroke-width="2.4" fill="#f3f6f8" />
+    <ellipse cx="843" cy="130" rx="9.129999999999999" ry="9.129999999999999" stroke="#176497" stroke-width="1.4" fill="#176497" fill-opacity="0.26" />
+    <ellipse cx="819" cy="143" rx="11" ry="11" stroke="#176497" stroke-width="2.4" fill="#f3f6f8" />
+    <ellipse cx="819" cy="143" rx="9.129999999999999" ry="9.129999999999999" stroke="#176497" stroke-width="1.4" fill="#176497" fill-opacity="0.26" />
+    <ellipse cx="808" cy="162" rx="11" ry="11" stroke="#176497" stroke-width="2.4" fill="#f3f6f8" />
+    <ellipse cx="808" cy="162" rx="9.129999999999999" ry="9.129999999999999" stroke="#176497" stroke-width="1.4" fill="#176497" fill-opacity="0.26" />
+    <ellipse cx="830" cy="162" rx="11" ry="11" stroke="#176497" stroke-width="2.4" fill="#f3f6f8" />
+    <ellipse cx="830" cy="162" rx="9.129999999999999" ry="9.129999999999999" stroke="#176497" stroke-width="1.4" fill="#176497" fill-opacity="0.26" />
+    <path d="M762 154h11m-5 -5l5 5 -5 5" stroke="#52606c" stroke-width="1.7" opacity="1" />
+    <path d="M337 180L416 258M280 365L416 278" stroke="#52606c" stroke-width="2" opacity="1" stroke-dasharray="7 6" />
+    <ellipse cx="430" cy="270" rx="16" ry="16" stroke="#52606c" stroke-width="2.2" fill="#ffffff" />
+    <path d="M618 90V448" stroke="#52606c" stroke-width="1.5" opacity="0.6" />
+    <path d="M778 214V331" stroke="#aa430a" stroke-width="3.5" opacity="1" />
+    <polygon points="778.0,331.0 770.0,312.0 778.0,316.0 786.0,312.0" fill="#aa430a" />
+    <ellipse cx="729" cy="378" rx="21" ry="21" stroke="#aa430a" stroke-width="2.4" fill="#ffffff" />
+    <path d="M716 378h10M721 373v10" stroke="#aa430a" stroke-width="2.2" opacity="1" />
+    <path d="M732 378h10M737 373v10" stroke="#aa430a" stroke-width="2.2" opacity="1" />
+    <ellipse cx="778" cy="358" rx="21" ry="21" stroke="#aa430a" stroke-width="2.4" fill="#ffffff" />
+    <path d="M765 358h10M770 353v10" stroke="#aa430a" stroke-width="2.2" opacity="1" />
+    <path d="M781 358h10M786 353v10" stroke="#aa430a" stroke-width="2.2" opacity="1" />
+    <ellipse cx="827" cy="378" rx="21" ry="21" stroke="#aa430a" stroke-width="2.4" fill="#ffffff" />
+    <path d="M814 378h10M819 373v10" stroke="#aa430a" stroke-width="2.2" opacity="1" />
+    <path d="M830 378h10M835 373v10" stroke="#aa430a" stroke-width="2.2" opacity="1" />
+  </g>
+  <g id="labels" font-family="DejaVu Sans, sans-serif" font-weight="400" text-anchor="middle">
+    <polyline points="144.0,72.0 144.0,129.0" stroke="#52606c" stroke-width="1.6" fill="none" />
+    <circle cx="144" cy="129" r="3" fill="#303841" />
+    <text x="184" y="55" font-size="37" fill="#303841">Proton–lithium</text>
+    <polyline points="450.0,72.0 450.0,132.0" stroke="#52606c" stroke-width="1.6" fill="none" />
+    <circle cx="450" cy="132" r="3" fill="#303841" />
+    <text x="480" y="55" font-size="37" fill="#303841">Helium-3 pair</text>
+    <polyline points="819.0,72.0 819.0,109.0" stroke="#52606c" stroke-width="1.6" fill="none" />
+    <circle cx="819" cy="109" r="3" fill="#303841" />
+    <text x="784" y="55" font-size="37" fill="#303841">Proton–boron</text>
+    <polyline points="244.0,474.0 244.0,413.0" stroke="#52606c" stroke-width="1.6" fill="none" />
+    <circle cx="244" cy="413" r="3" fill="#303841" />
+    <text x="193" y="514" font-size="37" fill="#303841">Deuterium–lithium</text>
+    <polyline points="430.0,474.0 430.0,286.0" stroke="#52606c" stroke-width="1.6" fill="none" />
+    <circle cx="430" cy="286" r="3" fill="#303841" />
+    <text x="485" y="514" font-size="37" fill="#303841">Neutron</text>
+    <polyline points="823.0,474.0 823.0,395.0" stroke="#52606c" stroke-width="1.6" fill="none" />
+    <circle cx="823" cy="395" r="3" fill="#303841" />
+    <text x="782" y="514" font-size="37" fill="#303841">Charged helium</text>
+  </g>
+</svg>

@@ -1,0 +1,2977 @@
+{
+ "test": "T-389",
+ "status": "VERIFIED at the cited precision",
+ "source_commit": "7c5d7b576b63c1acf8f768c66ce931a7067d7f5c",
+ "completed_ranks": 14,
+ "planned_ranks": 14,
+ "values": 264,
+ "exact": 250,
+ "slot_seconds": {
+  "cpu": 9487.741,
+  "gpu": 2099.178
+ },
+ "active_slot_seconds_estimate": {
+  "cpu": 8320.741,
+  "gpu": 2099.178
+ },
+ "snapshot_wall_s": 29.1,
+ "exact_verdict": "mismatch",
+ "cited_precision_verdict": "match",
+ "working_tree_fallbacks": [],
+ "summary": "We ran all 14 groups from the release files at `7c5d7b5`. 250 of 264 values matched the archived numbers exactly. Twelve T-350 values differ in the last few digits and two T-325 proof coverage figures changed under the time limit. All 264 agree at the precision used in the report. No cited decision changed.",
+ "method": "All 27 driver steps ran from release bytes. No driver needed a working-tree fallback. The private export builder wrote a fresh snapshot under `build/t389/release/`. Each group used a separate scratch copy. The harness verified the copy against the build receipt and checked every shipped source file before each step. It redirected the fixed checkpoint mirror to scratch in memory, restored the workstation pause path and left the driver files untouched. It used the workstation environment and launcher. Across the 27 steps, 654 imported module checks covered 55 distinct files and matched the build receipt. Only the newly calculated sections of a multi-part finding enter the comparison.",
+ "scope": "The comparisons used recorded inputs for independent stages. T-362, the T-360 waves and T-364 W2 use the shipped full T-350 ledger. The two T-362 jobs use separate copies. The measured sink uses the new CPU lifetimes and new GPU handovers. T-354 uses the saved T-325 cases and T-364 P1 the saved T-354 cases. T-325 uses the new T-304 host gates. T-358 takes the full wave file from rank 9. Rank 13 tests the saved designs independently of the rank 11 search.",
+ "timing": "Slot times count the interval from launcher start to exit, including setup and excluding the queue. CPU and GPU can overlap. Each step is charged once. Build and verification are separate. The logs are local. The table reports elapsed times including suspensions. Subtracting about 1,167 s frozen during the long trace gives about 2 h 18 min 41 s of active CPU slot time and 34 min 59 s of GPU slot time. The suspension estimate uses timestamps from the first yield to the next running entry, to the nearest second. The snapshot build and verification took another 29 s on the CPU slot.",
+ "groups": [
+  {
+   "rank": 1,
+   "title": "T-364 B4 · resonant energy",
+   "archive": "findings/t364_exit_pocket_gate.json",
+   "tree": "build/t389/r01",
+   "verdict": "exact",
+   "jobs": [
+    {
+     "id": "364b",
+     "slot": "cpu",
+     "log": "build/t389/364b.log",
+     "driver": "t364_exit_pocket_gate.py",
+     "args": [
+      "b4"
+     ],
+     "source": "7c5d7b576b63c1acf8f768c66ce931a7067d7f5c",
+     "exit_code": 0,
+     "wall_s": 6.256,
+     "driver_wall_s": 1.297000000020489,
+     "process_cpu_s": 2.765625,
+     "modules": 37
+    }
+   ],
+   "rows": [
+    {
+     "metric": "Cold resonance at 0.1, 0.3",
+     "unit": "MeV",
+     "source": [
+      "b4/floor/0.1/E_floor_cold_MeV",
+      "b4/floor/0.3/E_floor_cold_MeV"
+     ],
+     "recorded": [
+      1.143300970469708,
+      1.143300970469708
+     ],
+     "rerun": [
+      1.143300970469708,
+      1.143300970469708
+     ],
+     "difference": [
+      0,
+      0
+     ],
+     "criterion": "exact",
+     "verdict": "exact"
+    },
+    {
+     "metric": "Warm resonance at 0.1, 0.3",
+     "unit": "MeV",
+     "source": [
+      "b4/floor/0.1/E_floor_MeV",
+      "b4/floor/0.3/E_floor_MeV"
+     ],
+     "recorded": [
+      1.511704716478228,
+      1.7328086117970796
+     ],
+     "rerun": [
+      1.511704716478228,
+      1.7328086117970796
+     ],
+     "difference": [
+      0,
+      0
+     ],
+     "criterion": "exact",
+     "verdict": "exact"
+    },
+    {
+     "metric": "Accessible at 2.2 MeV at 0.1, 0.3",
+     "unit": "fraction",
+     "source": [
+      "b4/floor/0.1/above_at_2p2",
+      "b4/floor/0.3/above_at_2p2"
+     ],
+     "recorded": [
+      0.1710618192590574,
+      0.11250899830500727
+     ],
+     "rerun": [
+      0.1710618192590574,
+      0.11250899830500727
+     ],
+     "difference": [
+      0,
+      0
+     ],
+     "criterion": "exact",
+     "verdict": "exact"
+    }
+   ],
+   "note": "The two wave scales are k⊥ρ_D = 0.1 and 0.3 at 0.22 Ω_D. The fractions apply to the 2.2 MeV gate."
+  },
+  {
+   "rank": 2,
+   "title": "T-362 L1/L2 · helium balance and prices",
+   "archive": "findings/t362_helium_debt.json",
+   "tree": "build/t389/r02",
+   "verdict": "exact",
+   "jobs": [
+    {
+     "id": "362l",
+     "slot": "cpu",
+     "log": "build/t389/362l.log",
+     "driver": "t362_helium_debt.py",
+     "args": [
+      "l1"
+     ],
+     "source": "7c5d7b576b63c1acf8f768c66ce931a7067d7f5c",
+     "exit_code": 0,
+     "wall_s": 210.063,
+     "driver_wall_s": 206.18699999997625,
+     "process_cpu_s": 165.515625,
+     "modules": 34
+    },
+    {
+     "id": "362r",
+     "slot": "cpu",
+     "log": "build/t389/362r.log",
+     "driver": "t362_helium_debt.py",
+     "args": [
+      "refine"
+     ],
+     "source": "7c5d7b576b63c1acf8f768c66ce931a7067d7f5c",
+     "exit_code": 0,
+     "wall_s": 63.458,
+     "driver_wall_s": 62.21899999998277,
+     "process_cpu_s": 55.8125,
+     "modules": 34
+    }
+   ],
+   "rows": [
+    {
+     "metric": "Mean axial exit P/S/F",
+     "unit": "s",
+     "source": [
+      "rows/P/mean_exit_s",
+      "rows/S/mean_exit_s",
+      "rows/F/mean_exit_s"
+     ],
+     "recorded": [
+      85.05713571933606,
+      2254.3134476476466,
+      1992.580429262881
+     ],
+     "rerun": [
+      85.05713571933606,
+      2254.3134476476466,
+      1992.580429262881
+     ],
+     "difference": [
+      0,
+      0,
+      0
+     ],
+     "criterion": "exact",
+     "verdict": "exact"
+    },
+    {
+     "metric": "5% ash allowance P/S/F",
+     "unit": "s",
+     "source": "ash / (a × P_H)",
+     "recorded": [
+      8.178244102531723,
+      8.171363731506476,
+      8.171600507806598
+     ],
+     "rerun": [
+      8.178244102531723,
+      8.171363731506476,
+      8.171600507806598
+     ],
+     "difference": [
+      0,
+      0,
+      0
+     ],
+     "criterion": "exact",
+     "verdict": "exact"
+    },
+    {
+     "metric": "Early escape P/S/F",
+     "unit": "fraction",
+     "source": [
+      "rows/P/mean_exit/fast_exit_needed",
+      "rows/S/mean_exit/fast_exit_needed",
+      "rows/F/mean_exit/fast_exit_needed"
+     ],
+     "recorded": [
+      0.9296082301133318,
+      0.9973440595268496,
+      0.9969951916435366
+     ],
+     "rerun": [
+      0.9296082301133318,
+      0.9973440595268496,
+      0.9969951916435366
+     ],
+     "difference": [
+      0,
+      0,
+      0
+     ],
+     "criterion": "exact",
+     "verdict": "exact"
+    },
+    {
+     "metric": "Selective sink with original handover P/S/F",
+     "unit": "s⁻¹",
+     "source": [
+      "rows/P/mean_exit/sink_rate",
+      "rows/S/mean_exit/sink_rate",
+      "rows/F/mean_exit/sink_rate"
+     ],
+     "recorded": [
+      0.11051883298581697,
+      0.1219349994106045,
+      0.12187318566447823
+     ],
+     "rerun": [
+      0.11051883298581697,
+      0.1219349994106045,
+      0.12187318566447823
+     ],
+     "difference": [
+      0,
+      0,
+      0
+     ],
+     "criterion": "exact",
+     "verdict": "exact"
+    },
+    {
+     "metric": "Coincident refined, separated cap",
+     "unit": "x",
+     "source": [
+      "refine/R20_coincident/caps/mean_exit/x_max",
+      "caps/R20_separated/mean_exit/x_max"
+     ],
+     "recorded": [
+      1.6573972584033259,
+      1.9850154954106778
+     ],
+     "rerun": [
+      1.6573972584033259,
+      1.9850154954106778
+     ],
+     "difference": [
+      0,
+      0
+     ],
+     "criterion": "exact",
+     "verdict": "exact"
+    },
+    {
+     "metric": "Separated minimum",
+     "unit": "MW",
+     "source": [
+      "reopt/R20_separated/min_P_ext"
+     ],
+     "recorded": [
+      1602.3267847293894
+     ],
+     "rerun": [
+      1602.3267847293894
+     ],
+     "difference": [
+      0
+     ],
+     "criterion": "exact",
+     "verdict": "exact"
+    },
+    {
+     "metric": "Any product passes, separated",
+     "unit": "0=no",
+     "source": "reopt/R20_separated/any_mark",
+     "recorded": [
+      0
+     ],
+     "rerun": [
+      0
+     ],
+     "difference": [
+      0
+     ],
+     "criterion": "exact",
+     "verdict": "exact"
+    },
+    {
+     "metric": "Extra electron exhaust P/S/F",
+     "unit": "MW/MW",
+     "source": [
+      "l2/P/per_MW",
+      "l2/S/per_MW",
+      "l2/F/per_MW"
+     ],
+     "recorded": [
+      2.2901411158435123,
+      2.826887234721913,
+      2.9815365745549456
+     ],
+     "rerun": [
+      2.2901411158435123,
+      2.826887234721913,
+      2.9815365745549456
+     ],
+     "difference": [
+      0,
+      0,
+      0
+     ],
+     "criterion": "exact",
+     "verdict": "exact"
+    },
+    {
+     "metric": "Added heat, frozen P/S/F",
+     "unit": "MW",
+     "source": [
+      "l2/P/added_frozen_MW",
+      "l2/S/added_frozen_MW",
+      "l2/F/added_frozen_MW"
+     ],
+     "recorded": [
+      198.1900532946938,
+      1208.2883627279537,
+      1300.922383585121
+     ],
+     "rerun": [
+      198.1900532946938,
+      1208.2883627279537,
+      1300.922383585121
+     ],
+     "difference": [
+      0,
+      0,
+      0
+     ],
+     "criterion": "exact",
+     "verdict": "exact"
+    },
+    {
+     "metric": "Added heat, adjusted P/S/F",
+     "unit": "MW",
+     "source": [
+      "l2/P/added_MW",
+      "l2/S/added_MW",
+      "l2/F/added_MW"
+     ],
+     "recorded": [
+      170.65335874451148,
+      956.1078245538807,
+      1031.0147506012659
+     ],
+     "rerun": [
+      170.65335874451148,
+      956.1078245538807,
+      1031.0147506012659
+     ],
+     "difference": [
+      0,
+      0,
+      0
+     ],
+     "criterion": "exact",
+     "verdict": "exact"
+    }
+   ],
+   "note": "The original time allowance is about 8.17 s. Using the individual host handover fractions gives 8.178 s on P and 8.171–8.172 s on S and F. The tighter coincident price belongs to T-376."
+  },
+  {
+   "rank": 3,
+   "title": "T-362 L3 · fast helium",
+   "archive": "findings/t362_helium_debt.json",
+   "tree": "build/t389/r03",
+   "verdict": "exact",
+   "jobs": [
+    {
+     "id": "362g",
+     "slot": "gpu",
+     "log": "build/t389/362g.log",
+     "driver": "t362_helium_debt.py",
+     "args": [
+      "l3"
+     ],
+     "source": "7c5d7b576b63c1acf8f768c66ce931a7067d7f5c",
+     "exit_code": 0,
+     "wall_s": 118.601,
+     "driver_wall_s": 115.26600000000326,
+     "process_cpu_s": 83.984375,
+     "modules": 39
+    }
+   ],
+   "rows": [
+    {
+     "metric": "Handover P/S/F at 256",
+     "unit": "fraction",
+     "source": [
+      "l3/units/P_256/handoff",
+      "l3/units/S_256/handoff",
+      "l3/units/F_256/handoff"
+     ],
+     "recorded": [
+      0.7671928405761719,
+      0.7302970886230469,
+      0.7254600524902344
+     ],
+     "rerun": [
+      0.7671928405761719,
+      0.7302970886230469,
+      0.7254600524902344
+     ],
+     "difference": [
+      0,
+      0,
+      0
+     ],
+     "criterion": "exact",
+     "verdict": "exact"
+    },
+    {
+     "metric": "Fast inventory P/S/F at 256",
+     "unit": "fraction",
+     "source": [
+      "l3/units/P_256/inventory",
+      "l3/units/S_256/inventory",
+      "l3/units/F_256/inventory"
+     ],
+     "recorded": [
+      0.022508397465524757,
+      0.03549319104981357,
+      0.03668998953050149
+     ],
+     "rerun": [
+      0.022508397465524757,
+      0.03549319104981357,
+      0.03668998953050149
+     ],
+     "difference": [
+      0,
+      0,
+      0
+     ],
+     "criterion": "exact",
+     "verdict": "exact"
+    },
+    {
+     "metric": "Closure error P/S/F at 256",
+     "unit": "fraction",
+     "source": [
+      "l3/units/P_256/closure",
+      "l3/units/S_256/closure",
+      "l3/units/F_256/closure"
+     ],
+     "recorded": [
+      0.0007571600355266734,
+      0.00028186309113968123,
+      0.00016174239433259266
+     ],
+     "rerun": [
+      0.0007571600355266734,
+      0.00028186309113968123,
+      0.00016174239433259266
+     ],
+     "difference": [
+      0,
+      0,
+      0
+     ],
+     "criterion": "exact",
+     "verdict": "exact"
+    },
+    {
+     "metric": "Handover P/S/F at 512",
+     "unit": "fraction",
+     "source": [
+      "l3/units/P_512/handoff",
+      "l3/units/S_512/handoff",
+      "l3/units/F_512/handoff"
+     ],
+     "recorded": [
+      0.7661476135253906,
+      0.7294960021972656,
+      0.7246322631835938
+     ],
+     "rerun": [
+      0.7661476135253906,
+      0.7294960021972656,
+      0.7246322631835938
+     ],
+     "difference": [
+      0,
+      0,
+      0
+     ],
+     "criterion": "exact",
+     "verdict": "exact"
+    },
+    {
+     "metric": "Fast inventory P/S/F at 512",
+     "unit": "fraction",
+     "source": [
+      "l3/units/P_512/inventory",
+      "l3/units/S_512/inventory",
+      "l3/units/F_512/inventory"
+     ],
+     "recorded": [
+      0.022497697899628376,
+      0.035478732971839025,
+      0.03667531429735478
+     ],
+     "rerun": [
+      0.022497697899628376,
+      0.035478732971839025,
+      0.03667531429735478
+     ],
+     "difference": [
+      0,
+      0,
+      0
+     ],
+     "criterion": "exact",
+     "verdict": "exact"
+    },
+    {
+     "metric": "Closure error P/S/F at 512",
+     "unit": "fraction",
+     "source": [
+      "l3/units/P_512/closure",
+      "l3/units/S_512/closure",
+      "l3/units/F_512/closure"
+     ],
+     "recorded": [
+      0.000748938364687874,
+      0.00029985384348397,
+      0.00018005341447349386
+     ],
+     "rerun": [
+      0.000748938364687874,
+      0.00029985384348397,
+      0.00018005341447349386
+     ],
+     "difference": [
+      0,
+      0,
+      0
+     ],
+     "criterion": "exact",
+     "verdict": "exact"
+    },
+    {
+     "metric": "inventory shift P/S/F",
+     "unit": "fraction",
+     "source": [
+      "l3/gates/P/inventory_shift",
+      "l3/gates/S/inventory_shift",
+      "l3/gates/F/inventory_shift"
+     ],
+     "recorded": [
+      0.00047535884830407493,
+      0.0004073479320091389,
+      0.0003999792132540758
+     ],
+     "rerun": [
+      0.00047535884830407493,
+      0.0004073479320091389,
+      0.0003999792132540758
+     ],
+     "difference": [
+      0,
+      0,
+      0
+     ],
+     "criterion": "exact",
+     "verdict": "exact"
+    },
+    {
+     "metric": "handoff shift P/S/F",
+     "unit": "fraction",
+     "source": [
+      "l3/gates/P/handoff_shift",
+      "l3/gates/S/handoff_shift",
+      "l3/gates/F/handoff_shift"
+     ],
+     "recorded": [
+      0.00104522705078125,
+      0.00080108642578125,
+      0.000827789306640625
+     ],
+     "rerun": [
+      0.00104522705078125,
+      0.00080108642578125,
+      0.000827789306640625
+     ],
+     "difference": [
+      0,
+      0,
+      0
+     ],
+     "criterion": "exact",
+     "verdict": "exact"
+    },
+    {
+     "metric": "Selective sink with measured handover P/S/F",
+     "unit": "s⁻¹",
+     "source": "a × L3 handoff (256) / ash − 1 / mean exit (rank 2)",
+     "recorded": [
+      0.11637941518635965,
+      0.12153031166186445,
+      0.12066416420314705
+     ],
+     "rerun": [
+      0.11637941518635965,
+      0.12153031166186445,
+      0.12066416420314705
+     ],
+     "difference": [
+      0,
+      0,
+      0
+     ],
+     "criterion": "exact",
+     "verdict": "exact"
+    },
+    {
+     "metric": "Inventory and closure gates",
+     "unit": "1=pass",
+     "source": "l3/ok",
+     "recorded": [
+      1
+     ],
+     "rerun": [
+      1
+     ],
+     "difference": [
+      0
+     ],
+     "criterion": "exact",
+     "verdict": "exact"
+    }
+   ],
+   "note": "The published handover and inventory use rate 256. Rate 512 checks the step. T-362 lines 108–109 gate the relative inventory change at 5% and closure at 0.5%. The largest archived closure rounded to 0.08%. The handover shift has no gate. The measured sink combines these handovers with rank 2 lifetimes."
+  },
+  {
+   "rank": 4,
+   "title": "T-350 · power and products",
+   "archive": "findings/t350_plant_ledger.json",
+   "tree": "build/t389/r04",
+   "verdict": "mismatch",
+   "jobs": [
+    {
+     "id": "350",
+     "slot": "cpu",
+     "log": "build/t389/350.log",
+     "driver": "t350_plant_ledger.py",
+     "args": [
+      "run"
+     ],
+     "source": "7c5d7b576b63c1acf8f768c66ce931a7067d7f5c",
+     "exit_code": 0,
+     "wall_s": 533.518,
+     "driver_wall_s": 530.1410000000033,
+     "process_cpu_s": 473.96875,
+     "modules": 33
+    }
+   ],
+   "rows": [
+    {
+     "metric": "P_ext P/S/F",
+     "unit": "MW",
+     "source": [
+      "sweep/R20_coincident/0/P_ext",
+      "sweep/R20_separated/0.5/P_ext",
+      "sweep/R20_separated/1/P_ext"
+     ],
+     "recorded": [
+      396.37676668123936,
+      762.0898961542077,
+      895.5644010581942
+     ],
+     "rerun": [
+      396.3767666812397,
+      762.0898961542075,
+      895.5644010581939
+     ],
+     "difference": [
+      3.410605131648481e-13,
+      -2.2737367544323206e-13,
+      -3.410605131648481e-13
+     ],
+     "criterion": "exact",
+     "verdict": "mismatch"
+    },
+    {
+     "metric": "T_e P/S/F",
+     "unit": "keV",
+     "source": [
+      "sweep/R20_coincident/0/T_e",
+      "sweep/R20_separated/0.5/T_e",
+      "sweep/R20_separated/1/T_e"
+     ],
+     "recorded": [
+      41.756834344764876,
+      88.61344315728854,
+      95.35813540171804
+     ],
+     "rerun": [
+      41.756834344764876,
+      88.61344315728854,
+      95.35813540171804
+     ],
+     "difference": [
+      0,
+      0,
+      0
+     ],
+     "criterion": "exact",
+     "verdict": "exact"
+    },
+    {
+     "metric": "x P/S/F",
+     "unit": "ratio",
+     "source": [
+      "sweep/R20_coincident/0/x",
+      "sweep/R20_separated/0.5/x",
+      "sweep/R20_separated/1/x"
+     ],
+     "recorded": [
+      2.678282696163733,
+      4.560706401257406,
+      4.4958469708951805
+     ],
+     "rerun": [
+      2.678282696163733,
+      4.560706401257406,
+      4.4958469708951805
+     ],
+     "difference": [
+      0,
+      0,
+      0
+     ],
+     "criterion": "exact",
+     "verdict": "exact"
+    },
+    {
+     "metric": "Coincident half/full current",
+     "unit": "MW",
+     "source": [
+      "sweep/R20_coincident/0.5/P_ext",
+      "sweep/R20_coincident/1/P_ext"
+     ],
+     "recorded": [
+      530.8941401970017,
+      721.89357317452
+     ],
+     "rerun": [
+      530.8941401970019,
+      721.8935731745203
+     ],
+     "difference": [
+      2.2737367544323206e-13,
+      2.2737367544323206e-13
+     ],
+     "criterion": "exact",
+     "verdict": "mismatch"
+    },
+    {
+     "metric": "No drag credit zero/full current",
+     "unit": "MW",
+     "source": [
+      "sweep/no_drag_credit_coincident/0/P_ext",
+      "sweep/no_drag_credit_coincident/1/P_ext"
+     ],
+     "recorded": [
+      556.0146612540808,
+      792.0408922143487
+     ],
+     "rerun": [
+      556.0146612540805,
+      792.0408922143482
+     ],
+     "difference": [
+      -3.410605131648481e-13,
+      -4.547473508864641e-13
+     ],
+     "criterion": "exact",
+     "verdict": "mismatch"
+    },
+    {
+     "metric": "R20_coincident H2/B4/A5/D3 limits",
+     "unit": "κ",
+     "source": [
+      "products/R20_coincident/anchor_0/H2/kappa_needed",
+      "products/R20_coincident/anchor_0/B4/kappa_needed",
+      "products/R20_coincident/anchor_0/A5/kappa_needed",
+      "products/R20_coincident/D3/kappa_needed"
+     ],
+     "recorded": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "rerun": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "difference": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "criterion": "exact",
+     "verdict": "exact"
+    },
+    {
+     "metric": "R20_coincident D/T reversal",
+     "unit": "fraction",
+     "source": [
+      "reflector_bidirectional/R20_coincident/q_1/D/rho_needed",
+      "reflector_bidirectional/R20_coincident/q_1/T/rho_needed"
+     ],
+     "recorded": [
+      0.9901431885321913,
+      0.9877050348563634
+     ],
+     "rerun": [
+      0.9901431885321913,
+      0.9877050348563634
+     ],
+     "difference": [
+      0,
+      0
+     ],
+     "criterion": "exact",
+     "verdict": "exact"
+    },
+    {
+     "metric": "R20_coincident at 300 MW, η = 0.75/0.80/0.85",
+     "unit": "κ, −1=none",
+     "source": "receiver/R20_coincident/eta_*/kappa_max_300",
+     "recorded": [
+      0.07050554365941936,
+      0.14829134197807436,
+      0.2336412019793897
+     ],
+     "rerun": [
+      0.07050554365941936,
+      0.14829134197807436,
+      0.2336412019793897
+     ],
+     "difference": [
+      0,
+      0,
+      0
+     ],
+     "criterion": "exact",
+     "verdict": "exact"
+    },
+    {
+     "metric": "R20_separated H2/B4/A5/D3 limits",
+     "unit": "κ",
+     "source": [
+      "products/R20_separated/anchor_0/H2/kappa_needed",
+      "products/R20_separated/anchor_0/B4/kappa_needed",
+      "products/R20_separated/anchor_0/A5/kappa_needed",
+      "products/R20_separated/D3/kappa_needed"
+     ],
+     "recorded": [
+      1,
+      0.5930965212610317,
+      0.7012255597553122,
+      0.4606790374410593
+     ],
+     "rerun": [
+      1,
+      0.5930965212610317,
+      0.7012255597553122,
+      0.4606790374410593
+     ],
+     "difference": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "criterion": "exact",
+     "verdict": "exact"
+    },
+    {
+     "metric": "R20_separated D/T reversal",
+     "unit": "fraction",
+     "source": [
+      "reflector_bidirectional/R20_separated/q_1/D/rho_needed",
+      "reflector_bidirectional/R20_separated/q_1/T/rho_needed"
+     ],
+     "recorded": [
+      0.9970493984109234,
+      0.9962866997368565
+     ],
+     "rerun": [
+      0.9970493984109234,
+      0.9962866997368565
+     ],
+     "difference": [
+      0,
+      0
+     ],
+     "criterion": "exact",
+     "verdict": "exact"
+    },
+    {
+     "metric": "R20_separated at 300 MW, η = 0.75/0.80/0.85",
+     "unit": "κ, −1=none",
+     "source": "receiver/R20_separated/eta_*/kappa_max_300",
+     "recorded": [
+      -1,
+      -1,
+      -1
+     ],
+     "rerun": [
+      -1,
+      -1,
+      -1
+     ],
+     "difference": [
+      0,
+      0,
+      0
+     ],
+     "criterion": "exact",
+     "verdict": "exact"
+    },
+    {
+     "metric": "Conditional tritium",
+     "unit": "kg/y",
+     "source": [
+      "products/R20_coincident/D3/tritium_kg_y_conditional"
+     ],
+     "recorded": [
+      35.31094444244138
+     ],
+     "rerun": [
+      35.31094444244138
+     ],
+     "difference": [
+      0
+     ],
+     "criterion": "exact",
+     "verdict": "exact"
+    },
+    {
+     "metric": "D–D baseline, 7% re-burn, upper bound",
+     "unit": "Q",
+     "source": [
+      "C10/R20_coincident/kappa_0/Q_DD",
+      "C10/R20_coincident/kappa_0_reburn_0.07/Q_DD",
+      "C10/best_Q_any_branch"
+     ],
+     "recorded": [
+      0.028537185987905368,
+      0.03300855769802563,
+      0.23796931035529773
+     ],
+     "rerun": [
+      0.028537185987905354,
+      0.03300855769802562,
+      0.23796931035529736
+     ],
+     "difference": [
+      -1.3877787807814457e-17,
+      -1.3877787807814457e-17,
+      -3.608224830031759e-16
+     ],
+     "criterion": "exact",
+     "verdict": "mismatch"
+    },
+    {
+     "metric": "Compact full/zero current",
+     "unit": "MW",
+     "source": [
+      "C7/kappa_1/P_ext",
+      "C7/kappa_0/P_ext"
+     ],
+     "recorded": [
+      347.46704593191237,
+      210.4417526247487
+     ],
+     "rerun": [
+      347.4670459319123,
+      210.44175262474874
+     ],
+     "difference": [
+      -5.684341886080802e-14,
+      5.684341886080802e-14
+     ],
+     "criterion": "exact",
+     "verdict": "mismatch"
+    }
+   ],
+   "note": "The four products assume free ash removal. The tritium figure assumes 1.3 breeding and 70% availability. The reversal probability remains under-resolved. Twelve of 37 full-precision values differ. The largest power difference is 4.55 × 10⁻¹³ MW. The largest D–D gain difference is 3.61 × 10⁻¹⁶. T-350 gives no repeatability tolerance for those outputs, so these count as exact-match failures. Every cited value rounds as before and all product decisions agree."
+  },
+  {
+   "rank": 5,
+   "title": "T-354 · split plug",
+   "archive": "findings/t354_split_plug.json",
+   "tree": "build/t389/r05",
+   "verdict": "exact",
+   "jobs": [
+    {
+     "id": "354",
+     "slot": "cpu",
+     "log": "build/t389/354.log",
+     "driver": "t354_split_plug.py",
+     "args": [
+      "run"
+     ],
+     "source": "7c5d7b576b63c1acf8f768c66ce931a7067d7f5c",
+     "exit_code": 0,
+     "wall_s": 533.723,
+     "driver_wall_s": 529.359999999986,
+     "process_cpu_s": 409.328125,
+     "modules": 25
+    }
+   ],
+   "rows": [
+    {
+     "metric": "base charge minimax, trapped 1, 32/64",
+     "unit": "ratio",
+     "source": [
+      "cases/base_U1_R1_f1_n32/t",
+      "cases/base_U1_R1_f1_n64/t"
+     ],
+     "recorded": [
+      0,
+      0
+     ],
+     "rerun": [
+      0,
+      0
+     ],
+     "difference": [
+      0,
+      0
+     ],
+     "criterion": "exact",
+     "verdict": "exact"
+    },
+    {
+     "metric": "base charge minimax, trapped 0, 32/64",
+     "unit": "ratio",
+     "source": [
+      "cases/base_U0_R1_f0_n32/t",
+      "cases/base_U0_R1_f0_n64/t"
+     ],
+     "recorded": [
+      0,
+      0
+     ],
+     "rerun": [
+      0,
+      0
+     ],
+     "difference": [
+      0,
+      0
+     ],
+     "criterion": "exact",
+     "verdict": "exact"
+    },
+    {
+     "metric": "bump charge minimax, trapped 1, 32/64",
+     "unit": "ratio",
+     "source": [
+      "cases/bump_U1_R1_f1_n32/t",
+      "cases/bump_U1_R1_f1_n64/t"
+     ],
+     "recorded": [
+      0,
+      0
+     ],
+     "rerun": [
+      0,
+      0
+     ],
+     "difference": [
+      0,
+      0
+     ],
+     "criterion": "exact",
+     "verdict": "exact"
+    },
+    {
+     "metric": "bump charge minimax, trapped 0, 32/64",
+     "unit": "ratio",
+     "source": [
+      "cases/bump_U0_R1_f0_n32/t",
+      "cases/bump_U0_R1_f0_n64/t"
+     ],
+     "recorded": [
+      0,
+      0
+     ],
+     "rerun": [
+      0,
+      0
+     ],
+     "difference": [
+      0,
+      0
+     ],
+     "criterion": "exact",
+     "verdict": "exact"
+    },
+    {
+     "metric": "Frozen ridge 32 low/high",
+     "unit": "MW",
+     "source": [
+      "cases/ridge_U1_R1_f1_n32/power/optimistic/total_MW",
+      "cases/ridge_U1_R1_f1_n32/power/conservative/total_MW"
+     ],
+     "recorded": [
+      126.92291615184078,
+      172.69490538388328
+     ],
+     "rerun": [
+      126.92291615184078,
+      172.69490538388328
+     ],
+     "difference": [
+      0,
+      0
+     ],
+     "criterion": "exact",
+     "verdict": "exact"
+    },
+    {
+     "metric": "Doubled ridge 64, trapped removed low/high",
+     "unit": "MW",
+     "source": [
+      "cases/x2_ridge_U0_R1_f0_n64/power/optimistic/total_MW",
+      "cases/x2_ridge_U0_R1_f0_n64/power/conservative/total_MW"
+     ],
+     "recorded": [
+      99.96866699753544,
+      125.10384822478608
+     ],
+     "rerun": [
+      99.96866699753544,
+      125.10384822478608
+     ],
+     "difference": [
+      0,
+      0
+     ],
+     "criterion": "exact",
+     "verdict": "exact"
+    },
+    {
+     "metric": "Ridge 32 cost drop low/high",
+     "unit": "%",
+     "source": "100 × (1 − doubled / base), U0 R1 f0",
+     "recorded": [
+      5.524506579548394,
+      9.464767952821463
+     ],
+     "rerun": [
+      5.524506579548394,
+      9.464767952821463
+     ],
+     "difference": [
+      0,
+      0
+     ],
+     "criterion": "exact",
+     "verdict": "exact"
+    },
+    {
+     "metric": "bump ring power 32/64 low/high",
+     "unit": "MW",
+     "source": "cases/{32,64}/power/{optimistic,conservative}/parts_MW/e_ring",
+     "recorded": [
+      242.568447534796,
+      270.2755326229076,
+      373.97014587856,
+      405.62320307932424
+     ],
+     "rerun": [
+      242.568447534796,
+      270.2755326229076,
+      373.97014587856,
+      405.62320307932424
+     ],
+     "difference": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "criterion": "exact",
+     "verdict": "exact"
+    },
+    {
+     "metric": "base ring power 32/64 low/high",
+     "unit": "MW/end",
+     "source": "cases/{32,64}/power/{optimistic,conservative}/parts_MW/e_ring / 2",
+     "recorded": [
+      258.8466985861886,
+      298.23955472596117,
+      287.949845471634,
+      333.04031992382727
+     ],
+     "rerun": [
+      258.8466985861886,
+      298.23955472596117,
+      287.949845471634,
+      333.04031992382727
+     ],
+     "difference": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "criterion": "exact",
+     "verdict": "exact"
+    },
+    {
+     "metric": "Ring inventory 32/64 low/high",
+     "unit": "n₀ m³",
+     "source": [
+      "cases/base_U1_R1_f0_n32/power/optimistic/inventory_n0m3/e_ring",
+      "cases/base_U1_R1_f0_n32/power/conservative/inventory_n0m3/e_ring",
+      "cases/base_U1_R1_f0_n64/power/optimistic/inventory_n0m3/e_ring",
+      "cases/base_U1_R1_f0_n64/power/conservative/inventory_n0m3/e_ring"
+     ],
+     "recorded": [
+      9.523138643323678,
+      10.126417220434565,
+      10.467030830111135,
+      10.67709085233973
+     ],
+     "rerun": [
+      9.523138643323678,
+      10.126417220434565,
+      10.467030830111135,
+      10.67709085233973
+     ],
+     "difference": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "criterion": "exact",
+     "verdict": "exact"
+    }
+   ],
+   "note": "The two power brackets refer to the same charge screen. The original inventory proposal used 0.82 n₀ m³. The change on doubling still matters for the 5% convergence test."
+  },
+  {
+   "rank": 6,
+   "title": "T-364 W2 · ejector",
+   "archive": "findings/t364_exit_pocket_gate.json",
+   "tree": "build/t389/r06",
+   "verdict": "exact",
+   "jobs": [
+    {
+     "id": "364w",
+     "slot": "cpu",
+     "log": "build/t389/364w.log",
+     "driver": "t356_alpha_waves.py",
+     "args": [
+      "t364"
+     ],
+     "source": "7c5d7b576b63c1acf8f768c66ce931a7067d7f5c",
+     "exit_code": 0,
+     "wall_s": 137.466,
+     "driver_wall_s": 134.23399999999674,
+     "process_cpu_s": 124.703125,
+     "modules": 34
+    },
+    {
+     "id": "364x",
+     "slot": "cpu",
+     "log": "build/t389/364x.log",
+     "driver": "t364_exit_pocket_gate.py",
+     "args": [
+      "w2"
+     ],
+     "source": "7c5d7b576b63c1acf8f768c66ce931a7067d7f5c",
+     "exit_code": 0,
+     "wall_s": 75.407,
+     "driver_wall_s": 73.71900000004098,
+     "process_cpu_s": 67.921875,
+     "modules": 37
+    }
+   ],
+   "rows": [
+    {
+     "metric": "Return and natural at same point",
+     "unit": "MW",
+     "source": [
+      "w2/price/return_none/row",
+      "w2/price/natural_none/row"
+     ],
+     "recorded": [
+      121.58733401157887,
+      2130.3972070448117
+     ],
+     "rerun": [
+      121.58733401157887,
+      2130.3972070448117
+     ],
+     "difference": [
+      0,
+      0
+     ],
+     "criterion": "exact",
+     "verdict": "exact"
+    },
+    {
+     "metric": "Re-optimised natural zero/low/high",
+     "unit": "MW",
+     "source": [
+      "w2/price/natural_none/min_P_ext",
+      "w2/price/natural_lo/min_P_ext",
+      "w2/price/natural_hi/min_P_ext"
+     ],
+     "recorded": [
+      1573.3780403785167,
+      1724.803606929178,
+      2045.7434112097321
+     ],
+     "rerun": [
+      1573.3780403785167,
+      1724.803606929178,
+      2045.7434112097321
+     ],
+     "difference": [
+      0,
+      0,
+      0
+     ],
+     "criterion": "exact",
+     "verdict": "exact"
+    },
+    {
+     "metric": "Products retained return/natural",
+     "unit": "count",
+     "source": "w2/price/*_none/marks_kept",
+     "recorded": [
+      4,
+      0
+     ],
+     "rerun": [
+      4,
+      0
+     ],
+     "difference": [
+      0,
+      0
+     ],
+     "criterion": "exact",
+     "verdict": "exact"
+    },
+    {
+     "metric": "Old return, filtered funded, funded, all",
+     "unit": "fraction",
+     "source": [
+      "w2/all_shares_ok/exit150_hi/bound_no_stress",
+      "w2/funded_shares_ok/exit150_hi/bound_no_stress",
+      "w2/funded/exit150_hi/bound_no_stress",
+      "w2/all/exit150_hi/bound_no_stress"
+     ],
+     "recorded": [
+      0.7959711203455642,
+      0.6487430977486098,
+      0.9212722238817326,
+      0.9780998984023876
+     ],
+     "rerun": [
+      0.7959711203455642,
+      0.6487430977486098,
+      0.9212722238817326,
+      0.9780998984023876
+     ],
+     "difference": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "criterion": "exact",
+     "verdict": "exact"
+    }
+   ],
+   "note": "The independent T-387 comparison specifies 10⁻⁶ for its four raw controls. W2 still uses the old selector. The corrected 0.744634 against 0.88 comes from T-387 and is outside this rerun."
+  },
+  {
+   "rank": 7,
+   "title": "T-360 · self-sustaining waves",
+   "archive": "findings/t360_plain_tandem_alpha_exit.json",
+   "tree": "build/t389/r07",
+   "verdict": "exact",
+   "jobs": [
+    {
+     "id": "360w",
+     "slot": "cpu",
+     "log": "build/t389/360w.log",
+     "driver": "t356_alpha_waves.py",
+     "args": [
+      "t360"
+     ],
+     "source": "7c5d7b576b63c1acf8f768c66ce931a7067d7f5c",
+     "exit_code": 0,
+     "wall_s": 426.105,
+     "driver_wall_s": 422.89000000001397,
+     "process_cpu_s": 377.609375,
+     "modules": 34
+    },
+    {
+     "id": "360x",
+     "slot": "cpu",
+     "log": "build/t389/360x.log",
+     "driver": "t358_first_contact.py",
+     "args": [
+      "t360"
+     ],
+     "source": "7c5d7b576b63c1acf8f768c66ce931a7067d7f5c",
+     "exit_code": 0,
+     "wall_s": 158.45,
+     "driver_wall_s": 157.15599999995902,
+     "process_cpu_s": 129.8125,
+     "modules": 12
+    }
+   ],
+   "rows": [
+    {
+     "metric": "Funded lines P/S/F",
+     "unit": "count",
+     "source": "rows/PT_*/funded_lines",
+     "recorded": [
+      1,
+      4,
+      3
+     ],
+     "rerun": [
+      1,
+      4,
+      3
+     ],
+     "difference": [
+      0,
+      0,
+      0
+     ],
+     "criterion": "exact",
+     "verdict": "exact"
+    },
+    {
+     "metric": "Funded exit P/S/F base",
+     "unit": "fraction",
+     "source": [
+      "rows/PT_P/funded/scores/320/base/exit",
+      "rows/PT_S/funded/scores/320/base/exit",
+      "rows/PT_F/funded/scores/320/base/exit"
+     ],
+     "recorded": [
+      0.8321074642684014,
+      0.9204902000780525,
+      0.8829122917472787
+     ],
+     "rerun": [
+      0.8321074642684014,
+      0.9204902000780525,
+      0.8829122917472787
+     ],
+     "difference": [
+      0,
+      0,
+      0
+     ],
+     "criterion": "exact",
+     "verdict": "exact"
+    },
+    {
+     "metric": "Funded exit P/S/F double",
+     "unit": "fraction",
+     "source": [
+      "rows/PT_P/funded/scores/320/double/exit",
+      "rows/PT_S/funded/scores/320/double/exit",
+      "rows/PT_F/funded/scores/320/double/exit"
+     ],
+     "recorded": [
+      0.8907251759002911,
+      0.9767966554754292,
+      0.9340807129274316
+     ],
+     "rerun": [
+      0.8907251759002911,
+      0.9767966554754292,
+      0.9340807129274316
+     ],
+     "difference": [
+      0,
+      0,
+      0
+     ],
+     "criterion": "exact",
+     "verdict": "exact"
+    },
+    {
+     "metric": "Funded padded P/S/F",
+     "unit": "fraction",
+     "source": [
+      "rows/PT_P/funded/exit/bound_no_stress",
+      "rows/PT_S/funded/exit/bound_no_stress",
+      "rows/PT_F/funded/exit/bound_no_stress"
+     ],
+     "recorded": [
+      0.9124610079750245,
+      0.9977955630310004,
+      0.9558480691502091
+     ],
+     "rerun": [
+      0.9124610079750245,
+      0.9977955630310004,
+      0.9558480691502091
+     ],
+     "difference": [
+      0,
+      0,
+      0
+     ],
+     "criterion": "exact",
+     "verdict": "exact"
+    }
+   ],
+   "note": "The comparison uses the archived P geometry and excludes the saturated stress case. The S requirement comes from the rank 2 early-escape calculation. The alternative electron model damps the fastest S and F waves."
+  },
+  {
+   "rank": 8,
+   "title": "T-364 P1 · free filling",
+   "archive": "findings/t364_exit_pocket_gate.json",
+   "tree": "build/t389/r08",
+   "verdict": "exact",
+   "jobs": [
+    {
+     "id": "364p",
+     "slot": "cpu",
+     "log": "build/t389/364p.log",
+     "driver": "t364_exit_pocket_gate.py",
+     "args": [
+      "p1"
+     ],
+     "source": "7c5d7b576b63c1acf8f768c66ce931a7067d7f5c",
+     "exit_code": 0,
+     "wall_s": 376.447,
+     "driver_wall_s": 373.18699999997625,
+     "process_cpu_s": 314.25,
+     "modules": 50
+    }
+   ],
+   "rows": [
+    {
+     "metric": "Doubled 64 fixed/free filling",
+     "unit": "MW",
+     "source": [
+      "p1/ridge_x2/cases/off_f0_n64/power/conservative",
+      "p1/ridge_x2/cases/pocket_f0_n64/power/conservative/total_MW"
+     ],
+     "recorded": [
+      125.10384822478608,
+      80.08802535063305
+     ],
+     "rerun": [
+      125.10384822478608,
+      80.08802535063305
+     ],
+     "difference": [
+      0,
+      0
+     ],
+     "criterion": "exact",
+     "verdict": "exact"
+    },
+    {
+     "metric": "Regular 64 finite gate",
+     "unit": "ratio",
+     "source": [
+      "p1/ridge/cases/pocket_f0_n64/t_gate_finite"
+     ],
+     "recorded": [
+      1.1045565491620468
+     ],
+     "rerun": [
+      1.1045565491620468
+     ],
+     "difference": [
+      0
+     ],
+     "criterion": "exact",
+     "verdict": "exact"
+    },
+    {
+     "metric": "Regular 64 free fill infeasible",
+     "unit": "1=yes",
+     "source": "p1/ridge/cases/pocket_f0_n64/power/conservative/status",
+     "recorded": [
+      1
+     ],
+     "rerun": [
+      1
+     ],
+     "difference": [
+      0
+     ],
+     "criterion": "exact",
+     "verdict": "exact"
+    }
+   ],
+   "note": "The regular 64-bin solution must remain infeasible. The independent filled-pocket proposal uses different assumptions."
+  },
+  {
+   "rank": 9,
+   "title": "T-356 · wave growth",
+   "archive": "findings/t356_alpha_waves.json",
+   "tree": "build/t389/r09",
+   "verdict": "exact",
+   "jobs": [
+    {
+     "id": "356",
+     "slot": "cpu",
+     "log": "build/t389/356.log",
+     "driver": "t356_alpha_waves.py",
+     "args": [
+      "run"
+     ],
+     "source": "7c5d7b576b63c1acf8f768c66ce931a7067d7f5c",
+     "exit_code": 0,
+     "wall_s": 1076.263,
+     "driver_wall_s": 1072.0780000000377,
+     "process_cpu_s": 964.796875,
+     "modules": 11
+    }
+   ],
+   "rows": [
+    {
+     "metric": "Ring control real, imaginary",
+     "unit": "ω/Ωp",
+     "source": [
+      "gates/qin_fisch/w/0",
+      "gates/qin_fisch/w/1"
+     ],
+     "recorded": [
+      1.4983252464943118,
+      0.0013283649099030573
+     ],
+     "rerun": [
+      1.4983252464943118,
+      0.0013283649099030573
+     ],
+     "difference": [
+      0,
+      0
+     ],
+     "criterion": "exact",
+     "verdict": "exact"
+    },
+    {
+     "metric": "Growing harmonics ring",
+     "unit": "n",
+     "source": "summary/B3/ring/harmonics",
+     "recorded": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "rerun": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "difference": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "criterion": "exact",
+     "verdict": "exact"
+    },
+    {
+     "metric": "Growing harmonics shell",
+     "unit": "n",
+     "source": "summary/B3/shell/harmonics",
+     "recorded": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "rerun": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "difference": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "criterion": "exact",
+     "verdict": "exact"
+    },
+    {
+     "metric": "Growing harmonics slowing",
+     "unit": "n",
+     "source": "summary/B3/slowing/harmonics",
+     "recorded": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "rerun": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "difference": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "criterion": "exact",
+     "verdict": "exact"
+    },
+    {
+     "metric": "Local fuel split n=1,3",
+     "unit": "fraction",
+     "source": [
+      "units/B3D2_Te30_slowing_f0.01_n1/best_growth/eta_DT",
+      "units/B3D2_Te30_slowing_f0.01_n3/best_fuel_growing/eta_DT"
+     ],
+     "recorded": [
+      0.9915261712734301,
+      0.9933910649618021
+     ],
+     "rerun": [
+      0.9915261712734301,
+      0.9933910649618021
+     ],
+     "difference": [
+      0,
+      0
+     ],
+     "criterion": "exact",
+     "verdict": "exact"
+    },
+    {
+     "metric": "Fuel share of drive n=1,3",
+     "unit": "fraction",
+     "source": [
+      "units/B3D2_Te30_slowing_f0.01_n1/best_growth/fuel_over_drive",
+      "units/B3D2_Te30_slowing_f0.01_n3/best_fuel_growing/fuel_over_drive"
+     ],
+     "recorded": [
+      0.00004179431240492239,
+      0.00005845170394122218
+     ],
+     "rerun": [
+      0.00004179431240492239,
+      0.00005845170394122218
+     ],
+     "difference": [
+      0,
+      0
+     ],
+     "criterion": "exact",
+     "verdict": "exact"
+    },
+    {
+     "metric": "Steady peak growth",
+     "unit": "γ/Ωα",
+     "source": "max C2_Te90_slowing best_growth.g",
+     "recorded": [
+      0.00005471410145199271
+     ],
+     "rerun": [
+      0.00005471410145199271
+     ],
+     "difference": [
+      0
+     ],
+     "criterion": "exact",
+     "verdict": "exact"
+    },
+    {
+     "metric": "Steady shortest electron gain length",
+     "unit": "m",
+     "source": "min C2_Te90_slowing best_e_growing.L_gain10",
+     "recorded": [
+      131.50043804132721
+     ],
+     "rerun": [
+      131.50043804132721
+     ],
+     "difference": [
+      0
+     ],
+     "criterion": "exact",
+     "verdict": "exact"
+    }
+   ],
+   "note": "The ring control concerns normalised frequency. Local absorption and the share of the initial drive are different quantities. This calculation does not show delivery to fuel."
+  },
+  {
+   "rank": 10,
+   "title": "T-325 · charge fit",
+   "archive": "findings/t325_charge_fit.json",
+   "tree": "build/t389/r10",
+   "verdict": "timed difference",
+   "jobs": [
+    {
+     "id": "325",
+     "slot": "cpu",
+     "log": "build/t389/325.log",
+     "driver": "t325_charge_fit.py",
+     "args": [
+      "run"
+     ],
+     "source": "7c5d7b576b63c1acf8f768c66ce931a7067d7f5c",
+     "exit_code": 0,
+     "wall_s": 399.03,
+     "driver_wall_s": 395.8280000000377,
+     "process_cpu_s": 363.3125,
+     "modules": 24
+    }
+   ],
+   "rows": [
+    {
+     "metric": "drawn bin 2 signed charge, tolerance",
+     "unit": "n₀",
+     "source": [
+      "cases/drawn_main/sign_test/2/Q_over_V",
+      "cases/drawn_main/sign_test/2/delta"
+     ],
+     "recorded": [
+      -0.04786039945673764,
+      0.005
+     ],
+     "rerun": [
+      -0.04786039945673764,
+      0.005
+     ],
+     "difference": [
+      0,
+      0
+     ],
+     "criterion": "exact",
+     "verdict": "exact"
+    },
+    {
+     "metric": "drawn sign failures with and without trapped fuel",
+     "unit": "bins",
+     "source": "cases/drawn_{main,ftr0}/sign_test",
+     "recorded": [
+      5,
+      0
+     ],
+     "rerun": [
+      5,
+      0
+     ],
+     "difference": [
+      0,
+      0
+     ],
+     "criterion": "exact",
+     "verdict": "exact"
+    },
+    {
+     "metric": "drawn sampled fit without trapped fuel",
+     "unit": "1=yes",
+     "source": "cases/drawn_ftr0/norm/feasible",
+     "recorded": [
+      0
+     ],
+     "rerun": [
+      0
+     ],
+     "difference": [
+      0
+     ],
+     "criterion": "exact",
+     "verdict": "exact"
+    },
+    {
+     "metric": "drawn interval proof coverage",
+     "unit": "%",
+     "source": "100 × (1 − cases/drawn_refined/proof/beam_side/area_left_frac)",
+     "recorded": [
+      98.61391484743652
+     ],
+     "rerun": [
+      98.61220866450574
+     ],
+     "difference": [
+      -0.0017061829307749576
+     ],
+     "criterion": "150 s timed proof, no numerical replay tolerance specified",
+     "verdict": "timed difference"
+    },
+    {
+     "metric": "drawn proof unresolved",
+     "unit": "1=yes",
+     "source": "cases/drawn_refined/proof/beam_side/status",
+     "recorded": [
+      1
+     ],
+     "rerun": [
+      1
+     ],
+     "difference": [
+      0
+     ],
+     "criterion": "exact",
+     "verdict": "exact"
+    },
+    {
+     "metric": "outer0 bin 2 signed charge, tolerance",
+     "unit": "n₀",
+     "source": [
+      "cases/outer0_main/sign_test/2/Q_over_V",
+      "cases/outer0_main/sign_test/2/delta"
+     ],
+     "recorded": [
+      -0.04787634163048338,
+      0.005
+     ],
+     "rerun": [
+      -0.04787634163048338,
+      0.005
+     ],
+     "difference": [
+      0,
+      0
+     ],
+     "criterion": "exact",
+     "verdict": "exact"
+    },
+    {
+     "metric": "outer0 sign failures with and without trapped fuel",
+     "unit": "bins",
+     "source": "cases/outer0_{main,ftr0}/sign_test",
+     "recorded": [
+      5,
+      0
+     ],
+     "rerun": [
+      5,
+      0
+     ],
+     "difference": [
+      0,
+      0
+     ],
+     "criterion": "exact",
+     "verdict": "exact"
+    },
+    {
+     "metric": "outer0 sampled fit without trapped fuel",
+     "unit": "1=yes",
+     "source": "cases/outer0_ftr0/norm/feasible",
+     "recorded": [
+      0
+     ],
+     "rerun": [
+      0
+     ],
+     "difference": [
+      0
+     ],
+     "criterion": "exact",
+     "verdict": "exact"
+    },
+    {
+     "metric": "outer0 interval proof coverage",
+     "unit": "%",
+     "source": "100 × (1 − cases/outer0_refined/proof/beam_side/area_left_frac)",
+     "recorded": [
+      98.42640236031271
+     ],
+     "rerun": [
+      98.4264023603281
+     ],
+     "difference": [
+      1.539035565656377e-11
+     ],
+     "criterion": "150 s timed proof, no numerical replay tolerance specified",
+     "verdict": "timed difference"
+    },
+    {
+     "metric": "outer0 proof unresolved",
+     "unit": "1=yes",
+     "source": "cases/outer0_refined/proof/beam_side/status",
+     "recorded": [
+      1
+     ],
+     "rerun": [
+      1
+     ],
+     "difference": [
+      0
+     ],
+     "criterion": "exact",
+     "verdict": "exact"
+    }
+   ],
+   "note": "Each interval proof has a 150 s limit. The area reached depends on processor time. The sampled fit and the sign certificate can be checked independently of the area reached. Coverage still rounds to 98.6% and 98.4%. Differences here are percentage points. Both proofs remain incomplete and the sign and feasibility results match exactly. The T-304 host step is charged to rank 14."
+  },
+  {
+   "rank": 11,
+   "title": "T-373 A · coil fits",
+   "archive": "findings/t373_linked_mirror_search.json",
+   "tree": "build/t389/r11",
+   "verdict": "exact",
+   "jobs": [
+    {
+     "id": "373a",
+     "slot": "cpu",
+     "log": "build/t389/373a.log",
+     "driver": "t373_linked_mirror_search.py",
+     "args": [
+      "A"
+     ],
+     "source": "7c5d7b576b63c1acf8f768c66ce931a7067d7f5c",
+     "exit_code": 0,
+     "wall_s": 73.823,
+     "driver_wall_s": 70.57800000003772,
+     "process_cpu_s": 58.953125,
+     "modules": 12
+    },
+    {
+     "id": "373c",
+     "slot": "cpu",
+     "log": "build/t389/373c.log",
+     "driver": "t373_linked_mirror_search.py",
+     "args": [
+      "A2"
+     ],
+     "source": "7c5d7b576b63c1acf8f768c66ce931a7067d7f5c",
+     "exit_code": 0,
+     "wall_s": 302.855,
+     "driver_wall_s": 301.18699999997625,
+     "process_cpu_s": 269.75,
+     "modules": 12
+    },
+    {
+     "id": "373j",
+     "slot": "cpu",
+     "log": "build/t389/373j.log",
+     "driver": "t373_linked_mirror_search.py",
+     "args": [
+      "A2x"
+     ],
+     "source": "7c5d7b576b63c1acf8f768c66ce931a7067d7f5c",
+     "exit_code": 0,
+     "wall_s": 113.79,
+     "driver_wall_s": 112.51600000000326,
+     "process_cpu_s": 102.0625,
+     "modules": 12
+    }
+   ],
+   "rows": [
+    {
+     "metric": "Fits and misses at 1%",
+     "unit": "count",
+     "source": "stageA/evals",
+     "recorded": [
+      80,
+      80
+     ],
+     "rerun": [
+      80,
+      80
+     ],
+     "difference": [
+      0,
+      0
+     ],
+     "criterion": "exact",
+     "verdict": "exact"
+    },
+    {
+     "metric": "Lowest initial normal RMS",
+     "unit": "fraction",
+     "source": [
+      "stageA/best/normal_rms"
+     ],
+     "recorded": [
+      0.017592028821195486
+     ],
+     "rerun": [
+      0.017592028821195486
+     ],
+     "difference": [
+      0
+     ],
+     "criterion": "exact",
+     "verdict": "exact"
+    },
+    {
+     "metric": "Continued R3/4/6/8 normal RMS",
+     "unit": "fraction",
+     "source": [
+      "stageA_continued/groups/R3/leader/normal_rms",
+      "stageA_continued/groups/R4/leader/normal_rms",
+      "stageA_continued/groups/R6/leader/normal_rms",
+      "stageA_continued/groups/R8/leader/normal_rms"
+     ],
+     "recorded": [
+      0.019664448289412762,
+      0.017642781926073537,
+      0.01626450852783191,
+      0.015874615229058954
+     ],
+     "rerun": [
+      0.019664448289412762,
+      0.017642781926073537,
+      0.01626450852783191,
+      0.015874615229058954
+     ],
+     "difference": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "criterion": "exact",
+     "verdict": "exact"
+    },
+    {
+     "metric": "Diagnostic promotions at 2.5%",
+     "unit": "count",
+     "source": "stageA_continued/promoted",
+     "recorded": [
+      4
+     ],
+     "rerun": [
+      4
+     ],
+     "difference": [
+      0
+     ],
+     "criterion": "exact",
+     "verdict": "exact"
+    }
+   ],
+   "note": "The initial 1% mark and the 2.5% diagnostic ceiling are separate. The continuation uses A2 followed by A2x. The historical continuation hash was written after a mid-run file edit. The four promoted parameter sets also agree exactly, including the join adjustments."
+  },
+  {
+   "rank": 12,
+   "title": "T-358 · first contact",
+   "archive": "findings/t358_first_contact.json",
+   "tree": "build/t389/r12",
+   "verdict": "exact",
+   "jobs": [
+    {
+     "id": "358",
+     "slot": "cpu",
+     "log": "build/t389/358.log",
+     "driver": "t358_first_contact.py",
+     "args": [
+      "run"
+     ],
+     "source": "7c5d7b576b63c1acf8f768c66ce931a7067d7f5c",
+     "exit_code": 0,
+     "wall_s": 167.267,
+     "driver_wall_s": 164.43699999997625,
+     "process_cpu_s": 152.265625,
+     "modules": 12
+    }
+   ],
+   "rows": [
+    {
+     "metric": "Collision only 30 keV, 160/320",
+     "unit": "fraction",
+     "source": [
+      "controls/te30_160",
+      "controls/te30_320"
+     ],
+     "recorded": [
+      0.270391363433233,
+      0.27350142083174434
+     ],
+     "rerun": [
+      0.270391363433233,
+      0.27350142083174434
+     ],
+     "difference": [
+      0,
+      0
+     ],
+     "criterion": "exact",
+     "verdict": "exact"
+    },
+    {
+     "metric": "Perfect retention minimum/maximum",
+     "unit": "fraction",
+     "source": "order_0d/*/retention_scores/*/R180",
+     "recorded": [
+      0.8246813310950287,
+      0.953655070011297
+     ],
+     "rerun": [
+      0.8246813310950287,
+      0.953655070011297
+     ],
+     "difference": [
+      0,
+      0
+     ],
+     "criterion": "exact",
+     "verdict": "exact"
+    },
+    {
+     "metric": "Funded at 30 keV, 1%",
+     "unit": "count",
+     "source": "order_0d/B3D2_Te30_0.01/funded",
+     "recorded": [
+      1
+     ],
+     "rerun": [
+      1
+     ],
+     "difference": [
+      0
+     ],
+     "criterion": "exact",
+     "verdict": "exact"
+    },
+    {
+     "metric": "Broadened 160/320",
+     "unit": "fraction",
+     "source": "order_0d/B3D2_Te30_0.01/funded_scores{,_320}/stress/R180",
+     "recorded": [
+      0.6715225541929889,
+      0.6726882575516685
+     ],
+     "rerun": [
+      0.6715225541929889,
+      0.6726882575516685
+     ],
+     "difference": [
+      0,
+      0
+     ],
+     "criterion": "exact",
+     "verdict": "exact"
+    },
+    {
+     "metric": "Padded broadened limit",
+     "unit": "fraction",
+     "source": "320 stress + 0.0016 + 0.02 (T-358 line 95)",
+     "recorded": [
+      0.6942882575516686
+     ],
+     "rerun": [
+      0.6942882575516686
+     ],
+     "difference": [
+      0
+     ],
+     "criterion": "exact",
+     "verdict": "exact"
+    }
+   ],
+   "note": "Use the recorded 0.0016 grid allowance plus 0.02 on the broadened 320² score (T-358 line 95). The target is 0.70."
+  },
+  {
+   "rank": 13,
+   "title": "T-373 B · vacuum surfaces",
+   "archive": "findings/t373_linked_mirror_search.json",
+   "tree": "build/t389/r13",
+   "verdict": "exact",
+   "jobs": [
+    {
+     "id": "373b",
+     "slot": "cpu",
+     "log": "build/t389/373b.log",
+     "driver": "t373_linked_mirror_search.py",
+     "args": [
+      "B"
+     ],
+     "source": "7c5d7b576b63c1acf8f768c66ce931a7067d7f5c",
+     "exit_code": 0,
+     "wall_s": 4619.243,
+     "driver_wall_s": 4615.3279999999795,
+     "process_cpu_s": 3150.859375,
+     "modules": 12,
+     "yielded_s_estimate": 1167
+    },
+    {
+     "id": "373v",
+     "slot": "cpu",
+     "log": "build/t389/373v.log",
+     "driver": "t373_linked_mirror_search.py",
+     "args": [
+      "wellconv"
+     ],
+     "source": "7c5d7b576b63c1acf8f768c66ce931a7067d7f5c",
+     "exit_code": 0,
+     "wall_s": 11.23,
+     "driver_wall_s": 10.125,
+     "process_cpu_s": 10.765625,
+     "modules": 12
+    }
+   ],
+   "rows": [
+    {
+     "metric": "Outermost nested flux R3/4/6/8",
+     "unit": "fraction",
+     "source": [
+      "stageB/coarse/R3/s_outer",
+      "stageB/coarse/R4/s_outer",
+      "stageB/coarse/R6/s_outer",
+      "stageB/coarse/R8/s_outer"
+     ],
+     "recorded": [
+      1.693543651412249,
+      1.6827897264850278,
+      1.3732528285256722,
+      1.328797470962255
+     ],
+     "rerun": [
+      1.693543651412249,
+      1.6827897264850278,
+      1.3732528285256722,
+      1.328797470962255
+     ],
+     "difference": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "criterion": "exact",
+     "verdict": "exact"
+    },
+    {
+     "metric": "Axis transform R3/4/6/8",
+     "unit": "fraction",
+     "source": [
+      "stageB/coarse/R3/fixed_point/iota_axis_abs",
+      "stageB/coarse/R4/fixed_point/iota_axis_abs",
+      "stageB/coarse/R6/fixed_point/iota_axis_abs",
+      "stageB/coarse/R8/fixed_point/iota_axis_abs"
+     ],
+     "recorded": [
+      0.07408310949275344,
+      0.0838842333770965,
+      0.10155340703719555,
+      0.1015802426193329
+     ],
+     "rerun": [
+      0.07408310949275344,
+      0.0838842333770965,
+      0.10155340703719555,
+      0.1015802426193329
+     ],
+     "difference": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "criterion": "exact",
+     "verdict": "exact"
+    },
+    {
+     "metric": "Coarse well at 90% R3/4/6/8",
+     "unit": "fraction",
+     "source": [
+      "stageB/coarse/R3/well/0.9",
+      "stageB/coarse/R4/well/0.9",
+      "stageB/coarse/R6/well/0.9",
+      "stageB/coarse/R8/well/0.9"
+     ],
+     "recorded": [
+      -0.0019522754375702611,
+      0.0010689396061557277,
+      -0.009743577265857839,
+      -0.014469784620538162
+     ],
+     "rerun": [
+      -0.0019522754375702611,
+      0.0010689396061557277,
+      -0.009743577265857839,
+      -0.014469784620538162
+     ],
+     "difference": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "criterion": "exact",
+     "verdict": "exact"
+    },
+    {
+     "metric": "Coarse R4 outward axis offset",
+     "unit": "a₀",
+     "source": "stageB/coarse/R4/fixed_point/q/0 ÷ 0.2",
+     "recorded": [
+      0.47132721827592405
+     ],
+     "rerun": [
+      0.47132721827592405
+     ],
+     "difference": [
+      0
+     ],
+     "criterion": "exact",
+     "verdict": "exact"
+    },
+    {
+     "metric": "Completed full traces, passes",
+     "unit": "count",
+     "source": "stageB/full",
+     "recorded": [
+      1,
+      0
+     ],
+     "rerun": [
+      1,
+      0
+     ],
+     "difference": [
+      0,
+      0
+     ],
+     "criterion": "exact",
+     "verdict": "exact"
+    },
+    {
+     "metric": "R4 circuits, steps per period",
+     "unit": "count",
+     "source": [
+      "stageB/full/R4/circuits",
+      "stageB/full/R4/steps_per_period"
+     ],
+     "recorded": [
+      500,
+      256
+     ],
+     "rerun": [
+      500,
+      256
+     ],
+     "difference": [
+      0,
+      0
+     ],
+     "criterion": "exact",
+     "verdict": "exact"
+    },
+    {
+     "metric": "R4 well at 90%",
+     "unit": "fraction",
+     "source": [
+      "stageB/full/R4/well/0.9"
+     ],
+     "recorded": [
+      -0.0019094326385074023
+     ],
+     "rerun": [
+      -0.0019094326385074023
+     ],
+     "difference": [
+      0
+     ],
+     "criterion": "exact",
+     "verdict": "exact"
+    },
+    {
+     "metric": "R4 halving, volume and transform",
+     "unit": "fraction",
+     "source": [
+      "stageB/full/R4/halving/volume_rel",
+      "stageB/full/R4/halving/iota_max_diff"
+     ],
+     "recorded": [
+      0.00471088238992206,
+      0.000012964802867276859
+     ],
+     "rerun": [
+      0.00471088238992206,
+      0.000012964802867276859
+     ],
+     "difference": [
+      0,
+      0
+     ],
+     "criterion": "exact",
+     "verdict": "exact"
+    },
+    {
+     "metric": "R4 well at 64/100/250/500 circuits",
+     "unit": "fraction",
+     "source": [
+      "stageB/full/R4/well_vs_circuits/64/well/0.9",
+      "stageB/full/R4/well_vs_circuits/100/well/0.9",
+      "stageB/full/R4/well_vs_circuits/250/well/0.9",
+      "stageB/full/R4/well_vs_circuits/500/well/0.9"
+     ],
+     "recorded": [
+      -0.00048103647954644835,
+      -0.0011285875937054879,
+      -0.00110230216542484,
+      -0.0019094326385074023
+     ],
+     "rerun": [
+      -0.00048103647954644835,
+      -0.0011285875937054879,
+      -0.00110230216542484,
+      -0.0019094326385074023
+     ],
+     "difference": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "criterion": "exact",
+     "verdict": "exact"
+    }
+   ],
+   "note": "Stage B starts with the four archived promoted geometries. R4 is the only full trace. The well target is +0.2% at 90% flux. The circuit check tests the sign and leaves the depth uncertain. The full trace gave −0.190943% at 90% flux. All four circuit cuts remained negative. The launcher froze this job for about 1,167 s across 75 intervals for other work."
+  },
+  {
+   "rank": 14,
+   "title": "T-322 · charge search",
+   "archive": "findings/t322_charge.json",
+   "tree": "build/t389/r14",
+   "verdict": "exact",
+   "jobs": [
+    {
+     "id": "304h",
+     "slot": "cpu",
+     "log": "build/t389/304h.log",
+     "driver": "t304_sloshing.py",
+     "args": [
+      "host"
+     ],
+     "source": "7c5d7b576b63c1acf8f768c66ce931a7067d7f5c",
+     "exit_code": 0,
+     "wall_s": 39.25,
+     "driver_wall_s": 35.10899999999674,
+     "process_cpu_s": 32.71875,
+     "modules": 20
+    },
+    {
+     "id": "304g",
+     "slot": "gpu",
+     "log": "build/t389/304g.log",
+     "driver": "t304_sloshing.py",
+     "args": [
+      "gpu"
+     ],
+     "source": "7c5d7b576b63c1acf8f768c66ce931a7067d7f5c",
+     "exit_code": 0,
+     "wall_s": 501.585,
+     "driver_wall_s": 499.81199999997625,
+     "process_cpu_s": 437.859375,
+     "modules": 20
+    },
+    {
+     "id": "308r",
+     "slot": "gpu",
+     "log": "build/t389/308r.log",
+     "driver": "t308_selective.py",
+     "args": [
+      "regression"
+     ],
+     "source": "7c5d7b576b63c1acf8f768c66ce931a7067d7f5c",
+     "exit_code": 0,
+     "wall_s": 63.171,
+     "driver_wall_s": 54.70400000002701,
+     "process_cpu_s": 38.609375,
+     "modules": 22
+    },
+    {
+     "id": "308g",
+     "slot": "gpu",
+     "log": "build/t389/308g.log",
+     "driver": "t308_selective.py",
+     "args": [
+      "gpu",
+      "--used",
+      "75",
+      "--npg",
+      "512"
+     ],
+     "source": "7c5d7b576b63c1acf8f768c66ce931a7067d7f5c",
+     "exit_code": 0,
+     "wall_s": 525.313,
+     "driver_wall_s": 523.0160000000033,
+     "process_cpu_s": 426.6875,
+     "modules": 22
+    },
+    {
+     "id": "322z",
+     "slot": "cpu",
+     "log": "build/t389/322z.log",
+     "driver": "t322_charge.py",
+     "args": [
+      "stage0"
+     ],
+     "source": "7c5d7b576b63c1acf8f768c66ce931a7067d7f5c",
+     "exit_code": 0,
+     "wall_s": 3.883,
+     "driver_wall_s": 2,
+     "process_cpu_s": 2.390625,
+     "modules": 23
+    },
+    {
+     "id": "322h",
+     "slot": "cpu",
+     "log": "build/t389/322h.log",
+     "driver": "t322_charge.py",
+     "args": [
+      "host"
+     ],
+     "source": "7c5d7b576b63c1acf8f768c66ce931a7067d7f5c",
+     "exit_code": 0,
+     "wall_s": 152.539,
+     "driver_wall_s": 150.96899999998277,
+     "process_cpu_s": 124.765625,
+     "modules": 23
+    },
+    {
+     "id": "322g",
+     "slot": "gpu",
+     "log": "build/t389/322g.log",
+     "driver": "t322_charge.py",
+     "args": [
+      "gpu"
+     ],
+     "source": "7c5d7b576b63c1acf8f768c66ce931a7067d7f5c",
+     "exit_code": 0,
+     "wall_s": 890.508,
+     "driver_wall_s": 889.2029999999795,
+     "process_cpu_s": 787.78125,
+     "modules": 23
+    },
+    {
+     "id": "322s",
+     "slot": "cpu",
+     "log": "build/t389/322s.log",
+     "driver": "t322_charge.py",
+     "args": [
+      "score"
+     ],
+     "source": "7c5d7b576b63c1acf8f768c66ce931a7067d7f5c",
+     "exit_code": 0,
+     "wall_s": 7.675,
+     "driver_wall_s": 6.4060000000172295,
+     "process_cpu_s": 6.921875,
+     "modules": 25
+    }
+   ],
+   "rows": [
+    {
+     "metric": "Validation excess on original/flat, off original/flat",
+     "unit": "n₀",
+     "source": [
+      "validation/on_orig/bound_worst",
+      "validation/on_flat/bound_worst",
+      "validation/off_orig/bound_worst",
+      "validation/off_flat/bound_worst"
+     ],
+     "recorded": [
+      0.12422346545131395,
+      0.11715015246213129,
+      0.12944842703218476,
+      0.12203972171438392
+     ],
+     "rerun": [
+      0.12422346545131395,
+      0.11715015246213129,
+      0.12944842703218476,
+      0.12203972171438392
+     ],
+     "difference": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "criterion": "exact",
+     "verdict": "exact"
+    },
+    {
+     "metric": "Beam / station current on original/flat, off original/flat",
+     "unit": "ratio",
+     "source": [
+      "validation/on_orig/Ib_over_Ip",
+      "validation/on_flat/Ib_over_Ip",
+      "validation/off_orig/Ib_over_Ip",
+      "validation/off_flat/Ib_over_Ip"
+     ],
+     "recorded": [
+      0.9166742815355176,
+      0.9276011389822539,
+      1.0121336775448178,
+      1.015633575156318
+     ],
+     "rerun": [
+      0.9166742815355176,
+      0.9276011389822539,
+      1.0121336775448178,
+      1.015633575156318
+     ],
+     "difference": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "criterion": "exact",
+     "verdict": "exact"
+    },
+    {
+     "metric": "on orig walks 1–7",
+     "unit": "n₀",
+     "source": "chains/on_orig/walks/*/bound_worst",
+     "recorded": [
+      0.12997145844581126,
+      0.11945555534173809,
+      0.11821165420692856,
+      0.12492069438011061,
+      0.12150665997049373,
+      0.1217254887624473,
+      0.12500488292285677
+     ],
+     "rerun": [
+      0.12997145844581126,
+      0.11945555534173809,
+      0.11821165420692856,
+      0.12492069438011061,
+      0.12150665997049373,
+      0.1217254887624473,
+      0.12500488292285677
+     ],
+     "difference": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "criterion": "exact",
+     "verdict": "exact"
+    },
+    {
+     "metric": "on flat walks 1–7",
+     "unit": "n₀",
+     "source": "chains/on_flat/walks/*/bound_worst",
+     "recorded": [
+      0.12362532953416967,
+      0.11962139292183872,
+      0.11477450589197828,
+      0.11572607450049754,
+      0.12001389123332923,
+      0.11661374420665954,
+      0.11780052184390064
+     ],
+     "rerun": [
+      0.12362532953416967,
+      0.11962139292183872,
+      0.11477450589197828,
+      0.11572607450049754,
+      0.12001389123332923,
+      0.11661374420665954,
+      0.11780052184390064
+     ],
+     "difference": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "criterion": "exact",
+     "verdict": "exact"
+    },
+    {
+     "metric": "off orig walks 1–7",
+     "unit": "n₀",
+     "source": "chains/off_orig/walks/*/bound_worst",
+     "recorded": [
+      0.129485722855797,
+      0.12413841953586627,
+      0.1305164869497516,
+      0.12207225437852473,
+      0.12668742829855972,
+      0.12859186291064795,
+      0.12969115666446723
+     ],
+     "rerun": [
+      0.129485722855797,
+      0.12413841953586627,
+      0.1305164869497516,
+      0.12207225437852473,
+      0.12668742829855972,
+      0.12859186291064795,
+      0.12969115666446723
+     ],
+     "difference": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "criterion": "exact",
+     "verdict": "exact"
+    },
+    {
+     "metric": "off flat walks 1–7",
+     "unit": "n₀",
+     "source": "chains/off_flat/walks/*/bound_worst",
+     "recorded": [
+      0.12060813953280844,
+      0.1147499047759203,
+      0.11698616794272607,
+      0.11879040481304544,
+      0.12096914878975532,
+      0.11881636071891627,
+      0.11830755927477561
+     ],
+     "rerun": [
+      0.12060813953280844,
+      0.1147499047759203,
+      0.11698616794272607,
+      0.11879040481304544,
+      0.12096914878975532,
+      0.11881636071891627,
+      0.11830755927477561
+     ],
+     "difference": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "criterion": "exact",
+     "verdict": "exact"
+    },
+    {
+     "metric": "Walk count",
+     "unit": "count",
+     "source": "chains/*/walks",
+     "recorded": [
+      28
+     ],
+     "rerun": [
+      28
+     ],
+     "difference": [
+      0
+     ],
+     "criterion": "exact",
+     "verdict": "exact"
+    },
+    {
+     "metric": "Walk excess minimum/maximum",
+     "unit": "n₀",
+     "source": "chains/*/walks/*/bound_worst",
+     "recorded": [
+      0.1147499047759203,
+      0.1305164869497516
+     ],
+     "rerun": [
+      0.1147499047759203,
+      0.1305164869497516
+     ],
+     "difference": [
+      0,
+      0
+     ],
+     "criterion": "exact",
+     "verdict": "exact"
+    },
+    {
+     "metric": "Searches hitting walk limit",
+     "unit": "count",
+     "source": "decision/chain_status",
+     "recorded": [
+      4
+     ],
+     "rerun": [
+      4
+     ],
+     "difference": [
+      0
+     ],
+     "criterion": "exact",
+     "verdict": "exact"
+    },
+    {
+     "metric": "Validated feasible chains",
+     "unit": "count",
+     "source": "validation/*/passes",
+     "recorded": [
+      0
+     ],
+     "rerun": [
+      0
+     ],
+     "difference": [
+      0
+     ],
+     "criterion": "exact",
+     "verdict": "exact"
+    }
+   ],
+   "note": "T-304 host and production, T-308 regression and production, T-322 stage zero, host, search and scoring run in order. A stalled search cannot prove exclusion. The charge allowance is 0.03 n₀ and the station tolerance is 10%. Both reference replays, the copy check and the restart check passed. The four chains exhausted their walk budgets."
+  }
+ ]
+}

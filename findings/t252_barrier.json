@@ -1,0 +1,276 @@
+{
+ "test": "T-252",
+ "sources": {
+  "t243_budget.json": "fed73ab810cbd16d60686209cc3553634f83d308c0910406212f1574ab7c036d",
+  "t251_short_mirror.json": "b3beb3590ce90c49d10c5b40f23a0ad0fd348f28043a6c1b95611c799766e4c8",
+  "t252_barrier.py": "b23611367cdcb13b8ee12dd5380c203966c8b91b458e1684303a396a98604cdc",
+  "check_stage3a_door.py": "42769a7d71efd94a9062c50b16b7ebc5306d44e2b9b7757dd8ee387675d08928",
+  "t251_short_mirror.py": "66c9693fde09f846139ebce11c152f9655822d95a311bd44797f5ff1f7703efd",
+  "t243_budget.py": "709240f8c7f8ce61445de35bc160f8d368ab1ebdf3086cf6226b54bc58fe7d79"
+ },
+ "settings": {
+  "L_bs": [
+   1.5
+  ],
+  "taus": [
+   0.01
+  ],
+  "nA": 20000,
+  "nB": 1000,
+  "workers": 1
+ },
+ "case": {
+  "name": "DT30",
+  "species": {
+   "D": {
+    "Z": 1,
+    "A_u": 2.013553
+   },
+   "T": {
+    "Z": 1,
+    "A_u": 3.015501
+   }
+  },
+  "central_mix_by_number": {
+   "D": 0.5,
+   "T": 0.5
+  },
+  "T_fuel_keV": 30.0,
+  "n_central_m3": 2e+20,
+  "phi_p_V": 113000.0,
+  "phi_b_V": -30000.0,
+  "e_phi_p_over_T": 3.7666666666666666,
+  "e_phi_b_over_T": -1.0,
+  "lnLambda": 20.0,
+  "sum_nZ2_over_n": 1.0
+ },
+ "raw": {
+  "L_b": 1.5,
+  "L_rf_equiv": -6.5,
+  "B_b": 3.0,
+  "tau_pump_s": 0.01,
+  "converged": true,
+  "iterations": 5,
+  "last_rel_change": 0.014662404568926883,
+  "last_change_over_stat_err": 0.2980719769519706,
+  "f_pass_by_species": {
+   "D": 0.020496315108856245,
+   "T": 0.020496315108856245
+  },
+  "f_trapped_by_species": {
+   "D": 0.014287183458688135,
+   "T": 0.01346390910298605
+  },
+  "t_pass_mean_s": {
+   "D": 1.0712627141595525e-06,
+   "T": 1.3109743514872136e-06
+  },
+  "f_pass": 0.020496315108856245,
+  "f_trapped": 0.013875546280837092,
+  "f_b": 0.03437186138969334,
+  "trapped_over_passing": 0.6769776033957252,
+  "trapped_over_passing_charge": 0.6769776033957252,
+  "trapped_over_passing_Z2": 0.6769776033957252,
+  "trapped_over_passing_by_species": {
+   "D": 0.6970610757498937,
+   "T": 0.6568941310415566
+  },
+  "f_scat_equiv_used": 0.03488333495958415,
+  "f_scat_equiv_implied": 0.03437186138969334,
+  "f_scat_equiv_implied_err": 0.0017159398046104452,
+  "f_scat_equiv_pass_only": 0.020496315108856245,
+  "pops": {
+   "D": {
+    "f_scat": 0.03488333495958415,
+    "s": 1.0,
+    "t_max_s": 0.05,
+    "seed": 20261212,
+    "n_ions": 21000,
+    "strip_prob_sA": 0.05981781070614011,
+    "P_trapped": 0.003427038528139593,
+    "P_trapped_err": 0.00017450353815706614,
+    "n_trapped": 666,
+    "n_trapped_outside_strip": 0,
+    "P_pumped": 7.467355399428085e-05,
+    "P_pumped_err": 1.408544501523398e-05,
+    "P_pumped_upper95": 0.0001028444440247488,
+    "P_lost_plug": 0.09846793555575624,
+    "P_returned": 0.9014571907700655,
+    "P_still_trapped_at_horizon": 2.001201839926034e-07,
+    "still_trapped_over_pumped": 0.0026799338358521187,
+    "mean_bounces_trapped": 162.43804154448202,
+    "closure_dev": 2.1094237467877974e-15,
+    "iterations": 2162,
+    "max_active": 21000,
+    "max_rel_dW_rf_off": 0.0,
+    "run_s": 1.8889026641845703
+   },
+   "T": {
+    "f_scat": 0.03488333495958415,
+    "s": 1.0,
+    "t_max_s": 0.05,
+    "seed": 20261312,
+    "n_ions": 21000,
+    "strip_prob_sA": 0.059817810706140104,
+    "P_trapped": 0.003323122294498772,
+    "P_trapped_err": 0.00016652530303140674,
+    "n_trapped": 652,
+    "n_trapped_outside_strip": 0,
+    "P_pumped": 8.611713574379613e-05,
+    "P_pumped_err": 1.3590951301664742e-05,
+    "P_pumped_upper95": 0.0001132990383471256,
+    "P_lost_plug": 0.09150828390995748,
+    "P_returned": 0.9084054277119029,
+    "P_still_trapped_at_horizon": 1.7124239572649835e-07,
+    "still_trapped_over_pumped": 0.0019884822485963212,
+    "mean_bounces_trapped": 162.6295377006492,
+    "closure_dev": 1.7763568394002505e-15,
+    "iterations": 2343,
+    "max_active": 21000,
+    "max_rel_dW_rf_off": 0.0,
+    "run_s": 1.7995388507843018
+   }
+  },
+  "history": [
+   {
+    "iteration": 1,
+    "f_scat_used": 0.020496315108856245,
+    "f_scat_implied": 0.028485570128071236,
+    "f_scat_implied_err": 0.0009617357980427583,
+    "rel_change": 0.3897898220623529
+   },
+   {
+    "iteration": 2,
+    "f_scat_used": 0.028485570128071236,
+    "f_scat_implied": 0.03149911841804901,
+    "f_scat_implied_err": 0.0012925671372673157,
+    "rel_change": 0.1057921002257933
+   },
+   {
+    "iteration": 3,
+    "f_scat_used": 0.03149911841804901,
+    "f_scat_implied": 0.03358192545917146,
+    "f_scat_implied_err": 0.0016511378330130429,
+    "rel_change": 0.06612270900664326
+   },
+   {
+    "iteration": 4,
+    "f_scat_used": 0.03358192545917146,
+    "f_scat_implied": 0.03488333495958415,
+    "f_scat_implied_err": 0.0018525280479547571,
+    "rel_change": 0.03875327226233428
+   },
+   {
+    "iteration": 5,
+    "f_scat_used": 0.03488333495958415,
+    "f_scat_implied": 0.03437186138969334,
+    "f_scat_implied_err": 0.0017159398046104452,
+    "rel_change": 0.014662404568926883
+   }
+  ],
+  "L_C": 50.0,
+  "drain": {
+   "D": {
+    "share_pumped_per_entry": 7.467355399428085e-05,
+    "err": 1.408544501523398e-05,
+    "nu_entry_per_s": 3826.571173988148,
+    "tau_drain_s": 3.4996400896353483,
+    "tau_drain_lower95_s": 2.54102752630028
+   },
+   "T": {
+    "share_pumped_per_entry": 8.611713574379613e-05,
+    "err": 1.3590951301664742e-05,
+    "nu_entry_per_s": 3126.88270149672,
+    "tau_drain_s": 3.7136317259384137,
+    "tau_drain_lower95_s": 2.8226835117989313
+   }
+  },
+  "min_drain_s": 3.4996400896353483,
+  "min_drain_species": "D",
+  "min_drain_lower95_s": 2.54102752630028
+ },
+ "score": {
+  "eligible": true,
+  "scenarios": {
+   "nominal": {
+    "rate_s_inv": 0.2775109256167418,
+    "residual_W": {
+     "paired": 279768483.56566167,
+     "end": 35950343.656885505
+    },
+    "balances": {
+     "paired": {
+      "route": "paired",
+      "electron_x": 7.7421164119058545,
+      "ion_W_m3": 940946.0307513771,
+      "electron_W_m3": 1391967.7506427676,
+      "alpha_required": 0.1566086927411906,
+      "full": {
+       "share": 0.4247426959012669,
+       "remaining_W_m3": 3159620.4137940863
+      },
+      "partial70": {
+       "share": 0.5340142507216007,
+       "remaining_W_m3": 2035722.0335522434
+      }
+     },
+     "end": {
+      "route": "end",
+      "electron_x": 6.687660756511465,
+      "ion_W_m3": 940946.0307513771,
+      "electron_W_m3": 2923038.195182489,
+      "alpha_required": 0.5652943367787583,
+      "full": {
+       "share": 0.7034975274835674,
+       "remaining_W_m3": 1628549.9692543643
+      },
+      "partial70": {
+       "share": 0.8844830261918469,
+       "remaining_W_m3": 504651.5890125213
+      }
+     }
+    }
+   },
+   "upper": {
+    "rate_s_inv": 0.37390719400689104,
+    "residual_W": {
+     "paired": 235498030.99905017,
+     "end": -85485374.40640837
+    },
+    "balances": {
+     "paired": {
+      "route": "paired",
+      "electron_x": 7.7421164119058545,
+      "ion_W_m3": 1079945.4946889179,
+      "electron_W_m3": 1530967.2145803086,
+      "alpha_required": 0.230814403709987,
+      "full": {
+       "share": 0.4753566598741494,
+       "remaining_W_m3": 2881621.4859190043
+      },
+      "partial70": {
+       "share": 0.5976494310504269,
+       "remaining_W_m3": 1757723.1056771614
+      }
+     },
+     "end": {
+      "route": "end",
+      "electron_x": 6.499829230630683,
+      "ion_W_m3": 1079945.4946889179,
+      "electron_W_m3": 3546601.5122904098,
+      "alpha_required": 0.7688437308658034,
+      "full": {
+       "share": 0.8423337648097745,
+       "remaining_W_m3": 865987.1882089032
+      },
+      "partial70": {
+       "share": 1.0590370090247738,
+       "remaining_W_m3": -257911.19203293975
+      }
+     }
+    }
+   }
+  },
+  "verdict": "MISS"
+ }
+}

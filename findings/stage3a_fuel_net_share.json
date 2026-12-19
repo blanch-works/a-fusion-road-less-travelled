@@ -1,0 +1,518 @@
+{
+ "detuning_scans": [
+  {
+   "branch": "n13",
+   "species": "p",
+   "a": 15.0,
+   "field_multiplier": 0.99,
+   "omega_over_Omega_s_midplane": 6.6163737373737375,
+   "rms_kick_eV": 11.128037160720627
+  },
+  {
+   "branch": "n13",
+   "species": "p",
+   "a": 15.0,
+   "field_multiplier": 0.995,
+   "omega_over_Omega_s_midplane": 6.583125628140704,
+   "rms_kick_eV": 53.596244382701514
+  },
+  {
+   "branch": "n13",
+   "species": "p",
+   "a": 15.0,
+   "field_multiplier": 1.0,
+   "omega_over_Omega_s_midplane": 6.550210000000001,
+   "rms_kick_eV": 392.79437413703005
+  },
+  {
+   "branch": "n13",
+   "species": "p",
+   "a": 15.0,
+   "field_multiplier": 1.003,
+   "omega_over_Omega_s_midplane": 6.530618145563311,
+   "rms_kick_eV": 1213.4437702346595
+  },
+  {
+   "branch": "n13",
+   "species": "p",
+   "a": 15.0,
+   "field_multiplier": 1.006,
+   "omega_over_Omega_s_midplane": 6.511143141153082,
+   "rms_kick_eV": 3866.8930467061195
+  },
+  {
+   "branch": "n13",
+   "species": "B11",
+   "a": 20.0,
+   "field_multiplier": 0.997,
+   "omega_over_Omega_s_midplane": 14.35797088861816,
+   "rms_kick_eV": 949.483786869303
+  },
+  {
+   "branch": "n13",
+   "species": "B11",
+   "a": 20.0,
+   "field_multiplier": 0.998,
+   "omega_over_Omega_s_midplane": 14.343584144240786,
+   "rms_kick_eV": 3041.522240334174
+  },
+  {
+   "branch": "n13",
+   "species": "B11",
+   "a": 20.0,
+   "field_multiplier": 0.999,
+   "omega_over_Omega_s_midplane": 14.32922620215446,
+   "rms_kick_eV": 4064.929594095178
+  },
+  {
+   "branch": "n13",
+   "species": "B11",
+   "a": 20.0,
+   "field_multiplier": 1.0,
+   "omega_over_Omega_s_midplane": 14.314896975952307,
+   "rms_kick_eV": 1713.4971977238326
+  },
+  {
+   "branch": "n13",
+   "species": "B11",
+   "a": 20.0,
+   "field_multiplier": 1.001,
+   "omega_over_Omega_s_midplane": 14.300596379572735,
+   "rms_kick_eV": 548.8657851860685
+  },
+  {
+   "branch": "n13",
+   "species": "B11",
+   "a": 20.0,
+   "field_multiplier": 1.002,
+   "omega_over_Omega_s_midplane": 14.286324327297711,
+   "rms_kick_eV": 199.46254064092957
+  },
+  {
+   "branch": "n13",
+   "species": "B11",
+   "a": 20.0,
+   "field_multiplier": 1.003,
+   "omega_over_Omega_s_midplane": 14.272080733751055,
+   "rms_kick_eV": 323.71201985755056
+  },
+  {
+   "branch": "n13",
+   "species": "B11",
+   "a": 10.0,
+   "field_multiplier": 0.9987,
+   "omega_over_Omega_s_midplane": 14.333530565687699,
+   "rms_kick_eV": 584.5515804105316
+  },
+  {
+   "branch": "n13",
+   "species": "B11",
+   "a": 5.0,
+   "field_multiplier": 0.9987,
+   "omega_over_Omega_s_midplane": 14.333530565687699,
+   "rms_kick_eV": 73.5673794894727
+  }
+ ],
+ "metadata": {
+  "description": "One-pass bulk heating of thermal fuel ions by each wave branch and its net share for confined ions with an empty loss cone (mirror ratio 5, L = 10 m, 300 keV)",
+  "n_v": 8192,
+  "n_ph": 16,
+  "pitch_range": [
+   0.25,
+   2.0
+  ],
+  "device": "cuda:0",
+  "limits": [
+   "one pass; persistence over many passes is in stage3a_fuel_sink_reading.json",
+   "Maxwellian up to the loss cone: collisions and the wave shape that edge (S3d)",
+   "ions with pitch below 0.25 are not in the ensemble (6% of the flux)"
+  ]
+ },
+ "rows": [
+  {
+   "n_velocity_samples": 8192,
+   "rms_kick_J": 6.310844647399242e-17,
+   "bulk_J_per_pass": 4.142984749458828e-20,
+   "flux_share_of_pitch_range": 0.7411764705882353,
+   "mean_kick_J": -3.914251780396937e-20,
+   "mean_kick_se_J": 7.124266004264665e-21,
+   "heating_share_pitch_above_1p5": 0.6074761381896342,
+   "heating_share_pitch_below_1": 0.04775888890937518,
+   "heating_weighted_K_over_T": 2.6590468594761996,
+   "strips": {
+    "0.05": {
+     "n_in_strip": 552,
+     "boundary_J_per_pass": 8.109141181263724e-20,
+     "net_over_bulk": -0.9573186172898587,
+     "net_over_bulk_se": 0.13947502743983348
+    },
+    "0.1": {
+     "n_in_strip": 1105,
+     "boundary_J_per_pass": 7.57693791765892e-20,
+     "net_over_bulk": -0.8288597172964849,
+     "net_over_bulk_se": 0.09014773907632544
+    }
+   },
+   "net_over_bulk_direct": -0.9447902942216312,
+   "net_over_bulk_direct_se": 0.17195974484808962,
+   "branch": "n13",
+   "species": "p",
+   "a": 15.0,
+   "E0_V_per_m": 1500000.0,
+   "steps_per_Tp": 560,
+   "rms_kick_eV": 393.891941342545,
+   "P_bulk_W_m2": 11163769.920682037,
+   "P_net_W_m2_direct": -10547421.467983779
+  },
+  {
+   "n_velocity_samples": 8192,
+   "rms_kick_J": 2.840648946825569e-16,
+   "bulk_J_per_pass": 8.394087422345567e-19,
+   "flux_share_of_pitch_range": 0.7411764705882353,
+   "mean_kick_J": -4.752448490498553e-19,
+   "mean_kick_se_J": 1.8522239103208827e-19,
+   "heating_share_pitch_above_1p5": 0.5533447268473441,
+   "heating_share_pitch_below_1": 0.05457785069608284,
+   "heating_weighted_K_over_T": 2.553445051325047,
+   "strips": {
+    "0.05": {
+     "n_in_strip": 552,
+     "boundary_J_per_pass": 1.3786161205331752e-18,
+     "net_over_bulk": -0.6423656928604484,
+     "net_over_bulk_se": 0.12791611921555332
+    },
+    "0.1": {
+     "n_in_strip": 1105,
+     "boundary_J_per_pass": 1.3596963122825305e-18,
+     "net_over_bulk": -0.619826246582728,
+     "net_over_bulk_se": 0.08766966938672956
+    }
+   },
+   "net_over_bulk_direct": -0.5661661895308892,
+   "net_over_bulk_direct_se": 0.22065816295767315,
+   "branch": "n13",
+   "species": "p",
+   "a": 30.0,
+   "E0_V_per_m": 3000000.0,
+   "steps_per_Tp": 560,
+   "rms_kick_eV": 1772.9936178969197,
+   "P_bulk_W_m2": 226188765.6945818,
+   "P_net_W_m2_direct": -128060431.58799648
+  },
+  {
+   "n_velocity_samples": 8192,
+   "rms_kick_J": 2.7995641475224613e-16,
+   "bulk_J_per_pass": 8.153033036195149e-19,
+   "flux_share_of_pitch_range": 0.7411764705882353,
+   "mean_kick_J": 8.443348420733716e-19,
+   "mean_kick_se_J": 1.4405941829025748e-19,
+   "heating_share_pitch_above_1p5": 1.1318151763191319e-07,
+   "heating_share_pitch_below_1": 0.9940789955783825,
+   "heating_weighted_K_over_T": 6.048936858150638,
+   "strips": {
+    "0.05": {
+     "n_in_strip": 552,
+     "boundary_J_per_pass": 4.2694293069189444e-29,
+     "net_over_bulk": 0.9999999999476339,
+     "net_over_bulk_se": 2.3862708493315642e-11
+    },
+    "0.1": {
+     "n_in_strip": 1105,
+     "boundary_J_per_pass": 7.428446648313266e-26,
+     "net_over_bulk": 0.999999908887323,
+     "net_over_bulk_se": 9.074149817018694e-08
+    }
+   },
+   "net_over_bulk_direct": 1.03560826789855,
+   "net_over_bulk_direct_se": 0.17669426537426006,
+   "branch": "n13",
+   "species": "B11",
+   "a": 20.0,
+   "E0_V_per_m": 2000000.0,
+   "steps_per_Tp": 280,
+   "rms_kick_eV": 1747.3505031296452,
+   "P_bulk_W_m2": 11728367.732771643,
+   "P_net_W_m2_direct": 12145994.593012886
+  },
+  {
+   "n_velocity_samples": 8192,
+   "rms_kick_J": 1.349603348488377e-15,
+   "bulk_J_per_pass": 1.894744478228609e-17,
+   "flux_share_of_pitch_range": 0.7411764705882353,
+   "mean_kick_J": 2.0822144745874494e-17,
+   "mean_kick_se_J": 4.192288425963623e-18,
+   "heating_share_pitch_above_1p5": 5.3667286164018135e-08,
+   "heating_share_pitch_below_1": 0.9961718050885925,
+   "heating_weighted_K_over_T": 5.502392725571371,
+   "strips": {
+    "0.05": {
+     "n_in_strip": 552,
+     "boundary_J_per_pass": 3.848914639737828e-28,
+     "net_over_bulk": 0.9999999999796864,
+     "net_over_bulk_se": 1.2607771711683186e-11
+    },
+    "0.1": {
+     "n_in_strip": 1105,
+     "boundary_J_per_pass": 8.18523560027777e-25,
+     "net_over_bulk": 0.9999999568003195,
+     "net_over_bulk_se": 4.3028784031713494e-08
+    }
+   },
+   "net_over_bulk_direct": 1.098942099324182,
+   "net_over_bulk_direct_se": 0.2212587752140057,
+   "branch": "n13",
+   "species": "B11",
+   "a": 30.0,
+   "E0_V_per_m": 3000000.0,
+   "steps_per_Tp": 280,
+   "rms_kick_eV": 8423.561546512836,
+   "P_bulk_W_m2": 272564331.6008729,
+   "P_net_W_m2_direct": 299532418.77035576
+  },
+  {
+   "n_velocity_samples": 8192,
+   "rms_kick_J": 3.24253918920931e-16,
+   "bulk_J_per_pass": 1.0937267225970304e-18,
+   "flux_share_of_pitch_range": 0.7411764705882353,
+   "mean_kick_J": 1.1914376541338146e-18,
+   "mean_kick_se_J": 3.373428752840718e-20,
+   "heating_share_pitch_above_1p5": 0.0014829366269136263,
+   "heating_share_pitch_below_1": 0.9670107630639029,
+   "heating_weighted_K_over_T": 3.39935382940439,
+   "strips": {
+    "0.05": {
+     "n_in_strip": 552,
+     "boundary_J_per_pass": 7.895537855457511e-22,
+     "net_over_bulk": 0.9992781068897439,
+     "net_over_bulk_se": 0.00016045132248253594
+    },
+    "0.1": {
+     "n_in_strip": 1105,
+     "boundary_J_per_pass": 1.7745681089682755e-21,
+     "net_over_bulk": 0.9983775031986467,
+     "net_over_bulk_se": 0.0002407477865525343
+    }
+   },
+   "net_over_bulk_direct": 1.0893376101342498,
+   "net_over_bulk_direct_se": 0.030843433584859154,
+   "branch": "n5",
+   "species": "B11",
+   "a": 3.0,
+   "E0_V_per_m": 300000.0,
+   "steps_per_Tp": 140,
+   "rms_kick_eV": 2023.8337773744554,
+   "P_bulk_W_m2": 15733567.060048956,
+   "P_net_W_m2_direct": 17139166.340080686
+  },
+  {
+   "n_velocity_samples": 8192,
+   "rms_kick_J": 8.797973124075675e-18,
+   "bulk_J_per_pass": 8.051997248550343e-22,
+   "flux_share_of_pitch_range": 0.7411764705882353,
+   "mean_kick_J": -1.0302285341392545e-21,
+   "mean_kick_se_J": 8.445968189509328e-23,
+   "heating_share_pitch_above_1p5": 0.4576054656392879,
+   "heating_share_pitch_below_1": 0.11563415754317781,
+   "heating_weighted_K_over_T": 1.480652476514887,
+   "strips": {
+    "0.05": {
+     "n_in_strip": 552,
+     "boundary_J_per_pass": 1.932599330278691e-21,
+     "net_over_bulk": -1.4001490197064212,
+     "net_over_bulk_se": 0.13307619096167111
+    },
+    "0.1": {
+     "n_in_strip": 1105,
+     "boundary_J_per_pass": 1.9333320720665904e-21,
+     "net_over_bulk": -1.4010590321732432,
+     "net_over_bulk_se": 0.09540157309539402
+    }
+   },
+   "net_over_bulk_direct": -1.279469555612098,
+   "net_over_bulk_direct_se": 0.10489283501717434,
+   "branch": "n5",
+   "species": "p",
+   "a": 3.0,
+   "E0_V_per_m": 300000.0,
+   "steps_per_Tp": 280,
+   "rms_kick_eV": 54.91262909078023,
+   "P_bulk_W_m2": 216970.7351602554,
+   "P_net_W_m2_direct": -277607.4500963222
+  },
+  {
+   "n_velocity_samples": 8192,
+   "rms_kick_J": 6.659059764747974e-18,
+   "bulk_J_per_pass": 4.612795286266103e-22,
+   "flux_share_of_pitch_range": 0.7411764705882353,
+   "mean_kick_J": -2.941442748204647e-21,
+   "mean_kick_se_J": 1.331766101949931e-22,
+   "heating_share_pitch_above_1p5": 0.5691413156379033,
+   "heating_share_pitch_below_1": 0.09698768889490576,
+   "heating_weighted_K_over_T": 0.9093554618064085,
+   "strips": {
+    "0.05": {
+     "n_in_strip": 552,
+     "boundary_J_per_pass": 3.122494876190874e-21,
+     "net_over_bulk": -5.7692032323385956,
+     "net_over_bulk_se": 0.5222051428378657
+    },
+    "0.1": {
+     "n_in_strip": 1105,
+     "boundary_J_per_pass": 2.7694360493293983e-21,
+     "net_over_bulk": -5.003813040598124,
+     "net_over_bulk_se": 0.3415481944135872
+    }
+   },
+   "net_over_bulk_direct": -6.376703420943795,
+   "net_over_bulk_direct_se": 0.28871129527795486,
+   "branch": "n3",
+   "species": "p",
+   "a": 3.0,
+   "E0_V_per_m": 300000.0,
+   "steps_per_Tp": 280,
+   "rms_kick_eV": 41.56258194905103,
+   "P_bulk_W_m2": 124297.30829641124,
+   "P_net_W_m2_direct": -792607.0710278312
+  },
+  {
+   "n_velocity_samples": 8192,
+   "rms_kick_J": 7.277024139395007e-19,
+   "bulk_J_per_pass": 5.508660239823226e-24,
+   "flux_share_of_pitch_range": 0.7411764705882353,
+   "mean_kick_J": 2.7700790025384028e-25,
+   "mean_kick_se_J": 3.0304091768324604e-24,
+   "heating_share_pitch_above_1p5": 0.5211876888270028,
+   "heating_share_pitch_below_1": 0.03686711848045689,
+   "heating_weighted_K_over_T": 3.9971901315902616,
+   "strips": {
+    "0.05": {
+     "n_in_strip": 552,
+     "boundary_J_per_pass": 4.705174081251249e-24,
+     "net_over_bulk": 0.14585872491525465,
+     "net_over_bulk_se": 0.0866999181226814
+    },
+    "0.1": {
+     "n_in_strip": 1105,
+     "boundary_J_per_pass": 5.060810701808369e-24,
+     "net_over_bulk": 0.0812991759370566,
+     "net_over_bulk_se": 0.06092725782380509
+    }
+   },
+   "net_over_bulk_direct": 0.05028589315625128,
+   "net_over_bulk_direct_se": 0.5501172780497544,
+   "branch": "n3",
+   "species": "B11",
+   "a": 3.0,
+   "E0_V_per_m": 300000.0,
+   "steps_per_Tp": 140,
+   "rms_kick_eV": 4.541961220110395,
+   "P_bulk_W_m2": 79.2436296047389,
+   "P_net_W_m2_direct": 3.9848366916174514
+  },
+  {
+   "n_velocity_samples": 8192,
+   "rms_kick_J": 7.638136862521615e-17,
+   "bulk_J_per_pass": 6.068945363924167e-20,
+   "flux_share_of_pitch_range": 0.7411764705882353,
+   "mean_kick_J": -3.6278851455422817e-19,
+   "mean_kick_se_J": 1.8637540247127825e-20,
+   "heating_share_pitch_above_1p5": 0.55827787895897,
+   "heating_share_pitch_below_1": 0.09640184883588702,
+   "heating_weighted_K_over_T": 0.8932077064709355,
+   "strips": {
+    "0.05": {
+     "n_in_strip": 552,
+     "boundary_J_per_pass": 3.938136623432044e-19,
+     "net_over_bulk": -5.488996666276879,
+     "net_over_bulk_se": 0.5071521825237706
+    },
+    "0.1": {
+     "n_in_strip": 1105,
+     "boundary_J_per_pass": 3.535848045768724e-19,
+     "net_over_bulk": -4.826132604170377,
+     "net_over_bulk_se": 0.33631838874149655
+    }
+   },
+   "net_over_bulk_direct": -5.977785147165172,
+   "net_over_bulk_direct_se": 0.30709685339920134,
+   "branch": "n3",
+   "species": "p",
+   "a": 10.0,
+   "E0_V_per_m": 1000000.0,
+   "steps_per_Tp": 280,
+   "rms_kick_eV": 476.73500539401925,
+   "P_bulk_W_m2": 16353502.076706743,
+   "P_net_W_m2_direct": -97757721.81827237
+  },
+  {
+   "n_velocity_samples": 8192,
+   "rms_kick_J": 2.842009567158254e-17,
+   "bulk_J_per_pass": 8.402130585371159e-21,
+   "flux_share_of_pitch_range": 0.7411764705882353,
+   "mean_kick_J": 6.028493148724286e-22,
+   "mean_kick_se_J": 7.129191772666127e-22,
+   "heating_share_pitch_above_1p5": 0.5745095913355326,
+   "heating_share_pitch_below_1": 0.022408840348038347,
+   "heating_weighted_K_over_T": 3.6205990885018537,
+   "strips": {
+    "0.05": {
+     "n_in_strip": 552,
+     "boundary_J_per_pass": 9.061168512505159e-21,
+     "net_over_bulk": -0.07843700123888131,
+     "net_over_bulk_se": 0.09295787421069002
+    },
+    "0.1": {
+     "n_in_strip": 1105,
+     "boundary_J_per_pass": 9.572308349632083e-21,
+     "net_over_bulk": -0.13927155170598104,
+     "net_over_bulk_se": 0.06372595613541275
+    }
+   },
+   "net_over_bulk_direct": 0.07174957693731181,
+   "net_over_bulk_direct_se": 0.08484980922670579,
+   "branch": "n3",
+   "species": "B11",
+   "a": 10.0,
+   "E0_V_per_m": 1000000.0,
+   "steps_per_Tp": 140,
+   "rms_kick_eV": 177.3842850312255,
+   "P_bulk_W_m2": 120867.01575538925,
+   "P_net_W_m2_direct": 8672.15724612458
+  },
+  {
+   "n_velocity_samples": 8192,
+   "rms_kick_J": 5.507798115333068e-16,
+   "bulk_J_per_pass": 3.1556903522688725e-18,
+   "flux_share_of_pitch_range": 0.7411764705882353,
+   "mean_kick_J": 1.5079750860024845e-18,
+   "mean_kick_se_J": 4.2703706212425683e-19,
+   "heating_share_pitch_above_1p5": 0.3230037492359634,
+   "heating_share_pitch_below_1": 0.2048238039770451,
+   "heating_weighted_K_over_T": 2.1929087060798667,
+   "strips": {
+    "0.05": {
+     "n_in_strip": 552,
+     "boundary_J_per_pass": 2.1312924792168672e-18,
+     "net_over_bulk": 0.32461926193597723,
+     "net_over_bulk_se": 0.0513664140297262
+    },
+    "0.1": {
+     "n_in_strip": 1105,
+     "boundary_J_per_pass": 2.555084411490238e-18,
+     "net_over_bulk": 0.19032473840369413,
+     "net_over_bulk_se": 0.04151477017103338
+    }
+   },
+   "net_over_bulk_direct": 0.4778590158309681,
+   "net_over_bulk_direct_se": 0.1353228658246607,
+   "branch": "n3",
+   "species": "B11",
+   "a": 20.0,
+   "E0_V_per_m": 2000000.0,
+   "steps_per_Tp": 140,
+   "rms_kick_eV": 3437.697191714923,
+   "P_bulk_W_m2": 45395494.82733524,
+   "P_net_W_m2_direct": 21692646.48135022
+  }
+ ]
+}

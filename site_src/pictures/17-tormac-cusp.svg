@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" font-family="DejaVu Sans, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+  <title>Tormac core and open skin</title>
+  <desc>A closed core is surrounded by a thin open skin. Plasma can escape through two magnetic cusps.</desc>
+  <rect id="paper" width="960" height="540" fill="#ffffff" />
+  <g id="machine">
+    <ellipse cx="480" cy="226" rx="228" ry="144" fill="#303841" fill-opacity="0.08" stroke="#303841" stroke-width="2.6" />
+    <ellipse cx="480" cy="226" rx="210" ry="129" fill="#303841" fill-opacity="0.09" stroke="#303841" stroke-width="2.6" />
+    <ellipse cx="480" cy="226" rx="100.8" ry="61.919999999999995" fill="#303841" fill-opacity="0" stroke="#303841" stroke-width="1.4400000000000002" />
+    <ellipse cx="480" cy="226" rx="151.2" ry="92.88" fill="#303841" fill-opacity="0" stroke="#303841" stroke-width="1.4400000000000002" />
+    <ellipse cx="480" cy="226" rx="186.9" ry="114.81" fill="#303841" fill-opacity="0" stroke="#303841" stroke-width="1.4400000000000002" />
+    <path d="M480 82 Q315 82 253 174 Q222 226 134 156" fill="none" stroke="#303841" stroke-width="2.5" />
+    <path d="M480 82 Q645 82 707 174 Q738 226 826 156" fill="none" stroke="#303841" stroke-width="2.5" />
+    <path d="M255 226 L111 226" stroke="#303841" stroke-width="2.5" fill="none" />
+    <polygon points="111.00,226.00 124.00,220.00 124.00,232.00" fill="#303841" />
+    <path d="M480 370 Q315 370 253 278 Q222 226 134 296" fill="none" stroke="#303841" stroke-width="2.5" />
+    <path d="M480 370 Q645 370 707 278 Q738 226 826 296" fill="none" stroke="#303841" stroke-width="2.5" />
+    <path d="M705 226 L849 226" stroke="#303841" stroke-width="2.5" fill="none" />
+    <polygon points="849.00,226.00 836.00,232.00 836.00,220.00" fill="#303841" />
+    <text x="480" y="233" text-anchor="middle" fill="#303841" font-size="21" font-weight="bold">
+      <tspan x="480" y="233">Closed core</tspan>
+    </text>
+    <polyline points="480.00,58.00 480.00,88.00" stroke="#303841" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="480" cy="88" r="3" fill="#303841" />
+    <text x="480" y="47" text-anchor="middle" fill="#303841" font-size="21" font-weight="normal">
+      <tspan x="480" y="47">Thin open skin</tspan>
+    </text>
+    <polyline points="150.00,129.00 228.00,202.00" stroke="#303841" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="228" cy="202" r="3" fill="#303841" />
+    <text x="150" y="117" text-anchor="middle" fill="#303841" font-size="21" font-weight="normal">
+      <tspan x="150" y="117">Magnetic cusp</tspan>
+    </text>
+    <polyline points="810.00,129.00 732.00,202.00" stroke="#303841" fill="none" stroke-width="1.4400000000000002" opacity="1" />
+    <circle cx="732" cy="202" r="3" fill="#303841" />
+    <text x="810" y="117" text-anchor="middle" fill="#303841" font-size="21" font-weight="normal">
+      <tspan x="810" y="117">Magnetic cusp</tspan>
+    </text>
+  </g>
+  <g id="stop">
+    <circle cx="480" cy="363" r="10" fill="none" stroke="#B3480C" stroke-width="2.6" />
+    <polyline points="480.00,363.00 480.00,424.00 480.00,448.00" stroke="#B3480C" fill="none" stroke-width="2.6" opacity="1" />
+    <text x="480" y="479" text-anchor="middle" fill="#B3480C" font-size="22" font-weight="bold">
+      <tspan x="480" y="479">In our preliminary estimate, slow replenishment cost twice the heat</tspan>
+      <tspan x="480" y="507">allowance if every incident pair escaped with its share of core heat.</tspan>
+    </text>
+  </g>
+</svg>

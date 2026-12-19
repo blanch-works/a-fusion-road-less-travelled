@@ -1,0 +1,239 @@
+{
+ "cpu_seconds": 363.9375,
+ "identity": "4f617cd928d367bd",
+ "p1_reference": {
+  "ridge": {
+   "off_f0_n32": {
+    "power": {
+     "conservative": 125.87446107664596,
+     "optimistic": 96.84307400874566
+    },
+    "power_archive": {
+     "conservative": 125.87446107664596,
+     "optimistic": 96.84307400874566
+    },
+    "t": 0.5161703021788457,
+    "t_archive": 0.5161703021788457,
+    "t_gate_finite": 0.6350080115653856
+   },
+   "off_f0_n64": {
+    "power": {
+     "conservative": null,
+     "optimistic": null
+    },
+    "power_archive": {
+     "conservative": null,
+     "optimistic": null
+    },
+    "t": 0.5197471195222608,
+    "t_archive": 0.5197471195222608,
+    "t_gate_finite": 1.1045565491620468
+   },
+   "pocket_f0_n32": {
+    "ftr": 0,
+    "n_pocket": 32268,
+    "nbins": 32,
+    "need_bin20_n0": -0.02190289536168962,
+    "pocket_full_bin20_n0": 0.05071285103419194,
+    "pocket_full_bin20_nosub_n0": 0.06113822474381908,
+    "pocket_full_bin20_setB_n0": 0.004577422979566494,
+    "power": {
+     "conservative": {
+      "pocket_bin20_n0": 0.04624576486881035,
+      "pocket_fill": 0.08824721179516085,
+      "pocket_inventory_n0m3": 0.49474036056155535,
+      "pocket_peak_at": "bin20",
+      "pocket_peak_n0": 0.04624576486881035,
+      "total_MW": 78.01499332786749
+     },
+     "optimistic": {
+      "pocket_bin20_n0": 0.04624576486881035,
+      "pocket_fill": 0.08824721179516085,
+      "pocket_inventory_n0m3": 0.49474036056155535,
+      "pocket_peak_at": "bin20",
+      "pocket_peak_n0": 0.04624576486881035,
+      "total_MW": 78.01499332786749
+     }
+    },
+    "t": 0.5161703021788457,
+    "t_gate": 0.5161703021788457,
+    "t_gate_finite": 0.6350080115653856
+   },
+   "pocket_f0_n64": {
+    "ftr": 0,
+    "n_pocket": 32268,
+    "nbins": 64,
+    "power": {
+     "conservative": {
+      "status": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+     },
+     "optimistic": {
+      "status": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+     }
+    },
+    "t": 0.5197471195222608,
+    "t_gate": 0.5197471195222608,
+    "t_gate_finite": 1.1045565491620468
+   },
+   "pocket_f1_n32": {
+    "ftr": 1,
+    "n_pocket": 32268,
+    "nbins": 32,
+    "need_bin20_n0": -0.02944345312802284,
+    "pocket_full_bin20_n0": 0.05071285103419194,
+    "pocket_full_bin20_nosub_n0": 0.06113822474381908,
+    "pocket_full_bin20_setB_n0": 0.004577422979566494,
+    "power": {
+     "conservative": {
+      "status": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+     },
+     "optimistic": {
+      "status": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+     }
+    },
+    "t": 9.572079891347528,
+    "t_gate": 9.572079891347528,
+    "t_gate_finite": 9.572079891347528
+   },
+   "pocket_f1_n64": {
+    "ftr": 1,
+    "n_pocket": 32268,
+    "nbins": 64,
+    "power": {
+     "conservative": {
+      "status": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+     },
+     "optimistic": {
+      "status": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+     }
+    },
+    "t": 12.367219368616814,
+    "t_gate": 12.367219368616814,
+    "t_gate_finite": 12.367219368616814
+   }
+  },
+  "ridge_x2": {
+   "off_f0_n32": {
+    "power": {
+     "conservative": 113.96073542387684,
+     "optimistic": 91.49297201329559
+    },
+    "power_archive": {
+     "conservative": 113.96073542387684,
+     "optimistic": 91.49297201329559
+    },
+    "t": 0.5161703021788457,
+    "t_archive": 0.5161703021788457,
+    "t_gate_finite": 0.5161703021788457
+   },
+   "off_f0_n64": {
+    "power": {
+     "conservative": 125.10384822478608,
+     "optimistic": 99.96866699753544
+    },
+    "power_archive": {
+     "conservative": 125.10384822478608,
+     "optimistic": 99.96866699753544
+    },
+    "t": 0.5197471195222608,
+    "t_archive": 0.5197471195222608,
+    "t_gate_finite": 0.5197471195222608
+   },
+   "pocket_f0_n32": {
+    "ftr": 0,
+    "n_pocket": 128808,
+    "nbins": 32,
+    "need_bin20_n0": -0.02190289536168962,
+    "pocket_full_bin20_n0": 0.05073150139794246,
+    "pocket_full_bin20_nosub_n0": 0.06110786519549607,
+    "pocket_full_bin20_setB_n0": 0.0045933590153970924,
+    "power": {
+     "conservative": {
+      "pocket_bin20_n0": 0.04624576486881051,
+      "pocket_fill": 0.090063328957458,
+      "pocket_inventory_n0m3": 0.5054161378259698,
+      "pocket_peak_at": "bin20",
+      "pocket_peak_n0": 0.04624576486881051,
+      "total_MW": 71.48427205811564
+     },
+     "optimistic": {
+      "pocket_bin20_n0": 0.04624576486881051,
+      "pocket_fill": 0.090063328957458,
+      "pocket_inventory_n0m3": 0.5054161378259698,
+      "pocket_peak_at": "bin20",
+      "pocket_peak_n0": 0.04624576486881051,
+      "total_MW": 71.48427205811564
+     }
+    },
+    "t": 0.5161703021788457,
+    "t_gate": 0.5161703021788457,
+    "t_gate_finite": 0.5161703021788457
+   },
+   "pocket_f0_n64": {
+    "ftr": 0,
+    "n_pocket": 128808,
+    "nbins": 64,
+    "power": {
+     "conservative": {
+      "pocket_bin20_n0": null,
+      "pocket_fill": 0.08444758176978946,
+      "pocket_inventory_n0m3": 0.4739017658007122,
+      "pocket_peak_at": "half41",
+      "pocket_peak_n0": 0.04871601971741742,
+      "total_MW": 80.08802535063305
+     },
+     "optimistic": {
+      "pocket_bin20_n0": null,
+      "pocket_fill": 0.08444758176978946,
+      "pocket_inventory_n0m3": 0.4739017658007122,
+      "pocket_peak_at": "half41",
+      "pocket_peak_n0": 0.04871601971741742,
+      "total_MW": 80.08802535063305
+     }
+    },
+    "t": 0.5197471195222608,
+    "t_gate": 0.5197471195222608,
+    "t_gate_finite": 0.5197471195222608
+   },
+   "pocket_f1_n32": {
+    "ftr": 1,
+    "n_pocket": 128808,
+    "nbins": 32,
+    "need_bin20_n0": -0.02944345312802284,
+    "pocket_full_bin20_n0": 0.05073150139794246,
+    "pocket_full_bin20_nosub_n0": 0.06110786519549607,
+    "pocket_full_bin20_setB_n0": 0.0045933590153970924,
+    "power": {
+     "conservative": {
+      "status": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+     },
+     "optimistic": {
+      "status": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+     }
+    },
+    "t": 9.572079891347528,
+    "t_gate": 9.572079891347528,
+    "t_gate_finite": 9.572079891347528
+   },
+   "pocket_f1_n64": {
+    "ftr": 1,
+    "n_pocket": 128808,
+    "nbins": 64,
+    "power": {
+     "conservative": {
+      "status": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+     },
+     "optimistic": {
+      "status": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+     }
+    },
+    "t": 12.367219368616814,
+    "t_gate": 12.367219368616814,
+    "t_gate_finite": 12.367219368616814
+   }
+  }
+ },
+ "seconds": 376.71899999998277,
+ "stopped": "CPU cap",
+ "test": "T-366"
+}

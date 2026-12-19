@@ -1,0 +1,304 @@
+{
+ "metadata": {
+  "script": "scripts/estimate_stage3a_heavy_ion_cost.py",
+  "T_e_eV": 150000.0,
+  "fuel_radiation_W_m3_per_fuel_ion": 4.884751485007384e-35,
+  "required_time_s_without_the_ion": {
+   "no channelling": 560.6166248487251,
+   "all to protons": 161.573723819811,
+   "all to boron": 234.672881609547
+  },
+  "status": "PRELIMINARY: charge-state shares computed from rates, not tabulated at 150 keV"
+ },
+ "ions": {
+  "Xe136 51+": {
+   "radiation_per_ion_over_a_fuel_ion": 736.987339284172,
+   "rows": [
+    {
+     "threshold": "n = 3 held in some runs",
+     "share_case": "best",
+     "share_in_the_state": 0.017,
+     "per_cent_in_the_state": 0.0004,
+     "per_cent_of_the_element": 0.023529411764705882,
+     "radiation_added_over_fuel_bremsstrahlung": 0.17340878571392282,
+     "the_same_with_natural_isotopes": 1.9578727076202194,
+     "required_time_s": {
+      "no channelling": null,
+      "all to protons": null,
+      "all to boron": null
+     }
+    },
+    {
+     "threshold": "n = 3 held in some runs",
+     "share_case": "low share",
+     "share_in_the_state": 0.01,
+     "per_cent_in_the_state": 0.0004,
+     "per_cent_of_the_element": 0.04,
+     "radiation_added_over_fuel_bremsstrahlung": 0.2947949357136688,
+     "the_same_with_natural_isotopes": 3.328383602954373,
+     "required_time_s": {
+      "no channelling": null,
+      "all to protons": null,
+      "all to boron": null
+     }
+    },
+    {
+     "threshold": "n = 3 held in some runs",
+     "share_case": "high share",
+     "share_in_the_state": 0.026,
+     "per_cent_in_the_state": 0.0004,
+     "per_cent_of_the_element": 0.015384615384615385,
+     "radiation_added_over_fuel_bremsstrahlung": 0.11338266758218031,
+     "the_same_with_natural_isotopes": 1.280147539597836,
+     "required_time_s": {
+      "no channelling": null,
+      "all to protons": 687.4671496839312,
+      "all to boron": null
+     }
+    },
+    {
+     "threshold": "n = 3 held in every run",
+     "share_case": "best",
+     "share_in_the_state": 0.017,
+     "per_cent_in_the_state": 0.003,
+     "per_cent_of_the_element": 0.1764705882352941,
+     "radiation_added_over_fuel_bremsstrahlung": 1.300565892854421,
+     "the_same_with_natural_isotopes": 14.684045307151644,
+     "required_time_s": {
+      "no channelling": null,
+      "all to protons": null,
+      "all to boron": null
+     }
+    },
+    {
+     "threshold": "n = 3 held in every run",
+     "share_case": "low share",
+     "share_in_the_state": 0.01,
+     "per_cent_in_the_state": 0.003,
+     "per_cent_of_the_element": 0.3,
+     "radiation_added_over_fuel_bremsstrahlung": 2.210962017852516,
+     "the_same_with_natural_isotopes": 24.962877022157794,
+     "required_time_s": {
+      "no channelling": null,
+      "all to protons": null,
+      "all to boron": null
+     }
+    },
+    {
+     "threshold": "n = 3 held in every run",
+     "share_case": "high share",
+     "share_in_the_state": 0.026,
+     "per_cent_in_the_state": 0.003,
+     "per_cent_of_the_element": 0.11538461538461539,
+     "radiation_added_over_fuel_bremsstrahlung": 0.8503700068663523,
+     "the_same_with_natural_isotopes": 9.601106546983768,
+     "required_time_s": {
+      "no channelling": null,
+      "all to protons": null,
+      "all to boron": null
+     }
+    }
+   ]
+  },
+  "W184 69+": {
+   "radiation_per_ion_over_a_fuel_ion": 1330.6715848186439,
+   "rows": [
+    {
+     "threshold": "n = 3 held in some runs",
+     "share_case": "best",
+     "share_in_the_state": 0.008,
+     "per_cent_in_the_state": 0.0005,
+     "per_cent_of_the_element": 0.0625,
+     "radiation_added_over_fuel_bremsstrahlung": 0.8316697405116524,
+     "the_same_with_natural_isotopes": 2.714326829346124,
+     "required_time_s": {
+      "no channelling": null,
+      "all to protons": null,
+      "all to boron": null
+     }
+    },
+    {
+     "threshold": "n = 3 held in some runs",
+     "share_case": "low share",
+     "share_in_the_state": 0.0035,
+     "per_cent_in_the_state": 0.0005,
+     "per_cent_of_the_element": 0.14285714285714285,
+     "radiation_added_over_fuel_bremsstrahlung": 1.900959406883777,
+     "the_same_with_natural_isotopes": 6.204175609933998,
+     "required_time_s": {
+      "no channelling": null,
+      "all to protons": null,
+      "all to boron": null
+     }
+    },
+    {
+     "threshold": "n = 3 held in some runs",
+     "share_case": "high share",
+     "share_in_the_state": 0.018,
+     "per_cent_in_the_state": 0.0005,
+     "per_cent_of_the_element": 0.02777777777777778,
+     "radiation_added_over_fuel_bremsstrahlung": 0.3696309957829566,
+     "the_same_with_natural_isotopes": 1.2063674797093884,
+     "required_time_s": {
+      "no channelling": null,
+      "all to protons": null,
+      "all to boron": null
+     }
+    },
+    {
+     "threshold": "n = 3 held in every run",
+     "share_case": "best",
+     "share_in_the_state": 0.008,
+     "per_cent_in_the_state": 0.001,
+     "per_cent_of_the_element": 0.125,
+     "radiation_added_over_fuel_bremsstrahlung": 1.6633394810233049,
+     "the_same_with_natural_isotopes": 5.428653658692248,
+     "required_time_s": {
+      "no channelling": null,
+      "all to protons": null,
+      "all to boron": null
+     }
+    },
+    {
+     "threshold": "n = 3 held in every run",
+     "share_case": "low share",
+     "share_in_the_state": 0.0035,
+     "per_cent_in_the_state": 0.001,
+     "per_cent_of_the_element": 0.2857142857142857,
+     "radiation_added_over_fuel_bremsstrahlung": 3.801918813767554,
+     "the_same_with_natural_isotopes": 12.408351219867995,
+     "required_time_s": {
+      "no channelling": null,
+      "all to protons": null,
+      "all to boron": null
+     }
+    },
+    {
+     "threshold": "n = 3 held in every run",
+     "share_case": "high share",
+     "share_in_the_state": 0.018,
+     "per_cent_in_the_state": 0.001,
+     "per_cent_of_the_element": 0.05555555555555556,
+     "radiation_added_over_fuel_bremsstrahlung": 0.7392619915659132,
+     "the_same_with_natural_isotopes": 2.412734959418777,
+     "required_time_s": {
+      "no channelling": null,
+      "all to protons": null,
+      "all to boron": null
+     }
+    }
+   ]
+  },
+  "Pb208 78+": {
+   "radiation_per_ion_over_a_fuel_ion": 1637.7496428537156,
+   "rows": [
+    {
+     "threshold": "n = 3 held in some runs",
+     "share_case": "best",
+     "share_in_the_state": 0.17,
+     "per_cent_in_the_state": 0.0006,
+     "per_cent_of_the_element": 0.0035294117647058816,
+     "radiation_added_over_fuel_bremsstrahlung": 0.057802928571307595,
+     "the_same_with_natural_isotopes": 0.11031093238799158,
+     "required_time_s": {
+      "no channelling": null,
+      "all to protons": 265.10655382372187,
+      "all to boron": 538.7146202335358
+     }
+    },
+    {
+     "threshold": "n = 3 held in some runs",
+     "share_case": "low share",
+     "share_in_the_state": 0.12,
+     "per_cent_in_the_state": 0.0006,
+     "per_cent_of_the_element": 0.005,
+     "radiation_added_over_fuel_bremsstrahlung": 0.08188748214268578,
+     "the_same_with_natural_isotopes": 0.1562738208829881,
+     "required_time_s": {
+      "no channelling": null,
+      "all to protons": 361.39841763775485,
+      "all to boron": 1167.5879342814976
+     }
+    },
+    {
+     "threshold": "n = 3 held in some runs",
+     "share_case": "high share",
+     "share_in_the_state": 0.23,
+     "per_cent_in_the_state": 0.0006,
+     "per_cent_of_the_element": 0.002608695652173913,
+     "radiation_added_over_fuel_bremsstrahlung": 0.04272390372661866,
+     "the_same_with_natural_isotopes": 0.08153416741721119,
+     "required_time_s": {
+      "no channelling": null,
+      "all to protons": 227.1728877102282,
+      "all to boron": 402.75191463108
+     }
+    },
+    {
+     "threshold": "n = 3 held in every run",
+     "share_case": "best",
+     "share_in_the_state": 0.17,
+     "per_cent_in_the_state": 0.0008,
+     "per_cent_of_the_element": 0.004705882352941176,
+     "radiation_added_over_fuel_bremsstrahlung": 0.07707057142841013,
+     "the_same_with_natural_isotopes": 0.1470812431839888,
+     "required_time_s": {
+      "no channelling": null,
+      "all to protons": 336.93420313313476,
+      "all to boron": 946.6832483090635
+     }
+    },
+    {
+     "threshold": "n = 3 held in every run",
+     "share_case": "low share",
+     "share_in_the_state": 0.12,
+     "per_cent_in_the_state": 0.0008,
+     "per_cent_of_the_element": 0.006666666666666667,
+     "radiation_added_over_fuel_bremsstrahlung": 0.10918330952358105,
+     "the_same_with_natural_isotopes": 0.20836509451065086,
+     "required_time_s": {
+      "no channelling": null,
+      "all to protons": 613.69253115217,
+      "all to boron": null
+     }
+    },
+    {
+     "threshold": "n = 3 held in every run",
+     "share_case": "high share",
+     "share_in_the_state": 0.23,
+     "per_cent_in_the_state": 0.0008,
+     "per_cent_of_the_element": 0.0034782608695652175,
+     "radiation_added_over_fuel_bremsstrahlung": 0.056965204968824894,
+     "the_same_with_natural_isotopes": 0.10871222322294827,
+     "required_time_s": {
+      "no channelling": null,
+      "all to protons": 262.670697810342,
+      "all to boron": 528.8010487609124
+     }
+    }
+   ]
+  }
+ },
+ "required_time_s_against_added_radiation": {
+  "+2%": {
+   "no channelling": 1075.6787000484023,
+   "all to protons": 186.84493907550132,
+   "all to boron": 291.6935286463086
+  },
+  "+5%": {
+   "no channelling": null,
+   "all to protons": 244.02478197591546,
+   "all to boron": 458.61552831402855
+  },
+  "+10%": {
+   "no channelling": null,
+   "all to protons": 497.0141895565929,
+   "all to boron": 9481.847378281283
+  },
+  "+20%": {
+   "no channelling": null,
+   "all to protons": null,
+   "all to boron": null
+  }
+ }
+}

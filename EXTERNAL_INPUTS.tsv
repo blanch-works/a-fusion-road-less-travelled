@@ -1,0 +1,13 @@
+reader or result	input	obtain from	terms
+findings/t159_graham_scale.json	Figure5data.mat from Daniel B. Graham, danbgraham/anomres: Initial release, v1.0.0 (2022)	https://doi.org/10.5281/zenodo.6370048	The record is marked Other (Open). The dataset itself is not redistributed.
+findings/t212_mms_flow.json	Figure3data.mat from Daniel B. Graham, danbgraham/anomres: Initial release, v1.0.0 (2022)	https://doi.org/10.5281/zenodo.6370048	The record is marked Other (Open). The dataset itself is not redistributed.
+scripts/t254_linked_pressure.py	Qiu2026 linked-mirror PDF	https://arxiv.org/abs/2610.33529v1	CC BY-NC-ND 4.0 for the preprint. Obtain the original from arXiv.
+scripts/t255_linked_wall.py	Qiu2026 linked-mirror PDF	https://arxiv.org/abs/2610.33529v1	CC BY-NC-ND 4.0 for the preprint. Obtain the original from arXiv.
+scripts/t260_archive.py	Gaur2026b SLAM-A ZIP byte ranges	https://doi.org/10.5281/zenodo.23158823	CC BY 4.0. Credit Gaur et al., cite the record and identify changes.
+scripts/t260_slam.py	Gaur2026b SLAM-A ZIP byte ranges	https://doi.org/10.5281/zenodo.23158823	CC BY 4.0. Credit Gaur et al., cite the record and identify changes.
+scripts/t261_clearance.py	Gaur2026b SLAM-A field HDF5 and ZIP ranges	https://doi.org/10.5281/zenodo.23158823	CC BY 4.0. Credit Gaur et al., cite the record and identify changes.
+scripts/t266_radial.py	Pratt2006 paper PDF	https://doi.org/10.1063/1.2188913	Access via the publisher. AIP terms apply to the paper. No reuse permission supplied here.
+scripts/t268_replenishment.py	Hammer1979 Tormac paper PDF	https://doi.org/10.2172/6245912	Public access through OSTI. The record specifies no reuse licence.
+scripts/t370_w7x_field.py	SIMSOPT W7-X.dat and upstream metadata	https://github.com/hiddenSymmetries/simsopt/tree/05258a6	MIT. Retain copyright and permission notice in LICENSES/SIMSOPT-MIT.txt.
+scripts/t370_w7x_orbits.py	SIMSOPT W7-X Stage A field grid	Generate with scripts/t370_w7x_field.py from https://github.com/hiddenSymmetries/simsopt/tree/05258a6	MIT for upstream inputs. Retain the SIMSOPT notice. Grid generated locally.
+scripts/t388_frank_tandem.py	Frank2026 corrigendum PDF	https://doi.org/10.1017/s0022377826102037	CC BY 4.0. Cite Frank et al., J. Plasma Phys. 92 E94 (2026), and identify changes.

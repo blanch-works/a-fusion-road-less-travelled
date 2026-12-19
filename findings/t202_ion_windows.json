@@ -1,0 +1,64 @@
+{
+  "test": "T-202",
+  "input_hashes": {
+    "1": "3fcd68f6c05fcdfc579610c42ce69b5ccb2b1ec9108f2a6b0ddcccfb6b9b8b6a",
+    "t200": "13a64e0b6f84ba47c1021569832a65be2596009cafdd9e807be1f35be3ab1494",
+    "2": "f63a708fa0c169c40ab45b65f8ed51030afedbafab9a1421417639a12562cff0"
+  },
+  "draws": {
+    "1": {
+      "counts": {
+        "particle_up_anchor_up": 9,
+        "particle_up_anchor_down": 99,
+        "particle_down_anchor_up": 0,
+        "particle_down_anchor_down": 152
+      },
+      "n": 260,
+      "zero": 0,
+      "opposite": 99,
+      "opposite_over_tenth": "HIT",
+      "original_span": {
+        "particle": 3.663136877372947e-05,
+        "anchor": -3.7141302647098574e-05
+      },
+      "ranges": {
+        "particle": [
+          -9.466194261844541e-05,
+          8.599897242628413e-05
+        ],
+        "anchor": [
+          -3.7785270307614594e-05,
+          7.534261404633099e-06
+        ]
+      },
+      "parent_agrees": "HIT"
+    },
+    "2": {
+      "counts": {
+        "particle_up_anchor_up": 4,
+        "particle_up_anchor_down": 77,
+        "particle_down_anchor_up": 7,
+        "particle_down_anchor_down": 172
+      },
+      "n": 260,
+      "zero": 0,
+      "opposite": 84,
+      "opposite_over_tenth": "HIT",
+      "original_span": {
+        "particle": 3.3803132349858515e-06,
+        "anchor": -3.053272615478249e-05
+      },
+      "ranges": {
+        "particle": [
+          -7.340231068787502e-05,
+          3.947639942726704e-05
+        ],
+        "anchor": [
+          -5.678227311379902e-05,
+          7.322722273484742e-06
+        ]
+      }
+    }
+  },
+  "scope": "Overlapping 20-interval spans of archived samples. No independent counts or dense whole-run balance."
+}

@@ -1,0 +1,80 @@
+{
+ "test": "T-206",
+ "sources": {
+  "t206_field_cross.py": "d24f27bf2609555f11cd086929a9529762c6923a76b76944547c51667b2ce76d",
+  "t200_replay.py": "43e9d196d29c2fd20468a65a526c161d264a2da10344bd05238899726d948b20",
+  "lhd_box2d.py": "fc507e8f2b53569b9e532c859ec1044e6ac42f10b95cf9132a8366b1c85faa2d",
+  "t200_inputs.py": "36e34a0358adda2d66bf0b4389f98e2cf12deb44a2503559b383db415238b090",
+  "t191_diag.py": "de990cca46c32bb93fb25eed5c6dcac03cc624247eaf1eaf0e836a381aa48833",
+  "t173_branch_work.py": "85b0479f698895e93d5a5c0d62c1bf46468a1a905aabfad0c8ebf8b35b500b66"
+ },
+ "rows": {
+  "t194_seed1": {
+   "tag": "t194_seed1",
+   "step": 56637,
+   "archive": "99778de6acd73771eb20fa74c40558def13668bafdf87a1bc8977acdd1145cfe",
+   "spectra": "cb1fa67995484ec89ae09428c2dd65e17676adaf985d1ea58c37f364477e7ec9",
+   "first_errors": {
+    "gi": 4.249216858367641e-11,
+    "ge": 7.000239293395924e-11,
+    "qi": 4.678962680628937e-11,
+    "qe": 6.603701532001752e-11,
+    "geb": 4.752767745878385e-12,
+    "qeb": 8.552064221720168e-12,
+    "particle": 1.0842021724855044e-19,
+    "anchor": 4.6789628405487574e-11,
+    "storage": 3.2526065174565133e-19,
+    "work": 4.267914728497014e-11,
+    "source": 2.8055354263714638e-11
+   },
+   "values": {
+    "grid": -0.0005380719638341983,
+    "spectral": -0.0005380719638341984,
+    "disc": -0.0005380719638341984,
+    "without_shape_deconvolution": -0.0004723539523533092,
+    "qe_E": 0.0004612910369095576,
+    "approx": -0.0004059361124804107,
+    "ratio": -1.1664479055111028,
+    "error_spectral": 2.0149761469816905e-16,
+    "error_disc": 2.0149761469816905e-16,
+    "error_approx": 0.245572823404908,
+    "identity": "HIT",
+    "approximation": "MISS"
+   }
+  },
+  "t198_seed1": {
+   "tag": "t198_seed1",
+   "step": 56463,
+   "archive": "783dcb28175b1ea549dec8c26ba7c24e925625d4ffc0d1af178eb722ad77da4c",
+   "spectra": "484cfd9411639d32b3688dcd3e50df5fb6058282eaa40b7550b3f67f78380d8e",
+   "first_errors": {
+    "gi": 3.837688199452745e-11,
+    "ge": 3.6891174766710486e-11,
+    "qi": 3.268694958257455e-11,
+    "qe": 6.070803105009959e-11,
+    "geb": 1.1254528775941908e-11,
+    "qeb": 3.0532692802016925e-11,
+    "particle": 2.270048298641525e-19,
+    "anchor": 3.2686950653224196e-11,
+    "storage": 1.6263032587282567e-19,
+    "work": 3.625527529959094e-11,
+    "source": 3.851835734050568e-11
+   },
+   "values": {
+    "grid": -0.000694556760031118,
+    "spectral": -0.0006945567600311177,
+    "disc": -0.0006945567600311175,
+    "without_shape_deconvolution": -0.000609836830722987,
+    "qe_E": 0.0005706404900334705,
+    "approx": -0.000502163631229454,
+    "ratio": -1.2171529573556537,
+    "error_spectral": 4.68299598338196e-16,
+    "error_disc": 7.804993305636599e-16,
+    "error_approx": 0.27700130482214913,
+    "identity": "HIT",
+    "approximation": "MISS"
+   }
+  }
+ },
+ "scope": "Separate instantaneous grid products. No time average or surface-energy correction."
+}

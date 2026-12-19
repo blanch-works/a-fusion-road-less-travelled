@@ -1,0 +1,7 @@
+In case S the fuel stream alone supplies the collector. The electricity target depends on the steam output forgone. Schematic, not to scale.
+Fuel ions travel through an expanding gap to a biased collector. Current leaves the collector.
+[report/dossiers/05_end_conversion.md:13,27]
+[report/dossiers/05_end_conversion.md:21]
+[report/dossiers/05_end_conversion.md:5]
+[report/dossiers/05_end_conversion.md:13]
+[report/dossiers/05_end_conversion.md:11]

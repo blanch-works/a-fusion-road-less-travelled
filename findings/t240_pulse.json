@@ -1,0 +1,77 @@
+{
+  "test": "T-240",
+  "n_m3": 1.4e+25,
+  "radius_m": 0.0088,
+  "length_m": 0.035,
+  "velocity_m_s": 2500.0,
+  "inferred_speed_m_s": 2494.438257849294,
+  "liner_J": 560000.0,
+  "dwell_s": 7.04e-06,
+  "rows": [
+    {
+      "Ti_keV": 7.5,
+      "Te_keV": 7.5,
+      "sv_m3_s": 5.151019608079662e-23,
+      "fraction_burned": 0.0025319951893970345,
+      "Q_fill": 0.9902914518530628,
+      "Q_undepleted": 0.9928052299192265,
+      "Q10_time_s": 7.27707994916361e-05,
+      "dwell_multiple": 10.336761291425582,
+      "Q10_n_t_s_m3": 1.0187911928829055e+21,
+      "maximum_growth_rate_for_100x_s": 63283.21549521229,
+      "geometry": {
+        "uniform_ellipsoid": {
+          "thermal_J": 286492.2972326753,
+          "fusion_J": 283710.87297126517,
+          "gain_over_liner": 0.5066265588772593
+        },
+        "uniform_cylinder": {
+          "thermal_J": 429738.445849013,
+          "fusion_J": 425566.30945689784,
+          "gain_over_liner": 0.759939838315889
+        }
+      }
+    },
+    {
+      "Ti_keV": 15.0,
+      "Te_keV": 0.0,
+      "sv_m3_s": 2.7399296107880726e-22,
+      "fraction_burned": 0.01332248791916619,
+      "Q_fill": 5.210573052829445,
+      "Q_undepleted": 5.280928154367997,
+      "Q10_time_s": 1.3680782659567541e-05,
+      "dwell_multiple": 1.9432929914158439,
+      "Q10_n_t_s_m3": 1.9153095723394558e+20,
+      "maximum_growth_rate_for_100x_s": 336615.98905436194,
+      "geometry": {
+        "uniform_ellipsoid": {
+          "thermal_J": 286492.2972326753,
+          "fusion_J": 1492789.0438037815,
+          "gain_over_liner": 2.6656947210781814
+        },
+        "uniform_cylinder": {
+          "thermal_J": 429738.445849013,
+          "fusion_J": 2239183.565705673,
+          "gain_over_liner": 3.998542081617273
+        }
+      }
+    }
+  ],
+  "flat20": {
+    "Ti_keV": 20.0,
+    "Te_keV": 20.0,
+    "sv_m3_s": 4.330201895538215e-22,
+    "fraction_burned": 0.06384631758894035,
+    "Q_fill": 9.364126579711254,
+    "Q_undepleted": 10.002766378693279,
+    "Q10_time_s": 0.00033795528925665685,
+    "dwell_multiple": 1.0728739341481168,
+    "Q10_n_t_s_m3": 3.379552892566568e+20,
+    "maximum_growth_rate_for_100x_s": 13626.566390238504
+  },
+  "forecasts": {
+    "both_below_10": true,
+    "equal_needs_over_five": true
+  },
+  "scope": "NIAC Phase I Eq 4 and Fig 7. Peak plateau only. 15 keV ion limit is formal. No ramp, alpha feedback, stability, electrical efficiency or recovery inferred."
+}

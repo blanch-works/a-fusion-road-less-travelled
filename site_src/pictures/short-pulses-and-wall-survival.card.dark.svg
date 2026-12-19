@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540">
+  <title>Liner rebound</title>
+  <desc>The compressed fuel expands again as the liquid sleeve rebounds.</desc>
+  <rect id="paper" width="960" height="540" fill="#141c23" />
+  <g fill="none">
+    <ellipse cx="480" cy="270" rx="126.0" ry="126.0" fill="#89ceff" opacity="0.042" />
+    <ellipse cx="480" cy="270" rx="121.52" ry="121.52" fill="#89ceff" opacity="0.042" />
+    <ellipse cx="480" cy="270" rx="117.04" ry="117.04" fill="#89ceff" opacity="0.042" />
+    <ellipse cx="480" cy="270" rx="112.56" ry="112.56" fill="#89ceff" opacity="0.042" />
+    <ellipse cx="480" cy="270" rx="108.08" ry="108.08" fill="#89ceff" opacity="0.042" />
+    <ellipse cx="480" cy="270" rx="103.6" ry="103.6" fill="#89ceff" opacity="0.042" />
+    <ellipse cx="480" cy="270" rx="99.12" ry="99.12" fill="#89ceff" opacity="0.042" />
+    <ellipse cx="480" cy="270" rx="94.64" ry="94.64" fill="#89ceff" opacity="0.042" />
+    <ellipse cx="480" cy="270" rx="90.16" ry="90.16" fill="#89ceff" opacity="0.042" />
+    <ellipse cx="480" cy="270" rx="85.68" ry="85.68" fill="#89ceff" opacity="0.042" />
+    <ellipse cx="480" cy="270" rx="81.2" ry="81.2" fill="#89ceff" opacity="0.042" />
+    <ellipse cx="480" cy="270" rx="76.72" ry="76.72" fill="#89ceff" opacity="0.042" />
+    <ellipse cx="480" cy="270" rx="72.24" ry="72.24" fill="#89ceff" opacity="0.042" />
+    <ellipse cx="480" cy="270" rx="67.76" ry="67.76" fill="#89ceff" opacity="0.042" />
+    <ellipse cx="480" cy="270" rx="63.28" ry="63.28" fill="#89ceff" opacity="0.042" />
+    <ellipse cx="480" cy="270" rx="58.8" ry="58.8" fill="#89ceff" opacity="0.042" />
+    <ellipse cx="480" cy="270" rx="54.32" ry="54.32" fill="#89ceff" opacity="0.042" />
+    <ellipse cx="480" cy="270" rx="49.84" ry="49.84" fill="#89ceff" opacity="0.042" />
+    <ellipse cx="480" cy="270" rx="45.36" ry="45.36" fill="#89ceff" opacity="0.042" />
+    <ellipse cx="480" cy="270" rx="40.88" ry="40.88" fill="#89ceff" opacity="0.042" />
+    <ellipse cx="480" cy="270" rx="36.4" ry="36.4" fill="#89ceff" opacity="0.042" />
+    <ellipse cx="480" cy="270" rx="31.92" ry="31.92" fill="#89ceff" opacity="0.042" />
+    <ellipse cx="480" cy="270" rx="27.44" ry="27.44" fill="#89ceff" opacity="0.042" />
+    <ellipse cx="480" cy="270" rx="22.96" ry="22.96" fill="#89ceff" opacity="0.042" />
+    <ellipse cx="480" cy="270" rx="18.48" ry="18.48" fill="#89ceff" opacity="0.042" />
+    <ellipse cx="480" cy="270" rx="14.0" ry="14.0" fill="#89ceff" opacity="0.042" />
+    <ellipse cx="480" cy="270" rx="9.52" ry="9.52" fill="#89ceff" opacity="0.042" />
+    <ellipse cx="480" cy="270" rx="5.04" ry="5.04" fill="#89ceff" opacity="0.042" />
+    <ellipse cx="480" cy="270" rx="68" ry="68" stroke="#89ceff" stroke-width="1.8" />
+    <ellipse cx="480" cy="270" rx="96" ry="96" stroke="#89ceff" stroke-width="1.8" />
+    <ellipse cx="480" cy="270" rx="126" ry="126" stroke="#89ceff" stroke-width="1.8" />
+    <ellipse cx="480" cy="270" rx="144" ry="144" stroke="#e5ebef" stroke-width="2.4" />
+    <ellipse cx="480" cy="270" rx="184" ry="184" stroke="#e5ebef" stroke-width="2.4" />
+    <ellipse cx="480" cy="270" rx="148" ry="148" stroke="#b4c4cf" stroke-width="3.5" opacity="0.48" />
+    <ellipse cx="480" cy="270" rx="152" ry="152" stroke="#b4c4cf" stroke-width="3.5" opacity="0.48" />
+    <ellipse cx="480" cy="270" rx="156" ry="156" stroke="#b4c4cf" stroke-width="3.5" opacity="0.48" />
+    <ellipse cx="480" cy="270" rx="160" ry="160" stroke="#b4c4cf" stroke-width="3.5" opacity="0.48" />
+    <ellipse cx="480" cy="270" rx="164" ry="164" stroke="#b4c4cf" stroke-width="3.5" opacity="0.48" />
+    <ellipse cx="480" cy="270" rx="168" ry="168" stroke="#b4c4cf" stroke-width="3.5" opacity="0.48" />
+    <ellipse cx="480" cy="270" rx="172" ry="172" stroke="#b4c4cf" stroke-width="3.5" opacity="0.48" />
+    <ellipse cx="480" cy="270" rx="176" ry="176" stroke="#b4c4cf" stroke-width="3.5" opacity="0.48" />
+    <ellipse cx="480" cy="270" rx="180" ry="180" stroke="#b4c4cf" stroke-width="3.5" opacity="0.48" />
+    <path d="M289 270H131" stroke="#ffb284" stroke-width="3.5" opacity="1" />
+    <polygon points="131.0,270.0 150.0,262.0 146.0,270.0 150.0,278.0" fill="#ffb284" />
+    <path d="M671 270H829" stroke="#ffb284" stroke-width="3.5" opacity="1" />
+    <polygon points="829.0,270.0 810.0,278.0 814.0,270.0 810.0,262.0" fill="#ffb284" />
+  </g>
+</svg>

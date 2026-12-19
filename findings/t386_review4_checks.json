@@ -1,0 +1,560 @@
+{
+  "test": "T-386",
+  "status": "VERIFIED arithmetic within parent models",
+  "A": {
+    "question": "How far short is the hot-D extrapolation on each loss clock?",
+    "anchor": {
+      "B_kG": 7.6,
+      "radius_cm": 14.3,
+      "T_sum_eV": 1500.0,
+      "Te_eV": 500.0,
+      "mass_u": 2.0,
+      "tau_us": 63.0,
+      "spread_us": 11.0
+    },
+    "target": {
+      "B_T": 3.5,
+      "radius_m": 1.425,
+      "Ti_keV": 12.0,
+      "mass_u": 2.5,
+      "thermal_MJ": 205.0,
+      "aux_MW": 300.0,
+      "alpha_MW": 597.0,
+      "radiation_MW": 73.8,
+      "reserve": 0.2
+    },
+    "exponent": 1.97,
+    "anchor_us": [
+      52.0,
+      74.0
+    ],
+    "factor": 109.92183738088444,
+    "extrapolated_ms": [
+      5.715935543805991,
+      8.13421596618545
+    ],
+    "old_allocated_channel": {
+      "cases": [
+        {
+          "deposition": 1.0,
+          "loss_MW": 658.5600000000001,
+          "required_s": 0.31128522837706507,
+          "shortfall": [
+            38.26862105347354,
+            54.45919149917388
+          ]
+        },
+        {
+          "deposition": 0.527,
+          "loss_MW": 432.6552000000001,
+          "required_s": 0.4738184124448289,
+          "shortfall": [
+            58.25004086620369,
+            82.89428892498218
+          ]
+        },
+        {
+          "deposition": 0.363,
+          "loss_MW": 354.3288,
+          "required_s": 0.578558672058269,
+          "shortfall": [
+            71.12654427462724,
+            101.21854377543106
+          ]
+        }
+      ],
+      "shortfall": [
+        38.26862105347354,
+        101.21854377543106
+      ]
+    },
+    "corrected_total_loss": {
+      "cases": [
+        {
+          "deposition": 1.0,
+          "loss_MW": 897.0,
+          "required_s": 0.22853957636566333,
+          "shortfall": [
+            28.096079243005057,
+            39.98288199966104
+          ]
+        },
+        {
+          "deposition": 0.527,
+          "loss_MW": 614.619,
+          "required_s": 0.333539965409465,
+          "shortfall": [
+            41.00456230766627,
+            58.35264636090969
+          ]
+        },
+        {
+          "deposition": 0.363,
+          "loss_MW": 516.711,
+          "required_s": 0.39674015068384455,
+          "shortfall": [
+            48.7742337224784,
+            69.40948645121927
+          ]
+        }
+      ],
+      "shortfall": [
+        28.096079243005057,
+        69.40948645121927
+      ]
+    },
+    "unrounded_deposition": {
+      "allocated": {
+        "cases": [
+          {
+            "deposition": 1.0,
+            "loss_MW": 658.5600000000001,
+            "required_s": 0.31128522837706507,
+            "shortfall": [
+              38.26862105347354,
+              54.45919149917388
+            ]
+          },
+          {
+            "deposition": 0.5270943603159959,
+            "loss_MW": 432.70026648691965,
+            "required_s": 0.47376906343134195,
+            "shortfall": [
+              58.24397402292191,
+              82.88565534031196
+            ]
+          },
+          {
+            "deposition": 0.3633113211109529,
+            "loss_MW": 354.4774869625911,
+            "required_s": 0.5783159933697966,
+            "shortfall": [
+              71.09670996859437,
+              101.17608726299967
+            ]
+          }
+        ],
+        "shortfall": [
+          38.26862105347354,
+          101.17608726299967
+        ]
+      },
+      "total_loss": {
+        "cases": [
+          {
+            "deposition": 1.0,
+            "loss_MW": 897.0,
+            "required_s": 0.22853957636566333,
+            "shortfall": [
+              28.096079243005057,
+              39.98288199966104
+            ]
+          },
+          {
+            "deposition": 0.5270943603159959,
+            "loss_MW": 614.6753331086495,
+            "required_s": 0.3335093974948306,
+            "shortfall": [
+              41.00080436531982,
+              58.34729851987821
+            ]
+          },
+          {
+            "deposition": 0.3633113211109529,
+            "loss_MW": 516.8968587032389,
+            "required_s": 0.3965974962863814,
+            "shortfall": [
+              48.75669615056536,
+              69.38452913734301
+            ]
+          }
+        ],
+        "shortfall": [
+          28.096079243005057,
+          69.38452913734301
+        ]
+      }
+    },
+    "sources": {
+      "anchor B, radius, T sum, Te": [
+        "notes/Hoffman_Slough_1993_NF33_FRC_Lifetime_Scaling_LSX.txt:193-194,224-239",
+        "notes/frc_measured_corner.md:36"
+      ],
+      "anchor energy lifetime and range": [
+        "notes/Hoffman_Slough_1993_NF33_FRC_Lifetime_Scaling_LSX.txt:199-200",
+        "notes/frc_measured_corner.md:36"
+      ],
+      "D and DT mass conventions, fixed radius ratio": [
+        "notes/t330_frc_line_review.md:71,78",
+        "notes/frc_measured_corner.md:208-211"
+      ],
+      "Fig. 10 exponent": [
+        "notes/Hoffman_Slough_1993_NF33_FRC_Lifetime_Scaling_LSX.txt:832-839",
+        "notes/frc_measured_corner.md:217-220"
+      ],
+      "target B, Ti, mixture and reserve": [
+        "notes/t330_frc_line_review.md:71"
+      ],
+      "target radius, inventory, powers and deposition cases": [
+        "notes/t330_frc_line_review.md:73,78"
+      ],
+      "parent deposition fractions": [
+        "findings/t236_composition.json:342-347"
+      ],
+      "energy clock including radiation": [
+        "notes/Hoffman_Slough_1993_NF33_FRC_Lifetime_Scaling_LSX.txt:542-564,908-915"
+      ]
+    },
+    "gate": "Anchor range exact. Old ms, parent-fraction times and ratios within 0.05 ms, 0.0005 s and 0.5. Both ratios checked also at printed fractions within 0.0005 of the parent.",
+    "changes": "Allocated loss uses 80% of heat after radiation. LSX total loss uses the full absorbed steady input.",
+    "unchecked": "Empirical extrapolation at fixed radius ratio, DT transfer and loss partition. Only the anchor range is propagated."
+  },
+  "B": {
+    "question": "How many refuelled rows clear gain 10, and how many reverse without refill?",
+    "rows": 648,
+    "old": {
+      "0.99": {
+        "dwell_ok": 360,
+        "passes": 120,
+        "no_refuel_passes": 46,
+        "pass_to_fail": 74,
+        "fail_to_pass": 0,
+        "reversals": 74,
+        "hardware_passes": 0,
+        "nearest_cut_abs": 0.02176234497351892,
+        "best_gain": 17.90331705480103
+      },
+      "0.9": {
+        "dwell_ok": 360,
+        "passes": 21,
+        "no_refuel_passes": 0,
+        "pass_to_fail": 21,
+        "fail_to_pass": 0,
+        "reversals": 21,
+        "hardware_passes": 0,
+        "nearest_cut_abs": 0.19170536353451872,
+        "best_gain": 11.754593627889713
+      }
+    },
+    "corrected": {
+      "0.99": {
+        "dwell_ok": 360,
+        "passes": 138,
+        "no_refuel_passes": 46,
+        "pass_to_fail": 92,
+        "fail_to_pass": 0,
+        "reversals": 92,
+        "hardware_passes": 0,
+        "nearest_cut_abs": 0.03837741415784279,
+        "best_gain": 19.213315863688905,
+        "additional_pass_lines": [
+          138,
+          141,
+          144,
+          174,
+          177,
+          180,
+          336,
+          339,
+          342,
+          389,
+          392,
+          395,
+          461,
+          464,
+          467,
+          497,
+          500,
+          503
+        ]
+      },
+      "0.9": {
+        "dwell_ok": 360,
+        "passes": 24,
+        "no_refuel_passes": 0,
+        "pass_to_fail": 24,
+        "fail_to_pass": 0,
+        "reversals": 24,
+        "hardware_passes": 0,
+        "nearest_cut_abs": 0.11410164850689775,
+        "best_gain": 12.614685844564567,
+        "additional_pass_lines": [
+          318,
+          321,
+          324
+        ]
+      }
+    },
+    "witnesses": [
+      {
+        "line": 138,
+        "inputs": {
+          "n": 1e+23,
+          "a": 0.15,
+          "beta": 0.5,
+          "N_half": 32,
+          "Q": 20.0
+        },
+        "recovery": 0.99,
+        "old": 9.97823765502648,
+        "corrected": 10.708352605394273,
+        "no_refuel": 5.078622184016655,
+        "old_yield_J": 467196770886.7389,
+        "corrected_yield_J": 501381900463.8173,
+        "corrected_heater_J": 0.0
+      },
+      {
+        "line": 318,
+        "inputs": {
+          "n": 2e+23,
+          "a": 0.1,
+          "beta": 1.0,
+          "N_half": 32,
+          "Q": 20.0
+        },
+        "recovery": 0.9,
+        "old": 9.800772765888382,
+        "corrected": 10.51790248046558,
+        "no_refuel": 5.0470054289336765,
+        "old_yield_J": 211901974656.79776,
+        "corrected_yield_J": 227406997192.66098,
+        "corrected_heater_J": 0.0
+      }
+    ],
+    "gate": "Exact grid, dwell, passes and XOR counts. Ratios and yield 1e-10 relative, heater/W also 1e-12 absolute.",
+    "changes": "Fixed density throughout the saved dwell. Update both fusion yield and alpha credit before clipping heater demand.",
+    "unchecked": "Same costs, no-refill model, field, duration and hardware gates. Actual refill and ash handling unpriced."
+  },
+  "C": {
+    "question": "Where do temperature and whole-column fusion power peak in the sealed strokes?",
+    "cases": {
+      "PbLi": {
+        "old": {
+          "T_turn_keV": 26.095204636362077,
+          "P_turn_W": 2945140476723860.0,
+          "gain2_ms": 0.138713278177476,
+          "gain": 6.7660068843202685
+        },
+        "launch_GJ": 204.26504510977054,
+        "length_m": 1409.659909346274,
+        "saved_Tmax_keV": 29.65031355821814,
+        "replay": {
+          "steps": 844,
+          "T_peak_keV": 29.65031355821814,
+          "P_peak_W": 3049545907473478.0,
+          "power_peak_s": 0.010859399454868537,
+          "T_peak_s": 0.010935252055964271,
+          "turn_s": 0.01082751303806828,
+          "gain2_ms": 0.13396423684534878
+        },
+        "line": 1296,
+        "inputs": {
+          "material": "PbLi",
+          "thick": 1.0,
+          "n_peak": 5e+23,
+          "R_min": 0.1,
+          "CR": 12.0,
+          "T0": 1.0,
+          "N_half": 32
+        },
+        "corrected": {
+          "T_peak_keV": 29.650027648155046,
+          "P_peak_W": 3049777121678338.5,
+          "T_peak_s": 0.01093395982965621,
+          "power_peak_s": 0.010860461669227823,
+          "gain2_ms": 0.1339540805508833,
+          "gain": 6.7659305587748655,
+          "closure": 1.2823058495268069e-12,
+          "steps": 151,
+          "rtol": 2e-11,
+          "max_step_s": 0.0001624126955710242
+        },
+        "coarse": {
+          "T_peak_keV": 29.650027650743095,
+          "P_peak_W": 3049777119577053.0,
+          "T_peak_s": 0.0109339597378065,
+          "power_peak_s": 0.010860461641686586,
+          "gain2_ms": 0.13395408064317715,
+          "gain": 6.765930558914229,
+          "closure": 8.735570977921837e-11,
+          "steps": 81,
+          "rtol": 2e-09,
+          "max_step_s": 0.0003248253911420484
+        },
+        "refinement_relative": {
+          "T_peak_keV": 8.728662237444951e-11,
+          "P_peak_W": 6.889964154765948e-10,
+          "gain": 2.0597745731265604e-11
+        }
+      },
+      "Na": {
+        "old": {
+          "T_turn_keV": 6.02249377619665,
+          "P_turn_W": 2481339019776.2803,
+          "gain2_ms": 1.3574698212279785,
+          "gain": 0.06651751529533037
+        },
+        "launch_GJ": 1.6841714177908573,
+        "length_m": 235.11243095149837,
+        "saved_Tmax_keV": 6.02249377619665,
+        "replay": {
+          "steps": 806,
+          "T_peak_keV": 6.02249377619665,
+          "P_peak_W": 2481339019776.2803,
+          "power_peak_s": 0.0012920743317493878,
+          "T_peak_s": 0.0012920743317493878,
+          "turn_s": 0.0012923614472990746,
+          "gain2_ms": 1.3574698212279785
+        },
+        "line": 1878,
+        "inputs": {
+          "material": "Na",
+          "thick": 1.0,
+          "n_peak": 5e+23,
+          "R_min": 0.03,
+          "CR": 10.0,
+          "T0": 0.5,
+          "N_half": 32
+        },
+        "corrected": {
+          "T_peak_keV": 6.022196895115123,
+          "P_peak_W": 2481065443089.4814,
+          "T_peak_s": 0.0012922704144959997,
+          "power_peak_s": 0.0012922033376337116,
+          "gain2_ms": 1.3576195037352077,
+          "gain": 0.06650240215714366,
+          "closure": 1.7327588295997818e-13,
+          "steps": 165,
+          "rtol": 2e-11,
+          "max_step_s": 1.938542170948612e-05
+        },
+        "coarse": {
+          "T_peak_keV": 6.022196895944362,
+          "P_peak_W": 2481065444819.8047,
+          "T_peak_s": 0.0012922704126289099,
+          "power_peak_s": 0.0012922033363182476,
+          "gain2_ms": 1.3576195027883882,
+          "gain": 0.0665024021580363,
+          "closure": -9.744696321668778e-12,
+          "steps": 88,
+          "rtol": 2e-09,
+          "max_step_s": 3.877084341897224e-05
+        },
+        "refinement_relative": {
+          "T_peak_keV": 1.3769718698597444e-10,
+          "P_peak_W": 6.974114619140437e-10,
+          "gain": 1.3422596367718143e-11
+        }
+      }
+    },
+    "PbLi_stress": {
+      "ref": {
+        "gain": 6.7660068843202685,
+        "depth_m": 0.10168339751290878,
+        "radius_m": 0.10000000000000005,
+        "depth_over_radius": 1.0168339751290874,
+        "pressure_Pa": 4722502606.021518,
+        "bulk_Pa": 28000000000.0,
+        "pressure_over_bulk": 0.16866080735791134,
+        "flux_lost": 0.0
+      },
+      "flux1": {
+        "gain": 0.015737015318332652,
+        "depth_m": 0.1013424255792558,
+        "radius_m": 0.0005915691958652461,
+        "depth_over_radius": 171.31119451044006,
+        "pressure_Pa": 98275270668671.72,
+        "bulk_Pa": 28000000000.0,
+        "pressure_over_bulk": 3509.8310953097043,
+        "flux_lost": 0.99
+      }
+    },
+    "gate": "Replay saved turn, gain, recovery, Tmax and yield to 1e-7 relative. Leaked gain to 0.0005 printed. Stress ratios to 1e-10 relative. Continuous refinement below 1e-6 relative, energy residual below 1e-7.",
+    "changes": "Replay gives maxima over accepted states. Corrected uses refined continuous loss integration at the same launch energy. Use the leaked stroke's own radius and pressure for the capped stress case.",
+    "unchecked": "No new shooting, leakage trajectory or compressible fluid calculation. Constant-peak gain times are diagnostic only."
+  },
+  "D": {
+    "question": "What do 90% field recovery alone and a pressure-only burn bound give?",
+    "pistons": {
+      "ref": {
+        "old_joint": 16.217758566822816,
+        "no_recovery": 8.96855157567741,
+        "corrected_field_only": 15.141174492228588
+      },
+      "heavy20": {
+        "old_joint": 14.575380857095572,
+        "no_recovery": 8.366541994091694,
+        "corrected_field_only": 14.524438924767624
+      }
+    },
+    "burn": [
+      {
+        "G": 1.0,
+        "x": 0.05297031363195099,
+        "old_fixed_volume": 0.050305609708258044,
+        "corrected_pressure_bound": 0.05159183314170243,
+        "change_percentage_points": 0.12862234334443876
+      },
+      {
+        "G": 1.5,
+        "x": 0.07945547044792649,
+        "old_fixed_volume": 0.07360699225041305,
+        "corrected_pressure_bound": 0.07638085260017322,
+        "change_percentage_points": 0.2773860349760168
+      }
+    ],
+    "pressure_MPa": 300,
+    "duration_ms": 5,
+    "gate": "Old joint and zero-recovery gains and both burn laws within 1e-10 relative.",
+    "changes": "Remove outgoing piston credit. Bound instantaneous burn hazard at fixed pressure limit with the saved exponential column.",
+    "unchecked": "Ablation, circuit recovery and the feasibility of sustained optimal pressure and temperature."
+  },
+  "E": {
+    "question": "How much of the birth energy can reach ions in the displayed cases?",
+    "ne_m3": 2.4644713927389344e+34,
+    "Ti_keV": 300.0,
+    "birth_keV": 2900.0,
+    "residual_keV": 540.0,
+    "cases": [
+      {
+        "stopping_factor": 1.0,
+        "old_interval_share": 0.5160054856080641,
+        "residual_to_electrons": 0.4199217055293211,
+        "residual_to_ions": 0.6061286020810452
+      },
+      {
+        "stopping_factor": 0.85,
+        "old_interval_share": 0.5538387301138613,
+        "residual_to_electrons": 0.4507101389892113,
+        "residual_to_ions": 0.6369170355409355
+      },
+      {
+        "stopping_factor": 0.7,
+        "old_interval_share": 0.5983129575594428,
+        "residual_to_electrons": 0.4869029585656155,
+        "residual_to_ions": 0.6731098551173397
+      }
+    ],
+    "gate": "Re-evaluate all three stored conditional shares within 1e-10 relative.",
+    "changes": "Divide by the full birth energy and bound the unknown residual split by its two endpoints.",
+    "unchecked": "No slowing below cutoff or calibration of the stopping rates. Only the displayed density and temperature."
+  },
+  "sha256": {
+    "notes/Hoffman_Slough_1993_NF33_FRC_Lifetime_Scaling_LSX.txt": "8b31469cd69979c9f625c6e3113ff3092800761b65bf2f373e2466d371e2a76e",
+    "notes/t330_frc_line_review.md": "2ef3da3ba12f8d4a286885146517336f9111e979185a6f397c31d81718ca20d0",
+    "notes/frc_measured_corner.md": "e170543c014bdac288e3a81663dd32b4b90beda72315e6470071b8b815417248",
+    "findings/t236_composition.json": "52e8731db8317397951b15da6f4af980d9d26a01164ac9fe0764d4cdabed2047",
+    "logs/t345/rows.jsonl": "31d870a76fe777c15f998d49317905c130454cfc6c4ebaa5060e112f2ecc5c6e",
+    "logs/t348/rows.jsonl": "069c1e329fb05fc7edb250f5d0e5c703a716b38917edaeaee9beba9e1a3e349f",
+    "logs/t352/p12.json": "4e0950957edb7750a2f464663c24012c10793f88ea8e71a26616a00c228f9b05",
+    "logs/t352/p01c1.json": "1c09cf040ffccd04132570e17ce1715065a0e981720de522cced18cd9eafd43c",
+    "logs/t355/b26.json": "18cc9e6ab6b67f11b5627940c40934bafb86c2213966641b7009b35ab22f89f1",
+    "scripts/t240_pulse.py": "569a214a7664cad5de0e2b7088ccb4d3009a79029786472c706b00cb2225fc5c",
+    "scripts/zero_d_advanced_fuels.py": "57c8b6c6893068ed90ad5cbebfdce19148d6d080e508671534e290ad4dd4eb90",
+    "scripts/t345_dense_line.py": "b82899482fee976b78695174fc8c08088f5b60f8bbd025601d9ee81741c4c11d",
+    "scripts/t348_liner_cycle.py": "7a23e8cd597e02d621c201a9beb761e7f82f761214bb256cd734c6c7916cbd00",
+    "scripts/t352_pulse_batch.py": "a8d19ef9a50fdfce6e8670fad22f463d0711ec5dd6ea27f68b068b38c4aea1c4",
+    "scripts/t355_council18_screens.py": "9975340f754c60768310c539a246868ebfe0d5ff0d787319969b6f78782b3ad9",
+    "scripts/t386_review4_checks.py": "c1c4873f7bffe258f1b8219a9ae356c1fe04fb641bfdac9031a0936f52debc70"
+  }
+}

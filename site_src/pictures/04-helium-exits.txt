@@ -1,0 +1,5 @@
+The purge cleared helium. The power limit was exceeded in the adverse case with gradual refill. Schematic, not to scale.
+Helium and fuel escape at both ends. The plugs then refill and the electron heater replaces lost heating.
+[report/dossiers/04_helium_exits.md:11]
+[report/dossiers/04_helium_exits.md:17]
+[report/dossiers/04_helium_exits.md:4]

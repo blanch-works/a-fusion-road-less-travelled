@@ -1,0 +1,3831 @@
+{
+ "openstar": {
+  "inputs": {
+   "RBC": {
+    "A": 113.0,
+    "B": 40.2,
+    "line": 2354,
+    "text": "RBC 4He heating 113 40.2"
+   },
+   "RGC": {
+    "A": 20.0,
+    "B": 7.1,
+    "line": 2355,
+    "text": "RGC 4He heating 20.0 7.1"
+   },
+   "aux": {
+    "A": 44.5,
+    "B": 15.8,
+    "line": 2356,
+    "text": "Auxiliary heating 44.5 15.8"
+   },
+   "rad": {
+    "A": -41.5,
+    "B": -16.6,
+    "line": 2357,
+    "text": "Plasma Radiation \u221241.5 \u221216.6"
+   },
+   "cond": {
+    "A": -136.0,
+    "B": -46.5,
+    "line": 2358,
+    "text": "Conduction \u2212136 \u221246.5"
+   },
+   "first_wall": {
+    "A": 733.0,
+    "B": 261.0,
+    "line": 2359,
+    "text": "First Wall 733 261 MW"
+   },
+   "fw_rad": {
+    "A": 33.4,
+    "B": 13.6,
+    "line": 2362,
+    "text": "Plasma Radiation 33.4 13.6"
+   },
+   "fw_bb": {
+    "A": 90.4,
+    "B": 30.2,
+    "line": 2363,
+    "text": "Core Magnet Black Body Radiation 90.4 30.2"
+   },
+   "shield": {
+    "A": 7.76,
+    "B": 2.65,
+    "line": 2365,
+    "text": "Neutron Shield 7.76 2.65 MW"
+   },
+   "ns_free": {
+    "A": 104.0,
+    "B": 34.7,
+    "line": 2366,
+    "text": "Neutron Free Power 104 34.7"
+   },
+   "ns_endo": {
+    "A": -14.0,
+    "B": -4.9,
+    "line": 2367,
+    "text": "Endothermic Effects \u221214.0 \u22124.9"
+   },
+   "ns_rad": {
+    "A": 8.05,
+    "B": 2.99,
+    "line": 2368,
+    "text": "Plasma Radiation 8.05 2.99"
+   },
+   "ns_prompt": {
+    "A": 0.106,
+    "B": 0.058,
+    "line": 2369,
+    "text": "Prompt 4He Heating 0.106 0.058"
+   },
+   "ns_bb": {
+    "A": -90.4,
+    "B": -30.2,
+    "line": 2370,
+    "text": "Black Body Radiation \u221290.4 \u221230.2"
+   },
+   "cm_kW": {
+    "A": 16.4,
+    "B": 9.97,
+    "line": 2371,
+    "text": "Core Magnet 16.4 9.97 kW"
+   },
+   "P_fus": {
+    "A": 667.0,
+    "B": 237.0,
+    "line": 2377,
+    "text": "Fusion Power 667 237"
+   },
+   "P_th": {
+    "A": 741.0,
+    "B": 264.0,
+    "line": 2378,
+    "text": "Thermal Power 741 264"
+   },
+   "P_el": {
+    "A": 296.0,
+    "B": 106.0,
+    "line": 2379,
+    "text": "Total Electrical Power 296 106"
+   },
+   "cryo_MW": {
+    "A": -1.31,
+    "B": -0.798,
+    "line": 2380,
+    "text": "Cryogenic Cooling \u22121.31 \u22120.798"
+   },
+   "heat_wall": {
+    "A": -63.6,
+    "B": -22.6,
+    "line": 2381,
+    "text": "Plasma Heating Wall Power \u221263.6 \u221222.6"
+   },
+   "net": {
+    "A": 208.0,
+    "B": 74.5,
+    "line": 2382,
+    "text": "Net Electric Power 208 74.5"
+   },
+   "U_p": {
+    "A": 543.0,
+    "B": 263.0,
+    "line": 1720,
+    "text": "Plasma stored energy Up 543 263 MJ"
+   },
+   "tau_printed": {
+    "A": 3.5,
+    "B": 5.9,
+    "line": 1723,
+    "text": "Energy confinement time \u03c4e 3.5 5.9 s"
+   },
+   "P_brem": {
+    "A": 21.5,
+    "B": 9.5,
+    "line": 1719,
+    "text": "Bremsstrahlung power Pbrem 21.5 9.5 MW"
+   },
+   "P_n_DT": {
+    "A": 532.0,
+    "B": 189.0,
+    "line": 1717,
+    "text": "14.1 MeV neutron power PDT n 532 189 MW"
+   },
+   "duty": {
+    "A": 90.1,
+    "B": 90.2,
+    "line": 1614,
+    "text": "Core magnet duty cycle fd 90.1 90.2 %"
+   },
+   "net_t5": {
+    "A": 208.0,
+    "B": 74.5,
+    "line": 1611,
+    "text": "Net electric power Pnet 208 74.5 MW"
+   },
+   "float_min": {
+    "A": 45.5,
+    "B": 46.1,
+    "line": 1832,
+    "text": "Float time tfloat 45.5 46.1 min"
+   },
+   "P_ns_t8": {
+    "A": 90.0,
+    "B": 30.0,
+    "line": 2176,
+    "text": "Total Neutron Shield Heating Pns 90 30 MW"
+   },
+   "f_b_t8": {
+    "A": 80.6,
+    "B": 81.7,
+    "line": 2175,
+    "text": "Blanket Neutron Energy Fraction fb 80.6 81.7 %"
+   },
+   "eta_th": {
+    "value": 0.4,
+    "line": 1435,
+    "text": "Thermal Efficiency \u03b7th 0.4"
+   },
+   "eta_aux": {
+    "value": 0.7,
+    "line": 1436,
+    "text": "Auxiliary Heating Efficiency \u03b7aux 0.7"
+   },
+   "eta_cryo": {
+    "value": 0.0125,
+    "line": 1437,
+    "text": "Cryogenic Efficiency \u03b7cryo 0.0125"
+   },
+   "t_dock": {
+    "value": 5.0,
+    "line": 1443,
+    "text": "Core Magnet Docked Time tdock 5 min"
+   },
+   "f_r": {
+    "value": 0.1,
+    "line": 1523,
+    "text": "Neutron Power Fraction fr 0.1"
+   },
+   "f_gcr": {
+    "value": 0.15,
+    "line": 2329,
+    "text": "are not lost to the neutron shield, it was assumed that 15 % of"
+   }
+  },
+  "reactors": {
+   "A": {
+    "duty": 0.900990099009901,
+    "duty_printed": 0.9009999999999999,
+    "duty_dev_points": -0.0009900990098969942,
+    "cryo_MW": 1.3119999999999998,
+    "cryo_printed": 1.31,
+    "heat_wall_MW": 63.57142857142858,
+    "net": 208.5941386138614,
+    "net_printed": 208.0,
+    "net_dev": 0.5941386138613893,
+    "thermal_sum": 740.76,
+    "thermal_printed": 741.0,
+    "plasma_closure_MW": 0.0,
+    "alpha_total": 133.106,
+    "alpha_from_fusion": 132.64204545454544,
+    "tau_eq9": 3.9926470588235294,
+    "loss_MW": 136.0,
+    "tau_printed": 3.5,
+    "tau_dev": 0.14075630252100835,
+    "cross_gate_2pct": false,
+    "loss_needed_for_printed": 155.14285714285714,
+    "U_needed_for_printed": 476.0,
+    "U_needed_dev": -0.12338858195211788,
+    "extra_heating_MW": 19.14285714285714,
+    "Q_at_printed": 10.480359147025814,
+    "sweep": [
+     {
+      "dock_min": 5.0,
+      "duty": 0.900990099009901,
+      "net_as_printed": 208.5941386138614,
+      "net_held_rec0": 183.95481753889675,
+      "net_held_rec100": 190.85382743988683,
+      "hot_MW": 70.616,
+      "cold_kW": 149.24,
+      "hot_MW_10pct_rule": 81.9,
+      "fridge_at_dock_MWe": 11.9392,
+      "fridge_cycle_avg_MWe": 1.18209900990099
+     },
+     {
+      "dock_min": 10.0,
+      "duty": 0.8198198198198198,
+      "net_as_printed": 189.80187387387386,
+      "net_held_rec0": 167.38231145431143,
+      "net_held_rec100": 173.6597889317889,
+      "hot_MW": 35.308,
+      "cold_kW": 74.62,
+      "hot_MW_10pct_rule": 40.95,
+      "fridge_at_dock_MWe": 5.9696,
+      "fridge_cycle_avg_MWe": 1.0756036036036036
+     },
+     {
+      "dock_min": 15.0,
+      "duty": 0.7520661157024794,
+      "net_as_printed": 174.11576859504135,
+      "net_held_rec0": 153.54906257378985,
+      "net_held_rec100": 159.30774025974026,
+      "hot_MW": 23.538666666666668,
+      "cold_kW": 49.74666666666666,
+      "hot_MW_10pct_rule": 27.3,
+      "fridge_at_dock_MWe": 3.979733333333333,
+      "fridge_cycle_avg_MWe": 0.9867107438016528
+     }
+    ],
+    "dock_store": {
+     "hot_GJ": 21.1848,
+     "cold_MJ": 44.77199999999999
+    },
+    "inner_deposition": {
+     "rows": [
+      {
+       "f_gcr": 0.0,
+       "tau_eq9": 3.480769230769231,
+       "loss_MW": 156.0,
+       "P_rad": 21.5,
+       "shield_bb_MW": 86.52048192771085,
+       "tile_T_scale": 0.989094130882805
+      },
+      {
+       "f_gcr": 0.1,
+       "tau_eq9": 3.8051857042747024,
+       "loss_MW": 142.7,
+       "P_rad": 34.8,
+       "shield_bb_MW": 89.10036144578314,
+       "tile_T_scale": 0.9963863260177114
+      },
+      {
+       "f_gcr": 0.15,
+       "tau_eq9": 3.991179713340683,
+       "loss_MW": 136.05,
+       "P_rad": 41.45,
+       "shield_bb_MW": 90.39030120481928,
+       "tile_T_scale": 0.9999731770314846
+      },
+      {
+       "f_gcr": 0.2,
+       "tau_eq9": 4.19629057187017,
+       "loss_MW": 129.4,
+       "P_rad": 48.1,
+       "shield_bb_MW": 91.68024096385543,
+       "tile_T_scale": 1.003521840627957
+      },
+      {
+       "f_gcr": 0.3,
+       "tau_eq9": 4.677002583979329,
+       "loss_MW": 116.1,
+       "P_rad": 61.4,
+       "shield_bb_MW": 94.26012048192771,
+       "tile_T_scale": 1.0105083116083078
+      }
+     ],
+     "f_gcr_giving_printed_tau": 0.0064446831364124435,
+     "shield_share_of_radiation": 0.19397590361445785
+    }
+   },
+   "B": {
+    "duty": 0.9021526418786693,
+    "duty_printed": 0.902,
+    "duty_dev_points": 0.015264187866918633,
+    "cryo_MW": 0.7976000000000001,
+    "cryo_printed": 0.798,
+    "heat_wall_MW": 22.571428571428573,
+    "net": 74.1848881185351,
+    "net_printed": 74.5,
+    "net_dev": -0.315111881464901,
+    "thermal_sum": 263.65,
+    "thermal_printed": 264.0,
+    "plasma_closure_MW": 7.105427357601002e-15,
+    "alpha_total": 47.358000000000004,
+    "alpha_from_fusion": 47.13068181818181,
+    "tau_eq9": 5.655913978494623,
+    "loss_MW": 46.50000000000001,
+    "tau_printed": 5.9,
+    "tau_dev": -0.04137051211955545,
+    "cross_gate_2pct": false,
+    "loss_needed_for_printed": 44.57627118644068,
+    "U_needed_for_printed": 274.3500000000001,
+    "U_needed_dev": 0.043155893536122036,
+    "extra_heating_MW": -1.923728813559329,
+    "Q_at_printed": 17.079516306339325,
+    "sweep": [
+     {
+      "dock_min": 5.0,
+      "duty": 0.9021526418786693,
+      "net_as_printed": 74.1848881185351,
+      "net_held_rec0": 76.6641695919789,
+      "net_held_rec100": 75.96997077941464,
+      "hot_MW": 24.433,
+      "cold_kW": 91.9234,
+      "hot_MW_10pct_rule": 27.660000000000004,
+      "fridge_at_dock_MWe": 7.353871999999999,
+      "fridge_cycle_avg_MWe": 0.7195569471624267
+     },
+     {
+      "dock_min": 10.0,
+      "duty": 0.82174688057041,
+      "net_as_printed": 67.57304425770309,
+      "net_held_rec0": 69.83135590285423,
+      "net_held_rec100": 69.19902864221191,
+      "hot_MW": 12.2165,
+      "cold_kW": 45.9617,
+      "hot_MW_10pct_rule": 13.830000000000002,
+      "fridge_at_dock_MWe": 3.6769359999999995,
+      "fridge_cycle_avg_MWe": 0.6554253119429588
+     },
+     {
+      "dock_min": 15.0,
+      "duty": 0.7545008183306056,
+      "net_as_printed": 62.043335234977796,
+      "net_held_rec0": 64.11684232651591,
+      "net_held_rec100": 63.536260340885235,
+      "hot_MW": 8.144333333333334,
+      "cold_kW": 30.641133333333336,
+      "hot_MW_10pct_rule": 9.22,
+      "fridge_at_dock_MWe": 2.4512906666666665,
+      "fridge_cycle_avg_MWe": 0.601789852700491
+     }
+    ],
+    "dock_store": {
+     "hot_GJ": 7.3299,
+     "cold_MJ": 27.57702
+    },
+    "inner_deposition": {
+     "rows": [
+      {
+       "f_gcr": 0.0,
+       "tau_eq9": 4.906716417910447,
+       "loss_MW": 53.60000000000001,
+       "P_rad": 9.5,
+       "shield_bb_MW": 28.921144578313253,
+       "tile_T_scale": 0.9892410583060425
+      },
+      {
+       "f_gcr": 0.1,
+       "tau_eq9": 5.381624718641293,
+       "loss_MW": 48.870000000000005,
+       "P_rad": 14.23,
+       "shield_bb_MW": 29.773114457831323,
+       "tile_T_scale": 0.9964472914814853
+      },
+      {
+       "f_gcr": 0.15,
+       "tau_eq9": 5.655305881088053,
+       "loss_MW": 46.50500000000001,
+       "P_rad": 16.595,
+       "shield_bb_MW": 30.19909939759036,
+       "tile_T_scale": 0.9999925445986653
+      },
+      {
+       "f_gcr": 0.2,
+       "tau_eq9": 5.958314454009967,
+       "loss_MW": 44.14000000000001,
+       "P_rad": 18.96,
+       "shield_bb_MW": 30.625084337349396,
+       "tile_T_scale": 1.0035004870327584
+      },
+      {
+       "f_gcr": 0.3,
+       "tau_eq9": 6.67343313879726,
+       "loss_MW": 39.41,
+       "P_rad": 23.69,
+       "shield_bb_MW": 31.47705421686747,
+       "tile_T_scale": 1.010408020141159
+      }
+     ],
+     "f_gcr_giving_printed_tau": 0.19077650768624366,
+     "shield_share_of_radiation": 0.18012048192771085
+    }
+   }
+  },
+  "conventions": [
+   {
+    "alpha_bad": 0,
+    "alpha_good": 0,
+    "heater": "none",
+    "brems": 0,
+    "good_as_radiation": 0,
+    "tau_A": Infinity,
+    "tau_B": Infinity,
+    "dev_A": Infinity,
+    "dev_B": Infinity,
+    "A_ok": false,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 0,
+    "alpha_good": 0,
+    "heater": "plasma",
+    "brems": 0,
+    "good_as_radiation": 0,
+    "tau_A": 12.202247191011235,
+    "tau_B": 16.645569620253163,
+    "dev_A": 2.4863563402889244,
+    "dev_B": 1.8212829864835869,
+    "A_ok": false,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 0,
+    "alpha_good": 0,
+    "heater": "eta_h_scaled",
+    "brems": 0,
+    "good_as_radiation": 0,
+    "tau_A": 17.431781701444624,
+    "tau_B": 23.779385171790235,
+    "dev_A": 3.980509057555607,
+    "dev_B": 3.0304042664051245,
+    "A_ok": false,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 0,
+    "alpha_good": 0,
+    "heater": "electric",
+    "brems": 0,
+    "good_as_radiation": 0,
+    "tau_A": 8.541573033707865,
+    "tau_B": 11.651898734177214,
+    "dev_A": 1.440449438202247,
+    "dev_B": 0.9748980905385107,
+    "A_ok": false,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 0,
+    "alpha_good": 0,
+    "heater": "none",
+    "brems": 0,
+    "good_as_radiation": 1,
+    "tau_A": Infinity,
+    "tau_B": Infinity,
+    "dev_A": Infinity,
+    "dev_B": Infinity,
+    "A_ok": false,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 0,
+    "alpha_good": 0,
+    "heater": "plasma",
+    "brems": 0,
+    "good_as_radiation": 1,
+    "tau_A": 22.163265306122447,
+    "tau_B": 30.22988505747126,
+    "dev_A": 5.332361516034985,
+    "dev_B": 4.12370933177479,
+    "A_ok": false,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 0,
+    "alpha_good": 0,
+    "heater": "eta_h_scaled",
+    "brems": 0,
+    "good_as_radiation": 1,
+    "tau_A": 48.69955156950673,
+    "tau_B": 66.4141414141414,
+    "dev_A": 12.914157591287637,
+    "dev_B": 10.256634137990067,
+    "A_ok": false,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 0,
+    "alpha_good": 0,
+    "heater": "electric",
+    "brems": 0,
+    "good_as_radiation": 1,
+    "tau_A": 12.462295081967214,
+    "tau_B": 16.999076638965832,
+    "dev_A": 2.5606557377049186,
+    "dev_B": 1.8811994303331918,
+    "A_ok": false,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 0,
+    "alpha_good": 0,
+    "heater": "none",
+    "brems": 1,
+    "good_as_radiation": 0,
+    "tau_A": Infinity,
+    "tau_B": Infinity,
+    "dev_A": Infinity,
+    "dev_B": Infinity,
+    "A_ok": false,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 0,
+    "alpha_good": 0,
+    "heater": "plasma",
+    "brems": 1,
+    "good_as_radiation": 0,
+    "tau_A": 23.608695652173914,
+    "tau_B": 41.74603174603174,
+    "dev_A": 5.745341614906833,
+    "dev_B": 6.075598601022328,
+    "A_ok": false,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 0,
+    "alpha_good": 0,
+    "heater": "eta_h_scaled",
+    "brems": 1,
+    "good_as_radiation": 0,
+    "tau_A": 56.26943005181348,
+    "tau_B": 168.58974358974353,
+    "dev_A": 15.076980014803851,
+    "dev_B": 27.574532811820937,
+    "A_ok": false,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 0,
+    "alpha_good": 0,
+    "heater": "electric",
+    "brems": 1,
+    "good_as_radiation": 0,
+    "tau_A": 12.906621392190154,
+    "tau_B": 20.12021857923497,
+    "dev_A": 2.6876061120543295,
+    "dev_B": 2.410206538853384,
+    "A_ok": false,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 0,
+    "alpha_good": 0,
+    "heater": "none",
+    "brems": 1,
+    "good_as_radiation": 1,
+    "tau_A": Infinity,
+    "tau_B": Infinity,
+    "dev_A": Infinity,
+    "dev_B": Infinity,
+    "A_ok": false,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 0,
+    "alpha_good": 0,
+    "heater": "plasma",
+    "brems": 1,
+    "good_as_radiation": 1,
+    "tau_A": 181.0,
+    "tau_B": Infinity,
+    "dev_A": 50.714285714285715,
+    "dev_B": Infinity,
+    "A_ok": false,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 0,
+    "alpha_good": 0,
+    "heater": "eta_h_scaled",
+    "brems": 1,
+    "good_as_radiation": 1,
+    "tau_A": Infinity,
+    "tau_B": Infinity,
+    "dev_A": Infinity,
+    "dev_B": Infinity,
+    "A_ok": false,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 0,
+    "alpha_good": 0,
+    "heater": "electric",
+    "brems": 1,
+    "good_as_radiation": 1,
+    "tau_A": 24.601941747572816,
+    "tau_B": 44.043062200956925,
+    "dev_A": 6.029126213592233,
+    "dev_B": 6.46492579677236,
+    "A_ok": false,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 0,
+    "alpha_good": 1,
+    "heater": "none",
+    "brems": 0,
+    "good_as_radiation": 0,
+    "tau_A": 27.15,
+    "tau_B": 37.04225352112676,
+    "dev_A": 6.757142857142857,
+    "dev_B": 5.278348054428264,
+    "A_ok": false,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 0,
+    "alpha_good": 1,
+    "heater": "plasma",
+    "brems": 0,
+    "good_as_radiation": 0,
+    "tau_A": 8.418604651162791,
+    "tau_B": 11.484716157205241,
+    "dev_A": 1.4053156146179404,
+    "dev_B": 0.9465620605432612,
+    "A_ok": false,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 0,
+    "alpha_good": 1,
+    "heater": "eta_h_scaled",
+    "brems": 0,
+    "good_as_radiation": 0,
+    "tau_A": 10.6158357771261,
+    "tau_B": 14.482378854625551,
+    "dev_A": 2.0330959363217427,
+    "dev_B": 1.4546404838348392,
+    "A_ok": false,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 0,
+    "alpha_good": 1,
+    "heater": "electric",
+    "brems": 0,
+    "good_as_radiation": 0,
+    "tau_A": 6.4974358974358974,
+    "tau_B": 8.863745787193068,
+    "dev_A": 0.8564102564102565,
+    "dev_B": 0.5023297944395029,
+    "A_ok": false,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 0,
+    "alpha_good": 1,
+    "heater": "none",
+    "brems": 0,
+    "good_as_radiation": 1,
+    "tau_A": Infinity,
+    "tau_B": Infinity,
+    "dev_A": Infinity,
+    "dev_B": Infinity,
+    "A_ok": false,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 0,
+    "alpha_good": 1,
+    "heater": "plasma",
+    "brems": 0,
+    "good_as_radiation": 1,
+    "tau_A": 12.202247191011235,
+    "tau_B": 16.645569620253166,
+    "dev_A": 2.4863563402889244,
+    "dev_B": 1.8212829864835873,
+    "A_ok": false,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 0,
+    "alpha_good": 1,
+    "heater": "eta_h_scaled",
+    "brems": 0,
+    "good_as_radiation": 1,
+    "tau_A": 17.431781701444624,
+    "tau_B": 23.779385171790235,
+    "dev_A": 3.980509057555607,
+    "dev_B": 3.0304042664051245,
+    "A_ok": false,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 0,
+    "alpha_good": 1,
+    "heater": "electric",
+    "brems": 0,
+    "good_as_radiation": 1,
+    "tau_A": 8.541573033707865,
+    "tau_B": 11.651898734177216,
+    "dev_A": 1.440449438202247,
+    "dev_B": 0.9748980905385112,
+    "A_ok": false,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 0,
+    "alpha_good": 1,
+    "heater": "none",
+    "brems": 1,
+    "good_as_radiation": 0,
+    "tau_A": Infinity,
+    "tau_B": Infinity,
+    "dev_A": Infinity,
+    "dev_B": Infinity,
+    "A_ok": false,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 0,
+    "alpha_good": 1,
+    "heater": "plasma",
+    "brems": 1,
+    "good_as_radiation": 0,
+    "tau_A": 12.627906976744185,
+    "tau_B": 19.62686567164179,
+    "dev_A": 2.60797342192691,
+    "dev_B": 2.326587401973185,
+    "A_ok": false,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 0,
+    "alpha_good": 1,
+    "heater": "eta_h_scaled",
+    "brems": 1,
+    "good_as_radiation": 0,
+    "tau_A": 18.313659359190556,
+    "tau_B": 30.369515011547342,
+    "dev_A": 4.232474102625873,
+    "dev_B": 4.14737542568599,
+    "A_ok": false,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 0,
+    "alpha_good": 1,
+    "heater": "electric",
+    "brems": 1,
+    "good_as_radiation": 0,
+    "tau_A": 8.747986191024166,
+    "tau_B": 13.038243626062323,
+    "dev_A": 1.4994246260069048,
+    "dev_B": 1.2098718010275125,
+    "A_ok": false,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 0,
+    "alpha_good": 1,
+    "heater": "none",
+    "brems": 1,
+    "good_as_radiation": 1,
+    "tau_A": Infinity,
+    "tau_B": Infinity,
+    "dev_A": Infinity,
+    "dev_B": Infinity,
+    "A_ok": false,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 0,
+    "alpha_good": 1,
+    "heater": "plasma",
+    "brems": 1,
+    "good_as_radiation": 1,
+    "tau_A": 23.608695652173914,
+    "tau_B": 41.746031746031754,
+    "dev_A": 5.745341614906833,
+    "dev_B": 6.075598601022331,
+    "A_ok": false,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 0,
+    "alpha_good": 1,
+    "heater": "eta_h_scaled",
+    "brems": 1,
+    "good_as_radiation": 1,
+    "tau_A": 56.26943005181348,
+    "tau_B": 168.58974358974353,
+    "dev_A": 15.076980014803851,
+    "dev_B": 27.574532811820937,
+    "A_ok": false,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 0,
+    "alpha_good": 1,
+    "heater": "electric",
+    "brems": 1,
+    "good_as_radiation": 1,
+    "tau_A": 12.906621392190154,
+    "tau_B": 20.120218579234972,
+    "dev_A": 2.6876061120543295,
+    "dev_B": 2.410206538853385,
+    "A_ok": false,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 1,
+    "alpha_good": 0,
+    "heater": "none",
+    "brems": 0,
+    "good_as_radiation": 0,
+    "tau_A": 4.8053097345132745,
+    "tau_B": 6.54228855721393,
+    "dev_A": 0.37294563843236417,
+    "dev_B": 0.10886246732439497,
+    "A_ok": false,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 1,
+    "alpha_good": 0,
+    "heater": "plasma",
+    "brems": 0,
+    "good_as_radiation": 0,
+    "tau_A": 3.447619047619048,
+    "tau_B": 4.696428571428571,
+    "dev_A": -0.014965986394557818,
+    "dev_B": -0.20399515738498797,
+    "A_ok": true,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 1,
+    "alpha_good": 0,
+    "heater": "eta_h_scaled",
+    "brems": 0,
+    "good_as_radiation": 0,
+    "tau_A": 3.7669094693028096,
+    "tau_B": 5.130706203667576,
+    "dev_A": 0.07625984837223121,
+    "dev_B": -0.13038877903939394,
+    "A_ok": false,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 1,
+    "alpha_good": 0,
+    "heater": "electric",
+    "brems": 0,
+    "good_as_radiation": 0,
+    "tau_A": 3.075242718446602,
+    "tau_B": 4.189804278561675,
+    "dev_A": -0.12135922330097082,
+    "dev_B": -0.2898636815997162,
+    "A_ok": false,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 1,
+    "alpha_good": 0,
+    "heater": "none",
+    "brems": 0,
+    "good_as_radiation": 1,
+    "tau_A": 5.838709677419355,
+    "tau_B": 7.945619335347431,
+    "dev_A": 0.6682027649769586,
+    "dev_B": 0.3467151415843104,
+    "A_ok": false,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 1,
+    "alpha_good": 0,
+    "heater": "plasma",
+    "brems": 0,
+    "good_as_radiation": 1,
+    "tau_A": 3.949090909090909,
+    "tau_B": 5.378323108384458,
+    "dev_A": 0.12831168831168838,
+    "dev_B": -0.08841981213822758,
+    "A_ok": false,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 1,
+    "alpha_good": 0,
+    "heater": "eta_h_scaled",
+    "brems": 0,
+    "good_as_radiation": 1,
+    "tau_A": 4.373741441804269,
+    "tau_B": 5.955615942028985,
+    "dev_A": 0.2496404119440767,
+    "dev_B": 0.009426430852370382,
+    "A_ok": false,
+    "B_ok": true
+   },
+   {
+    "alpha_bad": 1,
+    "alpha_good": 0,
+    "heater": "electric",
+    "brems": 0,
+    "good_as_radiation": 1,
+    "tau_A": 3.4680656934306575,
+    "tau_B": 4.724146779574031,
+    "dev_A": -0.009124087591240726,
+    "dev_B": -0.19929715600440157,
+    "A_ok": true,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 1,
+    "alpha_good": 0,
+    "heater": "none",
+    "brems": 1,
+    "good_as_radiation": 0,
+    "tau_A": 5.934426229508197,
+    "tau_B": 8.566775244299674,
+    "dev_A": 0.6955503512880561,
+    "dev_B": 0.45199580411858875,
+    "A_ok": false,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 1,
+    "alpha_good": 0,
+    "heater": "plasma",
+    "brems": 1,
+    "good_as_radiation": 0,
+    "tau_A": 3.9926470588235294,
+    "tau_B": 5.655913978494624,
+    "dev_A": 0.14075630252100835,
+    "dev_B": -0.041370512119555336,
+    "A_ok": false,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 1,
+    "alpha_good": 0,
+    "heater": "eta_h_scaled",
+    "brems": 1,
+    "good_as_radiation": 0,
+    "tau_A": 4.427231960864248,
+    "tau_B": 6.297892720306512,
+    "dev_A": 0.264923417389785,
+    "dev_B": 0.06743944411974767,
+    "A_ok": false,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 1,
+    "alpha_good": 0,
+    "heater": "electric",
+    "brems": 1,
+    "good_as_radiation": 0,
+    "tau_A": 3.5016121602947954,
+    "tau_B": 4.936980423706087,
+    "dev_A": 0.00046061722708445885,
+    "dev_B": -0.16322365699896835,
+    "A_ok": true,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 1,
+    "alpha_good": 0,
+    "heater": "none",
+    "brems": 1,
+    "good_as_radiation": 1,
+    "tau_A": 7.594405594405594,
+    "tau_B": 11.14406779661017,
+    "dev_A": 1.1698301698301696,
+    "dev_B": 0.88882505027291,
+    "A_ok": false,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 1,
+    "alpha_good": 0,
+    "heater": "plasma",
+    "brems": 1,
+    "good_as_radiation": 1,
+    "tau_A": 4.681034482758621,
+    "tau_B": 6.675126903553299,
+    "dev_A": 0.3374384236453203,
+    "dev_B": 0.13137744128022022,
+    "A_ok": false,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 1,
+    "alpha_good": 0,
+    "heater": "eta_h_scaled",
+    "brems": 1,
+    "good_as_radiation": 1,
+    "tau_A": 5.2898197759376515,
+    "tau_B": 7.587997691863819,
+    "dev_A": 0.511377078839329,
+    "dev_B": 0.28610130370573206,
+    "A_ok": false,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 1,
+    "alpha_good": 0,
+    "heater": "electric",
+    "brems": 1,
+    "good_as_radiation": 1,
+    "tau_A": 4.02009518773136,
+    "tau_B": 5.696163366336633,
+    "dev_A": 0.14859862506610289,
+    "dev_B": -0.03454858197684185,
+    "A_ok": false,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 1,
+    "alpha_good": 1,
+    "heater": "none",
+    "brems": 0,
+    "good_as_radiation": 0,
+    "tau_A": 4.082706766917293,
+    "tau_B": 5.560253699788583,
+    "dev_A": 0.16648764769065516,
+    "dev_B": -0.05758411867990121,
+    "A_ok": false,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 1,
+    "alpha_good": 1,
+    "heater": "plasma",
+    "brems": 0,
+    "good_as_radiation": 0,
+    "tau_A": 3.0591549295774647,
+    "tau_B": 4.167987321711569,
+    "dev_A": -0.1259557344064387,
+    "dev_B": -0.2935614708963443,
+    "A_ok": false,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 1,
+    "alpha_good": 1,
+    "heater": "eta_h_scaled",
+    "brems": 0,
+    "good_as_radiation": 0,
+    "tau_A": 3.3079500456899176,
+    "tau_B": 4.506511309115832,
+    "dev_A": -0.054871415517166455,
+    "dev_B": -0.2361845238786725,
+    "A_ok": false,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 1,
+    "alpha_good": 1,
+    "heater": "electric",
+    "brems": 0,
+    "good_as_radiation": 0,
+    "tau_A": 2.762354651162791,
+    "tau_B": 3.7640564301778774,
+    "dev_A": -0.2107558139534883,
+    "dev_B": -0.36202433386815647,
+    "A_ok": false,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 1,
+    "alpha_good": 1,
+    "heater": "none",
+    "brems": 0,
+    "good_as_radiation": 1,
+    "tau_A": 4.8053097345132745,
+    "tau_B": 6.54228855721393,
+    "dev_A": 0.37294563843236417,
+    "dev_B": 0.10886246732439497,
+    "A_ok": false,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 1,
+    "alpha_good": 1,
+    "heater": "plasma",
+    "brems": 0,
+    "good_as_radiation": 1,
+    "tau_A": 3.447619047619048,
+    "tau_B": 4.696428571428571,
+    "dev_A": -0.014965986394557818,
+    "dev_B": -0.20399515738498797,
+    "A_ok": true,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 1,
+    "alpha_good": 1,
+    "heater": "eta_h_scaled",
+    "brems": 0,
+    "good_as_radiation": 1,
+    "tau_A": 3.7669094693028096,
+    "tau_B": 5.130706203667576,
+    "dev_A": 0.07625984837223121,
+    "dev_B": -0.13038877903939394,
+    "A_ok": false,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 1,
+    "alpha_good": 1,
+    "heater": "electric",
+    "brems": 0,
+    "good_as_radiation": 1,
+    "tau_A": 3.075242718446602,
+    "tau_B": 4.189804278561675,
+    "dev_A": -0.12135922330097082,
+    "dev_B": -0.2898636815997162,
+    "A_ok": false,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 1,
+    "alpha_good": 1,
+    "heater": "none",
+    "brems": 1,
+    "good_as_radiation": 0,
+    "tau_A": 4.869955156950673,
+    "tau_B": 6.957671957671957,
+    "dev_A": 0.3914157591287637,
+    "dev_B": 0.1792664335037215,
+    "A_ok": false,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 1,
+    "alpha_good": 1,
+    "heater": "plasma",
+    "brems": 1,
+    "good_as_radiation": 0,
+    "tau_A": 3.480769230769231,
+    "tau_B": 4.906716417910447,
+    "dev_A": -0.005494505494505475,
+    "dev_B": -0.168353149506704,
+    "A_ok": true,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 1,
+    "alpha_good": 1,
+    "heater": "eta_h_scaled",
+    "brems": 1,
+    "good_as_radiation": 0,
+    "tau_A": 3.8065194532071502,
+    "tau_B": 5.382726156365124,
+    "dev_A": 0.08757698663061442,
+    "dev_B": -0.08767353281947055,
+    "A_ok": false,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 1,
+    "alpha_good": 1,
+    "heater": "electric",
+    "brems": 1,
+    "good_as_radiation": 0,
+    "tau_A": 3.101591187270502,
+    "tau_B": 4.356365357311878,
+    "dev_A": -0.11383108935128505,
+    "dev_B": -0.2616329902861224,
+    "A_ok": false,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 1,
+    "alpha_good": 1,
+    "heater": "none",
+    "brems": 1,
+    "good_as_radiation": 1,
+    "tau_A": 5.934426229508197,
+    "tau_B": 8.566775244299674,
+    "dev_A": 0.6955503512880561,
+    "dev_B": 0.45199580411858875,
+    "A_ok": false,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 1,
+    "alpha_good": 1,
+    "heater": "plasma",
+    "brems": 1,
+    "good_as_radiation": 1,
+    "tau_A": 3.9926470588235294,
+    "tau_B": 5.655913978494623,
+    "dev_A": 0.14075630252100835,
+    "dev_B": -0.04137051211955545,
+    "A_ok": false,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 1,
+    "alpha_good": 1,
+    "heater": "eta_h_scaled",
+    "brems": 1,
+    "good_as_radiation": 1,
+    "tau_A": 4.427231960864248,
+    "tau_B": 6.297892720306512,
+    "dev_A": 0.264923417389785,
+    "dev_B": 0.06743944411974767,
+    "A_ok": false,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 1,
+    "alpha_good": 1,
+    "heater": "electric",
+    "brems": 1,
+    "good_as_radiation": 1,
+    "tau_A": 3.5016121602947954,
+    "tau_B": 4.936980423706086,
+    "dev_A": 0.00046061722708445885,
+    "dev_B": -0.16322365699896846,
+    "A_ok": true,
+    "B_ok": false
+   }
+  ],
+  "conventions_A_ok": [
+   {
+    "alpha_bad": 1,
+    "alpha_good": 0,
+    "heater": "plasma",
+    "brems": 0,
+    "good_as_radiation": 0,
+    "tau_A": 3.447619047619048,
+    "tau_B": 4.696428571428571,
+    "dev_A": -0.014965986394557818,
+    "dev_B": -0.20399515738498797,
+    "A_ok": true,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 1,
+    "alpha_good": 0,
+    "heater": "electric",
+    "brems": 0,
+    "good_as_radiation": 1,
+    "tau_A": 3.4680656934306575,
+    "tau_B": 4.724146779574031,
+    "dev_A": -0.009124087591240726,
+    "dev_B": -0.19929715600440157,
+    "A_ok": true,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 1,
+    "alpha_good": 0,
+    "heater": "electric",
+    "brems": 1,
+    "good_as_radiation": 0,
+    "tau_A": 3.5016121602947954,
+    "tau_B": 4.936980423706087,
+    "dev_A": 0.00046061722708445885,
+    "dev_B": -0.16322365699896835,
+    "A_ok": true,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 1,
+    "alpha_good": 1,
+    "heater": "plasma",
+    "brems": 0,
+    "good_as_radiation": 1,
+    "tau_A": 3.447619047619048,
+    "tau_B": 4.696428571428571,
+    "dev_A": -0.014965986394557818,
+    "dev_B": -0.20399515738498797,
+    "A_ok": true,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 1,
+    "alpha_good": 1,
+    "heater": "plasma",
+    "brems": 1,
+    "good_as_radiation": 0,
+    "tau_A": 3.480769230769231,
+    "tau_B": 4.906716417910447,
+    "dev_A": -0.005494505494505475,
+    "dev_B": -0.168353149506704,
+    "A_ok": true,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 1,
+    "alpha_good": 1,
+    "heater": "electric",
+    "brems": 1,
+    "good_as_radiation": 1,
+    "tau_A": 3.5016121602947954,
+    "tau_B": 4.936980423706086,
+    "dev_A": 0.00046061722708445885,
+    "dev_B": -0.16322365699896846,
+    "A_ok": true,
+    "B_ok": false
+   }
+  ],
+  "conventions_B_ok": [
+   {
+    "alpha_bad": 1,
+    "alpha_good": 0,
+    "heater": "eta_h_scaled",
+    "brems": 0,
+    "good_as_radiation": 1,
+    "tau_A": 4.373741441804269,
+    "tau_B": 5.955615942028985,
+    "dev_A": 0.2496404119440767,
+    "dev_B": 0.009426430852370382,
+    "A_ok": false,
+    "B_ok": true
+   }
+  ],
+  "conventions_both_ok": [],
+  "named": {
+   "eq9_table9": {
+    "A": 3.9926470588235294,
+    "B": 5.655913978494623
+   },
+   "drop_good_curvature_radiation": {
+    "A": 3.480769230769231,
+    "B": 4.906716417910447
+   },
+   "heater_wall_power_as_plasma_power": {
+    "A": 3.5009671179883948,
+    "B": 4.934333958724202
+   },
+   "no_auxiliary": {
+    "A": 5.934426229508197,
+    "B": 8.566775244299674
+   },
+   "auxiliary_times_eta_aux": {
+    "A": 4.427231960864248,
+    "B": 6.297892720306512
+   }
+  },
+  "cpu_s": 0.015625
+ },
+ "openstar_journal": {
+  "inputs": {
+   "RBC": {
+    "A": 113.0,
+    "B": 40.2,
+    "line": 804,
+    "text": "RBC / 4He heating 113 40.2",
+    "extract_line": 1485
+   },
+   "RGC": {
+    "A": 20.0,
+    "B": 7.1,
+    "line": 806,
+    "text": "RGC / 4He heating 20.0 7.1",
+    "extract_line": 1486
+   },
+   "aux": {
+    "A": 44.5,
+    "B": 15.8,
+    "line": 808,
+    "text": "Auxiliary heating 44.5 15.8",
+    "extract_line": 1487
+   },
+   "rad": {
+    "A": -41.5,
+    "B": -16.6,
+    "line": 809,
+    "text": "Plasma radiation \u221241.5 \u221216.6",
+    "extract_line": 1489
+   },
+   "cond": {
+    "A": -136.0,
+    "B": -46.5,
+    "line": 810,
+    "text": "Conduction \u2212136 \u221246.5",
+    "extract_line": 1491
+   },
+   "first_wall": {
+    "A": 733.0,
+    "B": 261.0,
+    "line": 811,
+    "text": "First wall 733 261 MW",
+    "extract_line": 1493
+   },
+   "fw_rad": {
+    "A": 33.4,
+    "B": 13.6,
+    "line": 814,
+    "text": "Plasma radiation 33.4 13.6",
+    "extract_line": 1499
+   },
+   "fw_bb": {
+    "A": 90.4,
+    "B": 30.2,
+    "line": 815,
+    "text": "Core magnet black body radiation 90.4 30.2",
+    "extract_line": 1501
+   },
+   "shield": {
+    "A": 7.76,
+    "B": 2.65,
+    "line": 817,
+    "text": "Neutron shield 7.76 2.65 MW",
+    "extract_line": 1505
+   },
+   "ns_free": {
+    "A": 104.0,
+    "B": 34.7,
+    "line": 818,
+    "text": "Neutron free power 104 34.7",
+    "extract_line": 1507
+   },
+   "ns_endo": {
+    "A": -14.0,
+    "B": -4.9,
+    "line": 819,
+    "text": "Endothermic effects \u221214.0 \u22124.9",
+    "extract_line": 1508
+   },
+   "ns_rad": {
+    "A": 8.05,
+    "B": 2.99,
+    "line": 820,
+    "text": "Plasma radiation 8.05 2.99",
+    "extract_line": 1509
+   },
+   "ns_prompt": {
+    "A": 0.106,
+    "B": 0.058,
+    "line": 821,
+    "text": "Prompt 4He heating 0.106 0.058",
+    "extract_line": 1510
+   },
+   "ns_bb": {
+    "A": -90.4,
+    "B": -30.2,
+    "line": 822,
+    "text": "Black body radiation \u221290.4 \u221230.2",
+    "extract_line": 1511
+   },
+   "cm_kW": {
+    "A": 18.4,
+    "B": 12.0,
+    "line": 823,
+    "text": "Core magnet 18.4 12.0 kW",
+    "extract_line": 1513
+   },
+   "P_fus": {
+    "A": 667.0,
+    "B": 237.0,
+    "line": 829,
+    "text": "Fusion power 667 237",
+    "extract_line": 1525
+   },
+   "P_th": {
+    "A": 741.0,
+    "B": 264.0,
+    "line": 830,
+    "text": "Thermal power 741 264",
+    "extract_line": 1526
+   },
+   "P_el": {
+    "A": 296.0,
+    "B": 106.0,
+    "line": 831,
+    "text": "Total electrical power 296 106",
+    "extract_line": 1527
+   },
+   "cryo_MW": {
+    "A": -1.47,
+    "B": -0.96,
+    "line": 832,
+    "text": "Cryogenic cooling \u22121.47 \u22120.96",
+    "extract_line": 1528
+   },
+   "heat_wall": {
+    "A": -63.6,
+    "B": -22.6,
+    "line": 833,
+    "text": "Plasma heating wall power \u221263.6 \u221222.6",
+    "extract_line": 1529
+   },
+   "net": {
+    "A": 208.0,
+    "B": 74.4,
+    "line": 834,
+    "text": "Net electric power 208 74.4",
+    "extract_line": 1530
+   },
+   "U_p": {
+    "A": 543.0,
+    "B": 263.0,
+    "line": 573,
+    "text": "Plasma stored energy \ufffd\ufffd\ufffd\ufffd\ufffd\ufffdp / 543 263 MJ",
+    "extract_line": 1157
+   },
+   "tau_printed": {
+    "A": 3.5,
+    "B": 5.9,
+    "line": 586,
+    "text": "Energy confinement time \ufffd\ufffd\ufffd\ufffd\ufffd\ufffde / 3.5 5.9 s",
+    "extract_line": 1162
+   },
+   "P_brem": {
+    "A": 21.5,
+    "B": 9.5,
+    "line": 571,
+    "text": "Bremsstrahlung power \ufffd\ufffd\ufffd\ufffd\ufffd\ufffdbrem / 21.5 9.5 MW",
+    "extract_line": 1156
+   },
+   "P_n_DT": {
+    "A": 532.0,
+    "B": 189.0,
+    "line": 565,
+    "text": "14.1 MeV neutron power \ufffd\ufffd\ufffd\ufffd\ufffd\ufffd DT / n / 532 189 MW",
+    "extract_line": 1154
+   },
+   "duty": {
+    "A": 90.1,
+    "B": 90.2,
+    "line": 421,
+    "text": "Plasma duty cycle \ufffd\ufffd\ufffd\ufffd\ufffd\ufffdd / 90.1 90.2 %",
+    "extract_line": 1076
+   },
+   "net_t5": {
+    "A": 208.0,
+    "B": 74.4,
+    "line": 415,
+    "text": "Net electric power \ufffd\ufffd\ufffd\ufffd\ufffd\ufffdnet / 208 74.4 MW",
+    "extract_line": 1070
+   },
+   "float_min": {
+    "A": 45.5,
+    "B": 46.1,
+    "line": 676,
+    "text": "Float time \ufffd\ufffd\ufffd\ufffd\ufffd\ufffdfloat / 45.5 46.1 min",
+    "extract_line": 1209
+   },
+   "P_ns_t8": {
+    "A": 90.0,
+    "B": 30.0,
+    "line": 732,
+    "text": "Total neutron shield heating \ufffd\ufffd\ufffd\ufffd\ufffd\ufffdns / 90 30 MW",
+    "extract_line": 1384
+   },
+   "f_b_t8": {
+    "A": 80.6,
+    "B": 81.7,
+    "line": 730,
+    "text": "Blanket neutron energy fraction \ufffd\ufffd\ufffd\ufffd\ufffd\ufffdb / 80.6 81.7 %",
+    "extract_line": 1383
+   },
+   "eta_th": {
+    "value": 0.4,
+    "line": 117,
+    "text": "Thermal efficiency \ufffd\ufffd\ufffd\ufffd\ufffd\ufffdth / 0.4",
+    "extract_line": 857
+   },
+   "eta_aux": {
+    "value": 0.7,
+    "line": 119,
+    "text": "Auxiliary heating efficiency \ufffd\ufffd\ufffd\ufffd\ufffd\ufffdaux / 0.7",
+    "extract_line": 858
+   },
+   "eta_cryo": {
+    "value": 0.0125,
+    "line": 121,
+    "text": "Cryogenic efficiency \ufffd\ufffd\ufffd\ufffd\ufffd\ufffdcryo / 0.0125",
+    "extract_line": 859
+   },
+   "t_dock": {
+    "value": 5.0,
+    "line": 133,
+    "text": "Core magnet docked time \ufffd\ufffd\ufffd\ufffd\ufffd\ufffddock / 5 min",
+    "extract_line": 865
+   },
+   "P_kappa_kW": {
+    "value": 3.0,
+    "line": 131,
+    "text": "Shield conduction heating \ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd,cryo / 3 kW",
+    "extract_line": 864
+   },
+   "P_ohm_kW": {
+    "value": 1.3,
+    "line": 129,
+    "text": "Electrical heating \ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\u03a9 / 1.3 kW",
+    "extract_line": 863
+   },
+   "f_r": {
+    "value": 0.1,
+    "line": 242,
+    "text": "Neutron power fraction \ufffd\ufffd\ufffd\ufffd\ufffd\ufffdr / 0.1",
+    "extract_line": 991
+   },
+   "f_gcr": {
+    "value": 0.15,
+    "line": null,
+    "extract_line": 1489,
+    "text": "Plasma radiation                  -136       -46.5                           shield, it was assumed that 15 % of the  energy was deposited in"
+   }
+  },
+  "reactors": {
+   "A": {
+    "duty": 0.900990099009901,
+    "duty_printed": 0.9009999999999999,
+    "duty_dev_points": -0.0009900990098969942,
+    "cryo_MW": 1.472,
+    "cryo_printed": 1.47,
+    "heat_wall_MW": 63.57142857142858,
+    "net": 208.44998019801986,
+    "net_printed": 208.0,
+    "net_dev": 0.44998019801985834,
+    "thermal_sum": 740.76,
+    "thermal_printed": 741.0,
+    "plasma_closure_MW": 0.0,
+    "alpha_total": 133.106,
+    "alpha_from_fusion": 132.64204545454544,
+    "tau_eq9": 3.9926470588235294,
+    "loss_MW": 136.0,
+    "tau_printed": 3.5,
+    "tau_dev": 0.14075630252100835,
+    "cross_gate_2pct": false,
+    "loss_needed_for_printed": 155.14285714285714,
+    "U_needed_for_printed": 476.0,
+    "U_needed_dev": -0.12338858195211788,
+    "extra_heating_MW": 19.14285714285714,
+    "Q_at_printed": 10.480359147025814,
+    "sweep": [
+     {
+      "dock_min": 5.0,
+      "duty": 0.900990099009901,
+      "net_as_printed": 208.44998019801986,
+      "net_held_rec0": 183.8106591230552,
+      "net_held_rec100": 190.7096690240453,
+      "hot_MW": 70.616,
+      "cold_kW": 167.44,
+      "hot_MW_10pct_rule": 81.9,
+      "fridge_at_dock_MWe": 13.3952,
+      "fridge_cycle_avg_MWe": 1.3262574257425743
+     },
+     {
+      "dock_min": 10.0,
+      "duty": 0.8198198198198198,
+      "net_as_printed": 189.67070270270273,
+      "net_held_rec0": 167.2511402831403,
+      "net_held_rec100": 173.52861776061778,
+      "hot_MW": 35.308,
+      "cold_kW": 83.72,
+      "hot_MW_10pct_rule": 40.95,
+      "fridge_at_dock_MWe": 6.6976,
+      "fridge_cycle_avg_MWe": 1.2067747747747746
+     },
+     {
+      "dock_min": 15.0,
+      "duty": 0.7520661157024794,
+      "net_as_printed": 173.99543801652896,
+      "net_held_rec0": 153.42873199527747,
+      "net_held_rec100": 159.18740968122788,
+      "hot_MW": 23.538666666666668,
+      "cold_kW": 55.81333333333333,
+      "hot_MW_10pct_rule": 27.3,
+      "fridge_at_dock_MWe": 4.465066666666667,
+      "fridge_cycle_avg_MWe": 1.1070413223140496
+     }
+    ],
+    "dock_store": {
+     "hot_GJ": 21.1848,
+     "cold_MJ": 50.23199999999999
+    },
+    "inner_deposition": {
+     "rows": [
+      {
+       "f_gcr": 0.0,
+       "tau_eq9": 3.480769230769231,
+       "loss_MW": 156.0,
+       "P_rad": 21.5,
+       "shield_bb_MW": 86.52048192771085,
+       "tile_T_scale": 0.989094130882805
+      },
+      {
+       "f_gcr": 0.1,
+       "tau_eq9": 3.8051857042747024,
+       "loss_MW": 142.7,
+       "P_rad": 34.8,
+       "shield_bb_MW": 89.10036144578314,
+       "tile_T_scale": 0.9963863260177114
+      },
+      {
+       "f_gcr": 0.15,
+       "tau_eq9": 3.991179713340683,
+       "loss_MW": 136.05,
+       "P_rad": 41.45,
+       "shield_bb_MW": 90.39030120481928,
+       "tile_T_scale": 0.9999731770314846
+      },
+      {
+       "f_gcr": 0.2,
+       "tau_eq9": 4.19629057187017,
+       "loss_MW": 129.4,
+       "P_rad": 48.1,
+       "shield_bb_MW": 91.68024096385543,
+       "tile_T_scale": 1.003521840627957
+      },
+      {
+       "f_gcr": 0.3,
+       "tau_eq9": 4.677002583979329,
+       "loss_MW": 116.1,
+       "P_rad": 61.4,
+       "shield_bb_MW": 94.26012048192771,
+       "tile_T_scale": 1.0105083116083078
+      }
+     ],
+     "f_gcr_giving_printed_tau": 0.0064446831364124435,
+     "shield_share_of_radiation": 0.19397590361445785
+    }
+   },
+   "B": {
+    "duty": 0.9021526418786693,
+    "duty_printed": 0.902,
+    "duty_dev_points": 0.015264187866918633,
+    "cryo_MW": 0.96,
+    "cryo_printed": 0.96,
+    "heat_wall_MW": 22.571428571428573,
+    "net": 74.03837852949401,
+    "net_printed": 74.4,
+    "net_dev": -0.3616214705059946,
+    "thermal_sum": 263.65,
+    "thermal_printed": 264.0,
+    "plasma_closure_MW": 7.105427357601002e-15,
+    "alpha_total": 47.358000000000004,
+    "alpha_from_fusion": 47.13068181818181,
+    "tau_eq9": 5.655913978494623,
+    "loss_MW": 46.50000000000001,
+    "tau_printed": 5.9,
+    "tau_dev": -0.04137051211955545,
+    "cross_gate_2pct": false,
+    "loss_needed_for_printed": 44.57627118644068,
+    "U_needed_for_printed": 274.3500000000001,
+    "U_needed_dev": 0.043155893536122036,
+    "extra_heating_MW": -1.923728813559329,
+    "Q_at_printed": 17.079516306339325,
+    "sweep": [
+     {
+      "dock_min": 5.0,
+      "duty": 0.9021526418786693,
+      "net_as_printed": 74.03837852949401,
+      "net_held_rec0": 76.51766000293782,
+      "net_held_rec100": 75.82346119037355,
+      "hot_MW": 24.433,
+      "cold_kW": 110.64,
+      "hot_MW_10pct_rule": 27.660000000000004,
+      "fridge_at_dock_MWe": 8.8512,
+      "fridge_cycle_avg_MWe": 0.8660665362035225
+     },
+     {
+      "dock_min": 10.0,
+      "duty": 0.82174688057041,
+      "net_as_printed": 67.43959256429847,
+      "net_held_rec0": 69.6979042094496,
+      "net_held_rec100": 69.06557694880728,
+      "hot_MW": 12.2165,
+      "cold_kW": 55.32,
+      "hot_MW_10pct_rule": 13.830000000000002,
+      "fridge_at_dock_MWe": 4.4256,
+      "fridge_cycle_avg_MWe": 0.7888770053475934
+     },
+     {
+      "dock_min": 15.0,
+      "duty": 0.7545008183306056,
+      "net_as_printed": 61.92080430208091,
+      "net_held_rec0": 63.99431139361902,
+      "net_held_rec100": 63.41372940798835,
+      "hot_MW": 8.144333333333334,
+      "cold_kW": 36.88,
+      "hot_MW_10pct_rule": 9.22,
+      "fridge_at_dock_MWe": 2.9504,
+      "fridge_cycle_avg_MWe": 0.7243207855973813
+     }
+    ],
+    "dock_store": {
+     "hot_GJ": 7.3299,
+     "cold_MJ": 33.192
+    },
+    "inner_deposition": {
+     "rows": [
+      {
+       "f_gcr": 0.0,
+       "tau_eq9": 4.906716417910447,
+       "loss_MW": 53.60000000000001,
+       "P_rad": 9.5,
+       "shield_bb_MW": 28.921144578313253,
+       "tile_T_scale": 0.9892410583060425
+      },
+      {
+       "f_gcr": 0.1,
+       "tau_eq9": 5.381624718641293,
+       "loss_MW": 48.870000000000005,
+       "P_rad": 14.23,
+       "shield_bb_MW": 29.773114457831323,
+       "tile_T_scale": 0.9964472914814853
+      },
+      {
+       "f_gcr": 0.15,
+       "tau_eq9": 5.655305881088053,
+       "loss_MW": 46.50500000000001,
+       "P_rad": 16.595,
+       "shield_bb_MW": 30.19909939759036,
+       "tile_T_scale": 0.9999925445986653
+      },
+      {
+       "f_gcr": 0.2,
+       "tau_eq9": 5.958314454009967,
+       "loss_MW": 44.14000000000001,
+       "P_rad": 18.96,
+       "shield_bb_MW": 30.625084337349396,
+       "tile_T_scale": 1.0035004870327584
+      },
+      {
+       "f_gcr": 0.3,
+       "tau_eq9": 6.67343313879726,
+       "loss_MW": 39.41,
+       "P_rad": 23.69,
+       "shield_bb_MW": 31.47705421686747,
+       "tile_T_scale": 1.010408020141159
+      }
+     ],
+     "f_gcr_giving_printed_tau": 0.19077650768624366,
+     "shield_share_of_radiation": 0.18012048192771085
+    }
+   }
+  },
+  "conventions": [
+   {
+    "alpha_bad": 0,
+    "alpha_good": 0,
+    "heater": "none",
+    "brems": 0,
+    "good_as_radiation": 0,
+    "tau_A": Infinity,
+    "tau_B": Infinity,
+    "dev_A": Infinity,
+    "dev_B": Infinity,
+    "A_ok": false,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 0,
+    "alpha_good": 0,
+    "heater": "plasma",
+    "brems": 0,
+    "good_as_radiation": 0,
+    "tau_A": 12.202247191011235,
+    "tau_B": 16.645569620253163,
+    "dev_A": 2.4863563402889244,
+    "dev_B": 1.8212829864835869,
+    "A_ok": false,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 0,
+    "alpha_good": 0,
+    "heater": "eta_h_scaled",
+    "brems": 0,
+    "good_as_radiation": 0,
+    "tau_A": 17.431781701444624,
+    "tau_B": 23.779385171790235,
+    "dev_A": 3.980509057555607,
+    "dev_B": 3.0304042664051245,
+    "A_ok": false,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 0,
+    "alpha_good": 0,
+    "heater": "electric",
+    "brems": 0,
+    "good_as_radiation": 0,
+    "tau_A": 8.541573033707865,
+    "tau_B": 11.651898734177214,
+    "dev_A": 1.440449438202247,
+    "dev_B": 0.9748980905385107,
+    "A_ok": false,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 0,
+    "alpha_good": 0,
+    "heater": "none",
+    "brems": 0,
+    "good_as_radiation": 1,
+    "tau_A": Infinity,
+    "tau_B": Infinity,
+    "dev_A": Infinity,
+    "dev_B": Infinity,
+    "A_ok": false,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 0,
+    "alpha_good": 0,
+    "heater": "plasma",
+    "brems": 0,
+    "good_as_radiation": 1,
+    "tau_A": 22.163265306122447,
+    "tau_B": 30.22988505747126,
+    "dev_A": 5.332361516034985,
+    "dev_B": 4.12370933177479,
+    "A_ok": false,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 0,
+    "alpha_good": 0,
+    "heater": "eta_h_scaled",
+    "brems": 0,
+    "good_as_radiation": 1,
+    "tau_A": 48.69955156950673,
+    "tau_B": 66.4141414141414,
+    "dev_A": 12.914157591287637,
+    "dev_B": 10.256634137990067,
+    "A_ok": false,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 0,
+    "alpha_good": 0,
+    "heater": "electric",
+    "brems": 0,
+    "good_as_radiation": 1,
+    "tau_A": 12.462295081967214,
+    "tau_B": 16.999076638965832,
+    "dev_A": 2.5606557377049186,
+    "dev_B": 1.8811994303331918,
+    "A_ok": false,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 0,
+    "alpha_good": 0,
+    "heater": "none",
+    "brems": 1,
+    "good_as_radiation": 0,
+    "tau_A": Infinity,
+    "tau_B": Infinity,
+    "dev_A": Infinity,
+    "dev_B": Infinity,
+    "A_ok": false,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 0,
+    "alpha_good": 0,
+    "heater": "plasma",
+    "brems": 1,
+    "good_as_radiation": 0,
+    "tau_A": 23.608695652173914,
+    "tau_B": 41.74603174603174,
+    "dev_A": 5.745341614906833,
+    "dev_B": 6.075598601022328,
+    "A_ok": false,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 0,
+    "alpha_good": 0,
+    "heater": "eta_h_scaled",
+    "brems": 1,
+    "good_as_radiation": 0,
+    "tau_A": 56.26943005181348,
+    "tau_B": 168.58974358974353,
+    "dev_A": 15.076980014803851,
+    "dev_B": 27.574532811820937,
+    "A_ok": false,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 0,
+    "alpha_good": 0,
+    "heater": "electric",
+    "brems": 1,
+    "good_as_radiation": 0,
+    "tau_A": 12.906621392190154,
+    "tau_B": 20.12021857923497,
+    "dev_A": 2.6876061120543295,
+    "dev_B": 2.410206538853384,
+    "A_ok": false,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 0,
+    "alpha_good": 0,
+    "heater": "none",
+    "brems": 1,
+    "good_as_radiation": 1,
+    "tau_A": Infinity,
+    "tau_B": Infinity,
+    "dev_A": Infinity,
+    "dev_B": Infinity,
+    "A_ok": false,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 0,
+    "alpha_good": 0,
+    "heater": "plasma",
+    "brems": 1,
+    "good_as_radiation": 1,
+    "tau_A": 181.0,
+    "tau_B": Infinity,
+    "dev_A": 50.714285714285715,
+    "dev_B": Infinity,
+    "A_ok": false,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 0,
+    "alpha_good": 0,
+    "heater": "eta_h_scaled",
+    "brems": 1,
+    "good_as_radiation": 1,
+    "tau_A": Infinity,
+    "tau_B": Infinity,
+    "dev_A": Infinity,
+    "dev_B": Infinity,
+    "A_ok": false,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 0,
+    "alpha_good": 0,
+    "heater": "electric",
+    "brems": 1,
+    "good_as_radiation": 1,
+    "tau_A": 24.601941747572816,
+    "tau_B": 44.043062200956925,
+    "dev_A": 6.029126213592233,
+    "dev_B": 6.46492579677236,
+    "A_ok": false,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 0,
+    "alpha_good": 1,
+    "heater": "none",
+    "brems": 0,
+    "good_as_radiation": 0,
+    "tau_A": 27.15,
+    "tau_B": 37.04225352112676,
+    "dev_A": 6.757142857142857,
+    "dev_B": 5.278348054428264,
+    "A_ok": false,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 0,
+    "alpha_good": 1,
+    "heater": "plasma",
+    "brems": 0,
+    "good_as_radiation": 0,
+    "tau_A": 8.418604651162791,
+    "tau_B": 11.484716157205241,
+    "dev_A": 1.4053156146179404,
+    "dev_B": 0.9465620605432612,
+    "A_ok": false,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 0,
+    "alpha_good": 1,
+    "heater": "eta_h_scaled",
+    "brems": 0,
+    "good_as_radiation": 0,
+    "tau_A": 10.6158357771261,
+    "tau_B": 14.482378854625551,
+    "dev_A": 2.0330959363217427,
+    "dev_B": 1.4546404838348392,
+    "A_ok": false,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 0,
+    "alpha_good": 1,
+    "heater": "electric",
+    "brems": 0,
+    "good_as_radiation": 0,
+    "tau_A": 6.4974358974358974,
+    "tau_B": 8.863745787193068,
+    "dev_A": 0.8564102564102565,
+    "dev_B": 0.5023297944395029,
+    "A_ok": false,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 0,
+    "alpha_good": 1,
+    "heater": "none",
+    "brems": 0,
+    "good_as_radiation": 1,
+    "tau_A": Infinity,
+    "tau_B": Infinity,
+    "dev_A": Infinity,
+    "dev_B": Infinity,
+    "A_ok": false,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 0,
+    "alpha_good": 1,
+    "heater": "plasma",
+    "brems": 0,
+    "good_as_radiation": 1,
+    "tau_A": 12.202247191011235,
+    "tau_B": 16.645569620253166,
+    "dev_A": 2.4863563402889244,
+    "dev_B": 1.8212829864835873,
+    "A_ok": false,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 0,
+    "alpha_good": 1,
+    "heater": "eta_h_scaled",
+    "brems": 0,
+    "good_as_radiation": 1,
+    "tau_A": 17.431781701444624,
+    "tau_B": 23.779385171790235,
+    "dev_A": 3.980509057555607,
+    "dev_B": 3.0304042664051245,
+    "A_ok": false,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 0,
+    "alpha_good": 1,
+    "heater": "electric",
+    "brems": 0,
+    "good_as_radiation": 1,
+    "tau_A": 8.541573033707865,
+    "tau_B": 11.651898734177216,
+    "dev_A": 1.440449438202247,
+    "dev_B": 0.9748980905385112,
+    "A_ok": false,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 0,
+    "alpha_good": 1,
+    "heater": "none",
+    "brems": 1,
+    "good_as_radiation": 0,
+    "tau_A": Infinity,
+    "tau_B": Infinity,
+    "dev_A": Infinity,
+    "dev_B": Infinity,
+    "A_ok": false,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 0,
+    "alpha_good": 1,
+    "heater": "plasma",
+    "brems": 1,
+    "good_as_radiation": 0,
+    "tau_A": 12.627906976744185,
+    "tau_B": 19.62686567164179,
+    "dev_A": 2.60797342192691,
+    "dev_B": 2.326587401973185,
+    "A_ok": false,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 0,
+    "alpha_good": 1,
+    "heater": "eta_h_scaled",
+    "brems": 1,
+    "good_as_radiation": 0,
+    "tau_A": 18.313659359190556,
+    "tau_B": 30.369515011547342,
+    "dev_A": 4.232474102625873,
+    "dev_B": 4.14737542568599,
+    "A_ok": false,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 0,
+    "alpha_good": 1,
+    "heater": "electric",
+    "brems": 1,
+    "good_as_radiation": 0,
+    "tau_A": 8.747986191024166,
+    "tau_B": 13.038243626062323,
+    "dev_A": 1.4994246260069048,
+    "dev_B": 1.2098718010275125,
+    "A_ok": false,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 0,
+    "alpha_good": 1,
+    "heater": "none",
+    "brems": 1,
+    "good_as_radiation": 1,
+    "tau_A": Infinity,
+    "tau_B": Infinity,
+    "dev_A": Infinity,
+    "dev_B": Infinity,
+    "A_ok": false,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 0,
+    "alpha_good": 1,
+    "heater": "plasma",
+    "brems": 1,
+    "good_as_radiation": 1,
+    "tau_A": 23.608695652173914,
+    "tau_B": 41.746031746031754,
+    "dev_A": 5.745341614906833,
+    "dev_B": 6.075598601022331,
+    "A_ok": false,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 0,
+    "alpha_good": 1,
+    "heater": "eta_h_scaled",
+    "brems": 1,
+    "good_as_radiation": 1,
+    "tau_A": 56.26943005181348,
+    "tau_B": 168.58974358974353,
+    "dev_A": 15.076980014803851,
+    "dev_B": 27.574532811820937,
+    "A_ok": false,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 0,
+    "alpha_good": 1,
+    "heater": "electric",
+    "brems": 1,
+    "good_as_radiation": 1,
+    "tau_A": 12.906621392190154,
+    "tau_B": 20.120218579234972,
+    "dev_A": 2.6876061120543295,
+    "dev_B": 2.410206538853385,
+    "A_ok": false,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 1,
+    "alpha_good": 0,
+    "heater": "none",
+    "brems": 0,
+    "good_as_radiation": 0,
+    "tau_A": 4.8053097345132745,
+    "tau_B": 6.54228855721393,
+    "dev_A": 0.37294563843236417,
+    "dev_B": 0.10886246732439497,
+    "A_ok": false,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 1,
+    "alpha_good": 0,
+    "heater": "plasma",
+    "brems": 0,
+    "good_as_radiation": 0,
+    "tau_A": 3.447619047619048,
+    "tau_B": 4.696428571428571,
+    "dev_A": -0.014965986394557818,
+    "dev_B": -0.20399515738498797,
+    "A_ok": true,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 1,
+    "alpha_good": 0,
+    "heater": "eta_h_scaled",
+    "brems": 0,
+    "good_as_radiation": 0,
+    "tau_A": 3.7669094693028096,
+    "tau_B": 5.130706203667576,
+    "dev_A": 0.07625984837223121,
+    "dev_B": -0.13038877903939394,
+    "A_ok": false,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 1,
+    "alpha_good": 0,
+    "heater": "electric",
+    "brems": 0,
+    "good_as_radiation": 0,
+    "tau_A": 3.075242718446602,
+    "tau_B": 4.189804278561675,
+    "dev_A": -0.12135922330097082,
+    "dev_B": -0.2898636815997162,
+    "A_ok": false,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 1,
+    "alpha_good": 0,
+    "heater": "none",
+    "brems": 0,
+    "good_as_radiation": 1,
+    "tau_A": 5.838709677419355,
+    "tau_B": 7.945619335347431,
+    "dev_A": 0.6682027649769586,
+    "dev_B": 0.3467151415843104,
+    "A_ok": false,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 1,
+    "alpha_good": 0,
+    "heater": "plasma",
+    "brems": 0,
+    "good_as_radiation": 1,
+    "tau_A": 3.949090909090909,
+    "tau_B": 5.378323108384458,
+    "dev_A": 0.12831168831168838,
+    "dev_B": -0.08841981213822758,
+    "A_ok": false,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 1,
+    "alpha_good": 0,
+    "heater": "eta_h_scaled",
+    "brems": 0,
+    "good_as_radiation": 1,
+    "tau_A": 4.373741441804269,
+    "tau_B": 5.955615942028985,
+    "dev_A": 0.2496404119440767,
+    "dev_B": 0.009426430852370382,
+    "A_ok": false,
+    "B_ok": true
+   },
+   {
+    "alpha_bad": 1,
+    "alpha_good": 0,
+    "heater": "electric",
+    "brems": 0,
+    "good_as_radiation": 1,
+    "tau_A": 3.4680656934306575,
+    "tau_B": 4.724146779574031,
+    "dev_A": -0.009124087591240726,
+    "dev_B": -0.19929715600440157,
+    "A_ok": true,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 1,
+    "alpha_good": 0,
+    "heater": "none",
+    "brems": 1,
+    "good_as_radiation": 0,
+    "tau_A": 5.934426229508197,
+    "tau_B": 8.566775244299674,
+    "dev_A": 0.6955503512880561,
+    "dev_B": 0.45199580411858875,
+    "A_ok": false,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 1,
+    "alpha_good": 0,
+    "heater": "plasma",
+    "brems": 1,
+    "good_as_radiation": 0,
+    "tau_A": 3.9926470588235294,
+    "tau_B": 5.655913978494624,
+    "dev_A": 0.14075630252100835,
+    "dev_B": -0.041370512119555336,
+    "A_ok": false,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 1,
+    "alpha_good": 0,
+    "heater": "eta_h_scaled",
+    "brems": 1,
+    "good_as_radiation": 0,
+    "tau_A": 4.427231960864248,
+    "tau_B": 6.297892720306512,
+    "dev_A": 0.264923417389785,
+    "dev_B": 0.06743944411974767,
+    "A_ok": false,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 1,
+    "alpha_good": 0,
+    "heater": "electric",
+    "brems": 1,
+    "good_as_radiation": 0,
+    "tau_A": 3.5016121602947954,
+    "tau_B": 4.936980423706087,
+    "dev_A": 0.00046061722708445885,
+    "dev_B": -0.16322365699896835,
+    "A_ok": true,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 1,
+    "alpha_good": 0,
+    "heater": "none",
+    "brems": 1,
+    "good_as_radiation": 1,
+    "tau_A": 7.594405594405594,
+    "tau_B": 11.14406779661017,
+    "dev_A": 1.1698301698301696,
+    "dev_B": 0.88882505027291,
+    "A_ok": false,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 1,
+    "alpha_good": 0,
+    "heater": "plasma",
+    "brems": 1,
+    "good_as_radiation": 1,
+    "tau_A": 4.681034482758621,
+    "tau_B": 6.675126903553299,
+    "dev_A": 0.3374384236453203,
+    "dev_B": 0.13137744128022022,
+    "A_ok": false,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 1,
+    "alpha_good": 0,
+    "heater": "eta_h_scaled",
+    "brems": 1,
+    "good_as_radiation": 1,
+    "tau_A": 5.2898197759376515,
+    "tau_B": 7.587997691863819,
+    "dev_A": 0.511377078839329,
+    "dev_B": 0.28610130370573206,
+    "A_ok": false,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 1,
+    "alpha_good": 0,
+    "heater": "electric",
+    "brems": 1,
+    "good_as_radiation": 1,
+    "tau_A": 4.02009518773136,
+    "tau_B": 5.696163366336633,
+    "dev_A": 0.14859862506610289,
+    "dev_B": -0.03454858197684185,
+    "A_ok": false,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 1,
+    "alpha_good": 1,
+    "heater": "none",
+    "brems": 0,
+    "good_as_radiation": 0,
+    "tau_A": 4.082706766917293,
+    "tau_B": 5.560253699788583,
+    "dev_A": 0.16648764769065516,
+    "dev_B": -0.05758411867990121,
+    "A_ok": false,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 1,
+    "alpha_good": 1,
+    "heater": "plasma",
+    "brems": 0,
+    "good_as_radiation": 0,
+    "tau_A": 3.0591549295774647,
+    "tau_B": 4.167987321711569,
+    "dev_A": -0.1259557344064387,
+    "dev_B": -0.2935614708963443,
+    "A_ok": false,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 1,
+    "alpha_good": 1,
+    "heater": "eta_h_scaled",
+    "brems": 0,
+    "good_as_radiation": 0,
+    "tau_A": 3.3079500456899176,
+    "tau_B": 4.506511309115832,
+    "dev_A": -0.054871415517166455,
+    "dev_B": -0.2361845238786725,
+    "A_ok": false,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 1,
+    "alpha_good": 1,
+    "heater": "electric",
+    "brems": 0,
+    "good_as_radiation": 0,
+    "tau_A": 2.762354651162791,
+    "tau_B": 3.7640564301778774,
+    "dev_A": -0.2107558139534883,
+    "dev_B": -0.36202433386815647,
+    "A_ok": false,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 1,
+    "alpha_good": 1,
+    "heater": "none",
+    "brems": 0,
+    "good_as_radiation": 1,
+    "tau_A": 4.8053097345132745,
+    "tau_B": 6.54228855721393,
+    "dev_A": 0.37294563843236417,
+    "dev_B": 0.10886246732439497,
+    "A_ok": false,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 1,
+    "alpha_good": 1,
+    "heater": "plasma",
+    "brems": 0,
+    "good_as_radiation": 1,
+    "tau_A": 3.447619047619048,
+    "tau_B": 4.696428571428571,
+    "dev_A": -0.014965986394557818,
+    "dev_B": -0.20399515738498797,
+    "A_ok": true,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 1,
+    "alpha_good": 1,
+    "heater": "eta_h_scaled",
+    "brems": 0,
+    "good_as_radiation": 1,
+    "tau_A": 3.7669094693028096,
+    "tau_B": 5.130706203667576,
+    "dev_A": 0.07625984837223121,
+    "dev_B": -0.13038877903939394,
+    "A_ok": false,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 1,
+    "alpha_good": 1,
+    "heater": "electric",
+    "brems": 0,
+    "good_as_radiation": 1,
+    "tau_A": 3.075242718446602,
+    "tau_B": 4.189804278561675,
+    "dev_A": -0.12135922330097082,
+    "dev_B": -0.2898636815997162,
+    "A_ok": false,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 1,
+    "alpha_good": 1,
+    "heater": "none",
+    "brems": 1,
+    "good_as_radiation": 0,
+    "tau_A": 4.869955156950673,
+    "tau_B": 6.957671957671957,
+    "dev_A": 0.3914157591287637,
+    "dev_B": 0.1792664335037215,
+    "A_ok": false,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 1,
+    "alpha_good": 1,
+    "heater": "plasma",
+    "brems": 1,
+    "good_as_radiation": 0,
+    "tau_A": 3.480769230769231,
+    "tau_B": 4.906716417910447,
+    "dev_A": -0.005494505494505475,
+    "dev_B": -0.168353149506704,
+    "A_ok": true,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 1,
+    "alpha_good": 1,
+    "heater": "eta_h_scaled",
+    "brems": 1,
+    "good_as_radiation": 0,
+    "tau_A": 3.8065194532071502,
+    "tau_B": 5.382726156365124,
+    "dev_A": 0.08757698663061442,
+    "dev_B": -0.08767353281947055,
+    "A_ok": false,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 1,
+    "alpha_good": 1,
+    "heater": "electric",
+    "brems": 1,
+    "good_as_radiation": 0,
+    "tau_A": 3.101591187270502,
+    "tau_B": 4.356365357311878,
+    "dev_A": -0.11383108935128505,
+    "dev_B": -0.2616329902861224,
+    "A_ok": false,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 1,
+    "alpha_good": 1,
+    "heater": "none",
+    "brems": 1,
+    "good_as_radiation": 1,
+    "tau_A": 5.934426229508197,
+    "tau_B": 8.566775244299674,
+    "dev_A": 0.6955503512880561,
+    "dev_B": 0.45199580411858875,
+    "A_ok": false,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 1,
+    "alpha_good": 1,
+    "heater": "plasma",
+    "brems": 1,
+    "good_as_radiation": 1,
+    "tau_A": 3.9926470588235294,
+    "tau_B": 5.655913978494623,
+    "dev_A": 0.14075630252100835,
+    "dev_B": -0.04137051211955545,
+    "A_ok": false,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 1,
+    "alpha_good": 1,
+    "heater": "eta_h_scaled",
+    "brems": 1,
+    "good_as_radiation": 1,
+    "tau_A": 4.427231960864248,
+    "tau_B": 6.297892720306512,
+    "dev_A": 0.264923417389785,
+    "dev_B": 0.06743944411974767,
+    "A_ok": false,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 1,
+    "alpha_good": 1,
+    "heater": "electric",
+    "brems": 1,
+    "good_as_radiation": 1,
+    "tau_A": 3.5016121602947954,
+    "tau_B": 4.936980423706086,
+    "dev_A": 0.00046061722708445885,
+    "dev_B": -0.16322365699896846,
+    "A_ok": true,
+    "B_ok": false
+   }
+  ],
+  "conventions_A_ok": [
+   {
+    "alpha_bad": 1,
+    "alpha_good": 0,
+    "heater": "plasma",
+    "brems": 0,
+    "good_as_radiation": 0,
+    "tau_A": 3.447619047619048,
+    "tau_B": 4.696428571428571,
+    "dev_A": -0.014965986394557818,
+    "dev_B": -0.20399515738498797,
+    "A_ok": true,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 1,
+    "alpha_good": 0,
+    "heater": "electric",
+    "brems": 0,
+    "good_as_radiation": 1,
+    "tau_A": 3.4680656934306575,
+    "tau_B": 4.724146779574031,
+    "dev_A": -0.009124087591240726,
+    "dev_B": -0.19929715600440157,
+    "A_ok": true,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 1,
+    "alpha_good": 0,
+    "heater": "electric",
+    "brems": 1,
+    "good_as_radiation": 0,
+    "tau_A": 3.5016121602947954,
+    "tau_B": 4.936980423706087,
+    "dev_A": 0.00046061722708445885,
+    "dev_B": -0.16322365699896835,
+    "A_ok": true,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 1,
+    "alpha_good": 1,
+    "heater": "plasma",
+    "brems": 0,
+    "good_as_radiation": 1,
+    "tau_A": 3.447619047619048,
+    "tau_B": 4.696428571428571,
+    "dev_A": -0.014965986394557818,
+    "dev_B": -0.20399515738498797,
+    "A_ok": true,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 1,
+    "alpha_good": 1,
+    "heater": "plasma",
+    "brems": 1,
+    "good_as_radiation": 0,
+    "tau_A": 3.480769230769231,
+    "tau_B": 4.906716417910447,
+    "dev_A": -0.005494505494505475,
+    "dev_B": -0.168353149506704,
+    "A_ok": true,
+    "B_ok": false
+   },
+   {
+    "alpha_bad": 1,
+    "alpha_good": 1,
+    "heater": "electric",
+    "brems": 1,
+    "good_as_radiation": 1,
+    "tau_A": 3.5016121602947954,
+    "tau_B": 4.936980423706086,
+    "dev_A": 0.00046061722708445885,
+    "dev_B": -0.16322365699896846,
+    "A_ok": true,
+    "B_ok": false
+   }
+  ],
+  "conventions_B_ok": [
+   {
+    "alpha_bad": 1,
+    "alpha_good": 0,
+    "heater": "eta_h_scaled",
+    "brems": 0,
+    "good_as_radiation": 1,
+    "tau_A": 4.373741441804269,
+    "tau_B": 5.955615942028985,
+    "dev_A": 0.2496404119440767,
+    "dev_B": 0.009426430852370382,
+    "A_ok": false,
+    "B_ok": true
+   }
+  ],
+  "conventions_both_ok": [],
+  "named": {
+   "eq9_table9": {
+    "A": 3.9926470588235294,
+    "B": 5.655913978494623
+   },
+   "drop_good_curvature_radiation": {
+    "A": 3.480769230769231,
+    "B": 4.906716417910447
+   },
+   "heater_wall_power_as_plasma_power": {
+    "A": 3.5009671179883948,
+    "B": 4.934333958724202
+   },
+   "no_auxiliary": {
+    "A": 5.934426229508197,
+    "B": 8.566775244299674
+   },
+   "auxiliary_times_eta_aux": {
+    "A": 4.427231960864248,
+    "B": 6.297892720306512
+   }
+  },
+  "source": "Fusion Eng. Des. 230 (2026) 115864, journal version",
+  "changes_from_v1": [
+   {
+    "key": "cm_kW",
+    "v1": [
+     16.4,
+     9.97
+    ],
+    "journal": [
+     18.4,
+     12.0
+    ],
+    "v1_line": 2371,
+    "journal_raw_line": 823,
+    "journal_extract_line": 1513
+   },
+   {
+    "key": "cryo_MW",
+    "v1": [
+     -1.31,
+     -0.798
+    ],
+    "journal": [
+     -1.47,
+     -0.96
+    ],
+    "v1_line": 2380,
+    "journal_raw_line": 832,
+    "journal_extract_line": 1528
+   },
+   {
+    "key": "net",
+    "v1": [
+     208.0,
+     74.5
+    ],
+    "journal": [
+     208.0,
+     74.4
+    ],
+    "v1_line": 2382,
+    "journal_raw_line": 834,
+    "journal_extract_line": 1530
+   },
+   {
+    "key": "net_t5",
+    "v1": [
+     208.0,
+     74.5
+    ],
+    "journal": [
+     208.0,
+     74.4
+    ],
+    "v1_line": 1611,
+    "journal_raw_line": 415,
+    "journal_extract_line": 1070
+   },
+   {
+    "key": "P_kappa_kW",
+    "v1": 1.0,
+    "journal": 3.0,
+    "v1_line": 1442,
+    "journal_raw_line": 131,
+    "journal_extract_line": 864
+   }
+  ],
+  "cpu_s": 0.28125
+ },
+ "helion": {
+  "label": "fixed-state slices at 20 T, beta 1, n_D = n_He3; not a pulse result",
+  "grid": [
+   {
+    "Ti": 10.0,
+    "Te": 1.0,
+    "n": 4.3189870502319615e+22,
+    "n_e": 1.2956961150695885e+23,
+    "charged_W_m3": 1584749042.605841,
+    "n_ion_term": 220494730.0496867,
+    "brems_nonrel": 14941572961.197178,
+    "brems_rel": 15036276460.3307,
+    "ratio_charged_brems": 0.10539504556109942,
+    "exchange": {
+     "lnL": 11.206257942871456,
+     "P_ie_W_m3": 24817216797641.285,
+     "cgs_W_m3": 25164091087659.223,
+     "rel_dev": -0.013784495089037785,
+     "U_e_J_m3": 31139010.60493605,
+     "clock_s": 1.2547341975872012e-06
+    },
+    "exchange_lnL15": {
+     "lnL": 15.0,
+     "P_ie_W_m3": 33218783099796.56,
+     "cgs_W_m3": 33683087453381.31,
+     "rel_dev": -0.01378449508903734,
+     "U_e_J_m3": 31139010.60493605,
+     "clock_s": 9.373916711936011e-07
+    },
+    "tau_n_eq28_s": 0.018514999999999993,
+    "bh_valid": true
+   },
+   {
+    "Ti": 10.0,
+    "Te": 3.0,
+    "n": 3.4254035225977622e+22,
+    "n_e": 1.0276210567793286e+23,
+    "charged_W_m3": 996827875.7889296,
+    "n_ion_term": 138694069.1989111,
+    "brems_nonrel": 16278583946.248945,
+    "brems_rel": 16486714206.626595,
+    "ratio_charged_brems": 0.0604624950305907,
+    "exchange": {
+     "lnL": 12.420771038568228,
+     "P_ie_W_m3": 2595188557308.1543,
+     "cgs_W_m3": 2626047121371.0054,
+     "rel_dev": -0.011750955956472131,
+     "U_e_J_m3": 74089370.06002022,
+     "clock_s": 2.8548742576481237e-05
+    },
+    "exchange_lnL15": {
+     "lnL": 15.0,
+     "P_ie_W_m3": 3134091131600.9263,
+     "cgs_W_m3": 3171357615260.0713,
+     "rel_dev": -0.011750955956472575,
+     "U_e_J_m3": 74089370.06002022,
+     "clock_s": 2.3639826332099858e-05
+    },
+    "tau_n_eq28_s": 0.029435,
+    "bh_valid": true
+   },
+   {
+    "Ti": 10.0,
+    "Te": 10.0,
+    "n": 1.9867340431067024e+22,
+    "n_e": 5.960202129320107e+22,
+    "charged_W_m3": 335332897.415396,
+    "n_ion_term": 46656684.87851371,
+    "brems_nonrel": 9997973544.236395,
+    "brems_rel": 10379036299.105808,
+    "ratio_charged_brems": 0.03230867372959146,
+    "exchange": null,
+    "exchange_lnL15": null,
+    "tau_n_eq28_s": 0.0875,
+    "bh_valid": true
+   },
+   {
+    "Ti": 30.0,
+    "Te": 3.0,
+    "n": 1.4396623500773205e+22,
+    "n_e": 4.3189870502319615e+22,
+    "charged_W_m3": 8669328550.193811,
+    "n_ion_term": 214401077.14450714,
+    "brems_nonrel": 2875507057.0878744,
+    "brems_rel": 2912271927.698588,
+    "ratio_charged_brems": 2.9768266032233868,
+    "exchange": {
+     "lnL": 12.854176375873621,
+     "P_ie_W_m3": 1826137932755.0554,
+     "cgs_W_m3": 1851662160716.0017,
+     "rel_dev": -0.013784495089037452,
+     "U_e_J_m3": 31139010.60493605,
+     "clock_s": 1.7051839319693275e-05
+    },
+    "exchange_lnL15": {
+     "lnL": 15.0,
+     "P_ie_W_m3": 2130985929424.37,
+     "cgs_W_m3": 2160771067594.1562,
+     "rel_dev": -0.013784495089037563,
+     "U_e_J_m3": 31139010.60493605,
+     "clock_s": 1.4612490009892949e-05
+    },
+    "tau_n_eq28_s": 0.018514999999999993,
+    "bh_valid": true
+   },
+   {
+    "Ti": 30.0,
+    "Te": 9.0,
+    "n": 1.141801174199254e+22,
+    "n_e": 3.4254035225977622e+22,
+    "charged_W_m3": 5453121050.003003,
+    "n_ion_term": 134861081.81860197,
+    "brems_nonrel": 3132814941.130917,
+    "brems_rel": 3240282766.05938,
+    "ratio_charged_brems": 1.6829151786140975,
+    "exchange": {
+     "lnL": 14.068689471570393,
+     "P_ie_W_m3": 188569247735.50323,
+     "cgs_W_m3": 190811464855.0043,
+     "rel_dev": -0.01175095595647202,
+     "U_e_J_m3": 74089370.06002022,
+     "clock_s": 0.0003929027184959751
+    },
+    "exchange_lnL15": {
+     "lnL": 15.0,
+     "P_ie_W_m3": 201052039832.73486,
+     "cgs_W_m3": 203442685874.1079,
+     "rel_dev": -0.011750955956472131,
+     "U_e_J_m3": 74089370.06002022,
+     "clock_s": 0.0003685084226037141
+    },
+    "tau_n_eq28_s": 0.029435,
+    "bh_valid": true
+   },
+   {
+    "Ti": 30.0,
+    "Te": 30.0,
+    "n": 6.622446810355674e+21,
+    "n_e": 1.9867340431067024e+22,
+    "charged_W_m3": 1834429921.2210102,
+    "n_ion_term": 45367267.92377771,
+    "brems_nonrel": 1924110905.7052133,
+    "brems_rel": 2161465439.7902308,
+    "ratio_charged_brems": 0.8486973177785534,
+    "exchange": null,
+    "exchange_lnL15": null,
+    "tau_n_eq28_s": 0.0875,
+    "bh_valid": true
+   },
+   {
+    "Ti": 50.0,
+    "Te": 5.0,
+    "n": 8.637974100463923e+21,
+    "n_e": 2.591392230139177e+22,
+    "charged_W_m3": 12442640324.22826,
+    "n_ion_term": 165917438.626471,
+    "brems_nonrel": 1336414913.2803884,
+    "brems_rel": 1362694627.1042836,
+    "ratio_charged_brems": 9.130908772032647,
+    "exchange": {
+     "lnL": 13.620414811522606,
+     "P_ie_W_m3": 539582409725.1603,
+     "cgs_W_m3": 547124241140.25165,
+     "rel_dev": -0.013784495089037896,
+     "U_e_J_m3": 31139010.60493604,
+     "clock_s": 5.770946206492701e-05
+    },
+    "exchange_lnL15": {
+     "lnL": 15.0,
+     "P_ie_W_m3": 594235657127.7301,
+     "cgs_W_m3": 602541385902.6473,
+     "rel_dev": -0.013784495089038118,
+     "U_e_J_m3": 31139010.60493604,
+     "clock_s": 5.240178745827559e-05
+    },
+    "tau_n_eq28_s": 0.018514999999999993,
+    "bh_valid": true
+   },
+   {
+    "Ti": 50.0,
+    "Te": 15.0,
+    "n": 6.850807045195525e+21,
+    "n_e": 2.0552421135586576e+22,
+    "charged_W_m3": 7826583509.532402,
+    "n_ion_term": 104364239.04090744,
+    "brems_nonrel": 1456000811.2499778,
+    "brems_rel": 1540324001.776511,
+    "ratio_charged_brems": 5.081128061697229,
+    "exchange": {
+     "lnL": 14.834927907219377,
+     "P_ie_W_m3": 55447349495.98642,
+     "cgs_W_m3": 56106656343.544334,
+     "rel_dev": -0.011750955956472242,
+     "U_e_J_m3": 74089370.06002025,
+     "clock_s": 0.0013362112117799832
+    },
+    "exchange_lnL15": {
+     "lnL": 15.0,
+     "P_ie_W_m3": 56064326543.51133,
+     "cgs_W_m3": 56730969669.465164,
+     "rel_dev": -0.01175095595647202,
+     "U_e_J_m3": 74089370.06002025,
+     "clock_s": 0.0013215064663716196
+    },
+    "tau_n_eq28_s": 0.029435,
+    "bh_valid": true
+   },
+   {
+    "Ti": 50.0,
+    "Te": 50.0,
+    "n": 3.9734680862134045e+21,
+    "n_e": 1.1920404258640213e+22,
+    "charged_W_m3": 2632862692.6067,
+    "n_ion_term": 35108130.01336126,
+    "brems_nonrel": 894245939.286283,
+    "brems_rel": 1092559783.8221002,
+    "ratio_charged_brems": 2.409811098296297,
+    "exchange": null,
+    "exchange_lnL15": null,
+    "tau_n_eq28_s": 0.0875,
+    "bh_valid": true
+   },
+   {
+    "Ti": 70.0,
+    "Te": 7.0,
+    "n": 6.169981500331373e+21,
+    "n_e": 1.8509944500994118e+22,
+    "charged_W_m3": 12333750427.286009,
+    "n_ion_term": 131580283.64420539,
+    "brems_nonrel": 806769107.1725441,
+    "brems_rel": 828435200.9344398,
+    "ratio_charged_brems": 14.888008637699196,
+    "exchange": {
+     "lnL": 14.125123166454426,
+     "P_ie_W_m3": 241290155478.1189,
+     "cgs_W_m3": 244662707366.28012,
+     "rel_dev": -0.013784495089038007,
+     "U_e_J_m3": 31139010.60493604,
+     "clock_s": 0.0001290521386719395
+    },
+    "exchange_lnL15": {
+     "lnL": 15.0,
+     "P_ie_W_m3": 256235098945.35553,
+     "cgs_W_m3": 259816538747.7751,
+     "rel_dev": -0.013784495089038007,
+     "U_e_J_m3": 31139010.60493604,
+     "clock_s": 0.00012152515690903344
+    },
+    "tau_n_eq28_s": 0.018514999999999993,
+    "bh_valid": true
+   },
+   {
+    "Ti": 70.0,
+    "Te": 21.0,
+    "n": 4.893433603711089e+21,
+    "n_e": 1.4680300811133267e+22,
+    "charged_W_m3": 7758090340.112124,
+    "n_ion_term": 82765719.43850729,
+    "brems_nonrel": 878960914.6543502,
+    "brems_rel": 952004535.2882035,
+    "ratio_charged_brems": 8.149215736418201,
+    "exchange": {
+     "lnL": 15.339636262151197,
+     "P_ie_W_m3": 24722382590.434204,
+     "cgs_W_m3": 25016348601.03675,
+     "rel_dev": -0.011750955956472575,
+     "U_e_J_m3": 74089370.06002025,
+     "clock_s": 0.002996853955681745
+    },
+    "exchange_lnL15": {
+     "lnL": 15.0,
+     "P_ie_W_m3": 24175002100.376266,
+     "cgs_W_m3": 24462459383.174946,
+     "rel_dev": -0.011750955956472242,
+     "U_e_J_m3": 74089370.06002025,
+     "clock_s": 0.0030647099740631297
+    },
+    "tau_n_eq28_s": 0.029435,
+    "bh_valid": true
+   },
+   {
+    "Ti": 70.0,
+    "Te": 70.0,
+    "n": 2.838191490152432e+21,
+    "n_e": 8.514574470457296e+21,
+    "charged_W_m3": 2609821590.413719,
+    "n_ion_term": 27842388.019113865,
+    "brems_nonrel": 539839828.8296436,
+    "brems_rel": 718436452.0240375,
+    "ratio_charged_brems": 3.6326408314348724,
+    "exchange": null,
+    "exchange_lnL15": null,
+    "tau_n_eq28_s": 0.0875,
+    "bh_valid": true
+   }
+  ],
+  "bh_gate": {
+   "dev": {
+    "10": {
+     "DHe3": 3.446294602849065e-05,
+     "DDp": 4.657674557684288e-05,
+     "DDn": -5.741410231530075e-05
+    },
+    "30": {
+     "DHe3": -0.0001976175919226053,
+     "DDp": 5.345061710548826e-05,
+     "DDn": -7.789360695631409e-05
+    },
+    "50": {
+     "DHe3": -2.4495977874683383e-05,
+     "DDp": 3.309781877214313e-05,
+     "DDn": -1.8772317082027534e-05
+    }
+   },
+   "max_abs": 0.0001976175919226053
+  },
+  "t240_gate": {
+   "t240": 0.0004328327642282103,
+   "integrated": 0.00043283276422823036,
+   "rel_dev": 4.6407322429331543e-14
+  },
+  "table1": {
+   "brems_10": [
+    12000000000.0,
+    12000000000.0
+   ],
+   "fusion_10": [
+    8000000000.0,
+    2200000000.0
+   ],
+   "fusion_50": [
+    140000000000.0,
+    16000000000.0
+   ]
+  },
+  "variants": {
+   "baseline": {
+    "fusion_10": 1584749042.605841,
+    "fusion_50": 12442640324.22826,
+    "brems_10_nonrel": 14941572961.197178,
+    "brems_10_rel": 15036276460.3307,
+    "fusion_10_vs_KM": -0.8019063696742699,
+    "fusion_10_vs_Nicolas": -0.2796595260882542,
+    "fusion_50_vs_KM": -0.9111239976840838,
+    "fusion_50_vs_Nicolas": -0.2223349797357338,
+    "brems_10_vs_KM": 0.2530230383608916,
+    "brems_10_vs_Nicolas": 0.2530230383608916
+   },
+   "Te_zero_in_pressure": {
+    "fusion_10": 2095830608.846225,
+    "fusion_50": 16455391828.791878,
+    "brems_10_nonrel": 19760230241.18327,
+    "brems_10_rel": 19885475618.78735,
+    "fusion_10_vs_KM": -0.738021173894222,
+    "fusion_10_vs_Nicolas": -0.047349723251715936,
+    "fusion_50_vs_KM": -0.8824614869372008,
+    "fusion_50_vs_Nicolas": 0.028461989299492396,
+    "brems_10_vs_KM": 0.6571229682322792,
+    "brems_10_vs_Nicolas": 0.6571229682322792
+   },
+   "DD_without_half": {
+    "fusion_10": 2006702125.0895767,
+    "fusion_50": 12735162099.144314,
+    "brems_10_nonrel": 14941572961.197178,
+    "brems_10_rel": 15036276460.3307,
+    "fusion_10_vs_KM": -0.7491622343638029,
+    "fusion_10_vs_Nicolas": -0.08786267041382878,
+    "fusion_50_vs_KM": -0.9090345564346834,
+    "fusion_50_vs_Nicolas": -0.20405236880348043,
+    "brems_10_vs_KM": 0.2530230383608916,
+    "brems_10_vs_Nicolas": 0.2530230383608916
+   },
+   "with_DD_neutron": {
+    "fusion_10": 1805243772.6555276,
+    "fusion_50": 12608557762.85473,
+    "brems_10_nonrel": 14941572961.197178,
+    "brems_10_rel": 15036276460.3307,
+    "fusion_10_vs_KM": -0.774344528418059,
+    "fusion_10_vs_Nicolas": -0.17943464879294202,
+    "fusion_50_vs_KM": -0.9099388731224662,
+    "fusion_50_vs_Nicolas": -0.21196513982157938,
+    "brems_10_vs_KM": 0.2530230383608916,
+    "brems_10_vs_Nicolas": 0.2530230383608916
+   },
+   "beta_0p875": {
+    "fusion_10": 1213323485.7450972,
+    "fusion_50": 9526396498.237263,
+    "brems_10_nonrel": 11439641798.41659,
+    "brems_10_rel": 11512149164.940695,
+    "fusion_10_vs_KM": -0.8483345642818628,
+    "fusion_10_vs_Nicolas": -0.4484893246613195,
+    "fusion_50_vs_KM": -0.9319543107268767,
+    "fusion_50_vs_Nicolas": -0.40460021886017106,
+    "brems_10_vs_KM": -0.04065423625494213,
+    "brems_10_vs_Nicolas": -0.04065423625494213
+   }
+  },
+  "entry_match": {
+   "fusion_10": "neither",
+   "fusion_50": "Nicolas",
+   "brems_10": "neither"
+  },
+  "ratio_fusion_brems_10keV": {
+   "ours_rel": 0.10539504556109942,
+   "ours_nonrel": 0.10606306623281145,
+   "nicolas": 0.18333333333333332,
+   "kirtley_milroy": 0.6666666666666666
+  },
+  "nicolas_eq18_at_our_state": {
+   "W_m3": 14922919312.057104,
+   "vs_nonrel": -0.0012484394506867558,
+   "density_scale_to_table": 0.896734188170212
+  },
+  "exchange_50_5": {
+   "lnL15": {
+    "lnL": 15.0,
+    "P_ie_W_m3": 594235657127.7301,
+    "cgs_W_m3": 602541385902.6473,
+    "rel_dev": -0.013784495089038118,
+    "U_e_J_m3": 31139010.60493604,
+    "clock_s": 5.240178745827559e-05
+   },
+   "nrl": {
+    "lnL": 13.620414811522606,
+    "P_ie_W_m3": 539582409725.1603,
+    "cgs_W_m3": 547124241140.25165,
+    "rel_dev": -0.013784495089037896,
+    "U_e_J_m3": 31139010.60493604,
+    "clock_s": 5.770946206492701e-05
+   }
+  },
+  "bank": {
+   "rows": [
+    {
+     "P_target_MW": 0.0,
+     "D_MJ": 50.0,
+     "nu_Hz": 10.0,
+     "b": 0.0,
+     "eta_f": 0.4,
+     "q": 0.01,
+     "r_required": 0.996,
+     "closure_over_D": 0.0
+    },
+    {
+     "P_target_MW": 0.0,
+     "D_MJ": 50.0,
+     "nu_Hz": 10.0,
+     "b": 0.0,
+     "eta_f": 0.4,
+     "q": 0.05,
+     "r_required": 0.98,
+     "closure_over_D": 0.0
+    },
+    {
+     "P_target_MW": 0.0,
+     "D_MJ": 50.0,
+     "nu_Hz": 10.0,
+     "b": 0.0,
+     "eta_f": 0.4,
+     "q": 0.1,
+     "r_required": 0.96,
+     "closure_over_D": 0.0
+    },
+    {
+     "P_target_MW": 0.0,
+     "D_MJ": 50.0,
+     "nu_Hz": 10.0,
+     "b": 0.0,
+     "eta_f": 0.4,
+     "q": 0.25,
+     "r_required": 0.9,
+     "closure_over_D": 0.0
+    },
+    {
+     "P_target_MW": 0.0,
+     "D_MJ": 50.0,
+     "nu_Hz": 10.0,
+     "b": 0.0,
+     "eta_f": 0.6,
+     "q": 0.01,
+     "r_required": 0.994,
+     "closure_over_D": 0.0
+    },
+    {
+     "P_target_MW": 0.0,
+     "D_MJ": 50.0,
+     "nu_Hz": 10.0,
+     "b": 0.0,
+     "eta_f": 0.6,
+     "q": 0.05,
+     "r_required": 0.97,
+     "closure_over_D": 0.0
+    },
+    {
+     "P_target_MW": 0.0,
+     "D_MJ": 50.0,
+     "nu_Hz": 10.0,
+     "b": 0.0,
+     "eta_f": 0.6,
+     "q": 0.1,
+     "r_required": 0.94,
+     "closure_over_D": 0.0
+    },
+    {
+     "P_target_MW": 0.0,
+     "D_MJ": 50.0,
+     "nu_Hz": 10.0,
+     "b": 0.0,
+     "eta_f": 0.6,
+     "q": 0.25,
+     "r_required": 0.85,
+     "closure_over_D": 0.0
+    },
+    {
+     "P_target_MW": 0.0,
+     "D_MJ": 50.0,
+     "nu_Hz": 10.0,
+     "b": 0.0,
+     "eta_f": 0.8,
+     "q": 0.01,
+     "r_required": 0.992,
+     "closure_over_D": 0.0
+    },
+    {
+     "P_target_MW": 0.0,
+     "D_MJ": 50.0,
+     "nu_Hz": 10.0,
+     "b": 0.0,
+     "eta_f": 0.8,
+     "q": 0.05,
+     "r_required": 0.96,
+     "closure_over_D": 0.0
+    },
+    {
+     "P_target_MW": 0.0,
+     "D_MJ": 50.0,
+     "nu_Hz": 10.0,
+     "b": 0.0,
+     "eta_f": 0.8,
+     "q": 0.1,
+     "r_required": 0.9199999999999999,
+     "closure_over_D": 0.0
+    },
+    {
+     "P_target_MW": 0.0,
+     "D_MJ": 50.0,
+     "nu_Hz": 10.0,
+     "b": 0.0,
+     "eta_f": 0.8,
+     "q": 0.25,
+     "r_required": 0.8,
+     "closure_over_D": 0.0
+    },
+    {
+     "P_target_MW": 0.0,
+     "D_MJ": 50.0,
+     "nu_Hz": 10.0,
+     "b": 0.01,
+     "eta_f": 0.4,
+     "q": 0.01,
+     "r_required": 1.006,
+     "closure_over_D": 0.0
+    },
+    {
+     "P_target_MW": 0.0,
+     "D_MJ": 50.0,
+     "nu_Hz": 10.0,
+     "b": 0.01,
+     "eta_f": 0.4,
+     "q": 0.05,
+     "r_required": 0.99,
+     "closure_over_D": 0.0
+    },
+    {
+     "P_target_MW": 0.0,
+     "D_MJ": 50.0,
+     "nu_Hz": 10.0,
+     "b": 0.01,
+     "eta_f": 0.4,
+     "q": 0.1,
+     "r_required": 0.97,
+     "closure_over_D": 0.0
+    },
+    {
+     "P_target_MW": 0.0,
+     "D_MJ": 50.0,
+     "nu_Hz": 10.0,
+     "b": 0.01,
+     "eta_f": 0.4,
+     "q": 0.25,
+     "r_required": 0.91,
+     "closure_over_D": 0.0
+    },
+    {
+     "P_target_MW": 0.0,
+     "D_MJ": 50.0,
+     "nu_Hz": 10.0,
+     "b": 0.01,
+     "eta_f": 0.6,
+     "q": 0.01,
+     "r_required": 1.004,
+     "closure_over_D": 0.0
+    },
+    {
+     "P_target_MW": 0.0,
+     "D_MJ": 50.0,
+     "nu_Hz": 10.0,
+     "b": 0.01,
+     "eta_f": 0.6,
+     "q": 0.05,
+     "r_required": 0.98,
+     "closure_over_D": 0.0
+    },
+    {
+     "P_target_MW": 0.0,
+     "D_MJ": 50.0,
+     "nu_Hz": 10.0,
+     "b": 0.01,
+     "eta_f": 0.6,
+     "q": 0.1,
+     "r_required": 0.95,
+     "closure_over_D": 0.0
+    },
+    {
+     "P_target_MW": 0.0,
+     "D_MJ": 50.0,
+     "nu_Hz": 10.0,
+     "b": 0.01,
+     "eta_f": 0.6,
+     "q": 0.25,
+     "r_required": 0.86,
+     "closure_over_D": 0.0
+    },
+    {
+     "P_target_MW": 0.0,
+     "D_MJ": 50.0,
+     "nu_Hz": 10.0,
+     "b": 0.01,
+     "eta_f": 0.8,
+     "q": 0.01,
+     "r_required": 1.002,
+     "closure_over_D": 0.0
+    },
+    {
+     "P_target_MW": 0.0,
+     "D_MJ": 50.0,
+     "nu_Hz": 10.0,
+     "b": 0.01,
+     "eta_f": 0.8,
+     "q": 0.05,
+     "r_required": 0.97,
+     "closure_over_D": 0.0
+    },
+    {
+     "P_target_MW": 0.0,
+     "D_MJ": 50.0,
+     "nu_Hz": 10.0,
+     "b": 0.01,
+     "eta_f": 0.8,
+     "q": 0.1,
+     "r_required": 0.9299999999999999,
+     "closure_over_D": 0.0
+    },
+    {
+     "P_target_MW": 0.0,
+     "D_MJ": 50.0,
+     "nu_Hz": 10.0,
+     "b": 0.01,
+     "eta_f": 0.8,
+     "q": 0.25,
+     "r_required": 0.81,
+     "closure_over_D": 0.0
+    },
+    {
+     "P_target_MW": 50.0,
+     "D_MJ": 50.0,
+     "nu_Hz": 10.0,
+     "b": 0.0,
+     "eta_f": 0.4,
+     "q": 0.01,
+     "r_required": 1.096,
+     "closure_over_D": 1.4901161193847657e-16
+    },
+    {
+     "P_target_MW": 50.0,
+     "D_MJ": 50.0,
+     "nu_Hz": 10.0,
+     "b": 0.0,
+     "eta_f": 0.4,
+     "q": 0.05,
+     "r_required": 1.08,
+     "closure_over_D": 0.0
+    },
+    {
+     "P_target_MW": 50.0,
+     "D_MJ": 50.0,
+     "nu_Hz": 10.0,
+     "b": 0.0,
+     "eta_f": 0.4,
+     "q": 0.1,
+     "r_required": 1.06,
+     "closure_over_D": 0.0
+    },
+    {
+     "P_target_MW": 50.0,
+     "D_MJ": 50.0,
+     "nu_Hz": 10.0,
+     "b": 0.0,
+     "eta_f": 0.4,
+     "q": 0.25,
+     "r_required": 1.0,
+     "closure_over_D": 0.0
+    },
+    {
+     "P_target_MW": 50.0,
+     "D_MJ": 50.0,
+     "nu_Hz": 10.0,
+     "b": 0.0,
+     "eta_f": 0.6,
+     "q": 0.01,
+     "r_required": 1.094,
+     "closure_over_D": 1.4901161193847657e-16
+    },
+    {
+     "P_target_MW": 50.0,
+     "D_MJ": 50.0,
+     "nu_Hz": 10.0,
+     "b": 0.0,
+     "eta_f": 0.6,
+     "q": 0.05,
+     "r_required": 1.07,
+     "closure_over_D": 0.0
+    },
+    {
+     "P_target_MW": 50.0,
+     "D_MJ": 50.0,
+     "nu_Hz": 10.0,
+     "b": 0.0,
+     "eta_f": 0.6,
+     "q": 0.1,
+     "r_required": 1.04,
+     "closure_over_D": 0.0
+    },
+    {
+     "P_target_MW": 50.0,
+     "D_MJ": 50.0,
+     "nu_Hz": 10.0,
+     "b": 0.0,
+     "eta_f": 0.6,
+     "q": 0.25,
+     "r_required": 0.9500000000000001,
+     "closure_over_D": 0.0
+    },
+    {
+     "P_target_MW": 50.0,
+     "D_MJ": 50.0,
+     "nu_Hz": 10.0,
+     "b": 0.0,
+     "eta_f": 0.8,
+     "q": 0.01,
+     "r_required": 1.092,
+     "closure_over_D": 1.4901161193847657e-16
+    },
+    {
+     "P_target_MW": 50.0,
+     "D_MJ": 50.0,
+     "nu_Hz": 10.0,
+     "b": 0.0,
+     "eta_f": 0.8,
+     "q": 0.05,
+     "r_required": 1.06,
+     "closure_over_D": 0.0
+    },
+    {
+     "P_target_MW": 50.0,
+     "D_MJ": 50.0,
+     "nu_Hz": 10.0,
+     "b": 0.0,
+     "eta_f": 0.8,
+     "q": 0.1,
+     "r_required": 1.02,
+     "closure_over_D": 0.0
+    },
+    {
+     "P_target_MW": 50.0,
+     "D_MJ": 50.0,
+     "nu_Hz": 10.0,
+     "b": 0.0,
+     "eta_f": 0.8,
+     "q": 0.25,
+     "r_required": 0.9000000000000001,
+     "closure_over_D": 1.4901161193847657e-16
+    },
+    {
+     "P_target_MW": 50.0,
+     "D_MJ": 50.0,
+     "nu_Hz": 10.0,
+     "b": 0.01,
+     "eta_f": 0.4,
+     "q": 0.01,
+     "r_required": 1.106,
+     "closure_over_D": 1.4901161193847657e-16
+    },
+    {
+     "P_target_MW": 50.0,
+     "D_MJ": 50.0,
+     "nu_Hz": 10.0,
+     "b": 0.01,
+     "eta_f": 0.4,
+     "q": 0.05,
+     "r_required": 1.09,
+     "closure_over_D": 1.4901161193847657e-16
+    },
+    {
+     "P_target_MW": 50.0,
+     "D_MJ": 50.0,
+     "nu_Hz": 10.0,
+     "b": 0.01,
+     "eta_f": 0.4,
+     "q": 0.1,
+     "r_required": 1.07,
+     "closure_over_D": 0.0
+    },
+    {
+     "P_target_MW": 50.0,
+     "D_MJ": 50.0,
+     "nu_Hz": 10.0,
+     "b": 0.01,
+     "eta_f": 0.4,
+     "q": 0.25,
+     "r_required": 1.01,
+     "closure_over_D": 0.0
+    },
+    {
+     "P_target_MW": 50.0,
+     "D_MJ": 50.0,
+     "nu_Hz": 10.0,
+     "b": 0.01,
+     "eta_f": 0.6,
+     "q": 0.01,
+     "r_required": 1.104,
+     "closure_over_D": 1.4901161193847657e-16
+    },
+    {
+     "P_target_MW": 50.0,
+     "D_MJ": 50.0,
+     "nu_Hz": 10.0,
+     "b": 0.01,
+     "eta_f": 0.6,
+     "q": 0.05,
+     "r_required": 1.08,
+     "closure_over_D": 0.0
+    },
+    {
+     "P_target_MW": 50.0,
+     "D_MJ": 50.0,
+     "nu_Hz": 10.0,
+     "b": 0.01,
+     "eta_f": 0.6,
+     "q": 0.1,
+     "r_required": 1.05,
+     "closure_over_D": 0.0
+    },
+    {
+     "P_target_MW": 50.0,
+     "D_MJ": 50.0,
+     "nu_Hz": 10.0,
+     "b": 0.01,
+     "eta_f": 0.6,
+     "q": 0.25,
+     "r_required": 0.9600000000000001,
+     "closure_over_D": 1.4901161193847657e-16
+    },
+    {
+     "P_target_MW": 50.0,
+     "D_MJ": 50.0,
+     "nu_Hz": 10.0,
+     "b": 0.01,
+     "eta_f": 0.8,
+     "q": 0.01,
+     "r_required": 1.102,
+     "closure_over_D": 1.4901161193847657e-16
+    },
+    {
+     "P_target_MW": 50.0,
+     "D_MJ": 50.0,
+     "nu_Hz": 10.0,
+     "b": 0.01,
+     "eta_f": 0.8,
+     "q": 0.05,
+     "r_required": 1.07,
+     "closure_over_D": 0.0
+    },
+    {
+     "P_target_MW": 50.0,
+     "D_MJ": 50.0,
+     "nu_Hz": 10.0,
+     "b": 0.01,
+     "eta_f": 0.8,
+     "q": 0.1,
+     "r_required": 1.03,
+     "closure_over_D": 0.0
+    },
+    {
+     "P_target_MW": 50.0,
+     "D_MJ": 50.0,
+     "nu_Hz": 10.0,
+     "b": 0.01,
+     "eta_f": 0.8,
+     "q": 0.25,
+     "r_required": 0.9100000000000001,
+     "closure_over_D": 1.4901161193847657e-16
+    }
+   ],
+   "worst_closure": 1.4901161193847657e-16,
+   "q_needed_r95_50MW_eta06": 0.2500000000000002,
+   "q_needed_r95_0MW_eta06": 0.08333333333333341
+  },
+  "cpu_s": 0.015625
+ }
+}

@@ -1,0 +1,716 @@
+{
+ "test": "T-340",
+ "source": {
+  "tar": "logs\\t259_qiu_source.tar",
+  "tar_sha256": "67d5b6d53fb705d98493ec71cfd08e44ea61e40b59538be355c5f0ec328864be",
+  "member": "png/dx_beta.png",
+  "png_sha256": "6e548699f5ad7d6416a2549c4d4e087f0c3be2876751e65e6a34d390ea6ec960",
+  "image_px": [
+   938,
+   1250
+  ]
+ },
+ "calibration": {
+  "fx": [
+   0.0001859599784040899,
+   -0.030199883202263633
+  ],
+  "fy": [
+   -0.0007968127490039849,
+   0.6553784860557771
+  ],
+  "px": [
+   162.5,
+   377.5,
+   592.5,
+   807.5,
+   1023.0
+  ],
+  "py": [
+   822.5,
+   697.0,
+   571.5,
+   446.0,
+   320.5,
+   195.0,
+   69.5
+  ],
+  "res_beta": 3.720064096104925e-05,
+  "res_shift": 4.440892098500626e-16,
+  "log_res": 0.1052292196643112,
+  "frame": [
+   162.5,
+   1130.5,
+   69.5,
+   822.5
+  ]
+ },
+ "curves": {
+  "phi_B=0": {
+   "points": [
+    {
+     "beta_A": 0.030463141941368198,
+     "shift_A": 0.1279340550256881,
+     "beta_B": 0.030423069757469674,
+     "shift_B": 0.12828685258964112,
+     "height_px": 20,
+     "occluded": false
+    },
+    {
+     "beta_A": 0.06209554862961593,
+     "shift_A": 0.29428861734270956,
+     "beta_B": 0.06203626608616496,
+     "shift_B": 0.29482071713147395,
+     "height_px": 20,
+     "occluded": false
+    },
+    {
+     "beta_A": 0.09540897957163505,
+     "shift_A": 0.38125830013280204,
+     "beta_B": 0.09532310222049706,
+     "shift_B": 0.3824701195219123,
+     "height_px": 19,
+     "occluded": false
+    },
+    {
+     "beta_A": 0.12999154241973276,
+     "shift_A": 0.46088322765276923,
+     "beta_B": 0.12991165820365777,
+     "shift_B": 0.46294820717131474,
+     "height_px": 18,
+     "occluded": false
+    },
+    {
+     "beta_A": 0.16653891195744044,
+     "shift_A": 0.5204907308037224,
+     "beta_B": 0.16654577394926348,
+     "shift_B": 0.5227091633466137,
+     "height_px": 18,
+     "occluded": false
+    }
+   ],
+   "beta": [
+    0.0,
+    0.030423069757469674,
+    0.06203626608616496,
+    0.09532310222049706,
+    0.12991165820365777,
+    0.16654577394926348
+   ],
+   "shift": [
+    0.0,
+    0.12828685258964112,
+    0.29482071713147395,
+    0.3824701195219123,
+    0.46294820717131474,
+    0.5227091633466137
+   ],
+   "u_shift": [
+    0.0015936254980084138,
+    0.001946423061961425,
+    0.002125725286772809,
+    0.0028054448871186605,
+    0.0036586050165539202,
+    0.003812058040899638
+   ],
+   "u_beta": [
+    3.720064096104925e-05,
+    7.727282485957276e-05,
+    9.648318441202175e-05,
+    0.00012307799209904102,
+    0.00011708485703604277,
+    4.406263278408651e-05
+   ],
+   "monotone": true,
+   "beta_at_half": 0.15262480996593328,
+   "half_anchor_ok": true,
+   "read_diff_near_cut": 0.0005320997887643952,
+   "beta10": {
+    "lo": 0.0,
+    "hi": 0.030500342582329247,
+    "central": 0.023714877357530768,
+    "pchip": 0.024249244917368414
+   }
+  },
+  "phi_B=pi/2": {
+   "points": [
+    {
+     "beta_A": 0.00021475355759361173,
+     "shift_A": 0.0007212027801200005,
+     "beta_B": 0.00011159327760302054,
+     "shift_B": 0.0023904382470114616,
+     "height_px": 18,
+     "occluded": false
+    },
+    {
+     "beta_A": 0.03047213411659258,
+     "shift_A": 0.1425243650803948,
+     "beta_B": 0.030423069757469674,
+     "shift_B": 0.1426294820717129,
+     "height_px": 21,
+     "occluded": false
+    },
+    {
+     "beta_A": 0.062103660977667105,
+     "shift_A": 0.32057809032327056,
+     "beta_B": 0.06203626608616496,
+     "shift_B": 0.3211155378486054,
+     "height_px": 20,
+     "occluded": false
+    },
+    {
+     "beta_A": 0.09540652947108244,
+     "shift_A": 0.41713147410358564,
+     "beta_B": 0.09532310222049706,
+     "shift_B": 0.4175298804780876,
+     "height_px": 20,
+     "occluded": false
+    },
+    {
+     "beta_A": 0.12999265122561077,
+     "shift_A": 0.5079237058733707,
+     "beta_B": 0.12991165820365777,
+     "shift_B": 0.5091633466135459,
+     "height_px": 19,
+     "occluded": false
+    },
+    {
+     "beta_A": 0.16654577394926348,
+     "shift_A": 0.5810535635236832,
+     "beta_B": 0.16654577394926348,
+     "shift_B": 0.5832669322709164,
+     "height_px": 18,
+     "occluded": false
+    }
+   ],
+   "beta": [
+    0.00011159327760302054,
+    0.030423069757469674,
+    0.06203626608616496,
+    0.09532310222049706,
+    0.12991165820365777,
+    0.16654577394926348
+   ],
+   "shift": [
+    0.0023904382470114616,
+    0.1426294820717129,
+    0.3211155378486054,
+    0.4175298804780876,
+    0.5091633466135459,
+    0.5832669322709164
+   ],
+   "u_shift": [
+    0.0032628609648998746,
+    0.0016987424893265132,
+    0.002131073023343269,
+    0.001992031872510361,
+    0.0028332662381836543,
+    0.0038069942452416267
+   ],
+   "u_beta": [
+    0.00014036092095164043,
+    8.626500008395571e-05,
+    0.00010459553246319753,
+    0.00012062789154643205,
+    0.00011819366291404565,
+    3.720064096104925e-05
+   ],
+   "monotone": true,
+   "beta_at_half": 0.12645280260534167,
+   "half_anchor_ok": false,
+   "read_diff_near_cut": 0.001669235466891461,
+   "beta10": {
+    "lo": 0.0,
+    "hi": 0.03050933475755363,
+    "central": 0.021209069804783008,
+    "pchip": 0.021790839657553854
+   }
+  }
+ },
+ "beta_base": {
+  "broad": 0.16938388933051,
+  "steep": 0.2118357001409612
+ },
+ "rows": [
+  {
+   "row": "compact",
+   "f_fast": 0.0,
+   "profile": "broad",
+   "beta": 0.16938388933051,
+   "volume_m3": 159.2468463997253,
+   "reads": {
+    "phi_B=0": {
+     "verdict": "OPEN",
+     "reason": "Fig. 9 plots only the steep profile (1-s^2)^3"
+    },
+    "phi_B=pi/2": {
+     "verdict": "OPEN",
+     "reason": "Fig. 9 plots only the steep profile (1-s^2)^3"
+    }
+   }
+  },
+  {
+   "row": "compact",
+   "f_fast": 0.0,
+   "profile": "steep",
+   "beta": 0.2118357001409612,
+   "volume_m3": 159.2468463997253,
+   "reads": {
+    "phi_B=0": {
+     "lower": 0.518897105305714,
+     "upper": null,
+     "central": null,
+     "pchip": null,
+     "out_of_range": true,
+     "verdict": "PARK",
+     "Bpeak_req_T": [
+      65.88510254526798,
+      null
+     ],
+     "V_req_m3": [
+      7681.74189487183,
+      null
+     ]
+    },
+    "phi_B=pi/2": {
+     "lower": 0.5794599380256747,
+     "upper": null,
+     "central": null,
+     "pchip": null,
+     "out_of_range": true,
+     "verdict": "OPEN",
+     "Bpeak_req_T": [
+      65.87539249993425,
+      null
+     ],
+     "V_req_m3": [
+      7677.214402535811,
+      null
+     ]
+    }
+   }
+  },
+  {
+   "row": "compact",
+   "f_fast": 0.29,
+   "profile": "broad",
+   "beta": 0.2185052172363579,
+   "volume_m3": 159.2468463997253,
+   "reads": {
+    "phi_B=0": {
+     "verdict": "OPEN",
+     "reason": "Fig. 9 plots only the steep profile (1-s^2)^3"
+    },
+    "phi_B=pi/2": {
+     "verdict": "OPEN",
+     "reason": "Fig. 9 plots only the steep profile (1-s^2)^3"
+    }
+   }
+  },
+  {
+   "row": "compact",
+   "f_fast": 0.29,
+   "profile": "steep",
+   "beta": 0.27326805318183994,
+   "volume_m3": 159.2468463997253,
+   "reads": {
+    "phi_B=0": {
+     "lower": 0.518897105305714,
+     "upper": null,
+     "central": null,
+     "pchip": null,
+     "out_of_range": true,
+     "verdict": "PARK",
+     "Bpeak_req_T": [
+      74.83109174164582,
+      null
+     ],
+     "V_req_m3": [
+      12783.186687256211,
+      null
+     ]
+    },
+    "phi_B=pi/2": {
+     "lower": 0.5794599380256747,
+     "upper": null,
+     "central": null,
+     "pchip": null,
+     "out_of_range": true,
+     "verdict": "OPEN",
+     "Bpeak_req_T": [
+      74.82006325014908,
+      null
+     ],
+     "V_req_m3": [
+      12775.65248725984,
+      null
+     ]
+    }
+   }
+  },
+  {
+   "row": "low density",
+   "f_fast": 0.0,
+   "profile": "broad",
+   "beta": 0.0423459723326275,
+   "volume_m3": 2547.949542395605,
+   "reads": {
+    "phi_B=0": {
+     "verdict": "OPEN",
+     "reason": "Fig. 9 plots only the steep profile (1-s^2)^3"
+    },
+    "phi_B=pi/2": {
+     "verdict": "OPEN",
+     "reason": "Fig. 9 plots only the steep profile (1-s^2)^3"
+    }
+   }
+  },
+  {
+   "row": "low density",
+   "f_fast": 0.0,
+   "profile": "steep",
+   "beta": 0.0529589250352403,
+   "volume_m3": 2547.949542395605,
+   "reads": {
+    "phi_B=0": {
+     "lower": 0.12634042952767968,
+     "upper": 0.29694644241824675,
+     "central": 0.24700256330554937,
+     "pchip": 0.2539682696885803,
+     "out_of_range": false,
+     "verdict": "PARK",
+     "Bpeak_req_T": [
+      32.94255127263399,
+      null
+     ],
+     "V_req_m3": [
+      7681.74189487183,
+      null
+     ]
+    },
+    "phi_B=pi/2": {
+     "lower": 0.14093073958238636,
+     "upper": 0.32324661087194867,
+     "central": 0.26986545910694465,
+     "pchip": 0.27715144630404015,
+     "out_of_range": false,
+     "verdict": "OPEN",
+     "Bpeak_req_T": [
+      32.937696249967125,
+      null
+     ],
+     "V_req_m3": [
+      7677.214402535811,
+      null
+     ]
+    }
+   }
+  },
+  {
+   "row": "low density",
+   "f_fast": 0.29,
+   "profile": "broad",
+   "beta": 0.05462630430908948,
+   "volume_m3": 2547.949542395605,
+   "reads": {
+    "phi_B=0": {
+     "verdict": "OPEN",
+     "reason": "Fig. 9 plots only the steep profile (1-s^2)^3"
+    },
+    "phi_B=pi/2": {
+     "verdict": "OPEN",
+     "reason": "Fig. 9 plots only the steep profile (1-s^2)^3"
+    }
+   }
+  },
+  {
+   "row": "low density",
+   "f_fast": 0.29,
+   "profile": "steep",
+   "beta": 0.06831701329545999,
+   "volume_m3": 2547.949542395605,
+   "reads": {
+    "phi_B=0": {
+     "lower": 0.29269499184470116,
+     "upper": 0.38527556440903094,
+     "central": 0.31135889868884736,
+     "pchip": 0.3151861737430992,
+     "out_of_range": false,
+     "verdict": "PARK",
+     "Bpeak_req_T": [
+      37.41554587082291,
+      null
+     ],
+     "V_req_m3": [
+      12783.186687256211,
+      null
+     ]
+    },
+    "phi_B=pi/2": {
+     "lower": 0.31898446482526216,
+     "upper": 0.41952191235059794,
+     "central": 0.33930753756171617,
+     "pchip": 0.343328977792982,
+     "out_of_range": false,
+     "verdict": "OPEN",
+     "Bpeak_req_T": [
+      37.41003162507454,
+      null
+     ],
+     "V_req_m3": [
+      12775.65248725984,
+      null
+     ]
+    }
+   }
+  },
+  {
+   "row": "low density, 24 keV electrons",
+   "f_fast": 0.0,
+   "profile": "broad",
+   "beta": 0.03811137509936475,
+   "volume_m3": 2547.949542395605,
+   "reads": {
+    "phi_B=0": {
+     "verdict": "OPEN",
+     "reason": "Fig. 9 plots only the steep profile (1-s^2)^3"
+    },
+    "phi_B=pi/2": {
+     "verdict": "OPEN",
+     "reason": "Fig. 9 plots only the steep profile (1-s^2)^3"
+    }
+   }
+  },
+  {
+   "row": "low density, 24 keV electrons",
+   "f_fast": 0.0,
+   "profile": "steep",
+   "beta": 0.04766303253171627,
+   "volume_m3": 2547.949542395605,
+   "reads": {
+    "phi_B=0": {
+     "lower": 0.12634042952767968,
+     "upper": 0.29694644241824675,
+     "central": 0.21910454769080318,
+     "pchip": 0.22447794203717641,
+     "out_of_range": false,
+     "verdict": "PARK",
+     "Bpeak_req_T": [
+      31.252048187520565,
+      null
+     ],
+     "V_req_m3": [
+      6222.210934846183,
+      null
+     ]
+    },
+    "phi_B=pi/2": {
+     "lower": 0.14093073958238636,
+     "upper": 0.32324661087194867,
+     "central": 0.2399651935676951,
+     "pchip": 0.24567835613022876,
+     "out_of_range": false,
+     "verdict": "OPEN",
+     "Bpeak_req_T": [
+      31.247442308604857,
+      null
+     ],
+     "V_req_m3": [
+      6218.543666054006,
+      null
+     ]
+    }
+   }
+  },
+  {
+   "row": "low density, 24 keV electrons",
+   "f_fast": 0.29,
+   "profile": "broad",
+   "beta": 0.049163673878180526,
+   "volume_m3": 2547.949542395605,
+   "reads": {
+    "phi_B=0": {
+     "verdict": "OPEN",
+     "reason": "Fig. 9 plots only the steep profile (1-s^2)^3"
+    },
+    "phi_B=pi/2": {
+     "verdict": "OPEN",
+     "reason": "Fig. 9 plots only the steep profile (1-s^2)^3"
+    }
+   }
+  },
+  {
+   "row": "low density, 24 keV electrons",
+   "f_fast": 0.29,
+   "profile": "steep",
+   "beta": 0.06148531196591399,
+   "volume_m3": 2547.949542395605,
+   "reads": {
+    "phi_B=0": {
+     "lower": 0.12634042952767968,
+     "upper": 0.29694644241824675,
+     "central": 0.2919183684452908,
+     "pchip": 0.29284184851760625,
+     "out_of_range": false,
+     "verdict": "PARK",
+     "Bpeak_req_T": [
+      35.49550345509257,
+      null
+     ],
+     "V_req_m3": [
+      10354.38121667753,
+      null
+     ]
+    },
+    "phi_B=pi/2": {
+     "lower": 0.14093073958238636,
+     "upper": 0.32324661087194867,
+     "central": 0.3180048866251364,
+     "pchip": 0.3189605201152146,
+     "out_of_range": false,
+     "verdict": "OPEN",
+     "Bpeak_req_T": [
+      35.49027218224973,
+      null
+     ],
+     "V_req_m3": [
+      10348.27851468047,
+      null
+     ]
+    }
+   }
+  },
+  {
+   "row": "literal peak 5e19",
+   "f_fast": 0.0,
+   "profile": "broad",
+   "beta": 0.030925125688092983,
+   "volume_m3": 4777.40539199176,
+   "reads": {
+    "phi_B=0": {
+     "verdict": "OPEN",
+     "reason": "Fig. 9 plots only the steep profile (1-s^2)^3"
+    },
+    "phi_B=pi/2": {
+     "verdict": "OPEN",
+     "reason": "Fig. 9 plots only the steep profile (1-s^2)^3"
+    }
+   }
+  },
+  {
+   "row": "literal peak 5e19",
+   "f_fast": 0.0,
+   "profile": "steep",
+   "beta": 0.030925125688092983,
+   "volume_m3": 7472.160620912111,
+   "reads": {
+    "phi_B=0": {
+     "lower": 0.12634042952767968,
+     "upper": 0.29694644241824675,
+     "central": 0.13093161250172106,
+     "pchip": 0.13065984421229335,
+     "out_of_range": false,
+     "verdict": "PARK",
+     "Bpeak_req_T": [
+      25.17348752296673,
+      null
+     ],
+     "V_req_m3": [
+      7681.74189487183,
+      null
+     ]
+    },
+    "phi_B=pi/2": {
+     "lower": 0.14093073958238636,
+     "upper": 0.32324661087194867,
+     "central": 0.14546405728848755,
+     "pchip": 0.14520410478877568,
+     "out_of_range": false,
+     "verdict": "OPEN",
+     "Bpeak_req_T": [
+      25.169777492996175,
+      null
+     ],
+     "V_req_m3": [
+      7677.214402535808,
+      null
+     ]
+    }
+   }
+  },
+  {
+   "row": "literal peak 5e19",
+   "f_fast": 0.29,
+   "profile": "broad",
+   "beta": 0.03989341213763995,
+   "volume_m3": 4777.40539199176,
+   "reads": {
+    "phi_B=0": {
+     "verdict": "OPEN",
+     "reason": "Fig. 9 plots only the steep profile (1-s^2)^3"
+    },
+    "phi_B=pi/2": {
+     "verdict": "OPEN",
+     "reason": "Fig. 9 plots only the steep profile (1-s^2)^3"
+    }
+   }
+  },
+  {
+   "row": "literal peak 5e19",
+   "f_fast": 0.29,
+   "profile": "steep",
+   "beta": 0.03989341213763995,
+   "volume_m3": 7472.160620912111,
+   "reads": {
+    "phi_B=0": {
+     "lower": 0.12634042952767968,
+     "upper": 0.29694644241824675,
+     "central": 0.1781752820513749,
+     "pchip": 0.17891810741489622,
+     "out_of_range": false,
+     "verdict": "PARK",
+     "Bpeak_req_T": [
+      28.591585677414972,
+      null
+     ],
+     "V_req_m3": [
+      12783.186687256215,
+      null
+     ]
+    },
+    "phi_B=pi/2": {
+     "lower": 0.14093073958238636,
+     "upper": 0.32324661087194867,
+     "central": 0.19609842082495862,
+     "pchip": 0.19706894602946262,
+     "out_of_range": false,
+     "verdict": "OPEN",
+     "Bpeak_req_T": [
+      28.58737189338238,
+      null
+     ],
+     "V_req_m3": [
+      12775.652487259844,
+      null
+     ]
+    }
+   }
+  }
+ ],
+ "gates": {
+  "tick_beta": true,
+  "tick_shift": true,
+  "linear_not_log": true,
+  "anchors": {
+   "phi_B=0": true,
+   "phi_B=pi/2": false
+  },
+  "reads_near_cut": {
+   "phi_B=0": true,
+   "phi_B=pi/2": true
+  },
+  "t254_pressure_within_0p1pct": true,
+  "broad_curve_present": false
+ },
+ "scope": "Plotted steep-profile centring check only; no field, stability or engineering inference."
+}

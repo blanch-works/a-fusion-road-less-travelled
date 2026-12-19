@@ -1,0 +1,113 @@
+{
+ "keys": [
+  "design_D_256_0",
+  "design_D_512_0",
+  "design_T_256_0",
+  "design_T_512_0"
+ ],
+ "name": "t271_gpu_pilot",
+ "rows": {
+  "design_D_256_0": {
+   "closed": {
+    "fourth": 3.8024759968443353,
+    "second": 1.508732512854514
+   },
+   "counts": [
+    65463,
+    63772,
+    62203,
+    60753,
+    59259
+   ],
+   "exits": [
+    73,
+    1691,
+    1569,
+    1450,
+    1494
+   ],
+   "updates": 510020080
+  },
+  "design_D_512_0": {
+   "closed": {
+    "fourth": 3.758654876083356,
+    "second": 1.5010633361261838
+   },
+   "counts": [
+    65463,
+    63769,
+    62207,
+    60710,
+    59336
+   ],
+   "exits": [
+    73,
+    1694,
+    1562,
+    1497,
+    1374
+   ],
+   "updates": 1020001805
+  },
+  "design_T_256_0": {
+   "closed": {
+    "fourth": 3.81801655476006,
+    "second": 1.5107592805292442
+   },
+   "counts": [
+    65460,
+    63680,
+    61967,
+    60347,
+    58766
+   ],
+   "exits": [
+    76,
+    1780,
+    1713,
+    1620,
+    1581
+   ],
+   "updates": 508027887
+  },
+  "design_T_512_0": {
+   "closed": {
+    "fourth": 3.7706613546997327,
+    "second": 1.50412752032307
+   },
+   "counts": [
+    65460,
+    63627,
+    61918,
+    60272,
+    58567
+   ],
+   "exits": [
+    76,
+    1833,
+    1709,
+    1646,
+    1705
+   ],
+   "updates": 1014941228
+  }
+ },
+ "seconds": {
+  "design_D_256_0": 1.3440000000409782,
+  "design_D_512_0": 0.09399999998277053,
+  "design_T_256_0": 0.06299999996554106,
+  "design_T_512_0": 0.07800000003771856
+ },
+ "sources": {
+  "findings/t271_sensitivity.json": "23ad38af5a8a2161ceb551f5d5b279c507faec4071a1b6229fc946e823ec890b",
+  "scripts/c17_batches.py": "ea3ee1c4252e643401a53bd369179dc8899e3a581b6d2b1c3e13bd62784ad4ce",
+  "scripts/t271_mirror.py": "15a3ca9038266b94d7b58ecf7d94f67675750c82473cf2c4e2ca897ef7602a8a",
+  "scripts/t271_paths.py": "4efff6c8d35c501a4b55689830574d0692e8d466fb89d707dd0ccdf772f130ef"
+ },
+ "summary": {
+  "device": "NVIDIA GeForce RTX 4060 Ti",
+  "paths": 262144,
+  "remaining_seconds_upper_estimate": 91.18625000104657,
+  "warp": "1.20.0"
+ }
+}

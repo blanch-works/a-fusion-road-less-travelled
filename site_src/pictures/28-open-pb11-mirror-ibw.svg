@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" font-family="DejaVu Sans, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+  <title>Proposed heating paths in an open mirror</title>
+  <desc>Fast helium drives waves. Equal arrows point towards direct fuel heating and towards radiating electrons.</desc>
+  <rect id="paper" width="960" height="540" fill="#ffffff" />
+  <g id="machine">
+    <path d="M42 80 Q95 168 151 146 C390 39 570 39 809 146 Q865 168 918 80" fill="none" stroke="#303841" stroke-width="2.5" />
+    <path d="M42 368 Q95 280 151 302 C390 409 570 409 809 302 Q865 280 918 368" fill="none" stroke="#303841" stroke-width="2.5" />
+    <text x="480" y="41" text-anchor="middle" fill="#303841" font-size="21" font-weight="bold">
+      <tspan x="480" y="41">Open magnetic mirror</tspan>
+    </text>
+    <text x="194" y="231" text-anchor="middle" fill="#303841" font-size="21" font-weight="normal">
+      <tspan x="194" y="231">Fast helium</tspan>
+    </text>
+    <path d="M264 224 L338 224" stroke="#303841" stroke-width="2.5" fill="none" />
+    <polygon points="338.00,224.00 325.00,230.00 325.00,218.00" fill="#303841" />
+    <polyline points="350.00,224.00 351.40,226.78 352.79,229.47 354.19,232.00 355.59,234.28 356.98,236.26 358.38,237.86 359.77,239.04 361.17,239.76 362.57,240.00 363.96,239.76 365.36,239.04 366.76,237.86 368.15,236.26 369.55,234.28 370.94,232.00 372.34,229.47 373.74,226.78 375.13,224.00 376.53,221.22 377.93,218.53 379.32,216.00 380.72,213.72 382.11,211.74 383.51,210.14 384.91,208.96 386.30,208.24 387.70,208.00 389.10,208.24 390.49,208.96 391.89,210.14 393.28,211.74 394.68,213.72 396.08,216.00 397.47,218.53 398.87,221.22 400.27,224.00 401.66,226.78 403.06,229.47 404.45,232.00 405.85,234.28 407.25,236.26 408.64,237.86 410.04,239.04 411.44,239.76 412.83,240.00 414.23,239.76 415.62,239.04 417.02,237.86 418.42,236.26 419.81,234.28 421.21,232.00 422.61,229.47 424.00,226.78 425.40,224.00 426.79,221.22 428.19,218.53 429.59,216.00 430.98,213.72 432.38,211.74 433.78,210.14 435.17,208.96 436.57,208.24 437.96,208.00 439.36,208.24 440.76,208.96 442.15,210.14 443.55,211.74 444.95,213.72 446.34,216.00 447.74,218.53 449.13,221.22 450.53,224.00" stroke="#303841" fill="none" stroke-width="2.5" opacity="1" />
+    <text x="400" y="274" text-anchor="middle" fill="#303841" font-size="21" font-weight="bold">
+      <tspan x="400" y="274">Waves</tspan>
+    </text>
+    <path d="M480 224 L564 155" stroke="#303841" stroke-width="2.5" fill="none" />
+    <polygon points="564.00,155.00 557.76,167.89 550.15,158.62" fill="#303841" />
+    <path d="M480 224 L564 293" stroke="#303841" stroke-width="2.5" fill="none" />
+    <polygon points="564.00,293.00 550.15,289.38 557.76,280.11" fill="#303841" />
+    <text x="659" y="145" text-anchor="middle" fill="#303841" font-size="21" font-weight="bold">
+      <tspan x="659" y="145">Direct fuel</tspan>
+      <tspan x="659" y="172">heating</tspan>
+    </text>
+    <text x="659" y="282" text-anchor="middle" fill="#303841" font-size="21" font-weight="bold">
+      <tspan x="659" y="282">Radiating</tspan>
+      <tspan x="659" y="309">electrons</tspan>
+    </text>
+  </g>
+  <g id="stop">
+    <circle cx="480" cy="224" r="10" fill="none" stroke="#B3480C" stroke-width="2.6" />
+    <polyline points="480.00,224.00 480.00,424.00 480.00,448.00" stroke="#B3480C" fill="none" stroke-width="2.6" opacity="1" />
+    <text x="480" y="479" text-anchor="middle" fill="#B3480C" font-size="22" font-weight="bold">
+      <tspan x="480" y="479">We closed the plant route with helium removal</tspan>
+      <tspan x="480" y="507">and useful power delivery still unresolved.</tspan>
+    </text>
+  </g>
+</svg>

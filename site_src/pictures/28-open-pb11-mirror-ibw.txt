@@ -1,0 +1,4 @@
+The arrows show possible paths without assigning shares. The predicted division of heating changed with particle count, so we withdrew it. Schematic, not to scale.
+Fast helium drives waves. Equal arrows point towards direct fuel heating and towards radiating electrons.
+[report/dossiers/28_open_pb11_mirror_ibw.md:4]
+[report/dossiers/28_open_pb11_mirror_ibw.md:11]

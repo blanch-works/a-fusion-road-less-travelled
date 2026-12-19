@@ -1,0 +1,45 @@
+{
+  "test": "T-225",
+  "status": "PRELIMINARY",
+  "rows": {
+    "H": {
+      "start": 316,
+      "count": 344,
+      "first": 14.06577204081751,
+      "last": 26.94638082471716,
+      "amplitude_rise": 0.2681455277027205,
+      "field": 0.00017387443886253797,
+      "S": 0.0007899211560118171,
+      "per_field": 4.54305509872164
+    },
+    "W": {
+      "start": 477,
+      "count": 344,
+      "first": 27.421595474624386,
+      "last": 49.7386870672192,
+      "amplitude_rise": 0.15476378833508586,
+      "field": 0.00011072068917817867,
+      "S": 0.00047706008813178916,
+      "per_field": 4.308680623944403
+    },
+    "J": {
+      "start": 1095,
+      "count": 344,
+      "first": 128.6999251586099,
+      "last": 225.46799810909425,
+      "amplitude_rise": 0.03569232634464465,
+      "field": 5.717720386915262e-06,
+      "S": 9.793463960050206e-06,
+      "per_field": 1.7128266682054083
+    }
+  },
+  "J_over_W": {
+    "S": 0.020528784955375967,
+    "field": 0.051640939280227456,
+    "per_field": 0.3975292711849672,
+    "amplitude_rise": 0.23062453257712734
+  },
+  "slower": true,
+  "field_below_fifth": true,
+  "scope": "Electrostatic field energy, log-interpolated first crossings. Descriptive only."
+}

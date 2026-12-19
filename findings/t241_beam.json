@@ -1,0 +1,30 @@
+{
+  "test": "T-241",
+  "source_sha256": "252c398196cd65908bd8be790250cf54d9845427df973a3c17dcc6c4383d0209",
+  "a_m": 1.65650381235981,
+  "c_m": 1.822154193595791,
+  "B_T": 3.202174453847996,
+  "Sstar_mix": 173.0966342930674,
+  "Paux_W": 103565863.63724297,
+  "rows": [
+    {
+      "source_speed_over_vA": 4.0,
+      "rho_over_a": 0.2222222222222222,
+      "rigidity_Tm": 1.1787587090311993,
+      "MeV": 33.00001802343074,
+      "kinetic_J": 5.287185779871959e-12,
+      "max_device_radius_at_1MeV_same_B_m": 0.2871384235639503
+    },
+    {
+      "source_speed_over_vA": 6.0,
+      "rho_over_a": 0.3333333333333333,
+      "rigidity_Tm": 1.7681380635467991,
+      "MeV": 73.46448973763553,
+      "kinetic_J": 1.1770308888637242e-11,
+      "max_device_radius_at_1MeV_same_B_m": 0.19142561570930017
+    }
+  ],
+  "ITER_design_MeV": 1.0,
+  "minimum_above_ten_times_ITER": true,
+  "scope": "Assumes one thermal/beam species in mapping Belova 2006 to target rigidity, then deuteron injection. Peak thermal pressure, volume and shape in normalised coordinates held. No proof that mode control requires orbit similarity."
+}
