@@ -103,12 +103,12 @@ Test primarily run on PC with 4060 Ti 16gb GPU, i3-10320 CPU. Google collab A100
 
 ## How AI was used. 
 
-Claude Fable 5.2 and Opus 5.5, OpenAI Astra 6.3, and Gemini Neon were used together as a team. I can highly recommend this approach - the different models cover each others blind spots, and they work great as a council. Council was called at major project thresholds - often used with a first pass, critique the work done, try to poke holes in it. Second pass, fresh sub-agent, creative problem solving. All work was done in T3 code, a most excellent piece of software. All code was double checked, as were all conclusions. 
+Claude Fable 5.2 and Opus 5.5, OpenAI Astra 6.3, and Gemini Neon were used together as a team. I can highly recommend this approach - the different models cover each others blind spots, and they work great as a council. Council was called at major project thresholds - often used with a first pass, critique the work done, try to poke holes in it. Second pass, fresh sub-agent, creative problem solving. All work was done in T3 code, a most excellent piece of software. Code was double checked, as were conclusions. 
 Different agents had different strengths and weaknesses:
-- Fable: excellent all around, a magnificent project administrator / orchestrator, highly reliable. 
+- Fable: excellent all around, a magnificent project administrator / orchestrator, highly reliable. Awful at writing.
+- Astra: incredible on the pure academic side, for understanding, critiquing and suggesting paths forward. Also, unimaginably bad project administrator, dreadful at prioritisation, with all the test discipline of a golden retriever. 
+- Neon: great for creative problem solving, excellent scientific understanding, but a higher rate of mistakes, and overly optimistic in it's predictions.
 - Opus: a diligent dogsbody, a lower price but still accurate agent for mechanical code work and summarising academic papers.
-- Astra: incredible on the pure academic side, for understanding, critiquing and suggesting paths forward. Also, unimaginably bad in the project administrator seat, dreadful at prioritisation, with all the test discipline of a golden retriever, and wasteful with resources including collab units.
-- Neon: great for creative problem solving, excellent scientific understanding, but bit sloppy with numbers, and overly optimistic in it's predictions. 
 
 For further detail, see [method chapter](report/method.md) and [workflow figure](report/figures/workflow.svg)
 
